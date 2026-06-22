@@ -38,6 +38,8 @@ verification:
 
 # Pepper-crusted Maple-glazed Salmon
 
+*The marinade used here is also available as a standalone recipe: [Maple-Soy Salmon Marinade](../../sauces-rubs/maple-soy-salmon-marinade/index.md).*
+
 ## Ingredients
 
 - 3/4 cup maple syrup

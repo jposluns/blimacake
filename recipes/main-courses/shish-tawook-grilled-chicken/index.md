@@ -46,6 +46,8 @@ One of the most popularly known Lebanese street foods would have to be shish tao
 
 for this recipe I used boneless skinless chicken thighs marinated in yogurt, lemon juice, and spices before being skewered with onions and bell peppers. The result is a terrific idea for the grilling season that tastes great and is fun to eat.
 
+*The marinade used here is also available as a standalone recipe: [Shish Taouk Marinade](../../sauces-rubs/shish-taouk-marinade/index.md).*
+
 ## Ingredients
 
 - 1/4 cup lemon juice

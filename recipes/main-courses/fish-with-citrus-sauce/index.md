@@ -43,6 +43,8 @@ verification:
 
 # Fish with Citrus Sauce
 
+*The marinade used here is also available as a standalone recipe: [Citrus Marinade (for Fish)](../../sauces-rubs/citrus-marinade/index.md).*
+
 ## Ingredients
 
 - 1/2 cup orange marmalade

@@ -1,0 +1,58 @@
+---
+title: "Maple-Chipotle Barbecue Sauce"
+slug: "maple-chipotle-barbecue-sauce"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/maple-and-chipotle-broiler-barbecued-chicken-thighs/"
+wp_guid: "https://blimacake.com/?p=1963"
+original_date: "2013-02-09"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/2 cup ketchup"
+  - "1/3 cup pure maple syrup"
+  - "2 Tbs. mild unsulfured molasses"
+  - "2 Tbs. cider vinegar"
+  - "1 Tbs. minced chipotle chiles (from a can of chipotles in adobo)"
+  - "1 Tbs. Worcestershire sauce"
+  - "1 tsp. dry mustard"
+  - "1 tsp. onion powder"
+  - "1/2 tsp. garlic powder"
+steps:
+  - "In a 1- to 2-quart saucepan, whisk together the ketchup, maple syrup, molasses, vinegar, chipotles, Worcestershire sauce, dry mustard, onion powder, and garlic powder. Bring to a boil over medium heat, reduce the heat to low, and simmer gently for 15 minutes to meld the flavors. Set aside."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from Maple and Chipotle Broiler-Barbecued Chicken Thighs; the sauce also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Maple-Chipotle Barbecue Sauce
+
+*A sauce forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Maple and Chipotle Broiler-Barbecued Chicken Thighs](../../main-courses/maple-and-chipotle-broiler-barbecued-chicken-thighs/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1/2 cup ketchup
+- 1/3 cup pure maple syrup
+- 2 Tbs. mild unsulfured molasses
+- 2 Tbs. cider vinegar
+- 1 Tbs. minced chipotle chiles (from a can of chipotles in adobo)
+- 1 Tbs. Worcestershire sauce
+- 1 tsp. dry mustard
+- 1 tsp. onion powder
+- 1/2 tsp. garlic powder
+
+## Method
+
+1. In a 1- to 2-quart saucepan, whisk together the ketchup, maple syrup, molasses, vinegar, chipotles, Worcestershire sauce, dry mustard, onion powder, and garlic powder. Bring to a boil over medium heat, reduce the heat to low, and simmer gently for 15 minutes to meld the flavors. Set aside.

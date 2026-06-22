@@ -51,6 +51,8 @@ another fabulous, easy recipe from Bobby Flay
 
 ![Sticky Glazed Chicken Thighs in Butter Lettuce](images/sticky-glazed-chicken-thighs-in-butter-lettuce-01.jpg)
 
+*The glaze used here is also available as a standalone recipe: [Sticky Glaze (Orange-Worcestershire)](../../sauces-rubs/sticky-glaze/index.md).*
+
 ## Ingredients
 
 - 1 cup orange juice

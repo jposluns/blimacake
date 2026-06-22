@@ -40,6 +40,8 @@ verification:
 
 # Greek Garlic Chicken
 
+*The marinade used here is also available as a standalone recipe: [Greek Garlic Chicken Marinade](../../sauces-rubs/greek-garlic-chicken-marinade/index.md).*
+
 ## Ingredients
 
 - 8 chicken legs (thighs and drumsticks attached; about 5 lb. total)

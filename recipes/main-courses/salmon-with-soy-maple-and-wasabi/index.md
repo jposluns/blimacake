@@ -45,6 +45,8 @@ verification:
 
 # salmon with soy-maple and wasabi
 
+*The marinade used here is also available as a standalone recipe: [Soy-Maple Salmon Marinade](../../sauces-rubs/soy-maple-salmon-marinade/index.md).*
+
 ## Ingredients
 
 - 1/2 cup (Japanese sweet rice wine)

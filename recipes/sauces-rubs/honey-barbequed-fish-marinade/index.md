@@ -1,0 +1,58 @@
+---
+title: "Honey-Barbequed Fish Marinade (Chinese Style)"
+slug: "honey-barbequed-fish-marinade"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/honey-barbequed-fish-chinese-style/"
+wp_guid: "http://wordpress.blimacake.com/?p=501"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/4 c. honey"
+  - "1/4 c. thin sliced green onion"
+  - "2 tbsp. lime juice"
+  - "2 tbsp. soy sauce"
+  - "2 tbsp. hoisin sauce"
+  - "2 cloves garlic, minced"
+  - "1/2 - 1 teaspoon chili sauce"
+  - "1 tsp. minced fresh gingerroot"
+steps:
+  - "Combine all ingredients except fish in small bowl; mix well."
+  - "Place fish in shallow baking dish; pour marinade over fish. Cover and refrigerate 1 hour."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from Honey-Barbequed Fish - Chinese style; the marinade also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Honey-Barbequed Fish Marinade (Chinese Style)
+
+*A marinade forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Honey-Barbequed Fish - Chinese style](../../main-courses/honey-barbequed-fish-chinese-style/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1/4 c. honey
+- 1/4 c. thin sliced green onion
+- 2 tbsp. lime juice
+- 2 tbsp. soy sauce
+- 2 tbsp. hoisin sauce
+- 2 cloves garlic, minced
+- 1/2 - 1 teaspoon chili sauce
+- 1 tsp. minced fresh gingerroot
+
+## Method
+
+1. Combine all ingredients except fish in small bowl; mix well.
+2. Place fish in shallow baking dish; pour marinade over fish. Cover and refrigerate 1 hour.

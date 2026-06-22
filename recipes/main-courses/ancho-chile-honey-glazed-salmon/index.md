@@ -41,6 +41,8 @@ Bobby Flay strikes again with this amazing spicy sweet salmon recipe from his Me
 
 This was so easy and so good. next time I will do this on the BBQ.
 
+*The glaze used here is also available as a standalone recipe: [Ancho Chile-Honey Glaze](../../sauces-rubs/ancho-chile-honey-glaze/index.md).*
+
 ## Ingredients
 
 - 1/3 cup honey
