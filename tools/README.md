@@ -41,6 +41,28 @@ rights decision). Writes a manifest you can review before any download.
 python tools/plan_media.py --input wp-export/blimacake.wxr --out _meta/media-manifest.csv
 ```
 
+## `download_media.py` — image downloader
+
+Downloads recipe images into `recipes/<category>/<slug>/images/` as
+`<slug>-NN.ext`, strips all metadata (EXIF/GPS), and records provenance in
+`_meta/media-map.csv`. Policy: WordPress + Flickr images (Blima's own) are
+stored at highest available quality; third-party hot-linked images are recorded
+by reference only and never redistributed.
+
+```sh
+python tools/download_media.py --input wp-export/blimacake.wxr --dry-run   # resolve only
+python tools/download_media.py --input wp-export/blimacake.wxr --limit 5   # small live batch
+```
+
+**Network egress required** (only these — no third-party recipe sites):
+
+- `blimacake.com`
+- `www.flickr.com` (photo pages, to find the `_o` original)
+- `live.staticflickr.com` and `farm*.static.flickr.com` (the image bytes)
+
+Egress is set by the environment's network policy; adding hosts typically takes
+effect in a **new** session.
+
 ## `validate_frontmatter.py` — schema gate
 
 ```sh

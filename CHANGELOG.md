@@ -31,5 +31,12 @@ Recipe imports are logged both here (summary) and in
   `_meta/media-manifest.csv`. Importer (`tools/wxr_to_markdown.py`) now decodes
   HTML entities in titles/categories, excludes the "Blog of the Day" category,
   and imports posts only (never pages).
+- `tools/download_media.py`: downloads recipe images per the agreed policy —
+  WordPress originals and Flickr `_o` originals (photo-page lookup, size-ladder
+  fallback) are stored with all metadata stripped and named `<slug>-NN.ext`;
+  third-party hot-linked images are recorded by reference only (not
+  redistributed). Writes the `_meta/media-map.csv` provenance ledger. Adds
+  Pillow + piexif dependencies. (Network-dependent path runs once egress is
+  enabled; offline resolution/EXIF-strip/naming are tested.)
 
 [Unreleased]: https://github.com/jposluns/blimacake/commits/main
