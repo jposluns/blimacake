@@ -1,0 +1,114 @@
+---
+title: "lemon meringue pavlova"
+slug: "lemon-meringue-pavlova"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/lemon-meringue-pavlova/"
+wp_guid: "https://blimacake.com/?p=4016"
+original_date: "2022-04-15"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: "1 hour and 30 minutes"
+total_time: ""
+ingredients:
+  - "1 cup granulated Caster sugar ( in a food processor for a minute or two)"
+  - "2 tsp cornstarch"
+  - "6 large egg whites"
+  - "3 egg yolks"
+  - "1/2 cup sugar"
+  - "zest from 1 lemon"
+  - "1/4 cup lemon juice"
+  - "1/4 cup butter"
+  - "2 cups whipping cream"
+steps:
+  - "Preheat your oven to 250 degrees."
+  - "In a small bowl whisk together the sugar and cornstarch.  Set aside."
+  - "In a large glass or stainless steel bowl, whip the egg whites until they are foamy with stiff peaks."
+  - "Then while the egg whites are still whipping, gradually add the sugar and cornstarch mixture, 1 tbsp at a time, until the mixture becomes glossy and forms stiff peaks.  The texture will be kind of like stiff shaving foam."
+  - "Line a baking sheet with a sheet of parchment paper."
+  - "Using a spoon, pile the meringue onto the parchment paper in a circle about 8 inches wide, and 3 inches tall. Make the sides of the meringue a little higher than the centre, leaving a slight bowl like indent in the middle…this creates a nice little spot for the lemon curd and whipped cream."
+  - "Bake for 1 hour and 30 minutes, until the pavlova meringue is barely golden in colour, has slight cracking and appears dry."
+  - "Set aside to cool. Let the meringue cool completely before adding the lemon curd and whipping cream."
+  - "While the Pavlova is baking, make the lemon curd."
+  - "In a saucepan whisk together the egg yolks, sugar, lemon juice and lemon zest."
+  - "Then on low-medium heat, cook the lemon mixture until it lightly boils then thickens. And make sure to stir it constantly. This step should only take about 5 – 8 minutes."
+  - "Remove the lemon mixture from the heat and whisk in the butter until it is melted and thoroughly mixed in."
+  - "Set aside to cool."
+  - "Using a mixer whip the whipping cream until it is fluffy.  Note:  I do not add sugar to this whipped cream because the pavlova and the lemon curd are sweet enough.  The unsweetened whipped cream is a nice balance to all the sweetness."
+  - "Gently transfer the baked and cooled meringue base onto a serving plate."
+  - "Using a spoon gently add spoonfuls of the cooled lemon curd to the top of the meringue until it fills the centre. You can then use a spatula to smooth it out. Be careful not to press down hard or the meringue will collapse."
+  - "Top with whipped cream."
+  - "Garnish with fresh lemon zest if you like, or fresh berries"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Recipe from A Pretty Life in the Suburbs (the original post hot-linked their image); marked adapted. Ingredients preserve the source's three groupings (Pavlova; Lemon Curd; Whipped Cream). The original post displayed a THIRD-PARTY image; per policy (NOTICE.md) no binary is stored — the remote image is referenced in the body for attribution."
+license: "CC-BY-4.0"
+rights:
+  status: "adapted"
+  source: "A Pretty Life in the Suburbs"
+  note: "Image and recipe sourced from aprettylifeinthesuburbs.com; image referenced by URL only (not stored)."
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# lemon meringue pavlova
+
+This Lemon Meringue Pavlova is lemony, sweet, and so delicious! All the flavour of a lemon meringue pie but on a soft pillowy Pavlova meringue.
+
+## Ingredients
+
+### Pavlova
+
+- 1 cup granulated Caster sugar ( in a food processor for a minute or two)
+- 2 tsp cornstarch
+- 6 large egg whites
+
+### Lemon Curd
+
+- 3 egg yolks
+- 1/2 cup sugar
+- zest from 1 lemon
+- 1/4 cup lemon juice
+- 1/4 cup butter
+
+### Whipped Cream
+
+- 2 cups whipping cream
+
+## Instructions
+
+### Making the Pavlova
+
+1. Preheat your oven to 250 degrees.
+2. In a small bowl whisk together the sugar and cornstarch.  Set aside.
+3. In a large glass or stainless steel bowl, whip the egg whites until they are foamy with stiff peaks.
+4. Then while the egg whites are still whipping, gradually add the sugar and cornstarch mixture, 1 tbsp at a time, until the mixture becomes glossy and forms stiff peaks.  The texture will be kind of like stiff shaving foam.
+5. Line a baking sheet with a sheet of parchment paper.
+6. Using a spoon, pile the meringue onto the parchment paper in a circle about 8 inches wide, and 3 inches tall. Make the sides of the meringue a little higher than the centre, leaving a slight bowl like indent in the middle…this creates a nice little spot for the lemon curd and whipped cream.
+7. Bake for 1 hour and 30 minutes, until the pavlova meringue is barely golden in colour, has slight cracking and appears dry.
+8. Set aside to cool. Let the meringue cool completely before adding the lemon curd and whipping cream.
+
+### Lemon Curd
+
+1. While the Pavlova is baking, make the lemon curd.
+2. In a saucepan whisk together the egg yolks, sugar, lemon juice and lemon zest.
+3. Then on low-medium heat, cook the lemon mixture until it lightly boils then thickens. And make sure to stir it constantly. This step should only take about 5 – 8 minutes.
+4. Remove the lemon mixture from the heat and whisk in the butter until it is melted and thoroughly mixed in.
+5. Set aside to cool.
+
+### Whipped Cream
+
+1. Using a mixer whip the whipping cream until it is fluffy.  Note:  I do not add sugar to this whipped cream because the pavlova and the lemon curd are sweet enough.  The unsweetened whipped cream is a nice balance to all the sweetness.
+
+### Putting it all together
+
+1. Gently transfer the baked and cooled meringue base onto a serving plate.
+2. Using a spoon gently add spoonfuls of the cooled lemon curd to the top of the meringue until it fills the centre. You can then use a spatula to smooth it out. Be careful not to press down hard or the meringue will collapse.
+3. Top with whipped cream.
+4. Garnish with fresh lemon zest if you like, or fresh berries
+
+<!-- Third-party image from the original post (not stored in this archive; referenced for attribution per NOTICE.md): -->
+![lemon meringue pavlova](https://aprettylifeinthesuburbs.com/wp-content/uploads/2021/01/Lemon-Meringue-Pavlova-150x150.jpg)
