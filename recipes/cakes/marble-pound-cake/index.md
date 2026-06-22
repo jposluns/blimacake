@@ -1,0 +1,66 @@
+---
+title: "Marble Pound Cake"
+slug: "marble-pound-cake"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/marble-pound-cake/"
+wp_guid: "https://blimacake.com/?p=2137"
+original_date: "2013-11-12"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: "about 60 minutes"
+total_time: ""
+ingredients:
+  - "3/4 cup - unsalted butter -  room temperature"
+  - "1 cup - sugar"
+  - "4 large eggs  room temperature"
+  - "2/3 cup - sour cream ( I used plain yogurt)"
+  - "2 teaspoons - vanilla extract"
+  - "2 cups - all-purpose flour"
+  - "1 1/4 teaspoon - baking powder"
+  - "1/4 teaspoon - salt"
+  - "4 ounces - bittersweet chocolate - melted and cooled"
+steps:
+  - "Preheat the oven to 325 F. Grease and flour a 9 x 5  pan  tapping out any excess flour."
+  - "Beat the butter and sugar using electric beaters or in a stand mixer fitted with the paddle attachment, until fluffy. add eggs one at a time while mixing on medium speed. Stir the sour cream and vanilla together and beat in."
+  - "In a separate bowl, sift the flour, baking powder and salt. Add this to the batter, while beating on low speed until fully incorporated, scraping the sides and bottom of the bowl to ensure this."
+  - "Spoon out half of the batter into another bowl. Stir the melted chocolate  and stir until blended. Dollop vanilla batter and chocolate batter in alternate spoonfuls into the pan. Use a knife or skewer to swirl the batter just a little. Bake the cakes for about 60 minutes, until a skewer inserted in the centre of the cake comes out clean. Cool the cakes for 30 minutes"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Adapted from Anna Olson (credited in the headnote); the author notes it is her friend Linda's favourite. IMAGE UNAVAILABLE: the source Flickr photo (10825071066) is gone upstream (404), so no image is archived; one can be added later."
+license: "CC-BY-4.0"
+rights:
+  status: "adapted"
+  source: "Anna Olson"
+  note: "Headnote: 'adapted from Anna Olson'."
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Marble Pound Cake
+
+There are some days, well…most days, when I crave a simple cake, nothing big or fancy, creating something simple shouldn't require much work.
+This cake is a classic pound cake, my friend Linda's favourite, it is moist and delicious the way pound cake should be.
+adapted from Anna Olson
+
+## Ingredients
+
+- 3/4 cup - unsalted butter -  room temperature
+- 1 cup - sugar
+- 4 large eggs  room temperature
+- 2/3 cup - sour cream ( I used plain yogurt)
+- 2 teaspoons - vanilla extract
+- 2 cups - all-purpose flour
+- 1 1/4 teaspoon - baking powder
+- 1/4 teaspoon - salt
+- 4 ounces - bittersweet chocolate - melted and cooled
+
+## Method
+
+1. Preheat the oven to 325 F. Grease and flour a 9 x 5  pan  tapping out any excess flour.
+2. Beat the butter and sugar using electric beaters or in a stand mixer fitted with the paddle attachment, until fluffy. add eggs one at a time while mixing on medium speed. Stir the sour cream and vanilla together and beat in.
+3. In a separate bowl, sift the flour, baking powder and salt. Add this to the batter, while beating on low speed until fully incorporated, scraping the sides and bottom of the bowl to ensure this.
+4. Spoon out half of the batter into another bowl. Stir the melted chocolate  and stir until blended. Dollop vanilla batter and chocolate batter in alternate spoonfuls into the pan. Use a knife or skewer to swirl the batter just a little. Bake the cakes for about 60 minutes, until a skewer inserted in the centre of the cake comes out clean. Cool the cakes for 30 minutes

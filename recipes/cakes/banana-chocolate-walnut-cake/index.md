@@ -1,0 +1,80 @@
+---
+title: "Banana Chocolate Walnut Cake"
+slug: "banana-chocolate-walnut-cake"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/banana-chocolate-walnut-cake/"
+wp_guid: "https://blimacake.com/?p=3487"
+original_date: "2020-01-09"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: "35 to 40 minutes"
+total_time: ""
+ingredients:
+  - "2 1/4 cups all-purpose flour"
+  - "1 teaspoon baking soda"
+  - "1/2 teaspoon salt"
+  - "1 stick unsalted butter, softened, plus 2 tablespoons, melted and cooled"
+  - "1 cup sugar, divided"
+  - "2 large eggs"
+  - "1 1/4 cups mashed very ripe bananas (about 3 medium)"
+  - "2/3 cup plain whole-milk yogurt"
+  - "1 teaspoon pure vanilla extract"
+  - "1 (3 1/2- to 4-ounce) bar 70%-cacao bittersweet chocolate, coarsely chopped"
+  - "1 cup walnuts (3 ounces), toasted , cooled, and coarsely chopped"
+  - "1/2 teaspoon cinnamon"
+steps:
+  - "Preheat oven to 375°F with rack in middle. Butter a 9-inch square cake pan."
+  - "Stir together flour, baking soda, and salt."
+  - "Beat together softened butter (1 stick) and 3/4 cup sugar in a medium bowl with an electric mixer at medium speed until pale and fluffy, then beat in eggs 1 at a time until blended. Beat in bananas, yogurt, and vanilla (mixture will look curdled)."
+  - "With mixer at low speed, add flour mixture and mix until just incorporated."
+  - "Toss together chocolate, nuts, cinnamon, melted butter, and remaining 1/4 cup sugar in a small bowl. Spread half of banana batter in cake pan and sprinkle with half of chocolate mixture. Spread remaining batter evenly over filling and sprinkle remaining chocolate mixture on top."
+  - "Bake until cake is golden and a wooden pick inserted in center of cake comes out clean, 35 to 40 minutes. Cool cake in pan on a rack 30 minutes, then turn out onto rack and cool completely, right side up."
+images:
+  - file: "images/banana-chocolate-walnut-cake-01.jpg"
+    alt: "Banana Chocolate Walnut Cake / Photo by Romulo Yanes"
+    caption: "Photo by Romulo Yanes"
+    source_url: "https://blimacake.com/wp-content/uploads/2020/01/IMG_0540.jpeg"
+notes: "Imported from the WXR export and quote-verified against source. Appears to be a Gourmet/Epicurious recipe (the post's photo is credited to Romulo Yanes and the 'toasted' walnuts linked to epicurious.com); marked adapted. The 'Cooks' note' is preserved in the body. Image is a WordPress upload."
+license: "CC-BY-4.0"
+rights:
+  status: "adapted"
+  source: "Epicurious (Gourmet)"
+  note: "Photo credited to Romulo Yanes; source linked to epicurious.com."
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Banana Chocolate Walnut Cake
+
+## INGREDIENTS
+
+- 2 1/4 cups all-purpose flour
+- 1 teaspoon baking soda
+- 1/2 teaspoon salt
+- 1 stick unsalted butter, softened, plus 2 tablespoons, melted and cooled
+- 1 cup sugar, divided
+- 2 large eggs
+- 1 1/4 cups mashed very ripe bananas (about 3 medium)
+- 2/3 cup plain whole-milk yogurt
+- 1 teaspoon pure vanilla extract
+- 1 (3 1/2- to 4-ounce) bar 70%-cacao bittersweet chocolate, coarsely chopped
+- 1 cup walnuts (3 ounces), toasted , cooled, and coarsely chopped
+- 1/2 teaspoon cinnamon
+
+## PREPARATION
+
+1. Preheat oven to 375°F with rack in middle. Butter a 9-inch square cake pan.
+2. Stir together flour, baking soda, and salt.
+3. Beat together softened butter (1 stick) and 3/4 cup sugar in a medium bowl with an electric mixer at medium speed until pale and fluffy, then beat in eggs 1 at a time until blended. Beat in bananas, yogurt, and vanilla (mixture will look curdled).
+4. With mixer at low speed, add flour mixture and mix until just incorporated.
+5. Toss together chocolate, nuts, cinnamon, melted butter, and remaining 1/4 cup sugar in a small bowl. Spread half of banana batter in cake pan and sprinkle with half of chocolate mixture. Spread remaining batter evenly over filling and sprinkle remaining chocolate mixture on top.
+6. Bake until cake is golden and a wooden pick inserted in center of cake comes out clean, 35 to 40 minutes. Cool cake in pan on a rack 30 minutes, then turn out onto rack and cool completely, right side up.
+
+Cooks' note:Cake can be made 2 days ahead and kept in an airtight container at room temperature.
+
+![Banana Chocolate Walnut Cake / Photo by Romulo Yanes](images/banana-chocolate-walnut-cake-01.jpg)

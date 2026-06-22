@@ -1,0 +1,58 @@
+---
+title: "Chocolate Chip Bundt Cake"
+slug: "chocolate-chip-bundt-cake"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/chocolate-chip-bundt-cake/"
+wp_guid: "http://wordpress.blimacake.com/?p=335"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: "50 to 60 min"
+total_time: ""
+ingredients:
+  - "19 oz pkg, chocolate cake mix"
+  - "1pkg (4 serving size) instant chocolate pudding"
+  - "1 cup sour cream or plain yogurt"
+  - "3 eggs"
+  - "1/2 cup veg oil"
+  - "1/2 cup cold water"
+  - "6 oz pkg chocolate chips"
+steps:
+  - "In your Processor steel knife, combine all ingredients except chocolate chips, process for 2 min, stop machine once to scrape down batter, sprinkle chocolate chips over batter and process with 2 or 3 quick on/ off turns, just to mix the chips"
+  - "pour batter into a greased 12 cup bundt pan and bake at 325 deg, for 50 to 60 min."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. The author's closing remarks are preserved in the body. No image in source."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Chocolate Chip Bundt Cake
+
+## Ingredients
+
+- 19 oz pkg, chocolate cake mix
+- 1pkg (4 serving size) instant chocolate pudding
+- 1 cup sour cream or plain yogurt
+- 3 eggs
+- 1/2 cup veg oil
+- 1/2 cup cold water
+- 6 oz pkg chocolate chips
+
+## Procedure
+
+1. In your Processor steel knife, combine all ingredients except chocolate chips, process for 2 min, stop machine once to scrape down batter, sprinkle chocolate chips over batter and process with 2 or 3 quick on/ off turns, just to mix the chips
+2. pour batter into a greased 12 cup bundt pan and bake at 325 deg, for 50 to 60 min.
+
+you can dust with icing sugar when cool. Its so Yummy! one of the best chocolate cakes you will ever taste, and nobody can guess its from a mix. freezes well too.
+
+An Easy Family favorite.

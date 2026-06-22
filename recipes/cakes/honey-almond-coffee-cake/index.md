@@ -1,0 +1,95 @@
+---
+title: "Honey Almond Coffee Cake"
+slug: "honey-almond-coffee-cake"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/honey-almond-coffee-cake/"
+wp_guid: "https://blimacake.com/?p=4767"
+original_date: "2025-02-21"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: "22-24 minutes"
+total_time: ""
+ingredients:
+  - "1 1/2 cups all-purpose flour"
+  - "2 teaspoons ground cinnamon"
+  - "1 1/2 teaspoons baking powder"
+  - "1/2 teaspoon baking soda"
+  - "1/2 teaspoon salt divided"
+  - "3/4 cup sour cream"
+  - "1/2 cup honey divided"
+  - "2 eggs large"
+  - "7 tablespoons unsalted butter divided, melted and cooled"
+  - "2 teaspoons pure vanilla extract"
+  - "1/2 teaspoon almond extract"
+  - "1/2 teaspoon lemon zest"
+  - "2/3 cup almonds sliced"
+steps:
+  - "Adjust oven rack to middle position and preheat oven to 350F. Great a 9-inch cake pan  place a round parchment paper on the bottom to prevent any kind of sticking."
+  - "Whisk the four, cinnamon, baking powder, baking sod and 1/4 teaspoon of the salt together in a large bowl."
+  - "In a separate bowl, whisk sour cream, 1/4 cup honey, eggs, 3 tablespoons melted butter, vanilla, almond extract and lemon zest until smooth."
+  - "Whisk or stir in the sour cream mixture into the dry ingredients until the mixture is just combined.  The mixture will be very thick. Scrape the batter into the prepared pan and smooth the top. Set aside."
+  - "Bring the remaining 1/4 teaspoon salt, remaining 1/4 cup honey and remaining 4 tablespoons of butter to a simmer in a small saucepan over medium heat and whisk to combine."
+  - "Once simmering, stir in almonds to coat. Spread almond mixture evenly over the top of batter."
+  - "Bake until the top is golden brown and a toothpick, inserted into the center, comes out out with a few moist crumbs attached– 22-24minutes (mine took 22 minutes), rotating the pan halfway through baking."
+  - "Let the cake cool in the pan for 30 minutes.  Run a knife around the edge of the cake to loosen.  Place either a cooling rack or plat on top and gently flip over. If using parchment paper, remove it and toss away."
+  - "Place a serving plateon top and gently flip again, right side up."
+  - "Serve and enjoy with a cup of coffee, tea or milk."
+images:
+  - file: "images/honey-almond-coffee-cake-01.jpg"
+    alt: "Honey Almond Coffee Cake"
+    caption: ""
+    source_url: "https://blimacake.com/wp-content/uploads/2025/02/Honey-Almond-Cake-24-1-1536x1024-1.jpg"
+notes: "Imported from the WXR export and quote-verified against source. Steps preserve the source's two groupings (For the cake; For the topping) and verbatim typos ('Great a 9-inch', 'four', 'baking sod', '22-24minutes', 'plateon'). Image is a WordPress upload (alt supplied for accessibility; source had none)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Honey Almond Coffee Cake
+
+This cake is sweetened only with honey. The cake has a perfect balance of cinnamon, vanilla and almond. The topping is made with honey and almond slices that bakes into a crunchy finish.  The end result is a cake that is super moist and tender, and just sweet enough to go perfect with a cup of coffee or tea
+
+## Ingredients
+
+- 1 1/2 cups all-purpose flour
+- 2 teaspoons ground cinnamon
+- 1 1/2 teaspoons baking powder
+- 1/2 teaspoon baking soda
+- 1/2 teaspoon salt divided
+- 3/4 cup sour cream
+- 1/2 cup honey divided
+- 2 eggs large
+- 7 tablespoons unsalted butter divided, melted and cooled
+- 2 teaspoons pure vanilla extract
+- 1/2 teaspoon almond extract
+- 1/2 teaspoon lemon zest
+- 2/3 cup almonds sliced
+
+## Instructions
+
+### For the cake
+
+1. Adjust oven rack to middle position and preheat oven to 350F. Great a 9-inch cake pan  place a round parchment paper on the bottom to prevent any kind of sticking.
+2. Whisk the four, cinnamon, baking powder, baking sod and 1/4 teaspoon of the salt together in a large bowl.
+3. In a separate bowl, whisk sour cream, 1/4 cup honey, eggs, 3 tablespoons melted butter, vanilla, almond extract and lemon zest until smooth.
+4. Whisk or stir in the sour cream mixture into the dry ingredients until the mixture is just combined.  The mixture will be very thick. Scrape the batter into the prepared pan and smooth the top. Set aside.
+
+### For the topping
+
+1. Bring the remaining 1/4 teaspoon salt, remaining 1/4 cup honey and remaining 4 tablespoons of butter to a simmer in a small saucepan over medium heat and whisk to combine.
+2. Once simmering, stir in almonds to coat. Spread almond mixture evenly over the top of batter.
+3. Bake until the top is golden brown and a toothpick, inserted into the center, comes out out with a few moist crumbs attached– 22-24minutes (mine took 22 minutes), rotating the pan halfway through baking.
+4. Let the cake cool in the pan for 30 minutes.  Run a knife around the edge of the cake to loosen.  Place either a cooling rack or plat on top and gently flip over. If using parchment paper, remove it and toss away.
+5. Place a serving plateon top and gently flip again, right side up.
+6. Serve and enjoy with a cup of coffee, tea or milk.
+
+![Honey Almond Coffee Cake](images/honey-almond-coffee-cake-01.jpg)

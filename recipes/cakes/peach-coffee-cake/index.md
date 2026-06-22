@@ -1,0 +1,80 @@
+---
+title: "Peach Coffee Cake"
+slug: "peach-coffee-cake"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/peach-coffee-cake/"
+wp_guid: "https://blimacake.com/?p=1795"
+original_date: "2012-08-02"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: "one hour"
+total_time: ""
+ingredients:
+  - "2 cups all-purpose flour"
+  - "1 cup granulated sugar"
+  - "1 teaspoon salt"
+  - "3/4 cup cold unsalted butter (1 1/2 sticks- cut into 1/2 inch pieces)"
+  - "1/3 cup slivered almond"
+  - "2 teaspoons baking powder"
+  - "1/2 cup milk"
+  - "1 egg"
+  - "1 teaspoon vanilla extract"
+  - "3 cups peeled and chopped peaches (about 6 medium size.)"
+  - "1 1/2 cups raspberries or blueberries"
+steps:
+  - "Heat oven to 350°F."
+  - "Coat a 8 or 9-inch springform pan with nonstick cooking spray."
+  - "In a large bowl, whisk flour, granulated sugar and salt. Cut in butter until mixture becomes crumbly. Remove 1 cup of the mixture to a small bowl and stir in the almonds Reserve for topping."
+  - "Stir baking powder into the remaining flour mixture. In a small bowl, whisk milk, egg, and vanilla. Stir into the flour mixture until batter forms."
+  - "Spoon half the batter into the prepared pan. Scatter the peaches and raspberries or blueberries over the batter. Drop the remaining batter in tablespoons over the fruit and sprinkle with the reserved topping."
+  - "Bake at 350°F for one hour, until golden-brown and toothpick inserted in the center comes out clean."
+  - "Cool slightly on wire rack. Run knife around the edge and remove side of pan."
+images:
+  - file: "images/peach-coffee-cake-01.jpg"
+    alt: "peach & blueberry coffee cake"
+    caption: ""
+    source_url: "http://www.flickr.com/photos/8542000@N02/7700648600/"
+notes: "Imported from the WXR export and quote-verified against source. The author's closing 'Serve warm or at room temperature. Enjoy!' is preserved in the body. Source image fetched from Blima's Flickr."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Peach Coffee Cake
+
+## Ingredients
+
+- 2 cups all-purpose flour
+- 1 cup granulated sugar
+- 1 teaspoon salt
+- 3/4 cup cold unsalted butter (1 1/2 sticks- cut into 1/2 inch pieces)
+- 1/3 cup slivered almond
+- 2 teaspoons baking powder
+- 1/2 cup milk
+- 1 egg
+- 1 teaspoon vanilla extract
+- 3 cups peeled and chopped peaches (about 6 medium size.)
+- 1 1/2 cups raspberries or blueberries
+
+## Method
+
+1. Heat oven to 350°F.
+2. Coat a 8 or 9-inch springform pan with nonstick cooking spray.
+3. In a large bowl, whisk flour, granulated sugar and salt. Cut in butter until mixture becomes crumbly. Remove 1 cup of the mixture to a small bowl and stir in the almonds Reserve for topping.
+4. Stir baking powder into the remaining flour mixture. In a small bowl, whisk milk, egg, and vanilla. Stir into the flour mixture until batter forms.
+5. Spoon half the batter into the prepared pan. Scatter the peaches and raspberries or blueberries over the batter. Drop the remaining batter in tablespoons over the fruit and sprinkle with the reserved topping.
+6. Bake at 350°F for one hour, until golden-brown and toothpick inserted in the center comes out clean.
+7. Cool slightly on wire rack. Run knife around the edge and remove side of pan.
+
+. Serve warm or at room temperature. Enjoy!
+
+![peach & blueberry coffee cake](images/peach-coffee-cake-01.jpg)

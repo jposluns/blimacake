@@ -1,0 +1,99 @@
+---
+title: "Heavenly Chocolate Raspberry Bundt Cake"
+slug: "heavenly-chocolate-raspberry-bundt-cake"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/heavenly-chocolate-raspberry-bundt-cake/"
+wp_guid: "http://wordpress.blimacake.com/?p=201"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: "about 1 1/4 hours"
+total_time: ""
+ingredients:
+  - "1 cup melted butter"
+  - "2 eggs"
+  - "2 cups sugar"
+  - "1 cup milk"
+  - "1 cup water"
+  - "1 teaspoon vanilla"
+  - "3 cups flour"
+  - "3/4 cup cocoa"
+  - "2 teaspoons baking powder"
+  - "1/4 teaspoon salt"
+  - "12 ounces cream cheese"
+  - "1/3 cup sugar"
+  - "1 cup chocolate chips"
+  - "1 teaspoon vanilla"
+  - "1 1/2 cups fresh raspberries"
+steps:
+  - "Preheat oven to 375 degrees."
+  - "Grease a bundt or tube pan."
+  - "Make filling by creaming together, cream cheese with sugar and vanilla."
+  - "Mix in chocolate chips and set aside."
+  - "For cake, sift together the flour, cocoa, baking powder and salt."
+  - "Beat eggs and gradually add the sugar and beat until the mixture is thick and pale yellow."
+  - "Beat in melted butter, then milk, water and vanilla."
+  - "Gradually add in the flour mixture and mix well."
+  - "Spread half the batter into the prepared pan."
+  - "Drop spoonfuls of the cream cheese filling evenly over the batter."
+  - "Sprinkle raspberries over the top."
+  - "Cover with remaining batter."
+  - "Bake at 375 degrees for about 1 1/4 hours."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Cake; Filling). The author's closing glaze note is preserved in the body. No image in source."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Heavenly Chocolate Raspberry Bundt Cake
+
+## Ingredients
+
+### Cake
+
+- 1 cup melted butter
+- 2 eggs
+- 2 cups sugar
+- 1 cup milk
+- 1 cup water
+- 1 teaspoon vanilla
+- 3 cups flour
+- 3/4 cup cocoa
+- 2 teaspoons baking powder
+- 1/4 teaspoon salt
+
+### Filling
+
+- 12 ounces cream cheese
+- 1/3 cup sugar
+- 1 cup chocolate chips
+- 1 teaspoon vanilla
+- 1 1/2 cups fresh raspberries
+
+## Method
+
+1. Preheat oven to 375 degrees.
+2. Grease a bundt or tube pan.
+3. Make filling by creaming together, cream cheese with sugar and vanilla.
+4. Mix in chocolate chips and set aside.
+5. For cake, sift together the flour, cocoa, baking powder and salt.
+6. Beat eggs and gradually add the sugar and beat until the mixture is thick and pale yellow.
+7. Beat in melted butter, then milk, water and vanilla.
+8. Gradually add in the flour mixture and mix well.
+9. Spread half the batter into the prepared pan.
+10. Drop spoonfuls of the cream cheese filling evenly over the batter.
+11. Sprinkle raspberries over the top.
+12. Cover with remaining batter.
+13. Bake at 375 degrees for about 1 1/4 hours.
+
+Needs a glaze..chocolate and white chocolate for effect

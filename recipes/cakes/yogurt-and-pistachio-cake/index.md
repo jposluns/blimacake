@@ -1,0 +1,66 @@
+---
+title: "Yogurt and Pistachio Cake"
+slug: "yogurt-and-pistachio-cake"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/yogurt-and-pistachio-cake/"
+wp_guid: "http://wordpress.blimacake.com/?p=222"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: "45 to 55 minutes"
+total_time: ""
+ingredients:
+  - "1 cup Pistachios, raw, unsalted"
+  - "1 cup flour"
+  - "1 tsp baking soda"
+  - "1/2 tsp salt"
+  - "6 Eggs separated, and at room temperature"
+  - "1 1/4 cup Sugar"
+  - "3/4 cup Yogurt"
+  - "1/2 cup Extra-virgin olive oil"
+steps:
+  - "Preheat oven to 300 degrees."
+  - "Toast pistachios in the oven until crisp but not brown, about 15 minutes. When cool enough to handle, rub pistachios between your hands or towels to remove the outer skins, then grind them finely in food processor. Add the flour, soda, and salt, and process briefly."
+  - "Butter and flour a 10-inch springform pan. Increase oven temperature to 350 degrees."
+  - "In a mixer, beat the egg yolks with 1/2 cup of the sugar until pale yellow and thick ribbons form. Mix in the yogurt, then the olive oil. With a spatula, fold in the reserved flour mixture."
+  - "Beat the egg whites to soft peaks, add remaining 3/4 cup sugar and beat to stiff peaks. Fold egg whites into the batter. Pour batter into prepared pan and bake 45 to 55 minutes, or until done. Cool on a rack, remove from pan and serve with drained yogurt, honey and chopped pistachios."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. The first ingredient's quantity wrapped across lines in the source; rejoined. The author's serving suggestions and closing remark are preserved in the body. No image in source."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Yogurt and Pistachio Cake
+
+## Ingredients
+
+- 1 cup Pistachios, raw, unsalted
+- 1 cup flour
+- 1 tsp baking soda
+- 1/2 tsp salt
+- 6 Eggs separated, and at room temperature
+- 1 1/4 cup Sugar
+- 3/4 cup Yogurt
+- 1/2 cup Extra-virgin olive oil
+
+## Method
+
+1. Preheat oven to 300 degrees.
+2. Toast pistachios in the oven until crisp but not brown, about 15 minutes. When cool enough to handle, rub pistachios between your hands or towels to remove the outer skins, then grind them finely in food processor. Add the flour, soda, and salt, and process briefly.
+3. Butter and flour a 10-inch springform pan. Increase oven temperature to 350 degrees.
+4. In a mixer, beat the egg yolks with 1/2 cup of the sugar until pale yellow and thick ribbons form. Mix in the yogurt, then the olive oil. With a spatula, fold in the reserved flour mixture.
+5. Beat the egg whites to soft peaks, add remaining 3/4 cup sugar and beat to stiff peaks. Fold egg whites into the batter. Pour batter into prepared pan and bake 45 to 55 minutes, or until done. Cool on a rack, remove from pan and serve with drained yogurt, honey and chopped pistachios.
+
+serve with whipped cream and fruit.
+
+It was fabulous!

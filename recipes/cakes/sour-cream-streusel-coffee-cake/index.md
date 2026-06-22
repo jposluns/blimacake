@@ -1,0 +1,85 @@
+---
+title: "Sour Cream Streusel Coffee Cake"
+slug: "sour-cream-streusel-coffee-cake"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/sour-cream-streusel-coffee-cake/"
+wp_guid: "http://wordpress.blimacake.com/?p=239"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: "1 hour"
+total_time: ""
+ingredients:
+  - "1 cup (2 sticks) unsalted butter"
+  - "1-1/2 cups sugar"
+  - "3 eggs"
+  - "2 cups all purpose flour"
+  - "1 teaspoon baking powder"
+  - "1 teaspoon baking soda"
+  - "¼ teaspoon salt"
+  - "1 cup sour cream"
+  - "1 teaspoon vanilla"
+  - "5 ounces 62% Cacao Semisweet Chocolate, chopped into ¼-inch bits"
+  - "2 ounces 62% Cacao Semisweet Chocolate"
+  - "½ cup brown sugar"
+  - "¼ cup granulated sugar"
+  - "1 teaspoon cinnamon"
+  - "1 cup toasted walnuts"
+steps:
+  - "Preheat the oven to 350 degrees F. Generously grease a bundt pan. Dust with flour."
+  - "Cream together the butter and sugar in an electric mixer using the paddle attachment. Beat until light and fluffy. Add the eggs, one at a time. Add the vanilla extract."
+  - "Sift the flour, baking soda, baking powder and salt. Gradually add the flour mixture alternately with the sour cream."
+  - "Fold in the chocolate pieces."
+  - "Prepare the streusel mixture. Melt the 2 ounces of chocolate in the top of a double boiler or in a bowl placed over a pan of simmering water. Stir until melted. Mix in the chopped, toasted walnuts until coated. Add in the sugars and the cinnamon."
+  - "Pour half the batter into the prepared pan. Top with half the streusel mixture. Add the remaining batter and top with the remaining streusel mixture."
+  - "Bake for 1 hour or until a cake tester comes out dry. Cool completely on a cake rack. Unmold"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (cake; Streusel Topping). WXR mojibake (¼/½, apostrophes) decoded. No image in source."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Sour Cream Streusel Coffee Cake
+
+This cake is scrumptious when it is warm from the oven. But it is equally delicious the next day, if there is any left. This is a classic sour cream coffee cake but we've added chocolate to make it even better.
+
+## Ingredients
+
+- 1 cup (2 sticks) unsalted butter
+- 1-1/2 cups sugar
+- 3 eggs
+- 2 cups all purpose flour
+- 1 teaspoon baking powder
+- 1 teaspoon baking soda
+- ¼ teaspoon salt
+- 1 cup sour cream
+- 1 teaspoon vanilla
+- 5 ounces 62% Cacao Semisweet Chocolate, chopped into ¼-inch bits
+
+### Streusel Topping
+
+- 2 ounces 62% Cacao Semisweet Chocolate
+- ½ cup brown sugar
+- ¼ cup granulated sugar
+- 1 teaspoon cinnamon
+- 1 cup toasted walnuts
+
+## Method
+
+1. Preheat the oven to 350 degrees F. Generously grease a bundt pan. Dust with flour.
+2. Cream together the butter and sugar in an electric mixer using the paddle attachment. Beat until light and fluffy. Add the eggs, one at a time. Add the vanilla extract.
+3. Sift the flour, baking soda, baking powder and salt. Gradually add the flour mixture alternately with the sour cream.
+4. Fold in the chocolate pieces.
+5. Prepare the streusel mixture. Melt the 2 ounces of chocolate in the top of a double boiler or in a bowl placed over a pan of simmering water. Stir until melted. Mix in the chopped, toasted walnuts until coated. Add in the sugars and the cinnamon.
+6. Pour half the batter into the prepared pan. Top with half the streusel mixture. Add the remaining batter and top with the remaining streusel mixture.
+7. Bake for 1 hour or until a cake tester comes out dry. Cool completely on a cake rack. Unmold
