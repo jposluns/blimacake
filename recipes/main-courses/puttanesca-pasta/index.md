@@ -1,0 +1,74 @@
+---
+title: "Puttanesca Pasta"
+slug: "puttanesca-pasta"
+author: "Blima Posluns"
+categories: ["Main Courses"]
+tags: []
+source_url: "https://blimacake.com/puttanesca-pasta/"
+wp_guid: "https://blimacake.com/?p=4815"
+original_date: "2025-08-12"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "¼ cup your best olive oil"
+  - "4 to 8 anchovy fillets, use to your liking"
+  - "1 teaspoon red pepper flakes, optional"
+  - "4 to 5 large garlic cloves, minced"
+  - "1 28- ounce can whole peeled tomatoes"
+  - "½ cup Pitted kalamata olives sliced"
+  - "3 tablespoons capers"
+  - "2 teaspoons"
+  - "Kosher salt"
+  - "½ cup chopped parsley"
+steps:
+  - "In a large, deep pan, heat a good ¼ cup or so extra virgin olive oil. Warm the oil over medium heat and add the anchovy fillets and red pepper flakes. Cook for about 2 minutes or so, tossing the anchovies around (they will somewhat melt into the oil infusing it with flavor)."
+  - "Add the garlic and cook for a brief 30 seconds until fragrant, then add the tomatoes, ½ of the olives and capers, and the dried oregano. Bring the mixture to a simmer, while using your cooking utensil to break up the tomatoes."
+  - "Lower the heat and cover the pan part-way. Allow the sauce to cook for a good 20 to 30 minutes or until thickened to your liking."
+  - "While the sauce is cooking, cook the pasta in boiling salted water to al dente, according to package instructions"
+  - "When the pasta is ready, transfer it to the pan with the sauce and toss well. If you need to, add a little of the pasta cooking water. Taste and adjust the salt, if needed."
+  - "Garnish with the remaining olives and capers and fresh parsley. Serve!"
+images:
+  - file: "images/puttanesca-pasta-01.avif"
+    alt: "Puttanesca Pasta"
+    caption: ""
+    source_url: "https://blimacake.com/wp-content/uploads/2025/08/pasta-puttanesca-lead-67c0885beeb88.avif"
+notes: "Imported from the WXR export and quote-verified against source. Image is a WordPress upload (descriptive alt supplied for accessibility; source had none). Ingredient groupings: source labels the ingredient group \"For the sauce\". Source defect (flagged, not corrected): one ingredient line reads \"▢2 teaspoons\" with no ingredient name (the method calls for \"the dried oregano\", so this is likely dried oregano); the checkbox glyph was removed and the line preserved otherwise verbatim."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Puttanesca Pasta
+
+![Puttanesca Pasta](images/puttanesca-pasta-01.avif)
+
+## Ingredients
+
+- ¼ cup your best olive oil
+- 4 to 8 anchovy fillets, use to your liking
+- 1 teaspoon red pepper flakes, optional
+- 4 to 5 large garlic cloves, minced
+- 1 28- ounce can whole peeled tomatoes
+- ½ cup Pitted kalamata olives sliced
+- 3 tablespoons capers
+- 2 teaspoons
+- Kosher salt
+- ½ cup chopped parsley
+
+## Method
+
+1. In a large, deep pan, heat a good ¼ cup or so extra virgin olive oil. Warm the oil over medium heat and add the anchovy fillets and red pepper flakes. Cook for about 2 minutes or so, tossing the anchovies around (they will somewhat melt into the oil infusing it with flavor).
+2. Add the garlic and cook for a brief 30 seconds until fragrant, then add the tomatoes, ½ of the olives and capers, and the dried oregano. Bring the mixture to a simmer, while using your cooking utensil to break up the tomatoes.
+3. Lower the heat and cover the pan part-way. Allow the sauce to cook for a good 20 to 30 minutes or until thickened to your liking.
+4. While the sauce is cooking, cook the pasta in boiling salted water to al dente, according to package instructions
+5. When the pasta is ready, transfer it to the pan with the sauce and toss well. If you need to, add a little of the pasta cooking water. Taste and adjust the salt, if needed.
+6. Garnish with the remaining olives and capers and fresh parsley. Serve!

@@ -1,0 +1,74 @@
+---
+title: "Baked Chicken legs"
+slug: "baked-chicken-legs"
+author: "Blima Posluns"
+categories: ["Main Courses"]
+tags: []
+source_url: "https://blimacake.com/baked-chicken-legs/"
+wp_guid: "https://blimacake.com/?p=4637"
+original_date: "2023-11-10"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "6 chicken legs"
+  - "2 tsp paprika"
+  - "1 1/2 tsp kosher salt"
+  - "1 tsp onion powder"
+  - "1 tsp garlic powder"
+  - "1 tsp oregano dried"
+  - "1 tsp parsley flakes"
+  - "½ tsp ground black pepper"
+  - "½ tsp dried ground mustard"
+steps:
+  - "Preheat oven to 350 °(F)"
+  - "Pat chicken legs dry with a paper towel and trim any excess skin"
+  - "Place chicken legs in a large ziptop bag and add all the spices . Close bag and shake to coat chicken well"
+  - "Line a baking sheet with foil and spray with non-stick cooking spray."
+  - "Place chicken legs on baking sheet and place on middle rack of oven for 45 - 50 minutes, turning halfway."
+  - "Chicken must have internal temperature of at least 165°(F), but 185-195°(F) is ideal for best results."
+  - "Let rest for several minutes before serving."
+images:
+  - file: "images/baked-chicken-legs-01.webp"
+    alt: "Baked Chicken legs"
+    caption: ""
+    source_url: "https://blimacake.com/wp-content/uploads/2023/11/Best-Damn-Oven-Baked-Chicken-Legs-feature.webp"
+notes: "Imported from the WXR export and quote-verified against source. Image is a WordPress upload (descriptive alt supplied for accessibility; source had none)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Baked Chicken legs
+
+![Baked Chicken legs](images/baked-chicken-legs-01.webp)
+
+## Ingredients
+
+- 6 chicken legs
+- 2 tsp paprika
+- 1 1/2 tsp kosher salt
+- 1 tsp onion powder
+- 1 tsp garlic powder
+- 1 tsp oregano dried
+- 1 tsp parsley flakes
+- ½ tsp ground black pepper
+- ½ tsp dried ground mustard
+
+## Method
+
+1. Preheat oven to 350 °(F)
+2. Pat chicken legs dry with a paper towel and trim any excess skin
+3. Place chicken legs in a large ziptop bag and add all the spices . Close bag and shake to coat chicken well
+4. Line a baking sheet with foil and spray with non-stick cooking spray.
+5. Place chicken legs on baking sheet and place on middle rack of oven for 45 - 50 minutes, turning halfway.
+6. Chicken must have internal temperature of at least 165°(F), but 185-195°(F) is ideal for best results.
+7. Let rest for several minutes before serving.

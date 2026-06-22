@@ -1,0 +1,92 @@
+---
+title: "Maple and Chipotle Broiler-Barbecued Chicken Thighs"
+slug: "maple-and-chipotle-broiler-barbecued-chicken-thighs"
+author: "Blima Posluns"
+categories: ["Main Courses"]
+tags: []
+source_url: "https://blimacake.com/maple-and-chipotle-broiler-barbecued-chicken-thighs/"
+wp_guid: "https://blimacake.com/?p=1963"
+original_date: "2013-02-09"
+imported_date: "2026-06-22"
+yield: "Serves 4"
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/2 cup ketchup"
+  - "1/3 cup pure maple syrup"
+  - "2 Tbs. mild unsulfured molasses"
+  - "2 Tbs. cider vinegar"
+  - "1 Tbs. minced chipotle chiles (from a can of chipotles in adobo)"
+  - "1 Tbs. Worcestershire sauce"
+  - "1 tsp. dry mustard"
+  - "1 tsp. onion powder"
+  - "1/2 tsp. garlic powder"
+  - "1 Tbs. sweet smoked paprika"
+  - "1 Tbs. packed dark brown sugar"
+  - "1 tsp. garlic powder"
+  - "1 tsp. onion powder"
+  - "1/2 tsp. chipotle powder"
+  - "Kosher salt and freshly ground black pepper"
+  - "8 large bone-in chicken thighs (about 3 lb.), skinned"
+  - "Vegetable oil, for brushing"
+steps:
+  - "In a 1- to 2-quart saucepan, whisk together the ketchup, maple syrup, molasses, vinegar, chipotles, Worcestershire sauce, dry mustard, onion powder, and garlic powder. Bring to a boil over medium heat, reduce the heat to low, and simmer gently for 15 minutes to meld the flavors. Set aside."
+  - "In a small bowl, combine the paprika, sugar, garlic powder, onion powder, chipotle powder, 1-1/2 tsp. salt, and 1/2 tsp. pepper. Arrange the chicken on a baking sheet, sprinkle both sides with the spice rub, and pat gently. Cover with plastic wrap and refrigerate for 2 to 3 hours."
+  - "Position a rack about 4 inches from the broiler and heat the broiler on high. Line the top rack of a broiler pan with foil and slit or puncture the foil at the openings to allow fat to drain."
+  - "arrange skin side down on the pan. Broil for 5 minutes. Flip the chicken with tongs (rearranging them if the broiler heat isn’t even) and broil until they’re barely pink inside when cut into, 4 to 5 minutes. Brush the chicken with some of the sauce and broil until the sauce begins to caramelize, 1 to 2 minutes. Flip and brush the chicken with more sauce; broil until they’re just cooked through (165°F), and the sauce is nicely caramelized, 1 to 2 minutes more. Transfer the chicken to a clean platter and let rest 10 minutes before serving."
+images:
+  - file: "images/maple-and-chipotle-broiler-barbecued-chicken-thighs-01.jpg"
+    alt: "Maple and Chipotle Chicken"
+    caption: ""
+    source_url: "https://www.flickr.com/photos/8542000@N02/8460118954"
+notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr. Ingredient groupings: source groups ingredients as \"For the sauce\" and \"For the chicken\"."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Maple and Chipotle Broiler-Barbecued Chicken Thighs
+
+When it's too cold to grill outside, you can mimic the flavor of barbecued chicken with your oven broiler. Between the smoky spice rub and the sweet-hot barbecue sauce, you'll never miss the grill. Serves 4
+
+![Maple and Chipotle Chicken](images/maple-and-chipotle-broiler-barbecued-chicken-thighs-01.jpg)
+
+## Ingredients
+
+- 1/2 cup ketchup
+- 1/3 cup pure maple syrup
+- 2 Tbs. mild unsulfured molasses
+- 2 Tbs. cider vinegar
+- 1 Tbs. minced chipotle chiles (from a can of chipotles in adobo)
+- 1 Tbs. Worcestershire sauce
+- 1 tsp. dry mustard
+- 1 tsp. onion powder
+- 1/2 tsp. garlic powder
+- 1 Tbs. sweet smoked paprika
+- 1 Tbs. packed dark brown sugar
+- 1 tsp. garlic powder
+- 1 tsp. onion powder
+- 1/2 tsp. chipotle powder
+- Kosher salt and freshly ground black pepper
+- 8 large bone-in chicken thighs (about 3 lb.), skinned
+- Vegetable oil, for brushing
+
+## Method
+
+1. In a 1- to 2-quart saucepan, whisk together the ketchup, maple syrup, molasses, vinegar, chipotles, Worcestershire sauce, dry mustard, onion powder, and garlic powder. Bring to a boil over medium heat, reduce the heat to low, and simmer gently for 15 minutes to meld the flavors. Set aside.
+2. In a small bowl, combine the paprika, sugar, garlic powder, onion powder, chipotle powder, 1-1/2 tsp. salt, and 1/2 tsp. pepper. Arrange the chicken on a baking sheet, sprinkle both sides with the spice rub, and pat gently. Cover with plastic wrap and refrigerate for 2 to 3 hours.
+3. Position a rack about 4 inches from the broiler and heat the broiler on high. Line the top rack of a broiler pan with foil and slit or puncture the foil at the openings to allow fat to drain.
+4. arrange skin side down on the pan. Broil for 5 minutes. Flip the chicken with tongs (rearranging them if the broiler heat isn’t even) and broil until they’re barely pink inside when cut into, 4 to 5 minutes. Brush the chicken with some of the sauce and broil until the sauce begins to caramelize, 1 to 2 minutes. Flip and brush the chicken with more sauce; broil until they’re just cooked through (165°F), and the sauce is nicely caramelized, 1 to 2 minutes more. Transfer the chicken to a clean platter and let rest 10 minutes before serving.
+
+Tip: Chicken skin tends to cause flare-ups in the broiler, so be sure to remove it.
+
+(My chicken was not cooked so I finished it in a 350 deg oven for 20 minutes)
+
+The sauce can be made up to 1 day ahead and refrigerated

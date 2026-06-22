@@ -12,6 +12,20 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- Phase 1 **Main Courses** category completed (55 recipe files from 54 posts).
+  All ingredients, steps, headnotes and yields machine-verified verbatim against
+  the WXR. Per the multi-recipe rule, **Emeril's Essence** (a "recipe follows"
+  seasoning duplicated in `brisket` and `sweet-and-spicy-asian-drumsticks`) was
+  split once into `recipes/sauces-rubs/emerils-essence-creole-seasoning` and
+  cross-referenced from both. ~7 recipes credited to external sources are marked
+  `rights: adapted` (Bobby Flay, Emeril Lagasse, The Meatball Shop, Leah Koenig).
+  17 images archived in-repo; `chicken-thigh-osso-bucco` is text-only (image gone
+  upstream); `salmon-with-brown-sugar-and-mustard-glaze` and `3998` reference
+  third-party images by URL only. `mashed-potatoes-and-sheppard%e2%80%99s-pie`
+  got a clean ASCII slug (original `source_url` preserved); the truncated WP
+  title "…Shallot Sa" was restored from the body. Source defects preserved-and-
+  flagged in `.working/review-todo.md`.
+
 - Phase 1 **Cookies & Bars** category completed (56 recipe files from 55 posts).
   All ingredients, steps, headnotes and yields machine-verified verbatim against
   the WXR. Per the standing multi-recipe rule, `almond-and-cranberry-biscotti`

@@ -1,0 +1,62 @@
+---
+title: "Salmon with Brown Sugar and Mustard Glaze"
+slug: "salmon-with-brown-sugar-and-mustard-glaze"
+author: "Blima Posluns"
+categories: ["Main Courses"]
+tags: []
+source_url: "https://blimacake.com/salmon-with-brown-sugar-and-mustard-glaze/"
+wp_guid: "https://blimacake.com/?p=3996"
+original_date: "2022-02-28"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "3 tablespoons light brown sugar"
+  - "1 tablespoon honey"
+  - "2 tablespoons butter"
+  - "1/4 cup Dijon mustard"
+  - "2 tablespoons soy sauce"
+  - "2 tablespoons olive oil"
+  - "1 tablespoon finely grated ginger"
+  - "Vegetable oil"
+  - "Salt and freshly ground black pepper"
+  - "8 salmon fillets, 6 ounces each"
+steps:
+  - "On the side burner, melt the brown sugar, honey and butter in a small saute pan over medium-high heat. Remove from the heat and whisk in the mustard, soy sauce, olive oil and ginger. Let cool."
+  - "Preheat grill to medium heat. Brush salmon with vegetable oil and season with salt and pepper to taste. Place the salmon skin side down on the grill. Coat the flesh of the salmon fillets with the brown sugar mixture. Grill for 6 to 8 minutes to medium doneness, turning once after 5 to 6 minutes."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. "
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: "The original post hot-linked a third-party image (Cooking Classy); the recipe text itself is not attributed in the source."
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Salmon with Brown Sugar and Mustard Glaze
+
+![Salmon with Brown Sugar and Mustard Glaze](https://www.cookingclassy.com/wp-content/uploads/2021/10/brown-sugar-glazed-salmon-4.jpg)
+
+## Ingredients
+
+- 3 tablespoons light brown sugar
+- 1 tablespoon honey
+- 2 tablespoons butter
+- 1/4 cup Dijon mustard
+- 2 tablespoons soy sauce
+- 2 tablespoons olive oil
+- 1 tablespoon finely grated ginger
+- Vegetable oil
+- Salt and freshly ground black pepper
+- 8 salmon fillets, 6 ounces each
+
+## Method
+
+1. On the side burner, melt the brown sugar, honey and butter in a small saute pan over medium-high heat. Remove from the heat and whisk in the mustard, soy sauce, olive oil and ginger. Let cool.
+2. Preheat grill to medium heat. Brush salmon with vegetable oil and season with salt and pepper to taste. Place the salmon skin side down on the grill. Coat the flesh of the salmon fillets with the brown sugar mixture. Grill for 6 to 8 minutes to medium doneness, turning once after 5 to 6 minutes.
