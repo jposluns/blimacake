@@ -73,3 +73,77 @@ EXIF/metadata stripped (verified: 0 EXIF tags).
 - Quantities verified against source: yes, Claude Code import, 2026-06-22 (pending owner review)
 - Discrepancies / decisions: SOURCE DEFECT preserved & flagged — the peach line '6 - 8 firm-ripe peaches sliced lengthwise, and sliced into 8 or 10  pitted' is garbled. Confirmed garbled on the public blimacake.com page too; preserved verbatim, flagged in notes, and queued in .working/review-todo.md for owner correction. Source typo '9--inch springform pan' preserved verbatim.
 ```
+
+## Full image download — 2026-06-22
+
+Ran `tools/download_media.py` over the whole export (357 in-scope posts). Result:
+143 images stored (EXIF stripped, named `<slug>-NN.ext`), 11 third-party
+hot-linked images recorded by reference only (no binary), 17 Flickr images
+**unavailable upstream** (the photos are deleted/private — both the static image
+URLs and the photo pages return 404; verified against a known-good control that
+returned 200, so this is not rate-limiting). The homepage biscotti branding
+image was stored to `assets/branding/`. Full ledger in `_meta/media-map.csv`.
+
+Tool fix applied in the same change: `download_media.py` now decodes HTML
+entities in category names before slugifying, so folders are `cookies-bars` /
+`sauces-rubs` / `breakfast-brunch` (not `cookies-amp-bars`, etc.), matching
+`wxr_to_markdown.py` and the taxonomy.
+
+```text
+Recipes whose only Flickr image(s) are gone upstream → imported text-only
+(an image can be added later if a copy surfaces):
+  chicken-thigh-osso-bucco, double-chocolate-layer-cake (both),
+  blueberry-streusel-bars-with-lemon-cream-filling,
+  sour-cherry-pie-with-lattice-crust (both), peach-blueberry-pie (both),
+  berry-yogurt-pie, chocolate-ripple-orange-cake (both),
+  rice-pilaf-with-vegetables, chicken-vegetable-and-barley-soup,
+  marble-pound-cake, moms-pickled-salmon, peach-blueberry-cake.
+Partial: sticky-cinnamon-buns — image 01 gone, image 02 stored.
+```
+
+## Batch 2 — 2026-06-22 (Breads category, completed)
+
+All remaining Breads imported (the category is now complete: 9 recipes incl.
+new-years-apple-challah from Batch 1). Text assembled faithfully from the WXR
+`content:encoded`; risky fields quote-verified and confirmed verbatim.
+
+```text
+### best-banana-bread
+- Source: https://blimacake.com/best-banana-bread/ (wp_guid: http://wordpress.blimacake.com/?p=65)
+- Images: 0 (none in source). rights: original.
+- Notes: source typo 'puree.add' preserved; author note + doubling tip kept in body.
+
+### pizza-hut-style-pizza-dough
+- Source: https://blimacake.com/pizza-hut-style-pizza-dough/ (wp_guid: http://wordpress.blimacake.com/?p=92)
+- Images: 0 (none in source). rights: original.
+- Notes: ingredient quantity/unit were split across lines in source; rejoined per item.
+
+### double-baked-crispsclone-of-raincoast-crisps
+- Source: https://blimacake.com/double-baked-crispsclone-of-raincoast-crisps/ (wp_guid: http://wordpress.blimacake.com/?p=63)
+- Images: 0 (none in source). rights: adapted (clone of Raincoast Crisps).
+- Notes: frontmatter ingredients = base recipe; 4 flavour variations preserved in body.
+
+### chalah-bread
+- Source: https://blimacake.com/chalah-bread/ (wp_guid: https://blimacake.com/?p=1544)
+- Images: 1 (chalah-bread-01.jpg, Flickr 6167859928). rights: original.
+
+### dakota-bread
+- Source: https://blimacake.com/dakota-bread/ (wp_guid: https://blimacake.com/?p=2370)
+- Images: 2 (Flickr 15510994440 / 15510995020). rights: adapted (From Cook's Country).
+- Notes: ingredient lines preserve run-together 'NNunit' formatting; extra ATK-style notes kept in body.
+
+### zaatar-flatbreads-2
+- Source: https://blimacake.com/zaatar-flatbreads-2/ (wp_guid: https://blimacake.com/?p=4720)
+- Images: 1 (WordPress upload). rights: original.
+- Notes: dough/topping groupings preserved; image alt supplied (source had none).
+
+### olive-bread
+- Source: https://blimacake.com/olive-bread/ (wp_guid: https://blimacake.com/?p=4789)
+- Images: 1 (WordPress upload, .webp). rights: original.
+- Notes: source listed all ingredients run-on with bold quantities; split one per item, verbatim.
+
+### turkish-pide-breads
+- Source: https://blimacake.com/turkish-pide-breads/ (wp_guid: https://blimacake.com/?p=4869)
+- Images: 1 (WordPress upload). rights: original.
+- Notes: ingredient lines preserve run-together 'NNunit' formatting; headnote/hydration note kept in body.
+```

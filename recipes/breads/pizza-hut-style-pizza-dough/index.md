@@ -1,0 +1,74 @@
+---
+title: "Pizza Hut Style Pizza Dough"
+slug: "pizza-hut-style-pizza-dough"
+author: "Blima Posluns"
+categories: ["Breads"]
+tags: []
+source_url: "https://blimacake.com/pizza-hut-style-pizza-dough/"
+wp_guid: "http://wordpress.blimacake.com/?p=92"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: "2 round pizza pans"
+prep_time: ""
+cook_time: "Approximately 18-20 minutes"
+total_time: ""
+ingredients:
+  - "1 1/2 teaspoons yeast"
+  - "1 1/3 cups water"
+  - "2 teaspoons sugar"
+  - "1 1/4 teaspoons salt"
+  - "2 tablespoons olive oil"
+  - "2 tablespoons cornmeal or Panko crumbs"
+  - "3 cups unbleached all purpose flour"
+  - "1 teaspoon baking powder"
+  - "1/4 teaspoon garlic powder"
+  - "1/4 teaspoon onion powder"
+steps:
+  - "add yeast to sugar and water till foamy"
+  - "add rest of ingredients and let rise for 30 min.."
+  - "Once completed place in 2- round pizza pans sprayed with Pam."
+  - "Let rest in pans for -15 minutes."
+  - "Add toppings of your choice."
+  - "Bake 450 degrees F."
+  - "until done (Approximately 18-20 minutes, depending on your thickness of toppings)."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Ingredient quantities, split across lines in the source (quantity and unit on separate lines), are rejoined per line item. The author's note about using 9x13 pans is preserved in the body. No image in source."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Pizza Hut Style Pizza Dough
+
+This is one of the best pizza dough recipes I have found.
+
+## Ingredients
+
+- 1 1/2 teaspoons yeast
+- 1 1/3 cups water
+- 2 teaspoons sugar
+- 1 1/4 teaspoons salt
+- 2 tablespoons olive oil
+- 2 tablespoons cornmeal or Panko crumbs
+- 3 cups unbleached all purpose flour
+- 1 teaspoon baking powder
+- 1/4 teaspoon garlic powder
+- 1/4 teaspoon onion powder
+
+## Method
+
+1. add yeast to sugar and water till foamy
+2. add rest of ingredients and let rise for 30 min..
+3. Once completed place in 2- round pizza pans sprayed with Pam.
+4. Let rest in pans for -15 minutes.
+5. Add toppings of your choice.
+6. Bake 450 degrees F.
+7. until done (Approximately 18-20 minutes, depending on your thickness of toppings).
+
+You can make the pizza in 9x13 rectangular pans rather than the round pizza pans, because the squares pieces are easier to reheat and pack in school lunches

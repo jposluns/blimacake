@@ -111,10 +111,15 @@ def fetch_best(candidates):
 
 
 def category_slug(item):
+    import html as _h
     for c in pm.categories(item):
-        if c.lower() not in pm.EXCLUDED_CATS:
-            return pm.slugify(c) if hasattr(pm, "slugify") else re.sub(
-                r"[^a-z0-9]+", "-", c.lower()).strip("-")
+        # Decode HTML entities first (e.g. "Cookies &amp; Bars") so the folder
+        # slug matches wxr_to_markdown.py's importer (-> "cookies-bars"), not
+        # "cookies-amp-bars". Keep this consistent with the recipe text importer.
+        name = _h.unescape(c)
+        if name.lower() not in pm.EXCLUDED_CATS:
+            slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+            return slug or "uncategorized"
     return "uncategorized"
 
 

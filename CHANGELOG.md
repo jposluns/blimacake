@@ -10,6 +10,29 @@ Recipe imports are logged both here (summary) and in
 
 ## [Unreleased]
 
+### Added
+
+- Phase 1 full image download: ran `tools/download_media.py` over the whole
+  export — 143 recipe images stored (EXIF stripped, `<slug>-NN.ext`), the
+  homepage biscotti branding image saved to `assets/branding/`, and the full
+  `_meta/media-map.csv` ledger written. 11 third-party hot-linked images are
+  recorded by reference only (no binary); 17 Flickr images are gone upstream
+  (deleted/private — verified 404 against a 200 control) so those recipes are
+  imported text-only (an image can be added later).
+- Phase 1 Breads category completed: imported the remaining 8 Breads
+  (`best-banana-bread`, `pizza-hut-style-pizza-dough`,
+  `double-baked-crispsclone-of-raincoast-crisps`, `chalah-bread`,
+  `dakota-bread`, `zaatar-flatbreads-2`, `olive-bread`, `turkish-pide-breads`)
+  with quote-verified text and their images. `dakota-bread` (From Cook's
+  Country) and the Raincoast-crisps clone are marked `rights: adapted`.
+
+### Fixed
+
+- `tools/download_media.py`: decode HTML entities in category names before
+  slugifying, so image folders are `cookies-bars` / `sauces-rubs` /
+  `breakfast-brunch` (previously `cookies-amp-bars`, etc.), matching
+  `tools/wxr_to_markdown.py` and `_meta/taxonomy.yml`.
+
 ### Changed
 
 - CI gate scope (not weakened) to fit the archive's provenance model, both
