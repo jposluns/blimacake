@@ -1,0 +1,5 @@
+# Runtime dependencies for the archive tooling.
+PyYAML>=6.0
+jsonschema>=4.0
+# Used by the WXR importer to convert post HTML to Markdown.
+markdownify>=0.11

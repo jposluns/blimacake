@@ -1,0 +1,29 @@
+# Changelog
+
+All notable changes to this archive are recorded here. The format is based on
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Every pull request
+adds an entry — there is no skip path (see
+[`.claude/rules/change-tracking.md`](.claude/rules/change-tracking.md)).
+
+Recipe imports are logged both here (summary) and in
+[`.working/import-log.md`](.working/import-log.md) (per-recipe detail).
+
+## [Unreleased]
+
+### Added
+
+- Phase 0 scaffold: repository structure, governance (`GOVERNANCE.md`,
+  `CONTRIBUTING.md`), guard rails (CI validation gates, CODEOWNERS, PR
+  template), Claude Code configuration (`.claude/` rules + hardened
+  `settings.json`), AI hallucination tracking (`.working/`), frontmatter JSON
+  Schema and recipe template, deterministic WXR importer + validator skeletons,
+  and ADR 0001 recording the architecture decisions.
+- Third-party content & rights handling: `NOTICE.md` (statement that some
+  content may be under others' copyright + good-faith correction/takedown
+  process), a "Copyright / attribution concern" GitHub issue template, a
+  `rights` frontmatter field to flag known third-party items, and matching
+  notes in `README.md`, `LICENSE`, and `GOVERNANCE.md`.
+- `LICENSE`: full verbatim CC BY 4.0 legal code (canonical SPDX text),
+  attributed to Blima Posluns, with a scope note pointing to `NOTICE.md`.
+
+[Unreleased]: https://github.com/jposluns/blimacake/commits/main
