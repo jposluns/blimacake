@@ -46,7 +46,7 @@ images:
     alt: "IMG_5184"
     caption: ""
     source_url: "https://www.flickr.com/photos/8542000@N02/22259632056/in/dateposted-public/"
-notes: "Imported from the WXR export and quote-verified against source. Based on a master recipe from Dorie Greenspan (credited in the headnote); marked adapted. Ingredients preserve the source's groupings (Crust; Filling; Toppings; plus the special-equipment list, kept in the body). NOTE: the post also includes a SECOND, self-contained recipe — a sour cherry pie filling the author used in place of the topping — preserved verbatim below as its own section; flagged in review-todo for the owner to decide whether to split it into its own recipe (as was done for Julia's Cranberry Sauce). Source image fetched from Blima's Flickr."
+notes: "Imported from the WXR export and quote-verified against source. Based on a master recipe from Dorie Greenspan (credited in the headnote); marked adapted. Ingredients preserve the source's groupings (Crust; Filling; Toppings; plus the special-equipment list, kept in the body). NOTE: the post also included a SECOND, self-contained recipe — a sour cherry pie filling the author used in place of the topping — now split into its own recipe (recipes/sauces-rubs/cherry-pie-filling) and cross-referenced here, per the owner's instruction to split multi-recipe pages. Source image fetched from Blima's Flickr."
 license: "CC-BY-4.0"
 rights:
   status: "adapted"
@@ -132,33 +132,6 @@ Beautiful, classic cheesecake, tangy and sweet, with a velvety smooth and rich t
 
 I didn't do the topping in this recipe, I used Cherry Pie filling.
 
-## Cherry Pie Filling
-
-*The author included this second, self-contained recipe in the same post (used here in place of the sour cream topping). It is preserved verbatim; see `.working/review-todo.md` for whether to split it into its own recipe.*
-
-This is the cherry pie filling recipe you have been looking for. The one exactly like the pie filling you buy in the can, but better, because you know what is in it, and made it yourself.
-
-### Ingredients
-
-- 4 cups pitted sour cherries fresh and pitted, then frozen and drained
-- 2 cup cherry juice (I got more than 2 cups when my frozen cherries thawed)
-- ⅓ cup cornstarch
-- ⅓ cup brown sugar
-- ⅓ cup white sugar
-- 1 teaspoon almond extract
-- 2 teaspoons vanilla
-
-### Instructions
-
-1. Thaw cherries, and hang in sieve over a bowl for a couple hours to separate cherries from juice
-2. Blend cornstarch with both sugars; place juice in a medium saucepan, and whisk in dry ingredients as you sprinkle them over the juice via a sieve
-3. At medium-low heat, stir until thickened and clear; mixture will be very thick
-4. Add strained cherries, stirring constantly to bring mixture back to a boil: 1-2 minutes (it won't really boil, but will just plop-plop for a minute or two as you continue to stir constantly)
-5. Remove from heat immediately as cherries are tender should not be overcooked
-6. Stir in almond and vanilla; pour into canning jar
-7. Cool to room temperature
-8. Freeze pie filling, process it to make shelf stable, or store in fridge for 2-3 weeks in tightly sealed container
-
-Notes: I measure my cherries every year, after pitting, into 2 cup bags for freezing. Therefore, I know I have 4 cups of cherries and the juice from the frozen cherries is necessary for this filling. You will find you have about 2½ cups juice. Don't even think about putting the extra juice into the recipe
+*The author's own sour cherry pie filling — published in this same post and used in place of the sour cream topping — has been split into its own recipe: see [Cherry Pie Filling](../../sauces-rubs/cherry-pie-filling/index.md).*
 
 ![IMG_5184](images/perfect-cheesecake-01.jpg)
