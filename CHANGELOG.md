@@ -25,30 +25,6 @@ Recipe imports are logged both here (summary) and in
   `dakota-bread`, `zaatar-flatbreads-2`, `olive-bread`, `turkish-pide-breads`)
   with quote-verified text and their images. `dakota-bread` (From Cook's
   Country) and the Raincoast-crisps clone are marked `rights: adapted`.
-
-### Fixed
-
-- `tools/download_media.py`: decode HTML entities in category names before
-  slugifying, so image folders are `cookies-bars` / `sauces-rubs` /
-  `breakfast-brunch` (previously `cookies-amp-bars`, etc.), matching
-  `tools/wxr_to_markdown.py` and `_meta/taxonomy.yml`.
-
-### Changed
-
-- CI gate scope (not weakened) to fit the archive's provenance model, both
-  documented here per the gate-discipline rule:
-  - `.lycheeignore`: the link checker no longer liveness-checks the archive's
-    own source hosts (`blimacake.com`, `wordpress.blimacake.com`, Flickr). These
-    are recorded as provenance and point to content that is expected to
-    disappear (the premise of this archive); WordPress GUIDs are opaque
-    identifiers, not pages. All other links (internal + external docs) are still
-    checked with `fail=true`.
-  - `.markdownlint.json`: set `MD025.front_matter_title` to `""` so a recipe's
-    frontmatter `title` and its body `# Title` are not double-counted as two
-    H1s. Genuine duplicate in-body H1s are still caught.
-
-### Added
-
 - Phase 1 review batch: first 5 in-scope posts imported end to end (6 recipe
   files) — `new-years-apple-challah` (Breads), `hot-italian-giardiniera` and
   `black-bean-salad-with-pineapple` (Salads), `orange-cranberry-coffee-cake`
@@ -96,5 +72,26 @@ Recipe imports are logged both here (summary) and in
   redistributed). Writes the `_meta/media-map.csv` provenance ledger. Adds
   Pillow + piexif dependencies. (Network-dependent path runs once egress is
   enabled; offline resolution/EXIF-strip/naming are tested.)
+
+### Changed
+
+- CI gate scope (not weakened) to fit the archive's provenance model, both
+  documented here per the gate-discipline rule:
+  - `.lycheeignore`: the link checker no longer liveness-checks the archive's
+    own source hosts (`blimacake.com`, `wordpress.blimacake.com`, Flickr). These
+    are recorded as provenance and point to content that is expected to
+    disappear (the premise of this archive); WordPress GUIDs are opaque
+    identifiers, not pages. All other links (internal + external docs) are still
+    checked with `fail=true`.
+  - `.markdownlint.json`: set `MD025.front_matter_title` to `""` so a recipe's
+    frontmatter `title` and its body `# Title` are not double-counted as two
+    H1s. Genuine duplicate in-body H1s are still caught.
+
+### Fixed
+
+- `tools/download_media.py`: decode HTML entities in category names before
+  slugifying, so image folders are `cookies-bars` / `sauces-rubs` /
+  `breakfast-brunch` (previously `cookies-amp-bars`, etc.), matching
+  `tools/wxr_to_markdown.py` and `_meta/taxonomy.yml`.
 
 [Unreleased]: https://github.com/jposluns/blimacake/commits/main
