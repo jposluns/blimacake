@@ -73,6 +73,30 @@ curl -sSL -o assets/branding/biscotti_8074926357_o.jpg \
 python tools/check_images.py recipes/
 ```
 
+## Fallback: download images locally (no cloud egress needed)
+
+If the cloud egress allowlist can't be made to work, run the downloader on a
+machine that can reach `blimacake.com` and Flickr, then push the images. The
+cloud session only needs the WXR (not site access) to assemble recipe text.
+
+```sh
+git clone https://github.com/jposluns/blimacake.git
+cd blimacake && git checkout claude/phase-1-import
+python3 -m pip install -r tools/requirements.txt
+
+# Downloads all WordPress + Flickr images (EXIF stripped, <slug>-NN.ext) and the
+# biscotti branding image; writes _meta/media-map.csv. Use --limit 5 first.
+python3 tools/download_media.py --input /path/to/blimacake.wxr --branding
+
+python3 tools/check_images.py recipes/
+git add recipes/ assets/ _meta/media-map.csv
+git commit -m "Phase 1: import recipe images (local download)"
+git push origin claude/phase-1-import
+```
+
+Then a cloud session assembles recipe text (next section) against a re-uploaded
+WXR — no egress required for that part.
+
 ## After images: recipe text
 
 The image step does not write recipe text. Next, assemble each recipe's

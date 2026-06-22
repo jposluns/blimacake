@@ -146,6 +146,8 @@ def main(argv):
     p.add_argument("--limit", type=int, default=0, help="max recipes (0 = all)")
     p.add_argument("--sleep", type=float, default=1.0, help="seconds between downloads")
     p.add_argument("--dry-run", action="store_true", help="resolve only; no download/write")
+    p.add_argument("--branding", action="store_true",
+                   help="also fetch the homepage biscotti branding original to assets/branding/")
     args = p.parse_args(argv[1:])
 
     root = ET.parse(args.input).getroot()
@@ -202,6 +204,19 @@ def main(argv):
             rows.append(row)
             print(f"WROTE {cat}/{slug}/images/{target}  ({len(data)} bytes)")
             time.sleep(args.sleep)
+
+    if args.branding and not args.dry_run:
+        url = ("https://blimacake.com/wp-content/uploads/2019/02/"
+               "biscotti_8074926357_o.jpg")
+        data, final_url = fetch_best([url])
+        if data:
+            data = strip_metadata(data, "jpg")
+            dest = Path("assets/branding/biscotti_8074926357_o.jpg")
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(data)
+            print(f"WROTE {dest}  ({len(data)} bytes)  sha256={hashlib.sha256(data).hexdigest()[:12]}")
+        else:
+            print("WARN: branding image download failed")
 
     if not args.dry_run or True:
         Path(args.media_map).parent.mkdir(parents=True, exist_ok=True)
