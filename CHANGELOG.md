@@ -12,6 +12,12 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- Split the second recipe out of the Perfect Cheesecake post: the author's own
+  sour cherry pie filling is now its own recipe
+  (`recipes/sauces-rubs/cherry-pie-filling`), cross-referenced from
+  `recipes/cakes/perfect-cheesecake`, per the standing rule to split
+  multi-recipe pages and link them. Resolves the corresponding
+  `.working/review-todo.md` item.
 - Phase 1 **Cakes** category completed (88 recipes; 86 imported here plus the 2
   from the review batch). All quote-verified verbatim against the WXR. ~15
   recipes credited to external sources are marked `rights: adapted` (Ina Garten,
