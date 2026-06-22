@@ -1,0 +1,86 @@
+---
+title: "Berry Yogurt Pie"
+slug: "berry-yogurt-pie"
+author: "Blima Posluns"
+categories: ["Pies"]
+tags: []
+source_url: "https://blimacake.com/berry-yogurt-pie/"
+wp_guid: "https://blimacake.com/?p=2064"
+original_date: "2013-08-04"
+imported_date: "2026-06-22"
+yield: "MAKES ONE 9-INCH PIE"
+prep_time: ""
+cook_time: "8 minutes"
+total_time: ""
+ingredients:
+  - "1 1/2 cups  crushed graham wafers"
+  - "3 tablespoons granulated sugar"
+  - "6 tablespoons melted butter or margarine"
+  - "1 cup thick greek yogurt,"
+  - "1 cup cream cheese,"
+  - "3 tablespoons granulated sugar"
+  - "1 teaspoon vanilla extract"
+  - "raspberries and blueberries, or any fruit you love, rinsed and patted dry"
+  - "Mild honey"
+steps:
+  - "Preheat the oven to 375°F"
+  - "Pulse all ingredients in a food processor"
+  - "Transfer the mixture to a 9-inch pie plate and press it evenly onto the bottom and all the way up the sides. Bake for 8 minutes or until the crust is golden and fragrant, Transfer the pie plate to a wire rack to cool completely while you make the filling."
+  - "If not using Greek yogurt, place the yogurt in a cheesecloth-lined sieve set over a medium bowl. Let drain at least 30 minutes or cover and refrigerate overnight. Discard the liquid."
+  - "With an electric mixer on medium-low speed, beat the cream cheese until very smooth. Add the sugar and vanilla and beat until smooth. Reduce the speed to low, add the yogurt, and beat until smooth."
+  - "Pour the filling into the cooled crust, cover loosely, and refrigerate until set, at least 6 hours or up to 1 day."
+  - "Just before serving, scatter the berries over the yogurt filling. Drizzle with the honey or pass the honey on the side for guests to drizzle."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (crust; yogurt filling; topping) and verbatim trailing commas (e.g. '1 cup thick greek yogurt,'). IMAGE UNAVAILABLE: the source Flickr photo (9435673452, 'Berry Cheese Pie') is gone upstream (404), so no image is archived; one can be added later."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Berry Yogurt Pie
+
+MAKES ONE 9-INCH PIE
+
+## Ingredients
+
+### For the crust
+
+- 1 1/2 cups  crushed graham wafers
+- 3 tablespoons granulated sugar
+- 6 tablespoons melted butter or margarine
+
+### For the yogurt filling
+
+- 1 cup thick greek yogurt,
+- 1 cup cream cheese,
+- 3 tablespoons granulated sugar
+- 1 teaspoon vanilla extract
+
+### For the topping
+
+- raspberries and blueberries, or any fruit you love, rinsed and patted dry
+- Mild honey
+
+## Method
+
+### Make the crust
+
+1. Preheat the oven to 375°F
+2. Pulse all ingredients in a food processor
+3. Transfer the mixture to a 9-inch pie plate and press it evenly onto the bottom and all the way up the sides. Bake for 8 minutes or until the crust is golden and fragrant, Transfer the pie plate to a wire rack to cool completely while you make the filling.
+
+### Make the yogurt filling
+
+1. If not using Greek yogurt, place the yogurt in a cheesecloth-lined sieve set over a medium bowl. Let drain at least 30 minutes or cover and refrigerate overnight. Discard the liquid.
+2. With an electric mixer on medium-low speed, beat the cream cheese until very smooth. Add the sugar and vanilla and beat until smooth. Reduce the speed to low, add the yogurt, and beat until smooth.
+3. Pour the filling into the cooled crust, cover loosely, and refrigerate until set, at least 6 hours or up to 1 day.
+
+### Topping
+
+1. Just before serving, scatter the berries over the yogurt filling. Drizzle with the honey or pass the honey on the side for guests to drizzle.

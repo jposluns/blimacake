@@ -1,0 +1,74 @@
+---
+title: "Olive bread"
+slug: "olive-bread"
+author: "Blima Posluns"
+categories: ["Breads"]
+tags: []
+source_url: "https://blimacake.com/olive-bread/"
+wp_guid: "https://blimacake.com/?p=4789"
+original_date: "2025-06-13"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: "30 minutes"
+total_time: ""
+ingredients:
+  - "¾ cup pitted olives, rinsed, patted dry, and chopped coarse"
+  - "2 garlic cloves minced ,"
+  - "3 cups bread flour"
+  - "2 teaspoons instant or rapid-rise yeast"
+  - "2 teaspoons salt,"
+  - "2 teaspoons red pepper flakes,"
+  - "1⅓ cups water, room temperature"
+  - "2 tablespoons sugar"
+  - "1 tablespoon extra-virgin olive oil"
+steps:
+  - "Combine olives and garlic in bowl. Whisk flour, yeast, salt, and pepper flakes together in bowl of stand mixer. Whisk water, sugar, and oil in 2-cup liquid measuring cup until sugar has dissolved. Using dough hook on low speed, slowly add water mixture to flour mixture and mix until cohesive dough starts to form and no dry flour remains, about 2 minutes, scraping down bowl as needed."
+  - "Increase speed to medium-low and knead until dough is smooth and elastic and clears sides of bowl, about 8 minutes. Reduce speed to low, slowly add olive mixture, ¼ cup at a time, and mix until mostly incorporated, about 1 minute."
+  - "Transfer dough and any loose olives to lightly floured counter and knead by hand to form smooth, round ball, about 30 seconds. Place dough, seam side down, in lightly greased large bowl or container, cover tightly with plastic wrap, and let rise until nearly doubled in size, 1½ to 2 hours."
+  - "Lay 18 by 12-inch sheet of parchment paper on counter and lightly spray with vegetable oil spray. Transfer dough to lightly floured counter. Using lightly floured hands, press and stretch dough into 10-inch round, deflating any gas pockets larger than 1 inch."
+  - "Working around circumference of dough, fold edges toward center until ball forms. Flip dough ball seam side down and, using your cupped hands, drag in small circles on counter until dough feels taut and round and all seams are secured on underside of loaf."
+  - "Place loaf, seam side down, in center of prepared parchment and cover loosely with greased plastic wrap. Let rise until loaf increases in size by about half and dough springs back minimally when poked gently with your knuckle, 30 minutes to 1 hour."
+  - "Bake at 425 deg for 30 minutes"
+images:
+  - file: "images/olive-bread-01.webp"
+    alt: "Rosemary green and black olive bread"
+    caption: ""
+    source_url: "https://blimacake.com/wp-content/uploads/2025/06/Rosemary-Green-and-Black-Olive-bread_2-1-scaled.webp"
+notes: "Imported from the WXR export and quote-verified against source. The source listed all ingredients in a single run-on paragraph with bold quantities; split here one per item, preserving verbatim quirks (e.g. trailing commas on 'minced ,', 'salt,', 'red pepper flakes,'). Source image is a WordPress upload in WebP format (alt text supplied for accessibility; source had none)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Olive bread
+
+## Ingredients
+
+- ¾ cup pitted olives, rinsed, patted dry, and chopped coarse
+- 2 garlic cloves minced ,
+- 3 cups bread flour
+- 2 teaspoons instant or rapid-rise yeast
+- 2 teaspoons salt,
+- 2 teaspoons red pepper flakes,
+- 1⅓ cups water, room temperature
+- 2 tablespoons sugar
+- 1 tablespoon extra-virgin olive oil
+
+## Method
+
+1. Combine olives and garlic in bowl. Whisk flour, yeast, salt, and pepper flakes together in bowl of stand mixer. Whisk water, sugar, and oil in 2-cup liquid measuring cup until sugar has dissolved. Using dough hook on low speed, slowly add water mixture to flour mixture and mix until cohesive dough starts to form and no dry flour remains, about 2 minutes, scraping down bowl as needed.
+2. Increase speed to medium-low and knead until dough is smooth and elastic and clears sides of bowl, about 8 minutes. Reduce speed to low, slowly add olive mixture, ¼ cup at a time, and mix until mostly incorporated, about 1 minute.
+3. Transfer dough and any loose olives to lightly floured counter and knead by hand to form smooth, round ball, about 30 seconds. Place dough, seam side down, in lightly greased large bowl or container, cover tightly with plastic wrap, and let rise until nearly doubled in size, 1½ to 2 hours.
+4. Lay 18 by 12-inch sheet of parchment paper on counter and lightly spray with vegetable oil spray. Transfer dough to lightly floured counter. Using lightly floured hands, press and stretch dough into 10-inch round, deflating any gas pockets larger than 1 inch.
+5. Working around circumference of dough, fold edges toward center until ball forms. Flip dough ball seam side down and, using your cupped hands, drag in small circles on counter until dough feels taut and round and all seams are secured on underside of loaf.
+6. Place loaf, seam side down, in center of prepared parchment and cover loosely with greased plastic wrap. Let rise until loaf increases in size by about half and dough springs back minimally when poked gently with your knuckle, 30 minutes to 1 hour.
+7. Bake at 425 deg for 30 minutes
+
+![Rosemary green and black olive bread](images/olive-bread-01.webp)

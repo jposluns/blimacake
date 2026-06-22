@@ -1,0 +1,76 @@
+---
+title: "Apple Muffins"
+slug: "apple-muffins-2"
+author: "Blima Posluns"
+categories: ["Muffins"]
+tags: []
+source_url: "https://blimacake.com/apple-muffins-2/"
+wp_guid: "https://blimacake.com/?p=2516"
+original_date: "2015-10-09"
+imported_date: "2026-06-22"
+yield: "I got 18"
+prep_time: ""
+cook_time: "20 - 25 min"
+total_time: ""
+ingredients:
+  - "1/2 cup melted and cooled unsalted butter"
+  - "1 1/2 cups white sugar"
+  - "1 teaspoon vanilla"
+  - "1 eggs beaten"
+  - "2 cups all purpose flour"
+  - "2 teaspoons baking soda"
+  - "2 teaspoons baking powder"
+  - "1/2 teaspoon salt"
+  - "1 teaspoon cinnamon"
+  - "3 cups chopped apples"
+  - "2 tablespoons milk or cream"
+steps:
+  - "cream butter and sugar, add vanilla and eggs"
+  - "Stir together dry ingredients and add wet ingredients just to moisten"
+  - "Add apples and fold gently."
+  - "Fill greased muffin cups and bake @ 350 deg for 20 - 25 min."
+images:
+  - file: "images/apple-muffins-2-01.jpg"
+    alt: "IMG_5173"
+    caption: ""
+    source_url: "https://www.flickr.com/photos/8542000@N02/22068021931/in/dateposted-public/"
+notes: "Imported from the WXR export and quote-verified against source. Source quirk '1 eggs beaten' preserved verbatim. The author's closing remarks about texture and yield are preserved in the body. Source image fetched from Blima's Flickr."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Apple Muffins
+
+## Ingredients
+
+- 1/2 cup melted and cooled unsalted butter
+- 1 1/2 cups white sugar
+- 1 teaspoon vanilla
+- 1 eggs beaten
+- 2 cups all purpose flour
+- 2 teaspoons baking soda
+- 2 teaspoons baking powder
+- 1/2 teaspoon salt
+- 1 teaspoon cinnamon
+- 3 cups chopped apples
+- 2 tablespoons milk or cream
+
+## Method
+
+1. cream butter and sugar, add vanilla and eggs
+2. Stir together dry ingredients and add wet ingredients just to moisten
+3. Add apples and fold gently.
+4. Fill greased muffin cups and bake @ 350 deg for 20 - 25 min.
+
+The batter is very thick and these muffins do not rise high but are moist and delicious.
+
+I got 18. You can cut this recipe in half.
+
+![IMG_5173](images/apple-muffins-2-01.jpg)

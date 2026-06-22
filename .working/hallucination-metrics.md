@@ -23,16 +23,22 @@ in review).
 | --- | --- | --- | --- | --- | --- |
 | 2026-06-22 | — | — | — | — | Log initialised at Phase 0 scaffold. No entries yet. |
 | 2026-06-22 | Batch 1 (6 recipe files from 5 posts) | — | n/a | import | No AI fidelity errors (no fabrication/omission/altered quantities) in the review batch. Source-level issues preserved-and-flagged (not AI errors, so not tallied): giardiniera garbled olive lines and peach-blueberry garbled peach line — both confirmed garbled on the live site and queued in review-todo.md; peach-blueberry image gone upstream. Orange Cranberry Coffee Cake split into 2 recipes (coffee cake + Julia's Cranberry Sauce) per owner decision. See import-log Batch 1. |
+| 2026-06-22 | Full image download | image | n/a | import | 17 Flickr images across 13 recipes are deleted/private upstream (confirmed 404 vs a 200 control, not rate-limiting) → those recipes imported text-only per owner decision. 11 third-party hot-linked images recorded by reference only. Not AI errors. |
+| 2026-06-22 | Tool bug (category slug) | other | Catch | pre-import review | `download_media.py` slugified `&amp;` to `amp` (folders like `cookies-amp-bars`). Caught before any text import; fixed to decode entities. No bad folders reached a commit. |
+| 2026-06-22 | Batch 2 (Breads, 8 recipes) | — | n/a | import | No AI fidelity errors; all ingredients/steps confirmed verbatim against the WXR. Run-together 'NNunit' formatting and other source quirks preserved verbatim. |
+| 2026-06-22 | Batch 3 (Drinks/Muffins/Seafood/Pies, 15 recipes) | — | n/a | import | No AI fidelity errors; all ingredients/steps confirmed verbatim. sour-cherry-crisp's broken WP Recipe Maker markup reassembled to rendered text (noted in recipe). 3 pies are text-only (Flickr images gone upstream). |
+| 2026-06-22 | lemon-pudding-cake (Desserts) | fabrication | Catch | verbatim check | Draft prefixed two steps with group labels ('Lemon Curd:'/'Batter:') not present in the source. Caught by the pre-commit verbatim check and removed before commit. |
+| 2026-06-22 | Batch 4 (Desserts, 13 recipes) | — | n/a | import | After the catch above, all ingredients/steps confirmed verbatim. WXR mojibake (Â¾/½/¼) decoded in vanilla-rice-pudding-with-dried-cranberries (logged in review-todo). frozen-key-lime-pie references a third-party image by URL (no binary, per NOTICE.md). |
 
 ## Running tally
 
 | Class | Catches | Escapes |
 | --- | --- | --- |
 | quantity | 0 | 0 |
-| fabrication | 0 | 0 |
+| fabrication | 1 | 0 |
 | omission | 0 | 0 |
 | provenance | 0 | 0 |
 | scope | 0 | 0 |
 | image | 0 | 0 |
 | assertion | 0 | 0 |
-| other | 0 | 0 |
+| other | 1 | 0 |
