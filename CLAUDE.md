@@ -52,6 +52,14 @@ python tools/check_images.py recipes/
 python tools/wxr_to_markdown.py --input wp-export/blimacake.wxr --list-categories
 ```
 
+## Active work
+
+Phase 1 (recipe + image import) is in progress on branch
+`claude/phase-1-import`. If asked to "continue" or "run the Phase 1 import",
+read [`docs/phase-1-runbook.md`](docs/phase-1-runbook.md) first — it is the
+session handoff with the locked decisions, prerequisites (re-upload the WXR
+export; egress allowlist), and exact commands.
+
 ## Rule modules (`.claude/rules/`)
 
 | Module | Purpose |
