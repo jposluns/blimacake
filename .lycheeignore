@@ -13,6 +13,7 @@
 ^https?://([a-z0-9-]+\.)*blimacake\.com(/|$)
 ^https?://([a-z0-9-]+\.)*flickr\.com(/|$)
 ^https?://([a-z0-9-]+\.)*staticflickr\.com(/|$)
+^https?://flic\.kr(/|$)
 
 # Third-party recipe images that the original posts hot-linked. Per the agreed
 # policy (NOTICE.md) we do NOT store these binaries; the recipes reference the

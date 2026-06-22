@@ -12,6 +12,17 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- Phase 1 **Cookies & Bars** category completed (56 recipe files from 55 posts).
+  All ingredients, steps, headnotes and yields machine-verified verbatim against
+  the WXR. Per the standing multi-recipe rule, `almond-and-cranberry-biscotti`
+  was split into two recipes (it contained a second "Basic Recipe" biscotti, now
+  `basic-biscotti`) with reciprocal cross-references. ~9 recipes credited to
+  external sources are marked `rights: adapted` (Ina Garten, Anna Olson, Dorie
+  Greenspan, Alice Medrich, Cook's Illustrated, Christina Tosi/Milk Bar, Momofuku
+  Milk Bar, Food & Wine, Rodelle). 22 images archived in-repo;
+  `blueberry-streusel-bars-with-lemon-cream-filling` is text-only (image gone
+  upstream) and `rodelle-gooey-fudge-brownies` references a third-party image by
+  URL only. Source defects preserved-and-flagged in `.working/review-todo.md`.
 - Split the second recipe out of the Perfect Cheesecake post: the author's own
   sour cherry pie filling is now its own recipe
   (`recipes/sauces-rubs/cherry-pie-filling`), cross-referenced from
@@ -118,6 +129,9 @@ Recipe imports are logged both here (summary) and in
     checked with `fail=true`. The hosts of the 11 third-party recipe images that
     the original posts hot-linked are also excluded (they are referenced for
     attribution per NOTICE.md, not links we maintain).
+  - `.lycheeignore`: also excluded the `flic.kr` Flickr URL shortener (same
+    provenance class as the existing `flickr.com`/`staticflickr.com` exclusions);
+    several Cookies & Bars posts record a `flic.kr` photo-page link.
   - `.markdownlint.json`: set `MD025.front_matter_title` to `""` so a recipe's
     frontmatter `title` and its body `# Title` are not double-counted as two
     H1s. Genuine duplicate in-body H1s are still caught.

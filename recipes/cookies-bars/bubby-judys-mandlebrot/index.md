@@ -1,0 +1,62 @@
+---
+title: "Bubby Judy's Mandelbrot"
+slug: "bubby-judys-mandlebrot"
+author: "Blima Posluns"
+categories: ["Cookies & Bars"]
+tags: []
+source_url: "https://blimacake.com/bubby-judys-mandlebrot/"
+wp_guid: "https://blimacake.com/?p=2745"
+original_date: "2017-06-02"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "3 eggs"
+  - "1 cup sugar"
+  - "1 cup oil"
+  - "1 teaspoon vanilla"
+  - "3 cups all purpose flour"
+  - "2 teaspoons baking powder"
+  - "1/2 cup chopped toasted almonds"
+  - "1/2 cup chocolate chips"
+  - "3/4 cup toasted coconut, cooled."
+  - "1/4 cup chopped maraschino cherries"
+steps:
+  - "beat eggs and sugar, add oil, vanilla, add flour and baking powder till a soft dough forms, add rest of ingredients."
+  - "divide and shape into 2 long logs, use parchment paper on your cookie sheet and bake at 350 degrees for 20 minutes, take out of the oven and let rest for 10 minutes, slice and put back in the oven for 15 minutes."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/VmsYE3) that is not an embedded image; not archived."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Bubby Judy's Mandelbrot
+
+## Ingredients
+
+- 3 eggs
+- 1 cup sugar
+- 1 cup oil
+- 1 teaspoon vanilla
+- 3 cups all purpose flour
+- 2 teaspoons baking powder
+- 1/2 cup chopped toasted almonds
+- 1/2 cup chocolate chips
+- 3/4 cup toasted coconut, cooled.
+- 1/4 cup chopped maraschino cherries
+
+## Method
+
+1. beat eggs and sugar, add oil, vanilla, add flour and baking powder till a soft dough forms, add rest of ingredients.
+2. divide and shape into 2 long logs, use parchment paper on your cookie sheet and bake at 350 degrees for 20 minutes, take out of the oven and let rest for 10 minutes, slice and put back in the oven for 15 minutes.
+
+enjoy!

@@ -1,0 +1,76 @@
+---
+title: "Chocolate Almond Biscotti"
+slug: "chocolate-almond-biscotti"
+author: "Blima Posluns"
+categories: ["Cookies & Bars"]
+tags: []
+source_url: "https://blimacake.com/chocolate-almond-biscotti/"
+wp_guid: "https://blimacake.com/?p=2529"
+original_date: "2015-10-28"
+imported_date: "2026-06-22"
+yield: "Yields about 1 dozen"
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/4 cup unsalted butter, room temperature"
+  - "3/4 cup granulated sugar"
+  - "2 large eggs"
+  - "1 teaspoon vanilla extract"
+  - "1/2 cup unsweetened cocoa powder"
+  - "1 1/2 cups all-purpose flour"
+  - "1 teaspoon baking powder"
+  - "1/2 teaspoon salt"
+  - "4 ounces slivered almonds, toasted"
+  - "1/4 cup bittersweet chocolate chips"
+  - "1 ounce bittersweet chocolate, melted (for drizzle)"
+steps:
+  - "Preheat oven to 350 degrees F"
+  - "In a large mixing bowl, beat together the butter and sugar until light and fluffy. Add the eggs one at a time, beating after each addition. Mix in the vanilla extract. Gradually add the cocoa powder, flour, baking powder, and salt, mixing until uniform. Stir in the almonds and chocolate chips. The dough should be relatively dry to the touch."
+  - "On a baking sheet, form dough into a log 12-inches long by 3-inches wide. Bake for 30 minutes, or until the dough cracks on top. Allow to cool on the cookie sheet for ten minutes, or until the dough is cool enough to handle. Using a serrated knife, cut the log into 1/2-inch slices. Place the slices cut side down onto the baking sheet. Bake for an additional 8-10 minutes, then flip the biscotti over and bake for another 8-10 minutes."
+  - "When completely cooled, Place the melted chocolate into a plastic bag and snip off the corner. Drizzle the chocolate over the biscotti. Allow to dry completely before storing."
+images:
+  - file: "images/chocolate-almond-biscotti-01.jpg"
+    alt: "IMG_5212"
+    caption: ""
+    source_url: "https://www.flickr.com/photos/8542000@N02/21930310554"
+notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Chocolate Almond Biscotti
+
+![IMG_5212](images/chocolate-almond-biscotti-01.jpg)
+
+## Ingredients
+
+- 1/4 cup unsalted butter, room temperature
+- 3/4 cup granulated sugar
+- 2 large eggs
+- 1 teaspoon vanilla extract
+- 1/2 cup unsweetened cocoa powder
+- 1 1/2 cups all-purpose flour
+- 1 teaspoon baking powder
+- 1/2 teaspoon salt
+- 4 ounces slivered almonds, toasted
+- 1/4 cup bittersweet chocolate chips
+- 1 ounce bittersweet chocolate, melted (for drizzle)
+
+## Method
+
+1. Preheat oven to 350 degrees F
+2. In a large mixing bowl, beat together the butter and sugar until light and fluffy. Add the eggs one at a time, beating after each addition. Mix in the vanilla extract. Gradually add the cocoa powder, flour, baking powder, and salt, mixing until uniform. Stir in the almonds and chocolate chips. The dough should be relatively dry to the touch.
+3. On a baking sheet, form dough into a log 12-inches long by 3-inches wide. Bake for 30 minutes, or until the dough cracks on top. Allow to cool on the cookie sheet for ten minutes, or until the dough is cool enough to handle. Using a serrated knife, cut the log into 1/2-inch slices. Place the slices cut side down onto the baking sheet. Bake for an additional 8-10 minutes, then flip the biscotti over and bake for another 8-10 minutes.
+4. When completely cooled, Place the melted chocolate into a plastic bag and snip off the corner. Drizzle the chocolate over the biscotti. Allow to dry completely before storing.
+
+Serve with coffee, tea, or a large glass of milk.
+
+Enjoy!

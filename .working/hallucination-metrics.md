@@ -32,6 +32,8 @@ in review).
 | 2026-06-22 | honey-spice-cake (Cakes) | fabrication | Catch | verbatim check | Draft prefixed a step with a sub-recipe label ('Honey Whipped Cream:') not contiguous in the source. Caught and removed before commit. |
 | 2026-06-22 | chocolate-nut-upside-down-cake (Cakes) | fabrication | Catch | verbatim check | Draft prefixed two steps with section labels ('Make the caramel:'/'Make the cake:') not contiguous in the source. Caught and removed before commit. |
 | 2026-06-22 | Cakes category (86 recipes, chunks 1-7) | — | n/a | import | All ingredients/steps confirmed verbatim (curly/straight quote and en/em-dash glyphs normalized). Source defects flagged in review-todo (missing units; truncations; an embedded second recipe). ~15 recipes attributed to external sources marked `adapted`. |
+| 2026-06-22 | Cookies & Bars parser (55 posts) | omission | Catch | audit before commit | A heuristic parser mis-classified ingredient/step boundaries on the messier posts (yields read as ingredients, sub-section headers leaking into lists, unheadered ingredient blocks landing in steps). Caught at the audit pass; discarded the heuristic output and authored the partition by hand from the cleaned source, then machine-verified every line verbatim. No mis-classified output reached a commit. |
+| 2026-06-22 | Cookies & Bars category (56 recipe files from 55 posts) | — | n/a | import | All ingredients/steps/headnotes/yields machine-confirmed verbatim against the WXR (substring check over the whitespace-normalized source). Source defects flagged in review-todo (truncated/incomplete methods; missing ingredient names; a step ingredient not in the list; a glued ingredient line). `almond-and-cranberry-biscotti` split into two recipes (+ `basic-biscotti`) per the owner's multi-recipe rule. ~9 recipes attributed to external sources marked `adapted`; one residual `Â°` mojibake decoded to `°`. |
 
 ## Running tally
 
@@ -39,7 +41,7 @@ in review).
 | --- | --- | --- |
 | quantity | 0 | 0 |
 | fabrication | 3 | 0 |
-| omission | 0 | 0 |
+| omission | 1 | 0 |
 | provenance | 0 | 0 |
 | scope | 0 | 0 |
 | image | 0 | 0 |

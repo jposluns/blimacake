@@ -1,0 +1,86 @@
+---
+title: "Rodelle Gooey Fudge Brownies"
+slug: "rodelle-gooey-fudge-brownies"
+author: "Blima Posluns"
+categories: ["Cookies & Bars"]
+tags: []
+source_url: "https://blimacake.com/rodelle-gooey-fudge-brownies/"
+wp_guid: "https://blimacake.com/?p=4691"
+original_date: "2024-05-13"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 cup + 2 tbsp butter"
+  - "2 1/4 cup sugar"
+  - "5 eggs"
+  - "1/2 tbsp"
+  - "3/4 cup + 1 tbsp flour"
+  - "3/4 cup + 1 tbsp"
+  - "3/4 tsp salt"
+  - "1/2 cup semisweet chocolate chips (add 1/4 cups more if you want a chocolatier brownie!)"
+  - "3/4 cup chopped nuts (optional"
+steps:
+  - "Preheat oven to 350 degrees F."
+  - "Line 9x13 pan with parchment paper and spray lightly with cooking spray."
+  - "Melt butter and sugar in a heavy saucepan on very low heat. Let the mixture slightly cool and transfer to a large bowl."
+  - "Add eggs gradually, mixing well."
+  - "Add Vanilla Extract."
+  - "Sift dry ingredients together and add to egg mixture, stirring gently and minimally."
+  - "Add chocolate chips and nuts (if using)."
+  - "Pour into prepared pan and bake approximately 35 minutes - do NOT overbake!"
+  - "Cool before cutting."
+  - "Turn onto a surface and peel parchment paper off."
+  - "Cut into squares and enjoy!"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Source defects (flagged, not corrected): two ingredient lines have no name in the source — \"1/2 tbsp\" and \"3/4 cup + 1 tbsp\" (likely vanilla/baking-related and cocoa, given the steps reference \"Vanilla Extract\" and sifting \"dry ingredients\"); preserved verbatim. The third-party image is referenced for attribution only and not stored (per NOTICE.md)."
+license: "CC-BY-4.0"
+rights:
+  status: "adapted"
+  source: "Rodelle"
+  note: "Source: \"You'll find this recipe on our cocoa packaging\" (Rodelle)."
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Rodelle Gooey Fudge Brownies
+
+You’ll find this recipe on our cocoa packaging cause it’s THAT GOOD! It is the perfect brownie recipe. Baked in a 9×13 pan, this is an excellent Brownie Recipe for an event or gathering. We actually love it as our “everyday” brownie recipe because we’ll keep half and freeze or share half!
+
+Tip – make a regular batch and then make a batch with walnuts or even pecans! The bit of crunch is nice!
+
+![Rodelle Gooey Fudge Brownies](https://www.rodellekitchen.com/wp-content/uploads/2018/04/Gooey_Fudge_Brownie_Thumbnail-800x450.webp)
+
+## Ingredients
+
+- 1 cup + 2 tbsp butter
+- 2 1/4 cup sugar
+- 5 eggs
+- 1/2 tbsp
+- 3/4 cup + 1 tbsp flour
+- 3/4 cup + 1 tbsp
+- 3/4 tsp salt
+- 1/2 cup semisweet chocolate chips (add 1/4 cups more if you want a chocolatier brownie!)
+- 3/4 cup chopped nuts (optional
+
+## Method
+
+1. Preheat oven to 350 degrees F.
+2. Line 9x13 pan with parchment paper and spray lightly with cooking spray.
+3. Melt butter and sugar in a heavy saucepan on very low heat. Let the mixture slightly cool and transfer to a large bowl.
+4. Add eggs gradually, mixing well.
+5. Add Vanilla Extract.
+6. Sift dry ingredients together and add to egg mixture, stirring gently and minimally.
+7. Add chocolate chips and nuts (if using).
+8. Pour into prepared pan and bake approximately 35 minutes - do NOT overbake!
+9. Cool before cutting.
+10. Turn onto a surface and peel parchment paper off.
+11. Cut into squares and enjoy!
+
+If you don't have butter on hand or are looking for a higher rise brownie with crispier/crunchier edges - try using a neutral oil like canola or vegetable. It's a 1:1 ratio!
+
+For a more gooey brownie, bake batter at 325 degrees F for same duration of time

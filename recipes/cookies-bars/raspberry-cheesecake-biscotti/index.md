@@ -1,0 +1,84 @@
+---
+title: "Raspberry Cheesecake Biscotti"
+slug: "raspberry-cheesecake-biscotti"
+author: "Blima Posluns"
+categories: ["Cookies & Bars"]
+tags: []
+source_url: "https://blimacake.com/raspberry-cheesecake-biscotti/"
+wp_guid: "http://wordpress.blimacake.com/?p=576"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: "Makes 2 - 3 dozen, depending on size"
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 cup cream cheese"
+  - "1 egg"
+  - "1/4 cup granulated sugar"
+  - "1/2 teaspoon vanilla extract"
+  - "1/2 cup melted unsalted butter or oil"
+  - "1/2 cup vegetable oil"
+  - "1 1/2 cups granulated sugar"
+  - "3 eggs"
+  - "2 teaspoons pure vanilla extract"
+  - "1/2 teaspoon finelygrated lemon peel"
+  - "1/2 teaspoon almond extract, optional"
+  - "1 cup ground almonds,"
+  - "3 cups, or more, all-purpose flour"
+  - "1/2 teaspoon salt"
+  - "2 1/2 teaspoons baking powder"
+  - "1 cup raspberry jam"
+steps:
+  - "Preheat oven to 350 degrees F. Double up large baking sheets (stack one inside the other). Line top baking sheet with parchment paper."
+  - "In a food processor, blend the cream cheese layer ingredients to make a thick, smooth batter. Set aside. Do not clean food processor bowl. Add oil and butter, sugar, eggs, and extracts and blend well."
+  - "Add almonds, flour, salt and baking powder and blend to make a thick batter. If batter is soft (it needs to be stiff) add more flour, a half cup at a time (you should not need more than 1 extra cup)."
+  - "on baking sheet make 2 logs of dough. Make a trough with your fingers, and pour in cream cheese mixture. Top with raspberry jam. Mush together by dragging some cookie batter over and around the other ingredients. Try your best to contain the wet stuff on top of the batter."
+  - "Bake dough loaf until set and dry to the touch, 45 minutes."
+  - "Cool loaf about 20 minutes and then cut into (about one inch wide). Return to baking sheet and reduce oven temperature to 325 degrees F."
+  - "Bake cookies again to dry and crisp, 12-18 minutes."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as Cream Cheese Layer and Biscotti Dough."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Raspberry Cheesecake Biscotti
+
+tastes like cheesecake in a crisp cookie stick.
+
+## Ingredients
+
+- 1 cup cream cheese
+- 1 egg
+- 1/4 cup granulated sugar
+- 1/2 teaspoon vanilla extract
+- 1/2 cup melted unsalted butter or oil
+- 1/2 cup vegetable oil
+- 1 1/2 cups granulated sugar
+- 3 eggs
+- 2 teaspoons pure vanilla extract
+- 1/2 teaspoon finelygrated lemon peel
+- 1/2 teaspoon almond extract, optional
+- 1 cup ground almonds,
+- 3 cups, or more, all-purpose flour
+- 1/2 teaspoon salt
+- 2 1/2 teaspoons baking powder
+- 1 cup raspberry jam
+
+## Method
+
+1. Preheat oven to 350 degrees F. Double up large baking sheets (stack one inside the other). Line top baking sheet with parchment paper.
+2. In a food processor, blend the cream cheese layer ingredients to make a thick, smooth batter. Set aside. Do not clean food processor bowl. Add oil and butter, sugar, eggs, and extracts and blend well.
+3. Add almonds, flour, salt and baking powder and blend to make a thick batter. If batter is soft (it needs to be stiff) add more flour, a half cup at a time (you should not need more than 1 extra cup).
+4. on baking sheet make 2 logs of dough. Make a trough with your fingers, and pour in cream cheese mixture. Top with raspberry jam. Mush together by dragging some cookie batter over and around the other ingredients. Try your best to contain the wet stuff on top of the batter.
+5. Bake dough loaf until set and dry to the touch, 45 minutes.
+6. Cool loaf about 20 minutes and then cut into (about one inch wide). Return to baking sheet and reduce oven temperature to 325 degrees F.
+7. Bake cookies again to dry and crisp, 12-18 minutes.
