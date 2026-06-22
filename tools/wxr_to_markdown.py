@@ -25,6 +25,7 @@ from __future__ import annotations
 
 import argparse
 import sys
+import html as _html
 import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
@@ -37,8 +38,10 @@ NS = {
     "excerpt": "http://wordpress.org/export/1.2/excerpt/",
 }
 
-# Categories that are out of scope for this archive (case-insensitive).
-EXCLUDED = {"brie", "jackson", "chelsea", "books", "reading", "uncategorized"}
+# Categories that are out of scope for this archive (case-insensitive). Pages
+# (dogs/books/About) are excluded separately by importing post_type == "post".
+EXCLUDED = {"brie", "jackson", "chelsea", "books", "reading",
+            "uncategorized", "blog of the day"}
 
 
 def text(el, default=""):
@@ -51,7 +54,7 @@ def item_categories(item) -> list[str]:
         if c.get("domain") == "category":
             name = c.get("nicename") or (c.text or "")
             if name:
-                cats.append(c.text or name)
+                cats.append(_html.unescape(c.text or name))
     return cats
 
 
@@ -112,14 +115,17 @@ def cmd_convert(root, categories: list[str], out: Path, download_images: bool) -
     wanted = {c.lower() for c in categories}
     written = 0
     for item in published_posts(root):
+        # Recipes are posts only; pages (dogs/books/About) are out of scope.
+        if text(item.find("wp:post_type", NS)) != "post":
+            continue
         cats = item_categories(item)
         if not any(c.lower() in wanted for c in cats):
             continue
         if any(c.lower() in EXCLUDED for c in cats):
-            print(f"SKIP (excluded category): {text(item.find('title'))}")
+            print(f"SKIP (excluded category): {_html.unescape(text(item.find('title')))}")
             continue
 
-        title = text(item.find("title")).strip()
+        title = _html.unescape(text(item.find("title"))).strip()
         link = text(item.find("link"))
         guid = text(item.find("guid"))
         date = text(item.find("wp:post_date", NS))[:10]

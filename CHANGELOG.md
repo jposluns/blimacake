@@ -25,5 +25,11 @@ Recipe imports are logged both here (summary) and in
   notes in `README.md`, `LICENSE`, and `GOVERNANCE.md`.
 - `LICENSE`: full verbatim CC BY 4.0 legal code (canonical SPDX text),
   attributed to Blima Posluns, with a scope note pointing to `NOTICE.md`.
+- Phase 1 groundwork: `tools/plan_media.py` resolves each recipe image to its
+  best-quality source per host (WordPress upload, Flickr, third-party) with no
+  network, classifies provenance/rights, and writes a reviewable
+  `_meta/media-manifest.csv`. Importer (`tools/wxr_to_markdown.py`) now decodes
+  HTML entities in titles/categories, excludes the "Blog of the Day" category,
+  and imports posts only (never pages).
 
 [Unreleased]: https://github.com/jposluns/blimacake/commits/main

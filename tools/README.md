@@ -29,6 +29,18 @@ ingredients/steps/quantities against the source (see
 `.claude/rules/import-fidelity.md`), record provenance in
 `_meta/source-map.csv`, and log the work in `.working/`.
 
+## `plan_media.py` — image acquisition plan (no network)
+
+Enumerates every image embedded in the in-scope recipes and, per host, resolves
+the best-quality candidate URL (WordPress: follow the full-size link / strip the
+`-WxH` suffix; Flickr: a largest-first `_k`→`_h`→`_b` size ladder, with the
+photo page consulted for the true `_o` original; third-party: flagged for a
+rights decision). Writes a manifest you can review before any download.
+
+```sh
+python tools/plan_media.py --input wp-export/blimacake.wxr --out _meta/media-manifest.csv
+```
+
 ## `validate_frontmatter.py` — schema gate
 
 ```sh
