@@ -1,0 +1,84 @@
+---
+title: "Apple Caramel Streusel Squares"
+slug: "apple-caramel-streusel-squares"
+author: "Blima Posluns"
+categories: ["Cookies & Bars"]
+tags: []
+source_url: "https://blimacake.com/apple-caramel-streusel-squares/"
+wp_guid: "https://blimacake.com/?p=2332"
+original_date: "2014-09-02"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2 1/4 cups Flour"
+  - "1 1/3 cups quick-cooking oats"
+  - "2/3 cup firmly packed light brown sugar"
+  - "1 teaspoon ground cinnamon"
+  - "3/4 teaspoon baking soda"
+  - "3/4 teaspoon salt"
+  - "1 cup cold butter, cut up"
+  - "6 medium cooking apples, peeled, cored and diced small"
+  - "juice of 1/2 lemon"
+  - "1 (14 oz.) can Eagle Brand® Sweetened Condensed Milk"
+  - "1 (12 1/4 oz.) jar Smucker's® Caramel Flavored Topping"
+  - "1 cup chopped walnuts"
+  - "Vanilla ice cream"
+steps:
+  - "HEAT oven to 350°F. Combine flour, oats, brown sugar, cinnamon, baking soda and salt in large bowl. Cut in butter with pastry blender or two knives until mixture resembles coarse crumbs. Reserve 1 3/4 cups crumb mixture; press remaining crumb mixture onto bottom of an ungreased 13 x 9-inch baking pan. Bake 15 minutes."
+  - "peel core and dice the apples, toss them in a bowl with the juice of the lemon, this prevents them from turning brown."
+  - "ARRANGE apples over partially baked crust."
+  - "Mix sweetened condensed milk and 1/2 cup caramel topping until blended. Pour evenly over apples. Add walnuts to reserved crumb mixture; sprinkle over apple layer."
+  - "BAKE 45 to 50 minutes or until apples are tender. Cool in pan on wire rack. Serve warm topped with vanilla ice cream and remaining caramel topping."
+images:
+  - file: "images/apple-caramel-streusel-squares-01.jpg"
+    alt: "IMG_4182"
+    caption: ""
+    source_url: "https://www.flickr.com/photos/8542000@N02/14932822857"
+  - file: "images/apple-caramel-streusel-squares-02.jpg"
+    alt: "IMG_4183"
+    caption: ""
+    source_url: "https://www.flickr.com/photos/8542000@N02/14932691249"
+notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Apple Caramel Streusel Squares
+
+![IMG_4182](images/apple-caramel-streusel-squares-01.jpg)
+
+![IMG_4183](images/apple-caramel-streusel-squares-02.jpg)
+
+## Ingredients
+
+- 2 1/4 cups Flour
+- 1 1/3 cups quick-cooking oats
+- 2/3 cup firmly packed light brown sugar
+- 1 teaspoon ground cinnamon
+- 3/4 teaspoon baking soda
+- 3/4 teaspoon salt
+- 1 cup cold butter, cut up
+- 6 medium cooking apples, peeled, cored and diced small
+- juice of 1/2 lemon
+- 1 (14 oz.) can Eagle Brand® Sweetened Condensed Milk
+- 1 (12 1/4 oz.) jar Smucker's® Caramel Flavored Topping
+- 1 cup chopped walnuts
+- Vanilla ice cream
+
+## Method
+
+1. HEAT oven to 350°F. Combine flour, oats, brown sugar, cinnamon, baking soda and salt in large bowl. Cut in butter with pastry blender or two knives until mixture resembles coarse crumbs. Reserve 1 3/4 cups crumb mixture; press remaining crumb mixture onto bottom of an ungreased 13 x 9-inch baking pan. Bake 15 minutes.
+2. peel core and dice the apples, toss them in a bowl with the juice of the lemon, this prevents them from turning brown.
+3. ARRANGE apples over partially baked crust.
+4. Mix sweetened condensed milk and 1/2 cup caramel topping until blended. Pour evenly over apples. Add walnuts to reserved crumb mixture; sprinkle over apple layer.
+5. BAKE 45 to 50 minutes or until apples are tender. Cool in pan on wire rack. Serve warm topped with vanilla ice cream and remaining caramel topping.

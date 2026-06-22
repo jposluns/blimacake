@@ -1,0 +1,66 @@
+---
+title: "Oatmeal Cookies"
+slug: "oatmeal-cookies"
+author: "Blima Posluns"
+categories: ["Cookies & Bars"]
+tags: []
+source_url: "https://blimacake.com/oatmeal-cookies/"
+wp_guid: "http://wordpress.blimacake.com/?p=615"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: "2 dozen cookies."
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2/3 cup unsalted butter, room temperature"
+  - "1 cup dark brown sugar, packed"
+  - "1 egg"
+  - "1 tbsp vanilla"
+  - "1 tbsp fancy molasses"
+  - "1 cup all purpose flour"
+  - "1/2 tsp baking powder"
+  - "1/2 tsp salt"
+  - "1/2 tsp baking soda"
+  - "1/2 tsp cinnamon"
+  - "1 1/2 cup oats"
+  - "1 cup raisins"
+steps:
+  - "Preheat oven to 375° F. Cream together butter and brown sugar until smooth. Add egg and blend. Stir in vanilla and molasses. In a separate bowl, combine flour, baking powder, salt, baking soda and spices. Add to butter mixture and mix in. Add oats and raisins and stir just until oats are coated with cookie batter. Drop tablespoonfuls onto a greased or parchment-lined baking sheet and bake for 7 to 9 minutes, until cookies start to brown around the edges and loose their shine."
+  - "Cookies will keep up to a week in an airtight container."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. "
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Oatmeal Cookies
+
+## Ingredients
+
+- 2/3 cup unsalted butter, room temperature
+- 1 cup dark brown sugar, packed
+- 1 egg
+- 1 tbsp vanilla
+- 1 tbsp fancy molasses
+- 1 cup all purpose flour
+- 1/2 tsp baking powder
+- 1/2 tsp salt
+- 1/2 tsp baking soda
+- 1/2 tsp cinnamon
+- 1 1/2 cup oats
+- 1 cup raisins
+
+## Method
+
+1. Preheat oven to 375° F. Cream together butter and brown sugar until smooth. Add egg and blend. Stir in vanilla and molasses. In a separate bowl, combine flour, baking powder, salt, baking soda and spices. Add to butter mixture and mix in. Add oats and raisins and stir just until oats are coated with cookie batter. Drop tablespoonfuls onto a greased or parchment-lined baking sheet and bake for 7 to 9 minutes, until cookies start to brown around the edges and loose their shine.
+2. Cookies will keep up to a week in an airtight container.
+
+VARIATION: OATMEAL COOKIE ICE CREAM SANDWICHES: You will need 6 cups maple walnut ice cream and 1 1/2 cups of walnut crumbs, toasted. For sandwiches, press a small scoop of ice cream between 2 cookies. Roll edges of ice cream in walnut crumbs and chill until ready to serve. Yield: 1 dozen sandwich cookies

@@ -1,0 +1,60 @@
+---
+title: "Almond Cookies"
+slug: "almond-cookies-2"
+author: "Blima Posluns"
+categories: ["Cookies & Bars"]
+tags: []
+source_url: "https://blimacake.com/almond-cookies-2/"
+wp_guid: "http://wordpress.blimacake.com/?p=686"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "3 cups slivered almonds, toasted"
+  - "1 1/4 cups powdered sugar"
+  - "3 large egg whites"
+  - "1 1/2 cups all purpose flour"
+  - "1 teaspoon baking soda"
+  - "1/2 teaspoon salt"
+  - "1 cup (2 sticks) unsalted butter, room temperature"
+  - "3/4 cup sugar"
+  - "3 tablespoons amaretto liqueur"
+  - "1 teaspoon vanilla extract"
+steps:
+  - "Preheat oven to 350°F. Line heavy large baking sheet with parchment paper. Place 1 1/2 cups almonds in large bowl and sift 1/2 cup powdered sugar over; toss to coat. Whisk 1 egg white to blend in small bowl. Add 1 tablespoon egg white to nuts and toss to blend. Spread mixture in even layer over prepared baking sheet. Bake until almonds are golden and coating is dry, about 10 minutes. Cool completely"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Source glued three ingredients onto one line (\"3 cups slivered almonds, toasted 1 1/4 cups powdered sugar 3 large egg whites\"); separated here, content unchanged. The source instructions appear to cover only the almond coating and look truncated (no final cookie-shaping/baking steps); preserved verbatim and flagged."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Almond Cookies
+
+For soft and chewy cookies, bake these just a couple of minutes less than the recipe directs.
+
+## Ingredients
+
+- 3 cups slivered almonds, toasted
+- 1 1/4 cups powdered sugar
+- 3 large egg whites
+- 1 1/2 cups all purpose flour
+- 1 teaspoon baking soda
+- 1/2 teaspoon salt
+- 1 cup (2 sticks) unsalted butter, room temperature
+- 3/4 cup sugar
+- 3 tablespoons amaretto liqueur
+- 1 teaspoon vanilla extract
+
+## Method
+
+1. Preheat oven to 350°F. Line heavy large baking sheet with parchment paper. Place 1 1/2 cups almonds in large bowl and sift 1/2 cup powdered sugar over; toss to coat. Whisk 1 egg white to blend in small bowl. Add 1 tablespoon egg white to nuts and toss to blend. Spread mixture in even layer over prepared baking sheet. Bake until almonds are golden and coating is dry, about 10 minutes. Cool completely

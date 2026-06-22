@@ -218,3 +218,38 @@ Highlights / decisions:
 - Fabrication catches (removed pre-commit, logged in metrics): honey-spice-cake,
   chocolate-nut-upside-down-cake.
 ```
+
+## Cookies & Bars (56 recipe files from 55 posts) — 2026-06-22
+
+Imported the full **Cookies & Bars** category. 55 in-scope posts → 56 recipe
+files: `almond-and-cranberry-biscotti` carried a second, self-contained biscotti
+recipe ("Basic Recipe"), split out as `basic-biscotti` with reciprocal
+cross-reference links, per the owner's standing rule to split multi-recipe pages.
+
+- **Fidelity**: every ingredient, step, headnote and yield was machine-verified
+  verbatim against the WXR (whitespace-normalized substring check) before commit.
+  An initial heuristic parser mis-classified the messier posts; its output was
+  discarded in favour of a by-hand partition of the cleaned source (logged as an
+  `omission` catch in hallucination-metrics).
+- **Attributions** (`rights: adapted`): outrageous-oreo-crunch-brownies (Ina
+  Garten), chocolate-almond-toffee-bars & creamy-lemon-squares (Anna Olson),
+  chocolate-biscotti (Dorie Greenspan), chocolate-oatmeal-bars (Dorie Greenspan,
+  *Baking: From My Home to Yours*), cocoa-brownies (Alice Medrich),
+  chocolate-chip-cookies-with-brown-butter (Cook's Illustrated),
+  chocolate-chip-cookies (Christina Tosi / Milk Bar),
+  momofuku-milk-bar-chocolate-chocolate-cookies (Momofuku Milk Bar),
+  dangerously-delicious-jumbo-brownies (Food & Wine),
+  rodelle-gooey-fudge-brownies (Rodelle).
+- **Images**: 22 Flickr/WordPress images across 20 recipes archived in-repo
+  (Flickr `source_url`s normalized to photo-page URLs; WordPress-upload alts
+  supplied for accessibility). `blueberry-streusel-bars-with-lemon-cream-filling`
+  is text-only (Flickr photo gone upstream). `rodelle-gooey-fudge-brownies`
+  references a third-party image by URL only (per NOTICE.md). Eight posts link a
+  Flickr photo-page via a `flic.kr` short link that was never an embedded image;
+  noted, not archived (and `flic.kr` added to `.lycheeignore` as provenance).
+- **Source defects flagged** (preserved verbatim, queued in review-todo):
+  chocolate-chunk-cookies-everyones-favorite & almond-cookies-2 (truncated
+  methods; almond-cookies-2 also had a glued ingredient line),
+  rodelle-gooey-fudge-brownies (two unnamed ingredient lines),
+  brownie-bottom-cherry-cheesecake-squares (step calls for "shortening" not in
+  the ingredient list), berry-brownie-wedgies (egg with no quantity).

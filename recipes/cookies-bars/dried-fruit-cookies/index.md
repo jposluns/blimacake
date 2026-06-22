@@ -1,0 +1,72 @@
+---
+title: "Dried Fruit Cookies"
+slug: "dried-fruit-cookies"
+author: "Blima Posluns"
+categories: ["Cookies & Bars"]
+tags: []
+source_url: "https://blimacake.com/dried-fruit-cookies/"
+wp_guid: "http://wordpress.blimacake.com/?p=528"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: "about 5 dozen small cookies"
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/2 pound dried figs"
+  - "1/4 pound raisins"
+  - "2 ounces dried cranberries, coarsely chopped"
+  - "2 ounces dried apricots, coarsely chopped"
+  - "1 tablespoon honey"
+  - "2 tablespoons dry sherry ( cherry brandy worked great )"
+  - "1 tablespoon freshly squeezed lemon juice"
+  - "6 ounces chopped pecans"
+  - "a pinch of salt"
+  - "1 cup unsalted butter, at room temperature"
+  - "1/2 cup sugar"
+  - "1/3 cup light brown sugar, firmly packed"
+  - "1 extra-large egg"
+  - "2 2/3 cups all-purpose flour"
+steps:
+  - "Snip off the hard stems of the figs with scissors or a small knife and coarsely chop the figs. In a medium bowl, combine the figs, raisins, cranberries, apricots, honey, sherry, lemon juice, pecans, and a pinch of salt. Cover with plastic wrap and allow to sit overnight at room temperature."
+  - "In the bowl of an electric mixer fitted with the paddle attachment, cream the butter, sugar, and brown sugar on medium speed until smooth, about 3 minutes. With the mixer on low speed, add the egg and mix until incorporated. With the mixer still on low, slowly add the flour and 1/4 teaspoon salt just until combined. Don't overmix! Add the fruits and nuts, including any liquid in the bowl. Divide the dough in half and place each half on the long edge of a 12 by 18-inch piece of parchment or waxed paper. Roll each half into a log, 1 1/2 to 1 3/4-inch thick, making an 18-inch-long roll. Refrigerate the dough for several hours, or until firm."
+  - "Preheat the oven to 350 degrees."
+  - "With a small, sharp knife, cut the logs into 1/2-inch-thick slices. Place the slices 1/2-inch apart on ungreased sheet pans and bake for 15 to 20 minutes, until lightly golden"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. "
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Dried Fruit Cookies
+
+## Ingredients
+
+- 1/2 pound dried figs
+- 1/4 pound raisins
+- 2 ounces dried cranberries, coarsely chopped
+- 2 ounces dried apricots, coarsely chopped
+- 1 tablespoon honey
+- 2 tablespoons dry sherry ( cherry brandy worked great )
+- 1 tablespoon freshly squeezed lemon juice
+- 6 ounces chopped pecans
+- a pinch of salt
+- 1 cup unsalted butter, at room temperature
+- 1/2 cup sugar
+- 1/3 cup light brown sugar, firmly packed
+- 1 extra-large egg
+- 2 2/3 cups all-purpose flour
+
+## Method
+
+1. Snip off the hard stems of the figs with scissors or a small knife and coarsely chop the figs. In a medium bowl, combine the figs, raisins, cranberries, apricots, honey, sherry, lemon juice, pecans, and a pinch of salt. Cover with plastic wrap and allow to sit overnight at room temperature.
+2. In the bowl of an electric mixer fitted with the paddle attachment, cream the butter, sugar, and brown sugar on medium speed until smooth, about 3 minutes. With the mixer on low speed, add the egg and mix until incorporated. With the mixer still on low, slowly add the flour and 1/4 teaspoon salt just until combined. Don't overmix! Add the fruits and nuts, including any liquid in the bowl. Divide the dough in half and place each half on the long edge of a 12 by 18-inch piece of parchment or waxed paper. Roll each half into a log, 1 1/2 to 1 3/4-inch thick, making an 18-inch-long roll. Refrigerate the dough for several hours, or until firm.
+3. Preheat the oven to 350 degrees.
+4. With a small, sharp knife, cut the logs into 1/2-inch-thick slices. Place the slices 1/2-inch apart on ungreased sheet pans and bake for 15 to 20 minutes, until lightly golden

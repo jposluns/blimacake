@@ -1,0 +1,66 @@
+---
+title: "Nuts About Biscotti/Mandelbrot"
+slug: "nuts-about-biscottimandelbrot"
+author: "Blima Posluns"
+categories: ["Cookies & Bars"]
+tags: []
+source_url: "https://blimacake.com/nuts-about-biscottimandelbrot/"
+wp_guid: "http://wordpress.blimacake.com/?p=540"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: "about 4 dozen cookies"
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "3 1/2 cups all-purpose flour"
+  - "2 teaspoon baking powder"
+  - "Pinch of salt"
+  - "3 large eggs"
+  - "1cup sugar"
+  - "2 teasp, vanilla"
+  - "1/2 teasp almond extract"
+  - "Grated rind [zest]of 1/2 lemon"
+  - "1 cup coarsely chopped almonds lightly toasted"
+  - "3/4 cup chopped hazelnuts,pecans or walnuts"
+  - "3/4 cup pine nuts toasted"
+steps:
+  - "place all nuts on tin foil in oven @ 350 for 8 min to toast."
+  - "Sift together the flour, baking powder and salt; set aside. Beat the eggs until light, add the sugar gradually and beat until the mixture is ribbony, about 10 minutes. Stir in the rind and extracts. Add the sifted ingredients and blend on low speed until incorporated. Fold in the nuts until blended."
+  - "With lightly floured hands, form 2 or 3 loaves, each 12 inches long and 2 inches wide; place on parchment paper lined baking sheet. Bake in a preheated 350-degree F. oven for 20 minutes until lightly golden."
+  - "Remove from the oven, and using a serrated knife, immediately cut diagonally into 3/4 inch slices. Lay the slices on their sides on a sheet pan, return to the oven and bake for 6 minutes on each side or until golden brown. Remove from the oven, cool and store in a tightly covered container."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. "
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Nuts About Biscotti/Mandelbrot
+
+## Ingredients
+
+- 3 1/2 cups all-purpose flour
+- 2 teaspoon baking powder
+- Pinch of salt
+- 3 large eggs
+- 1cup sugar
+- 2 teasp, vanilla
+- 1/2 teasp almond extract
+- Grated rind [zest]of 1/2 lemon
+- 1 cup coarsely chopped almonds lightly toasted
+- 3/4 cup chopped hazelnuts,pecans or walnuts
+- 3/4 cup pine nuts toasted
+
+## Method
+
+1. place all nuts on tin foil in oven @ 350 for 8 min to toast.
+2. Sift together the flour, baking powder and salt; set aside. Beat the eggs until light, add the sugar gradually and beat until the mixture is ribbony, about 10 minutes. Stir in the rind and extracts. Add the sifted ingredients and blend on low speed until incorporated. Fold in the nuts until blended.
+3. With lightly floured hands, form 2 or 3 loaves, each 12 inches long and 2 inches wide; place on parchment paper lined baking sheet. Bake in a preheated 350-degree F. oven for 20 minutes until lightly golden.
+4. Remove from the oven, and using a serrated knife, immediately cut diagonally into 3/4 inch slices. Lay the slices on their sides on a sheet pan, return to the oven and bake for 6 minutes on each side or until golden brown. Remove from the oven, cool and store in a tightly covered container.

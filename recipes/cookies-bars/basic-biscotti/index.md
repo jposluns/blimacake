@@ -1,0 +1,68 @@
+---
+title: "Basic Biscotti"
+slug: "basic-biscotti"
+author: "Blima Posluns"
+categories: ["Cookies & Bars"]
+tags: []
+source_url: "https://blimacake.com/almond-and-cranberry-biscotti/"
+wp_guid: "https://blimacake.com/?p=2281"
+original_date: "2014-05-23"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/2 cup unsalted butter"
+  - "3/4 cup sugar"
+  - "2 eggs"
+  - "2 tablespoons Liqueur– Kahlua, Frangelico my favourite is Grand Marnier."
+  - "1/4 teaspoon vanilla"
+  - "2 cups unbleached flour"
+  - "1 1/2 teaspoons baking powder"
+  - "1/4 teaspoon salt"
+  - "1 cup of unsalted nuts toasted for 8 minutes, cooled then chopped, I gave them a whirl in my food processor –I prefer almonds, but you can use any, pistachios or hazelnuts"
+  - "4 oz of bittersweet chocolate OR I used...1/2 cup of dried cranberries OR any fruit you like that has been soaked in 2 teaspoons of vodka"
+steps:
+  - "In a mixing bowl, cream butter and sugar until light and fluffy. Beat in eggs and liqueur and vanilla. Add the flour, baking powder and salt. Mix until well blended. Fold in nuts, fruit and/or chocolate."
+  - "Line your baking sheet with parchment paper. Create a loaf on the parchment paper."
+  - "Bake in a preheated 325 degree oven between 25 and 40 minutes. My oven took 25 min, The surface of the loaf should be lightly browned when you take it out. Let cool for a minimum of 10 minutes. If you have chocolate, cool longer."
+  - "Slice crossways to create individual biscotti. Stand the biscotti up on the bottom edge (as if they were still in the loaf) with some space between them. Then bake again at 325 degrees for 10 minutes. Let cool. If you like them drier or harder bake longer the second time."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. This page contained more than one recipe; see cross-reference in the body."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Basic Biscotti
+
+Here is another I tried that I like a tad more :) enjoy and let me know what you think.
+
+*Published within the [Almond and Cranberry Biscotti](../almond-and-cranberry-biscotti/index.md) post as a second recipe the author preferred.*
+
+## Ingredients
+
+- 1/2 cup unsalted butter
+- 3/4 cup sugar
+- 2 eggs
+- 2 tablespoons Liqueur– Kahlua, Frangelico my favourite is Grand Marnier.
+- 1/4 teaspoon vanilla
+- 2 cups unbleached flour
+- 1 1/2 teaspoons baking powder
+- 1/4 teaspoon salt
+- 1 cup of unsalted nuts toasted for 8 minutes, cooled then chopped, I gave them a whirl in my food processor –I prefer almonds, but you can use any, pistachios or hazelnuts
+- 4 oz of bittersweet chocolate OR I used...1/2 cup of dried cranberries OR any fruit you like that has been soaked in 2 teaspoons of vodka
+
+## Method
+
+1. In a mixing bowl, cream butter and sugar until light and fluffy. Beat in eggs and liqueur and vanilla. Add the flour, baking powder and salt. Mix until well blended. Fold in nuts, fruit and/or chocolate.
+2. Line your baking sheet with parchment paper. Create a loaf on the parchment paper.
+3. Bake in a preheated 325 degree oven between 25 and 40 minutes. My oven took 25 min, The surface of the loaf should be lightly browned when you take it out. Let cool for a minimum of 10 minutes. If you have chocolate, cool longer.
+4. Slice crossways to create individual biscotti. Stand the biscotti up on the bottom edge (as if they were still in the loaf) with some space between them. Then bake again at 325 degrees for 10 minutes. Let cool. If you like them drier or harder bake longer the second time.
