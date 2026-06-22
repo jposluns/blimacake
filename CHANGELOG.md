@@ -12,10 +12,21 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
-- Phase 1 **Cakes** category import (in progress): faithfully transcribed,
-  quote-verified recipes added in chunks. `monicas-cheesecake` is attributed to
-  Monica (`rights: third_party`); mojibake fractions/symbols in the WXR (e.g.
-  `peach-cake`) decoded to the intended characters.
+- Phase 1 **Cakes** category completed (88 recipes; 86 imported here plus the 2
+  from the review batch). All quote-verified verbatim against the WXR. ~15
+  recipes credited to external sources are marked `rights: adapted` (Ina Garten,
+  Cook's Illustrated/Country, America's Test Kitchen, Epicurious, David Lebovitz,
+  Richard Sax, Rose Levy Beranbaum, Dorie Greenspan, Anna Olson, Emeril Lagasse,
+  Maialino, Macrina, CakeBoss); `monicas-cheesecake` is `rights: third_party`
+  (Monica). Numeric WP slugs kept where the source had no text slug (`2702`,
+  `1476`); the mojibake URL slug got a clean slug
+  (`caramel-topped-cheesecakes-oat-pecan-crust`) with `source_url` preserving the
+  original. Three recipes are text-only (Flickr images gone upstream);
+  `lemon-meringue-pavlova` references a third-party image by URL. Source defects
+  (missing units, an upstream truncation, an embedded second recipe in
+  `perfect-cheesecake`) are preserved verbatim and tracked in
+  `.working/review-todo.md`. mojibake fractions/symbols (e.g. `peach-cake`)
+  decoded to the intended characters.
 - Phase 1 full image download: ran `tools/download_media.py` over the whole
   export — 143 recipe images stored (EXIF stripped, `<slug>-NN.ext`), the
   homepage biscotti branding image saved to `assets/branding/`, and the full

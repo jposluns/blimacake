@@ -29,13 +29,16 @@ in review).
 | 2026-06-22 | Batch 3 (Drinks/Muffins/Seafood/Pies, 15 recipes) | — | n/a | import | No AI fidelity errors; all ingredients/steps confirmed verbatim. sour-cherry-crisp's broken WP Recipe Maker markup reassembled to rendered text (noted in recipe). 3 pies are text-only (Flickr images gone upstream). |
 | 2026-06-22 | lemon-pudding-cake (Desserts) | fabrication | Catch | verbatim check | Draft prefixed two steps with group labels ('Lemon Curd:'/'Batter:') not present in the source. Caught by the pre-commit verbatim check and removed before commit. |
 | 2026-06-22 | Batch 4 (Desserts, 13 recipes) | — | n/a | import | After the catch above, all ingredients/steps confirmed verbatim. WXR mojibake (Â¾/½/¼) decoded in vanilla-rice-pudding-with-dried-cranberries (logged in review-todo). frozen-key-lime-pie references a third-party image by URL (no binary, per NOTICE.md). |
+| 2026-06-22 | honey-spice-cake (Cakes) | fabrication | Catch | verbatim check | Draft prefixed a step with a sub-recipe label ('Honey Whipped Cream:') not contiguous in the source. Caught and removed before commit. |
+| 2026-06-22 | chocolate-nut-upside-down-cake (Cakes) | fabrication | Catch | verbatim check | Draft prefixed two steps with section labels ('Make the caramel:'/'Make the cake:') not contiguous in the source. Caught and removed before commit. |
+| 2026-06-22 | Cakes category (86 recipes, chunks 1-7) | — | n/a | import | All ingredients/steps confirmed verbatim (curly/straight quote and en/em-dash glyphs normalized). Source defects flagged in review-todo (missing units; truncations; an embedded second recipe). ~15 recipes attributed to external sources marked `adapted`. |
 
 ## Running tally
 
 | Class | Catches | Escapes |
 | --- | --- | --- |
 | quantity | 0 | 0 |
-| fabrication | 1 | 0 |
+| fabrication | 3 | 0 |
 | omission | 0 | 0 |
 | provenance | 0 | 0 |
 | scope | 0 | 0 |

@@ -190,3 +190,31 @@ Notes:
     are verbatim (grouping shown via body headings only).
 All rights: original (no third-party recipe-text citations in this batch).
 ```
+
+## Batch 5 — 2026-06-22 (Cakes category, completed)
+
+All 88 Cakes complete (86 imported now + 2 from the review batch). Text faithful
+to the WXR; risky fields quote-verified and confirmed verbatim (151/151 recipe
+files overall pass the verbatim check, with curly/straight quotes and en/em
+dashes treated as equivalent glyphs).
+
+```text
+Highlights / decisions:
+- Numeric WP slugs kept where the post had no text slug: 2702 (CheeseCake),
+  1476 (Linda's Favorite Banana Cake).
+- Clean slug for a mojibake WP URL: caramel-topped-cheesecakes-oat-pecan-crust
+  (source_url preserves the original).
+- Text-only (Flickr images gone upstream): chocolate-ripple-orange-cake,
+  marble-pound-cake, double-chocolate-layer-cake.
+- Third-party image referenced by URL only (NOTICE.md): lemon-meringue-pavlova.
+- ~15 recipes credited to external sources -> rights: adapted (e.g. Ina Garten,
+  Cook's Illustrated/Country, America's Test Kitchen, Epicurious, David Lebovitz,
+  Richard Sax, Rose Levy Beranbaum, Dorie Greenspan, Anna Olson, Emeril Lagasse,
+  Maialino, Macrina, CakeBoss). monicas-cheesecake -> third_party (Monica).
+- Source defects preserved & flagged in review-todo: olive-oil-cake-2 and
+  coffee-cake and pecan-toffee-coffee-cake (missing units); pear-cranberry-crumble
+  (nutmeg in step, not in ingredients); mango-swirl-cheesecake (truncated upstream);
+  perfect-cheesecake (embedded second recipe).
+- Fabrication catches (removed pre-commit, logged in metrics): honey-spice-cake,
+  chocolate-nut-upside-down-cake.
+```
