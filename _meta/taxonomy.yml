@@ -25,6 +25,9 @@ categories:
   cakes:
     label: "Cakes"
     wp_categories: ["Cakes"]
+  desserts:
+    label: "Desserts"
+    wp_categories: ["Desserts"]
   drinks:
     label: "Drinks"
     wp_categories: ["Drinks"]

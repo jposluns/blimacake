@@ -167,3 +167,26 @@ Pies (8): blueberry-ice-cream-pie (img), plum-torte (img),
   text, noted in the recipe).
 All rights: original (no third-party citations in this batch).
 ```
+
+## Batch 4 — 2026-06-22 (Desserts category, completed)
+
+All 13 Desserts imported. Text faithful to the WXR; risky fields quote-verified
+and confirmed verbatim (42/42 recipes overall pass the verbatim check).
+
+```text
+No image in source (8): lemon-pudding-cake, lemon-yogurt-cake,
+  vanilla-rice-pudding-with-dried-cranberries, the-very-best-lemon-squares,
+  loris-low-fat-lemon-mousse, hawaiian-tart, strawberry-tiramisu, hot-fudge-recipe.
+With image (4): vanilla-rice-pudding, peach-and-blueberry-crisp,
+  berry-cobbler (2 imgs), lemon-curd (WordPress upload).
+Third-party image (1): frozen-key-lime-pie — original post hot-linked an image
+  from rockbridgepiefestival.org; per NOTICE.md no binary stored, the remote
+  image is referenced in the body for attribution (host added to .lycheeignore).
+Notes:
+  - vanilla-rice-pudding-with-dried-cranberries: WXR mojibake (Â¾/Â½/Â¼)
+    decoded to ¾/½/¼; logged in review-todo.md.
+  - lemon-pudding-cake: a fidelity CATCH — initial draft prefixed two steps with
+    group labels ("Lemon Curd:"/"Batter:") not in the source; removed so steps
+    are verbatim (grouping shown via body headings only).
+All rights: original (no third-party recipe-text citations in this batch).
+```

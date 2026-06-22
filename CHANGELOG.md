@@ -19,6 +19,12 @@ Recipe imports are logged both here (summary) and in
   recorded by reference only (no binary); 17 Flickr images are gone upstream
   (deleted/private — verified 404 against a 200 control) so those recipes are
   imported text-only (an image can be added later).
+- Phase 1 **Desserts** category completed (13 recipes), incl. `lemon-curd`,
+  `berry-cobbler`, `frozen-key-lime-pie`, and `hot-fudge-recipe`. One recipe
+  (`frozen-key-lime-pie`) references a third-party image by URL only (no binary,
+  per NOTICE.md); the WXR's mojibake fractions in
+  `vanilla-rice-pudding-with-dried-cranberries` were decoded to ¾/½/¼ (logged in
+  `.working/review-todo.md`).
 - Phase 1 categories completed: **Drinks** (3), **Muffins** (3), **Seafood**
   (1), and **Pies** (8) imported with quote-verified text and their images.
   Three pies (`berry-yogurt-pie`, `peach-blueberry-pie`,
@@ -88,7 +94,9 @@ Recipe imports are logged both here (summary) and in
     are recorded as provenance and point to content that is expected to
     disappear (the premise of this archive); WordPress GUIDs are opaque
     identifiers, not pages. All other links (internal + external docs) are still
-    checked with `fail=true`.
+    checked with `fail=true`. The hosts of the 11 third-party recipe images that
+    the original posts hot-linked are also excluded (they are referenced for
+    attribution per NOTICE.md, not links we maintain).
   - `.markdownlint.json`: set `MD025.front_matter_title` to `""` so a recipe's
     frontmatter `title` and its body `# Title` are not double-counted as two
     H1s. Genuine duplicate in-body H1s are still caught.

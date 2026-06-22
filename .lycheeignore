@@ -13,3 +13,18 @@
 ^https?://([a-z0-9-]+\.)*blimacake\.com(/|$)
 ^https?://([a-z0-9-]+\.)*flickr\.com(/|$)
 ^https?://([a-z0-9-]+\.)*staticflickr\.com(/|$)
+
+# Third-party recipe images that the original posts hot-linked. Per the agreed
+# policy (NOTICE.md) we do NOT store these binaries; the recipes reference the
+# remote image by its original URL for attribution. They live on other people's
+# servers and are not links we maintain, so they are not liveness-checked.
+^https?://([a-z0-9-]+\.)*seriouseats\.com(/|$)
+^https?://([a-z0-9-]+\.)*rockbridgepiefestival\.org(/|$)
+^https?://([a-z0-9-]+\.)*epicurious\.com(/|$)
+^https?://([a-z0-9-]+\.)*jamiegeller\.com(/|$)
+^https?://([a-z0-9-]+\.)*sndimg\.com(/|$)
+^https?://([a-z0-9-]+\.)*forwardcdn\.com(/|$)
+^https?://([a-z0-9-]+\.)*cookingclassy\.com(/|$)
+^https?://([a-z0-9-]+\.)*thespruceeats\.com(/|$)
+^https?://([a-z0-9-]+\.)*aprettylifeinthesuburbs\.com(/|$)
+^https?://([a-z0-9-]+\.)*rodellekitchen\.com(/|$)

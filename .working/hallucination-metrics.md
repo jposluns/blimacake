@@ -27,13 +27,15 @@ in review).
 | 2026-06-22 | Tool bug (category slug) | other | Catch | pre-import review | `download_media.py` slugified `&amp;` to `amp` (folders like `cookies-amp-bars`). Caught before any text import; fixed to decode entities. No bad folders reached a commit. |
 | 2026-06-22 | Batch 2 (Breads, 8 recipes) | — | n/a | import | No AI fidelity errors; all ingredients/steps confirmed verbatim against the WXR. Run-together 'NNunit' formatting and other source quirks preserved verbatim. |
 | 2026-06-22 | Batch 3 (Drinks/Muffins/Seafood/Pies, 15 recipes) | — | n/a | import | No AI fidelity errors; all ingredients/steps confirmed verbatim. sour-cherry-crisp's broken WP Recipe Maker markup reassembled to rendered text (noted in recipe). 3 pies are text-only (Flickr images gone upstream). |
+| 2026-06-22 | lemon-pudding-cake (Desserts) | fabrication | Catch | verbatim check | Draft prefixed two steps with group labels ('Lemon Curd:'/'Batter:') not present in the source. Caught by the pre-commit verbatim check and removed before commit. |
+| 2026-06-22 | Batch 4 (Desserts, 13 recipes) | — | n/a | import | After the catch above, all ingredients/steps confirmed verbatim. WXR mojibake (Â¾/½/¼) decoded in vanilla-rice-pudding-with-dried-cranberries (logged in review-todo). frozen-key-lime-pie references a third-party image by URL (no binary, per NOTICE.md). |
 
 ## Running tally
 
 | Class | Catches | Escapes |
 | --- | --- | --- |
 | quantity | 0 | 0 |
-| fabrication | 0 | 0 |
+| fabrication | 1 | 0 |
 | omission | 0 | 0 |
 | provenance | 0 | 0 |
 | scope | 0 | 0 |
