@@ -50,10 +50,18 @@ highest-risk field; the import-fidelity discipline (see
 them to be quote-verified against source, with any discrepancy logged in
 [`.working/hallucination-metrics.md`](.working/hallucination-metrics.md).
 
-## Licence
+## Licence & rights
 
-Content is licensed **CC BY 4.0** (attribution to the author). See
-[`LICENSE`](LICENSE). The full legal code is applied at publication time.
+Blima Posluns' own original content here is licensed **CC BY 4.0** (attribution
+to the author). The full, verbatim CC BY 4.0 legal code is in
+[`LICENSE`](LICENSE).
+
+**Third-party content:** the blog spans many years and may include recipes,
+text, or images taken or adapted from other sources that remain under someone
+else's copyright. We make no claim over such material, and the CC BY 4.0 licence
+applies only to Blima's own work. If you are a rights holder and recognise your
+work, please see [`NOTICE.md`](NOTICE.md) — we will correct attribution or
+remove it on request.
 
 ## Roadmap
 

@@ -83,7 +83,21 @@
     "license": {
       "type": "string",
       "enum": ["CC-BY-4.0"],
-      "description": "SPDX identifier for the content licence."
+      "description": "SPDX identifier for the licence on Blima Posluns' own work in this recipe."
+    },
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Provenance/rights status. Flags content that may originate from a third party (see NOTICE.md).",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["original", "adapted", "third_party", "unknown"],
+          "description": "original = Blima's own; adapted = adapted from elsewhere; third_party = belongs to someone else; unknown = uncertain."
+        },
+        "source": { "type": "string", "description": "Where it originated, if known (book, site, person)." },
+        "note": { "type": "string" }
+      }
     },
     "verification": {
       "type": "object",

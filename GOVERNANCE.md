@@ -52,14 +52,33 @@ When Claude Code (or any AI assistant) contributes, it operates under
   [`.working/hallucination-metrics.md`](.working/hallucination-metrics.md).
 - **Clarify before acting** — material ambiguity is surfaced, not guessed.
 
+## Third-party content & takedown
+
+This is a personal archive assembled from a long-running blog; some items may
+originate from other (possibly copyrighted) sources we cannot fully trace. The
+project's stance and process are stated in [`NOTICE.md`](NOTICE.md):
+
+- We claim no rights over third-party material; CC BY 4.0 covers only Blima
+  Posluns' own work.
+- Known third-party items are flagged per recipe via the `rights` frontmatter
+  field (`status`, `source`, `note`).
+- Rights holders can report a concern via the **"Copyright / attribution
+  concern"** GitHub issue template or by emailing **jeff@posluns.com**. We act
+  in good faith — correcting attribution or removing material — and record the
+  outcome in `CHANGELOG.md`.
+
+When importing, if you have any reason to think an item came from elsewhere,
+set its `rights.status` to `third_party` or `unknown` and note what you know,
+rather than leaving it implicitly marked as original.
+
 ## Publication gate (Phase 4)
 
 The repository is **private** until **all** of the following hold:
 
 1. blimacake.com has ceased operation (or the owner explicitly authorises early
    publication).
-2. `LICENSE` contains the full, verbatim CC BY 4.0 legal code (attribution to
-   Blima Posluns is already set).
+2. `LICENSE` contains the full, verbatim CC BY 4.0 legal code — **satisfied**
+   (installed at Phase 0; attribution to Blima Posluns set).
 3. A full validation sweep passes with no outstanding fidelity discrepancies.
 
 Only the Owner may flip visibility to public.

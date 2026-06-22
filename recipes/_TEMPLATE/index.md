@@ -25,6 +25,10 @@ images:
     source_url: ""
 notes: ""
 license: "CC-BY-4.0"
+rights:
+  status: "unknown"   # original | adapted | third_party | unknown (see NOTICE.md)
+  source: ""
+  note: ""
 verification:
   quantities_verified: false
   verified_by: ""
