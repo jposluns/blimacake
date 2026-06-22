@@ -1,0 +1,99 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/jposluns/blimacake/_meta/recipe.schema.json",
+  "title": "Blima Cake recipe frontmatter",
+  "description": "Schema for the YAML frontmatter of recipes/<category>/<slug>/index.md. Aligned to schema.org/Recipe.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "slug",
+    "categories",
+    "source_url",
+    "license",
+    "ingredients",
+    "steps"
+  ],
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Lowercase, hyphenated, ASCII. Must match the recipe folder name."
+    },
+    "author": { "type": "string", "description": "Defaults to the site author if omitted." },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" },
+      "description": "Recipe categories carried over from WordPress (recipes only)."
+    },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Canonical URL of the original post on blimacake.com."
+    },
+    "wp_guid": {
+      "type": "string",
+      "description": "WordPress GUID/post id from the WXR export, for re-verification."
+    },
+    "original_date": {
+      "type": "string",
+      "description": "Original publish date (ISO 8601, e.g. 2014-03-09)."
+    },
+    "imported_date": {
+      "type": "string",
+      "description": "Date this recipe was imported into the archive (ISO 8601)."
+    },
+    "yield": { "type": "string", "description": "e.g. '12 servings' or 'one 9-inch cake'." },
+    "prep_time": { "type": "string", "description": "ISO 8601 duration or human text." },
+    "cook_time": { "type": "string", "description": "ISO 8601 duration or human text." },
+    "total_time": { "type": "string" },
+    "ingredients": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Verbatim from source; one entry per line item. Do not normalise quantities."
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Ordered method steps, faithful to source."
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["file"],
+        "properties": {
+          "file": { "type": "string", "description": "Relative path, e.g. images/babka-01.jpg" },
+          "alt": { "type": "string" },
+          "caption": { "type": "string" },
+          "source_url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "notes": {
+      "type": "string",
+      "description": "Archivist notes: source ambiguities, flagged-but-not-corrected discrepancies, etc."
+    },
+    "license": {
+      "type": "string",
+      "enum": ["CC-BY-4.0"],
+      "description": "SPDX identifier for the content licence."
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Fidelity verification record (see .claude/rules/import-fidelity.md).",
+      "properties": {
+        "quantities_verified": { "type": "boolean" },
+        "verified_by": { "type": "string" },
+        "verified_date": { "type": "string" }
+      }
+    }
+  }
+}

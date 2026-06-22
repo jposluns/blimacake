@@ -1,0 +1,27 @@
+# Recipe taxonomy for the archive.
+#
+# This file is the controlled vocabulary for `categories` (and optionally
+# `tags`) used in recipe frontmatter. It is populated in Phase 1 after we run
+# `tools/wxr_to_markdown.py --list-categories` against the WordPress export and
+# decide which WordPress categories are recipes (vs. the dogs and books, which
+# are out of scope).
+#
+# Format:
+#   categories:
+#     <slug>:
+#       label: "Human readable name"
+#       wp_categories: ["original WP category name(s)"]   # provenance
+#
+# Example (placeholder — replace with real categories during import):
+categories: {}
+  # desserts:
+  #   label: "Desserts"
+  #   wp_categories: ["Desserts", "Sweets"]
+
+# Categories deliberately EXCLUDED from the archive (out of scope):
+excluded:
+  - "Brie"
+  - "Jackson"
+  - "Chelsea"
+  - "Books"
+  - "Reading"

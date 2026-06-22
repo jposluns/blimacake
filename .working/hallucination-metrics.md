@@ -1,0 +1,37 @@
+# Hallucination metrics
+
+Tracks AI-assistant reliability on this archive. The goal is zero **escapes**
+(errors that reach `main`) and a visible record of **catches** (errors stopped
+in review).
+
+## Failure-mode classes
+
+| Class | Description |
+| --- | --- |
+| `quantity` | Wrong/altered ingredient quantity, temperature, time, or yield. **Highest severity** — this is a cook-from failure. |
+| `fabrication` | Content not present in source (invented step, ingredient, headnote). |
+| `omission` | Source content dropped during import. |
+| `provenance` | Wrong/missing `source_url` / `wp_guid`, or misattributed recipe. |
+| `scope` | Out-of-scope content imported (dogs, books, non-recipe posts). |
+| `image` | Wrong image, missing image, or broken/incorrect reference. |
+| `assertion` | Claimed a file/state says something it does not (unverified "done"). |
+| `other` | Anything else. |
+
+## Log
+
+| Date | Recipe / Area | Class | Catch or Escape | Where caught | Notes |
+| --- | --- | --- | --- | --- | --- |
+| 2026-06-22 | — | — | — | — | Log initialised at Phase 0 scaffold. No entries yet. |
+
+## Running tally
+
+| Class | Catches | Escapes |
+| --- | --- | --- |
+| quantity | 0 | 0 |
+| fabrication | 0 | 0 |
+| omission | 0 | 0 |
+| provenance | 0 | 0 |
+| scope | 0 | 0 |
+| image | 0 | 0 |
+| assertion | 0 | 0 |
+| other | 0 | 0 |

@@ -1,0 +1,27 @@
+# Raw WordPress exports must NOT be committed (may contain non-public data,
+# drafts, comments, PII). Keep them in a local staging dir only.
+wp-export/
+*.wxr
+*.xml.gz
+
+# Allow metadata XML/JSON that we intentionally track
+!_meta/**
+
+# Python tooling
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node (only if the optional site phase adds it)
+node_modules/
+dist/
+.cache/

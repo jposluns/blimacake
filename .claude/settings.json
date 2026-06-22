@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./wp-export/**)",
+      "Read(./**/*.wxr)",
+      "Bash(git push:* --force*)",
+      "Bash(git push:* -f*)",
+      "Bash(rm -rf:*)"
+    ],
+    "ask": [
+      "Bash(git push:*)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Blima Cake archive: accuracy-first. Recipes are imported (not transcribed) and quote-verified; log fidelity catches in .working/hallucination-metrics.md. Never commit WordPress exports or credentials. Work on a claude/* branch, never main. See CLAUDE.md.'"
+          }
+        ]
+      }
+    ]
+  }
+}

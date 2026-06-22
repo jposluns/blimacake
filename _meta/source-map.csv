@@ -1,0 +1,5 @@
+wp_guid,source_url,wp_categories,repo_path,imported_date,verified
+# One row per imported recipe. This is the provenance ledger: it maps each
+# WordPress post to its location in the archive so any recipe can be traced
+# back to (and re-verified against) the original. Lines beginning with '#' are
+# comments. Append rows on import; never delete a row (mark superseded ones in notes).
