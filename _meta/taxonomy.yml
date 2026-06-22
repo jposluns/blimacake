@@ -12,11 +12,25 @@
 #       label: "Human readable name"
 #       wp_categories: ["original WP category name(s)"]   # provenance
 #
-# Example (placeholder — replace with real categories during import):
-categories: {}
-  # desserts:
-  #   label: "Desserts"
-  #   wp_categories: ["Desserts", "Sweets"]
+# Categories in use. Populated incrementally during Phase 1 import; the three
+# below are those used by the initial 5-recipe review batch. The remaining
+# recipe categories surfaced by `--list-categories` (Cakes, Main Courses,
+# Cookies & Bars, Salads, Passover, Side Dishes, Appetizers, Sauces & Rubs,
+# Desserts, Soups, Breakfast & Brunch, Breads, Pies, Muffins, Seafood, Drinks)
+# are added as recipes in each are imported in the full run.
+categories:
+  breads:
+    label: "Breads"
+    wp_categories: ["Breads"]
+  cakes:
+    label: "Cakes"
+    wp_categories: ["Cakes"]
+  salads:
+    label: "Salads"
+    wp_categories: ["Salads"]
+  sauces-rubs:
+    label: "Sauces & Rubs"
+    wp_categories: ["Sauces & Rubs"]
 
 # Categories deliberately EXCLUDED from the archive (out of scope):
 excluded:
