@@ -1,0 +1,66 @@
+---
+title: "Kit Kat Cake"
+slug: "kit-kat-cake"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/kit-kat-cake/"
+wp_guid: "https://blimacake.com/?p=3339"
+original_date: "2019-02-19"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 box chocolate cake mix"
+  - "Or your favourite cake from scratch"
+  - "CHOCOLATE FROSTING: Store bought or your favourite"
+  - "36 Kit Kat candy bar sticks (13.5 ounces of Kit Kats)"
+  - "1 12-ounce bag M&M's"
+steps:
+  - "Follow directions on the box"
+  - "Frost a layer cake just as you would normally do- first one layer, then add the second and frost all the way around. Then stick Kit Kat's all the way around the cake- they will just stick to the frosting. Then pour M&M's on top. That's it!"
+images:
+  - file: "images/kit-kat-cake-01.jpg"
+    alt: "Kit Kat Cake"
+    caption: ""
+    source_url: "https://blimacake.com/wp-content/uploads/2019/02/IMG_0291.jpg"
+notes: "Imported from the WXR export and quote-verified against source. An assembly recipe: ingredients preserve the source's groupings (CAKE; CHOCOLATE FROSTING; DECOR). Image is a WordPress upload (alt supplied for accessibility; source had none)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Kit Kat Cake
+
+It’s really very simple to make. You’ll just need your favourite layer cake recipe (or a boxed mix), frosting, Kit Kat’s, and M&M’s
+
+## Ingredients
+
+### CAKE
+
+- 1 box chocolate cake mix
+- Or your favourite cake from scratch
+
+### CHOCOLATE FROSTING
+
+- Store bought or your favourite
+
+### DECOR
+
+- 36 Kit Kat candy bar sticks (13.5 ounces of Kit Kats)
+- 1 12-ounce bag M&M's
+
+## Instructions
+
+1. Prepare the cake: Follow directions on the box
+2. Frost a layer cake just as you would normally do- first one layer, then add the second and frost all the way around. Then stick Kit Kat's all the way around the cake- they will just stick to the frosting. Then pour M&M's on top. That's it!
+
+![Kit Kat Cake](images/kit-kat-cake-01.jpg)
