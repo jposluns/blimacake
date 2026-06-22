@@ -5,7 +5,7 @@ import batch. Complements the machine-readable `_meta/source-map.csv`.
 
 Template per recipe:
 
-```
+```text
 ### <recipe slug>
 - Source: <source_url> (wp_guid: <guid>)
 - WP categories: [...]  -> archive categories: [...]

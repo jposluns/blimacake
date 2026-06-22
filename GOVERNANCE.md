@@ -63,7 +63,7 @@ project's stance and process are stated in [`NOTICE.md`](NOTICE.md):
 - Known third-party items are flagged per recipe via the `rights` frontmatter
   field (`status`, `source`, `note`).
 - Rights holders can report a concern via the **"Copyright / attribution
-  concern"** GitHub issue template or by emailing **jeff@posluns.com**. We act
+  concern"** GitHub issue template or by emailing **<jeff@posluns.com>**. We act
   in good faith — correcting attribution or removing material — and record the
   outcome in `CHANGELOG.md`.
 

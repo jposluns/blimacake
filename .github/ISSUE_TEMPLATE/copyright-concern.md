@@ -15,6 +15,7 @@ assignees: ["jposluns"]
 <!-- Identify the original work and where it was first published. -->
 
 **How would you like it handled?**
+
 - [ ] Correct the attribution
 - [ ] Remove the material
 

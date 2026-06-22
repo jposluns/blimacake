@@ -23,7 +23,7 @@ on GitHub, rendered as a static website, or migrated elsewhere.
 
 ## What's here
 
-```
+```text
 recipes/<category>/<slug>/index.md   # one folder per recipe ("page bundle")
                           images/     # that recipe's images, co-located
 _meta/                                # taxonomy, provenance map, frontmatter schema

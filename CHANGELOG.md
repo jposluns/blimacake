@@ -11,6 +11,7 @@ Recipe imports are logged both here (summary) and in
 ## [Unreleased]
 
 ### Added
+
 - Phase 0 scaffold: repository structure, governance (`GOVERNANCE.md`,
   `CONTRIBUTING.md`), guard rails (CI validation gates, CODEOWNERS, PR
   template), Claude Code configuration (`.claude/` rules + hardened

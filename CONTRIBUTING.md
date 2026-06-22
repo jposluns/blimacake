@@ -11,10 +11,12 @@ Thank you for helping preserve these recipes accurately. This is an archive, so
 3. Put that recipe's images in its `images/` folder; reference them with
    relative paths.
 4. Run the validators locally (see [`tools/README.md`](tools/README.md)):
+
    ```sh
    python tools/validate_frontmatter.py recipes/
    python tools/check_images.py recipes/
    ```
+
 5. Add a [`CHANGELOG.md`](CHANGELOG.md) entry.
 6. Open a PR and complete the checklist.
 
