@@ -40,6 +40,8 @@ verification:
 
 A sticky sweet-and-spicy honey glaze
 
+*The glaze used here is also available as a standalone recipe: [Honey Mustard Glaze](../../sauces-rubs/honey-mustard-glaze/index.md).*
+
 ## Ingredients
 
 - Two 4-pound chickens, each cut into 8 pieces

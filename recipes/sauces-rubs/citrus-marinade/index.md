@@ -1,0 +1,62 @@
+---
+title: "Citrus Marinade (for Fish)"
+slug: "citrus-marinade"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/fish-with-citrus-sauce/"
+wp_guid: "http://wordpress.blimacake.com/?p=750"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/2 cup orange marmalade"
+  - "2 tablespoons bottled white horseradish"
+  - "3 teaspoons minced garlic"
+  - "1/4 cup chopped parsley"
+  - "1/2 teaspoon Tabasco sauce"
+  - "2 tablespoons fresh lime or lemon juice"
+  - "1/2 cup pineapple juice"
+  - "2 tablespoons dark rum (optional)"
+  - "1/4 cup vegetable oil"
+  - "1/2 teaspoon salt"
+  - "fresh ground black pepper"
+steps:
+  - "In a Non- corrosive saucepan combine the marmalade, horseradish, garlic, parsley, tabasco sauce, lime or lemon juice, pineapple juice, rum and oil, Season with salt and pepper, and marinate the fish in this mixture for 1 1/2 hours/"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from Fish with Citrus Sauce; the marinade also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Citrus Marinade (for Fish)
+
+*A marinade forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Fish with Citrus Sauce](../../main-courses/fish-with-citrus-sauce/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1/2 cup orange marmalade
+- 2 tablespoons bottled white horseradish
+- 3 teaspoons minced garlic
+- 1/4 cup chopped parsley
+- 1/2 teaspoon Tabasco sauce
+- 2 tablespoons fresh lime or lemon juice
+- 1/2 cup pineapple juice
+- 2 tablespoons dark rum (optional)
+- 1/4 cup vegetable oil
+- 1/2 teaspoon salt
+- fresh ground black pepper
+
+## Method
+
+1. In a Non- corrosive saucepan combine the marmalade, horseradish, garlic, parsley, tabasco sauce, lime or lemon juice, pineapple juice, rum and oil, Season with salt and pepper, and marinate the fish in this mixture for 1 1/2 hours/

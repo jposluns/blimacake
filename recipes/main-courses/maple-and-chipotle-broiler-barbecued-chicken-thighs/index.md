@@ -58,6 +58,8 @@ When it's too cold to grill outside, you can mimic the flavor of barbecued chick
 
 ![Maple and Chipotle Chicken](images/maple-and-chipotle-broiler-barbecued-chicken-thighs-01.jpg)
 
+*The sauce used here is also available as a standalone recipe: [Maple-Chipotle Barbecue Sauce](../../sauces-rubs/maple-chipotle-barbecue-sauce/index.md).*
+
 ## Ingredients
 
 - 1/2 cup ketchup

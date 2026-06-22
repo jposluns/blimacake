@@ -12,6 +12,13 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Glazes & marinades as standalone recipes (Main Courses).** Per the owner's
+  rule, extracted 16 glaze/marinade/sauce "forks" into `recipes/sauces-rubs/`,
+  each noting its origin dish; the glaze/marinade also **remains inline** in the
+  parent recipe, and every parent now links to the standalone version. The two
+  near-identical honey glazes (`honey-barbecued-chicken`, `2185`) were merged
+  into one shared `honey-barbecue-glaze` referenced by both. All fork
+  ingredients/steps machine-verified verbatim against the source posts.
 - Phase 1 **Main Courses** category completed (55 recipe files from 54 posts).
   All ingredients, steps, headnotes and yields machine-verified verbatim against
   the WXR. Per the multi-recipe rule, **Emeril's Essence** (a "recipe follows"

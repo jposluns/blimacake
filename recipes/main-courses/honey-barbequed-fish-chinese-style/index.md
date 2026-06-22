@@ -41,6 +41,8 @@ verification:
 
 # Honey-Barbequed Fish - Chinese style
 
+*The marinade used here is also available as a standalone recipe: [Honey-Barbequed Fish Marinade (Chinese Style)](../../sauces-rubs/honey-barbequed-fish-marinade/index.md).*
+
 ## Ingredients
 
 - 1/4 c. honey

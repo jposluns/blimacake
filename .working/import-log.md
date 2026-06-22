@@ -292,3 +292,22 @@ Imported the full **Main Courses** category. 54 in-scope posts → 55 recipe fil
   puttanesca-pasta (unnamed `2 teaspoons`), chicken-with-peppers (`aboutRemove`
   glue + missing "juices"), salmon-with-soy-maple-and-wasabi (missing "mirin"
   name), honey-barbecued-chicken (no explicit cooking steps).
+
+## Glaze & marinade forks — Main Courses (16 recipes) — 2026-06-22
+
+Per the owner's rule, every glaze/marinade in the Main Courses category was
+extracted into its own standalone recipe in `recipes/sauces-rubs/` (a "fork"),
+while **also remaining inline** in the parent dish. Each parent recipe now links
+to its standalone glaze/marinade, and each fork notes the dish(es) it came from.
+
+- 16 forks from 17 parent references (the shared `honey-barbecue-glaze` is used
+  by both `honey-barbecued-chicken` and Grilled Honey Chicken / `2185`; the
+  latter's source lists plain "vinegar" vs. cider vinegar — noted in the fork).
+- Forks inherit attribution: `ancho-chile-honey-glaze`, `honey-mustard-glaze`,
+  `sticky-glaze` (Bobby Flay), `sweet-and-spicy-asian-glaze` (Emeril Lagasse);
+  the rest `original`.
+- Every fork's ingredients and method are verbatim subsets of the parent post
+  (machine-verified). `soy-maple-salmon-marinade` carries the parent's
+  source defect (unnamed "(Japanese sweet rice wine)" = mirin).
+- Still pending (separate PRs): sweet/dessert glazes across Cakes and
+  Cookies & Bars, per the owner's "all glazes" scope.

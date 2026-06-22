@@ -56,6 +56,8 @@ Recipe courtesy Emeril Lagasse,
 
 *Seasoned with Emeril's Essence — split into its own recipe: [Emeril's Essence (Creole Seasoning)](../../sauces-rubs/emerils-essence-creole-seasoning/index.md).*
 
+*The glaze used here is also available as a standalone recipe: [Sweet and Spicy Asian Glaze](../../sauces-rubs/sweet-and-spicy-asian-glaze/index.md).*
+
 ## Ingredients
 
 - 2 cups orange juice

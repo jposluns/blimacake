@@ -56,6 +56,8 @@ verification:
 
 # Beef with Peppers and Black Bean Sauce
 
+*The marinade used here is also available as a standalone recipe: [Beef Marinade (for Black Bean Stir-Fry)](../../sauces-rubs/beef-marinade-for-black-bean-stir-fry/index.md).*
+
 ## Ingredients
 
 - 1 1/2 tablespoons oyster sauce

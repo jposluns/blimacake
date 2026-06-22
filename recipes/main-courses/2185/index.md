@@ -60,6 +60,8 @@ It is rubbed with a easy and fabulous spice paste and then basted with a tangy h
 
 ![IMG_3710](images/2185-01.jpg)
 
+*The glaze used here is also available as a standalone recipe: [Honey Barbecue Glaze](../../sauces-rubs/honey-barbecue-glaze/index.md).*
+
 ## Ingredients
 
 - 2 Tbs. olive oil

@@ -43,6 +43,8 @@ verification:
 
 This chicken gets very dark when roasting. If you're concerned about burning, tent with foil, however be sure to remove it for the last 15 minutes of cooking.
 
+*The marinade used here is also available as a standalone recipe: [Roasted Balsamic-Glazed Chicken Marinade](../../sauces-rubs/roasted-balsamic-chicken-marinade/index.md).*
+
 ## Ingredients
 
 - 1/4 cup balsamic vinegar

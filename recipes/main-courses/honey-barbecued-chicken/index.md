@@ -53,6 +53,8 @@ This chicken was fabulous, baste the glaze on the chicken 5 minutes before it is
 
 we ate it all before I remember to take a picture :))
 
+*The glaze used here is also available as a standalone recipe: [Honey Barbecue Glaze](../../sauces-rubs/honey-barbecue-glaze/index.md).*
+
 ## Ingredients
 
 - 2 Tbs. olive oil

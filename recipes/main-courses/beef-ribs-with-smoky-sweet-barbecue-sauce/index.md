@@ -56,6 +56,8 @@ Mike gave this recipe a 5-Star rating. The flavours were fabulous, I would use t
 
 ![IMG_4200](images/beef-ribs-with-smoky-sweet-barbecue-sauce-01.jpg)
 
+*The sauce used here is also available as a standalone recipe: [Smoky-Sweet Barbecue Sauce](../../sauces-rubs/smoky-sweet-barbecue-sauce/index.md).*
+
 ## Ingredients
 
 - one rack or 7 - 8 beef back ribs membrane removed( easy to remove after the boil) cut into individual ribs
