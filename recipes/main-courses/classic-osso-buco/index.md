@@ -47,6 +47,8 @@ verification:
 
 # CLASSIC OSSO BUCO
 
+*The gremolata used here is also available as a standalone recipe: [Gremolata (for Osso Buco)](../../sauces-rubs/gremolata/index.md).*
+
 ## Ingredients
 
 - 4 pounds (1.8 kg) veal shanks, cut in 1 1/2-inch ( 4 cm) slices

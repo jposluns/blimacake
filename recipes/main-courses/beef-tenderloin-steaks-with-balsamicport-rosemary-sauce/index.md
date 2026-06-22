@@ -44,6 +44,8 @@ verification:
 
 # BEEF TENDERLOIN STEAKS WITH BALSAMIC,PORT-ROSEMARY SAUCE
 
+*The sauce used here is also available as a standalone recipe: [Balsamic Port-Rosemary Sauce](../../sauces-rubs/balsamic-port-rosemary-sauce/index.md).*
+
 ## Ingredients
 
 - 1 tablespoon butter

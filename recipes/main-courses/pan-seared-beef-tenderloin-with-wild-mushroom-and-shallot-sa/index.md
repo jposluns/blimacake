@@ -38,6 +38,8 @@ verification:
 
 Tried this last evening. It was simple, quick, & delicious, but I gotta tell ya, I was standing there stirring the sauce, said after finger tasting, this needs somepin..... glass of pinot noir in hand, ( ran outa chard) and said hmmmmm..... dumped glass in it,, voila! burnt off and left a heavenly smell and taste. I laughed to myself because once Blima ( I think) gave me a little plauque that read, I cook with wine, sometimes I put it in the food).
 
+*The sauce used here is also available as a standalone recipe: [Wild Mushroom and Shallot Sauce](../../sauces-rubs/wild-mushroom-and-shallot-sauce/index.md).*
+
 ## Ingredients
 
 - 4 beef filets cut into medallions (I used 2 small Filet Mignon)

@@ -12,6 +12,14 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Accompanying components as standalone recipes (Main Courses, round 2).** Per
+  the owner's expanded rule (rubs, sauces, salsa verde, and any accompanying
+  component), extracted 12 more forks into `recipes/sauces-rubs/` — spice rubs,
+  finishing/pan sauces, a soy-wasabi sauce, salsa verde, gremolata, and a black-
+  bean paste — each kept inline in its parent and cross-linked both ways. The
+  chicken spice rub shared by `honey-barbecued-chicken` and `2185` is one shared
+  recipe. All verbatim-verified.
+
 - **Glazes & marinades as standalone recipes (Main Courses).** Per the owner's
   rule, extracted 16 glaze/marinade/sauce "forks" into `recipes/sauces-rubs/`,
   each noting its origin dish; the glaze/marinade also **remains inline** in the

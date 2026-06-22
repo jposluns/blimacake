@@ -55,6 +55,8 @@ we ate it all before I remember to take a picture :))
 
 *The glaze used here is also available as a standalone recipe: [Honey Barbecue Glaze](../../sauces-rubs/honey-barbecue-glaze/index.md).*
 
+*The rub used here is also available as a standalone recipe: [Smoky Spice Rub (for Chicken)](../../sauces-rubs/smoky-spice-rub/index.md).*
+
 ## Ingredients
 
 - 2 Tbs. olive oil

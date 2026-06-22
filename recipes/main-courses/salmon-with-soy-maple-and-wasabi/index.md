@@ -47,6 +47,8 @@ verification:
 
 *The marinade used here is also available as a standalone recipe: [Soy-Maple Salmon Marinade](../../sauces-rubs/soy-maple-salmon-marinade/index.md).*
 
+*The sauce used here is also available as a standalone recipe: [Soy-Wasabi Sauce](../../sauces-rubs/soy-wasabi-sauce/index.md).*
+
 ## Ingredients
 
 - 1/2 cup (Japanese sweet rice wine)
