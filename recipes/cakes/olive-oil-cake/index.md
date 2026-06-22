@@ -1,0 +1,76 @@
+---
+title: "Olive Oil Cake"
+slug: "olive-oil-cake"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/olive-oil-cake/"
+wp_guid: "http://wordpress.blimacake.com/?p=181"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: "1 hour"
+total_time: ""
+ingredients:
+  - "2 cups all-purpose flour"
+  - "1/2 teaspoon baking soda"
+  - "1/2 teaspoon baking powder"
+  - "1 teaspoon kosher salt"
+  - "3 large eggs"
+  - "2 cups sugar"
+  - "1/4 cup fresh orange juice"
+  - "1 1/4 cups milk"
+  - "1 1/2 cups good-quality extra-virgin olive oil"
+  - "1/4 cup orange liqueur, such as Grand Marnier"
+  - "3 teaspoons finely grated lemon zest"
+  - "1/2 cup bleached almonds, chopped fine"
+  - "Confectioners’ sugar, for dusting"
+  - "Fresh berries and mint, for garnish"
+steps:
+  - "Preheat the oven to 350 degrees F. Spray the bottom and sides of a 10-inch round cake pan with nonstick spray. Cut a piece of parchment paper into a circle and set in the bottom of the pan."
+  - "In a mixing bowl, sift together the flour, baking soda, baking powder and salt. In a separate large bowl, cream together the eggs and sugar with a whisk. Add the orange juice, milk, olive oil, orange liqueur and lemon zest."
+  - "Mix the dry mixture into the wet mixture. Whisk until blended well. Pour the mix into the prepared cake pan. Sprinkle the almonds on top of the cake."
+  - "Bake for 1 hour, until the cake springs back to the touch. Remove cake from pan and place on a rack to cool. Run a knife around the edges and place the olive oil cake on a stand. Dust with confectioners’ sugar, garnish with fresh berries and mint"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. The author's headnote and the note about cutting the oil to 1 cup are preserved in the body. No image in source."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Olive Oil Cake
+
+Mmm, this Olive Oil Cake Recipe is truly delicious. It produces a light but moist cake with a citrus tang, which contains no fat other than olive oil - a healthy choice.
+
+I did cut the oil to 1 cup, still very moist and light.
+
+## Ingredients
+
+- 2 cups all-purpose flour
+- 1/2 teaspoon baking soda
+- 1/2 teaspoon baking powder
+- 1 teaspoon kosher salt
+- 3 large eggs
+- 2 cups sugar
+- 1/4 cup fresh orange juice
+- 1 1/4 cups milk
+- 1 1/2 cups good-quality extra-virgin olive oil
+- 1/4 cup orange liqueur, such as Grand Marnier
+- 3 teaspoons finely grated lemon zest
+- 1/2 cup bleached almonds, chopped fine
+- Confectioners’ sugar, for dusting
+- Fresh berries and mint, for garnish
+
+## Directions
+
+1. Preheat the oven to 350 degrees F. Spray the bottom and sides of a 10-inch round cake pan with nonstick spray. Cut a piece of parchment paper into a circle and set in the bottom of the pan.
+2. In a mixing bowl, sift together the flour, baking soda, baking powder and salt. In a separate large bowl, cream together the eggs and sugar with a whisk. Add the orange juice, milk, olive oil, orange liqueur and lemon zest.
+3. Mix the dry mixture into the wet mixture. Whisk until blended well. Pour the mix into the prepared cake pan. Sprinkle the almonds on top of the cake.
+4. Bake for 1 hour, until the cake springs back to the touch. Remove cake from pan and place on a rack to cool. Run a knife around the edges and place the olive oil cake on a stand. Dust with confectioners’ sugar, garnish with fresh berries and mint

@@ -1,0 +1,80 @@
+---
+title: "Chocolate Ripple Orange Cake"
+slug: "chocolate-ripple-orange-cake"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/chocolate-ripple-orange-cake/"
+wp_guid: "https://blimacake.com/?p=2121"
+original_date: "2013-10-27"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: "50 minutes"
+total_time: ""
+ingredients:
+  - "3 eggs"
+  - "1 cup sugar"
+  - "1 cup vegetable oil"
+  - "1 cup plain yogurt"
+  - "1 3/4 cup flour"
+  - "1 teaspoon baking powder"
+  - "1 teaspoon baking soda"
+  - "1 tablespoon  orange rind finely chopped"
+  - "1/3 cup sugar"
+  - "2 tablespoons baking cocoa"
+  - "2-3 teaspoons cinnamon"
+  - "1/3 cup concentrated orange juice"
+  - "1/3 cup sugar"
+steps:
+  - "beat eggs in a stand up mixer for a few minutes add sugar, oil and plain yogurt, beat well, add flour, baking powder and baking soda, add orange rind."
+  - "Spoon 1/3 of the batter in a  bundt pan that is sprayed with Pam, alternated with the cinnamon mixture, marble gently with a knife."
+  - "bake at 325 for 50 minutes"
+  - "brush on glaze while warm."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (cake; filling; glaze). The author notes 'My mom has been making this cake for years.' IMAGE UNAVAILABLE: both source Flickr photos (10518944454, 10518940044) are gone upstream (404), so no image is archived; one can be added later."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: "Author notes the recipe is her mother's."
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Chocolate Ripple Orange Cake
+
+My mom has been making this cake for years.
+
+## Ingredients
+
+- 3 eggs
+- 1 cup sugar
+- 1 cup vegetable oil
+- 1 cup plain yogurt
+- 1 3/4 cup flour
+- 1 teaspoon baking powder
+- 1 teaspoon baking soda
+- 1 tablespoon  orange rind finely chopped
+
+### make the filling
+
+- 1/3 cup sugar
+- 2 tablespoons baking cocoa
+- 2-3 teaspoons cinnamon
+
+### make the glaze
+
+- 1/3 cup concentrated orange juice
+- 1/3 cup sugar
+
+## Method
+
+1. beat eggs in a stand up mixer for a few minutes add sugar, oil and plain yogurt, beat well, add flour, baking powder and baking soda, add orange rind.
+2. Spoon 1/3 of the batter in a  bundt pan that is sprayed with Pam, alternated with the cinnamon mixture, marble gently with a knife.
+3. bake at 325 for 50 minutes
+4. brush on glaze while warm.
+
+enjoy!
