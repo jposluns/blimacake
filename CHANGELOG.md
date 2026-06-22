@@ -10,6 +10,20 @@ Recipe imports are logged both here (summary) and in
 
 ## [Unreleased]
 
+### Changed
+
+- CI gate scope (not weakened) to fit the archive's provenance model, both
+  documented here per the gate-discipline rule:
+  - `.lycheeignore`: the link checker no longer liveness-checks the archive's
+    own source hosts (`blimacake.com`, `wordpress.blimacake.com`, Flickr). These
+    are recorded as provenance and point to content that is expected to
+    disappear (the premise of this archive); WordPress GUIDs are opaque
+    identifiers, not pages. All other links (internal + external docs) are still
+    checked with `fail=true`.
+  - `.markdownlint.json`: set `MD025.front_matter_title` to `""` so a recipe's
+    frontmatter `title` and its body `# Title` are not double-counted as two
+    H1s. Genuine duplicate in-body H1s are still caught.
+
 ### Added
 
 - Phase 1 review batch: first 5 in-scope posts imported end to end (6 recipe

@@ -53,7 +53,7 @@ This cake bakes for a long time at a moderate temperature, which helps keep the 
 
 ## Ingredients
 
-**For pastry**
+### For pastry
 
 - 1 1/2 cups all-purpose flour
 - 1/2 cup sugar
@@ -63,7 +63,7 @@ This cake bakes for a long time at a moderate temperature, which helps keep the 
 - 1 large egg
 - 1 teaspoon vanilla
 
-**For filling**
+### For filling
 
 - 1/2 cup sugar
 - 2 tablespoons all-purpose flour

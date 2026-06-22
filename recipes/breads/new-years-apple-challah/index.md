@@ -62,7 +62,7 @@ verification:
 
 ## Ingredients
 
-**Dough**
+### Dough
 
 - 1 cup warm water
 - 2 tablespoons dry yeast
@@ -74,14 +74,14 @@ verification:
 - 1/2 teaspoon cinnamon
 - 4 to 4 1/2 cups bread flour
 
-**Apple mixture**
+### Apple mixture
 
 - 3 cups coarsely chopped apples
 - 1/2 cup white sugar
 - 1 tablespoon lemon juice
 - 1 teaspoon cinnamon
 
-**Egg wash and garnish**
+### Egg wash and garnish
 
 - 1 egg - beaten
 - 1 teaspoon sugar

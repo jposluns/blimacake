@@ -1,0 +1,15 @@
+# lychee link-checker exclusions (regex, one per line).
+#
+# This archive deliberately RECORDS the original source locations of each recipe
+# for provenance: the blimacake.com post URL (`source_url`), the WordPress GUID
+# (`wp_guid`, of the form http://wordpress.blimacake.com/?p=NN — an opaque
+# identifier, not a live page), and the Flickr photo-page URLs the images came
+# from. Those targets point at a site that is EXPECTED to go away (that is the
+# whole reason this archive exists), and some are already gone. They are records,
+# not links we maintain, so they are excluded from liveness checking.
+#
+# Everything else (relative/internal links, plus genuine external links in docs
+# such as the licence and Keep a Changelog) is still checked, with fail=true.
+^https?://([a-z0-9-]+\.)*blimacake\.com(/|$)
+^https?://([a-z0-9-]+\.)*flickr\.com(/|$)
+^https?://([a-z0-9-]+\.)*staticflickr\.com(/|$)
