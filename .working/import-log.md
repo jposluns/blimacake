@@ -253,3 +253,42 @@ cross-reference links, per the owner's standing rule to split multi-recipe pages
   rodelle-gooey-fudge-brownies (two unnamed ingredient lines),
   brownie-bottom-cherry-cheesecake-squares (step calls for "shortening" not in
   the ingredient list), berry-brownie-wedgies (egg with no quantity).
+
+## Main Courses (55 recipe files from 54 posts) — 2026-06-22
+
+Imported the full **Main Courses** category. 54 in-scope posts → 55 recipe files.
+
+- **Multi-recipe split**: Emeril's Essence (Creole Seasoning) appeared as a
+  "recipe follows" sub-recipe in BOTH `brisket` and
+  `sweet-and-spicy-asian-drumsticks`. Per the owner's rule, it was extracted once
+  to `recipes/sauces-rubs/emerils-essence-creole-seasoning` and cross-referenced
+  from both dishes (each keeps "Essence, recipe follows" as an ingredient).
+  Per-dish glazes/marinades/sauces/pastes (e.g. the Honey Barbecue Glaze, the
+  beef stir-fry's Marinade/Sauce/Paste, gremolata, salsa verde) were kept inline
+  as components of their single titled dish, consistent with how cake frostings
+  and the brownie ganache/caramel were handled.
+- **Fidelity**: every ingredient, step, headnote and yield machine-verified
+  verbatim against the WXR before commit. Glued source lines were separated with
+  content unchanged: `corn-risotto` had its entire ingredient list run together
+  on one line; `roast-sticky-chicken-rotisserie-style`, `shish-tawook-grilled-chicken`
+  and `veggie-balls` had glued pairs.
+- **Attributions** (`rights: adapted`): ancho-chile-honey-glazed-salmon &
+  honey-mustard-chicken (Bobby Flay), chicken-cacciatore-3 &
+  sticky-glazed-chicken-thighs-in-butter-lettuce (Bobby Flay),
+  sweet-and-spicy-asian-drumsticks & emerils-essence-creole-seasoning (Emeril
+  Lagasse), veggie-balls (The Meatball Shop), chicken-with-peppers (Leah Koenig,
+  *Portico*).
+- **Images**: 17 Flickr/WordPress images across the category archived in-repo
+  (incl. webp/avif uploads). `chicken-thigh-osso-bucco` is text-only (Flickr
+  photo gone upstream). `salmon-with-brown-sugar-and-mustard-glaze` (Cooking
+  Classy) and `3998`/Pasta with White Clam Sauce (The Spruce Eats) reference
+  third-party images by URL only (per NOTICE.md).
+- **Slug/title fixes**: `mashed-potatoes-and-sheppard%e2%80%99s-pie` given a
+  clean ASCII slug (`source_url` preserves the original); the truncated WP title
+  "Pan Seared Beef Tenderloin with Wild Mushroom and Shallot Sa" restored to
+  "...Shallot Sauce" from the body heading. Numeric slugs `2185`
+  (Grilled Honey Chicken) and `3998` (Pasta with White Clam Sauce) kept.
+- **Source defects flagged** (preserved verbatim, queued in review-todo):
+  puttanesca-pasta (unnamed `2 teaspoons`), chicken-with-peppers (`aboutRemove`
+  glue + missing "juices"), salmon-with-soy-maple-and-wasabi (missing "mirin"
+  name), honey-barbecued-chicken (no explicit cooking steps).

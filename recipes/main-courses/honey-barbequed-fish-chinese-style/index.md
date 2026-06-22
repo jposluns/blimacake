@@ -1,0 +1,62 @@
+---
+title: "Honey-Barbequed Fish - Chinese style"
+slug: "honey-barbequed-fish-chinese-style"
+author: "Blima Posluns"
+categories: ["Main Courses"]
+tags: []
+source_url: "https://blimacake.com/honey-barbequed-fish-chinese-style/"
+wp_guid: "http://wordpress.blimacake.com/?p=501"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/4 c. honey"
+  - "1/4 c. thin sliced green onion"
+  - "2 tbsp. lime juice"
+  - "2 tbsp. soy sauce"
+  - "2 tbsp. hoisin sauce"
+  - "2 cloves garlic, minced"
+  - "1/2 - 1 teaspoon chili sauce"
+  - "1 tsp. minced fresh gingerroot"
+  - "4 4-oz swordfish steaks or other firm white fish ( I used salmon )"
+steps:
+  - "Combine all ingredients except fish in small bowl; mix well."
+  - "Place fish in shallow baking dish; pour marinade over fish. Cover and refrigerate 1 hour."
+  - "Remove fish from marinade. Grill over medium-hot coals or broil fish about 10 minutes per inch of thickness or until fish turns opaque and flakes easily when tested with fork."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. "
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Honey-Barbequed Fish - Chinese style
+
+## Ingredients
+
+- 1/4 c. honey
+- 1/4 c. thin sliced green onion
+- 2 tbsp. lime juice
+- 2 tbsp. soy sauce
+- 2 tbsp. hoisin sauce
+- 2 cloves garlic, minced
+- 1/2 - 1 teaspoon chili sauce
+- 1 tsp. minced fresh gingerroot
+- 4 4-oz swordfish steaks or other firm white fish ( I used salmon )
+
+## Method
+
+1. Combine all ingredients except fish in small bowl; mix well.
+2. Place fish in shallow baking dish; pour marinade over fish. Cover and refrigerate 1 hour.
+3. Remove fish from marinade. Grill over medium-hot coals or broil fish about 10 minutes per inch of thickness or until fish turns opaque and flakes easily when tested with fork.
+
+fast, easy and very good.

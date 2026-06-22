@@ -1,0 +1,56 @@
+---
+title: "Ancho Chile-Honey Glazed Salmon"
+slug: "ancho-chile-honey-glazed-salmon"
+author: "Blima Posluns"
+categories: ["Main Courses"]
+tags: []
+source_url: "https://blimacake.com/ancho-chile-honey-glazed-salmon/"
+wp_guid: "https://blimacake.com/?p=1552"
+original_date: "2011-09-26"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/3 cup honey"
+  - "1 Tbs ancho chili powder"
+  - "1 Tbs Dijon mustard"
+  - "Salt & pepper"
+  - "4 salmon fillets, 8 oz. each"
+  - "2 Tbs canola oil"
+steps:
+  - "Whisk together honey, ancho chili powder and mustard in a small bowl, and season with salt and pepper. Preheat nonstick pan over high heat. Brush salmon with oil on boths sides, and season with salt and pepper. Place salmon in the pan, skin-side down, and cook until golden brown and a crust has formed, about 2 to 3 minutes. Brush the top fo the salmon with some of the glaze, flip over, and contiue cooking about 2 minutes longer, until a crust has formed and the salmon is cooked to medium."
+  - "Remove salmon from the pan, glazed-side up, and brush with some more of the ancho glaze."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source labels the first group \"Salmon glaze ingredients\"."
+license: "CC-BY-4.0"
+rights:
+  status: "adapted"
+  source: "Bobby Flay"
+  note: "Source headnote: \"Bobby Flay strikes again ... from his Mesa Grill restaurant.\""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Ancho Chile-Honey Glazed Salmon
+
+Bobby Flay strikes again with this amazing spicy sweet salmon recipe from his Mesa Grill restaurant.
+
+This was so easy and so good. next time I will do this on the BBQ.
+
+## Ingredients
+
+- 1/3 cup honey
+- 1 Tbs ancho chili powder
+- 1 Tbs Dijon mustard
+- Salt & pepper
+- 4 salmon fillets, 8 oz. each
+- 2 Tbs canola oil
+
+## Method
+
+1. Whisk together honey, ancho chili powder and mustard in a small bowl, and season with salt and pepper. Preheat nonstick pan over high heat. Brush salmon with oil on boths sides, and season with salt and pepper. Place salmon in the pan, skin-side down, and cook until golden brown and a crust has formed, about 2 to 3 minutes. Brush the top fo the salmon with some of the glaze, flip over, and contiue cooking about 2 minutes longer, until a crust has formed and the salmon is cooked to medium.
+2. Remove salmon from the pan, glazed-side up, and brush with some more of the ancho glaze.

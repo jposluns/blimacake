@@ -1,0 +1,82 @@
+---
+title: "Beef Ribs with Smoky-Sweet Barbecue Sauce"
+slug: "beef-ribs-with-smoky-sweet-barbecue-sauce"
+author: "Blima Posluns"
+categories: ["Main Courses"]
+tags: []
+source_url: "https://blimacake.com/beef-ribs-with-smoky-sweet-barbecue-sauce/"
+wp_guid: "https://blimacake.com/?p=2338"
+original_date: "2014-09-09"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "one rack or 7 - 8 beef back ribs membrane removed( easy to remove after the boil) cut into individual ribs"
+  - "water to cover ribs"
+  - "1 1/2 teaspoons whole black peppercorns"
+  - "Kosher salt"
+  - "1 cup dark brown sugar"
+  - "1 1/2 cup ketchup"
+  - "1/2 c vinegar"
+  - "1/2 cup unsulfured molasses"
+  - "1/4 cup tomato paste"
+  - "2 tablespoons hot sauce"
+  - "2 tablespoons liquid smoke"
+  - "1 tablespoon onion powder"
+  - "1 tablespoon garlic powder"
+  - "1 tablespoon Worcestershire sauce"
+  - "1 1/2 teaspoons yellow mustard"
+  - "1 1/2 teaspoons pure ancho chile powder"
+steps:
+  - "Put the ribs in a very large pot add enough water to just cover. Bring to a boil, skimming off any scum on the surface. Add the peppercorns and 1 tablespoon of salt. Cover and simmer over low heat until the meat is tender but not falling off the bone, 1 1/2 - 2 hours; drain."
+  - "In a medium saucepan, combine all of the ingredients and bring to a boil. Simmer over very low heat, stirring frequently, until thick and glossy, about 15 minutes."
+  - "Light a grill or preheat the broiler, arrange the ribs on baking sheets and brush them with the sauce. Grill the ribs or broil 10 inches from the heat, turning and brushing with sauce, until lightly charred, 10-15 minutes. Serve with the remaining sauce."
+images:
+  - file: "images/beef-ribs-with-smoky-sweet-barbecue-sauce-01.jpg"
+    alt: "IMG_4200"
+    caption: ""
+    source_url: "https://www.flickr.com/photos/8542000@N02/15006612997"
+notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr. Ingredient groupings: source groups ingredients as the ribs and \"Sauce\"."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Beef Ribs with Smoky-Sweet Barbecue Sauce
+
+Mike gave this recipe a 5-Star rating. The flavours were fabulous, I would use this sauce on any type of ribs or chicken, there were no leftovers! This is definitely a keeper.
+
+![IMG_4200](images/beef-ribs-with-smoky-sweet-barbecue-sauce-01.jpg)
+
+## Ingredients
+
+- one rack or 7 - 8 beef back ribs membrane removed( easy to remove after the boil) cut into individual ribs
+- water to cover ribs
+- 1 1/2 teaspoons whole black peppercorns
+- Kosher salt
+- 1 cup dark brown sugar
+- 1 1/2 cup ketchup
+- 1/2 c vinegar
+- 1/2 cup unsulfured molasses
+- 1/4 cup tomato paste
+- 2 tablespoons hot sauce
+- 2 tablespoons liquid smoke
+- 1 tablespoon onion powder
+- 1 tablespoon garlic powder
+- 1 tablespoon Worcestershire sauce
+- 1 1/2 teaspoons yellow mustard
+- 1 1/2 teaspoons pure ancho chile powder
+
+## Method
+
+1. Put the ribs in a very large pot add enough water to just cover. Bring to a boil, skimming off any scum on the surface. Add the peppercorns and 1 tablespoon of salt. Cover and simmer over low heat until the meat is tender but not falling off the bone, 1 1/2 - 2 hours; drain.
+2. In a medium saucepan, combine all of the ingredients and bring to a boil. Simmer over very low heat, stirring frequently, until thick and glossy, about 15 minutes.
+3. Light a grill or preheat the broiler, arrange the ribs on baking sheets and brush them with the sauce. Grill the ribs or broil 10 inches from the heat, turning and brushing with sauce, until lightly charred, 10-15 minutes. Serve with the remaining sauce.

@@ -1,0 +1,64 @@
+---
+title: "Fish with Citrus Sauce"
+slug: "fish-with-citrus-sauce"
+author: "Blima Posluns"
+categories: ["Main Courses"]
+tags: []
+source_url: "https://blimacake.com/fish-with-citrus-sauce/"
+wp_guid: "http://wordpress.blimacake.com/?p=750"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/2 cup orange marmalade"
+  - "2 tablespoons bottled white horseradish"
+  - "3 teaspoons minced garlic"
+  - "1/4 cup chopped parsley"
+  - "1/2 teaspoon Tabasco sauce"
+  - "2 tablespoons fresh lime or lemon juice"
+  - "1/2 cup pineapple juice"
+  - "2 tablespoons dark rum (optional)"
+  - "1/4 cup vegetable oil"
+  - "1/2 teaspoon salt"
+  - "fresh ground black pepper"
+  - "Six 8 oz boneless, skinless, fillets of grouper or sea bass or salmon steaks."
+steps:
+  - "In a Non- corrosive saucepan combine the marmalade, horseradish, garlic, parsley, tabasco sauce, lime or lemon juice, pineapple juice, rum and oil, Season with salt and pepper, and marinate the fish in this mixture for 1 1/2 hours/"
+  - "Preheat your grill or broiler. remove the fish from the marinade and transfer the remaining marinade to a small saucepan and bring to a simmer. Grill the fish for 3 - 5 minutes per side, depending upon the thickness. Baste the fish as it cooks with the marinade. Serve the fish with a tablespoon or so of marinade."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. "
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Fish with Citrus Sauce
+
+## Ingredients
+
+- 1/2 cup orange marmalade
+- 2 tablespoons bottled white horseradish
+- 3 teaspoons minced garlic
+- 1/4 cup chopped parsley
+- 1/2 teaspoon Tabasco sauce
+- 2 tablespoons fresh lime or lemon juice
+- 1/2 cup pineapple juice
+- 2 tablespoons dark rum (optional)
+- 1/4 cup vegetable oil
+- 1/2 teaspoon salt
+- fresh ground black pepper
+- Six 8 oz boneless, skinless, fillets of grouper or sea bass or salmon steaks.
+
+## Method
+
+1. In a Non- corrosive saucepan combine the marmalade, horseradish, garlic, parsley, tabasco sauce, lime or lemon juice, pineapple juice, rum and oil, Season with salt and pepper, and marinate the fish in this mixture for 1 1/2 hours/
+2. Preheat your grill or broiler. remove the fish from the marinade and transfer the remaining marinade to a small saucepan and bring to a simmer. Grill the fish for 3 - 5 minutes per side, depending upon the thickness. Baste the fish as it cooks with the marinade. Serve the fish with a tablespoon or so of marinade.
