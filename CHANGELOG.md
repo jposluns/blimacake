@@ -12,19 +12,26 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
-- Phase 1 review batch: first 5 in-scope recipes imported end to end —
-  `new-years-apple-challah` (Breads), `hot-italian-giardiniera` and
+- Phase 1 review batch: first 5 in-scope posts imported end to end (6 recipe
+  files) — `new-years-apple-challah` (Breads), `hot-italian-giardiniera` and
   `black-bean-salad-with-pineapple` (Salads), `orange-cranberry-coffee-cake`
-  and `peach-blueberry-cake` (Cakes). Text assembled faithfully from the WXR
-  `content:encoded` with all risky fields (quantities/temps/times/yields)
-  quote-verified; 4 Flickr images downloaded (EXIF stripped, `<slug>-01.jpg`).
+  and `peach-blueberry-cake` (Cakes), and `julias-cranberry-sauce`
+  (Sauces & Rubs). Text assembled faithfully from the WXR `content:encoded`
+  with all risky fields (quantities/temps/times/yields) quote-verified and
+  confirmed verbatim; 4 Flickr images downloaded (EXIF stripped, `<slug>-01.jpg`).
   Provenance recorded in `_meta/source-map.csv`, `_meta/media-map.csv`, and
-  per-recipe detail in `.working/import-log.md`; the three `Breads`/`Salads`/
-  `Cakes` categories added to `_meta/taxonomy.yml`. Flagged (not corrected):
-  garbled source ingredient lines in `hot-italian-giardiniera` and
-  `peach-blueberry-cake`, a second embedded recipe ("Julia's Cranberry Sauce")
-  in `orange-cranberry-coffee-cake`, and an upstream-deleted Flickr photo for
-  `peach-blueberry-cake` (no image archivable).
+  per-recipe detail in `.working/import-log.md`; `Breads`/`Salads`/`Cakes`/
+  `Sauces & Rubs` categories added to `_meta/taxonomy.yml`.
+- `orange-cranberry-coffee-cake`: the second recipe embedded in the original
+  post ("Julia's Cranberry Sauce") split into its own recipe attributed to
+  Julia (`recipes/sauces-rubs/julias-cranberry-sauce`, `rights: third_party`),
+  cross-referenced from the coffee cake as an accompanying sauce.
+- `.working/review-todo.md`: tracker for source defects deferred for owner
+  correction — garbled ingredient lines in `hot-italian-giardiniera` (olives)
+  and `peach-blueberry-cake` (peaches), both confirmed present on the public
+  blimacake.com pages (not export artifacts) and preserved verbatim for now.
+  `peach-blueberry-cake` has no image (the source Flickr photo is deleted/private
+  upstream); per owner decision it stays text-only and an image can be added later.
 
 - Phase 0 scaffold: repository structure, governance (`GOVERNANCE.md`,
   `CONTRIBUTING.md`), guard rails (CI validation gates, CODEOWNERS, PR

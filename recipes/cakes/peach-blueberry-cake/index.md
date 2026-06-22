@@ -35,7 +35,7 @@ steps:
   - "Cool cake to barely warm or room temperature, then cut into thick wedges with a sharp knife before serving."
   - "serve with vanilla ice cream :)"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredient list preserves the source's two groupings (pastry; filling). SOURCE AMBIGUITY (flagged, not corrected): the peach line reads '6 - 8 firm-ripe peaches sliced lengthwise, and sliced into 8 or 10  pitted', which is garbled in the original; preserved verbatim for the owner to resolve. IMAGE UNAVAILABLE: the post embedded a Flickr photo (http://www.flickr.com/photos/8542000@N02/9678418557/, 'IMG_3430') that no longer exists on Flickr (the photo page returns 404 / is private), so no image could be archived. Equipment noted in source: a 9--inch springform pan."
+notes: "Imported from the WXR export and quote-verified against source. Ingredient list preserves the source's two groupings (pastry; filling). SOURCE DEFECT (flagged, not corrected): the peach line reads '6 - 8 firm-ripe peaches sliced lengthwise, and sliced into 8 or 10  pitted', which is garbled in the original. Confirmed garbled on the public blimacake.com page too (not an export artifact); preserved verbatim and queued in .working/review-todo.md for the owner to correct. IMAGE UNAVAILABLE: the post embedded a Flickr photo (http://www.flickr.com/photos/8542000@N02/9678418557/, 'IMG_3430') that no longer exists on Flickr (the photo page returns 404 / is private), so no image could be archived (can be added later if a copy surfaces). Equipment noted in source: a 9--inch springform pan."
 license: "CC-BY-4.0"
 rights:
   status: "original"

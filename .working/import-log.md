@@ -18,6 +18,10 @@ Template per recipe:
 
 ## Batch 1 — 2026-06-22 (review batch: first 5 in-scope posts with images)
 
+Note: 5 source posts → 6 recipe files. The Orange Cranberry Coffee Cake post
+was split into two recipes (the coffee cake + Julia's Cranberry Sauce) per owner
+decision.
+
 Imported via `tools/download_media.py --limit 5` (images) + faithful text
 assembly from the WXR `content:encoded` (the source of truth). All risky fields
 (quantities, temperatures, times, yields) quote-verified against the source.
@@ -38,7 +42,7 @@ EXIF/metadata stripped (verified: 0 EXIF tags).
 - WP categories: [Salads] -> archive categories: [Salads]
 - Images imported: 1 (hot-italian-giardiniera-01.jpg, 1024×768, from Flickr 8032465815)
 - Quantities verified against source: yes, Claude Code import, 2026-06-22 (pending owner review)
-- Discrepancies / decisions: SOURCE DEFECT preserved & flagged — the olive ingredient lines are garbled ('1  jar pimento-stuffed' is incomplete; 'green olives, chopped' is separated from it by the black-olive line). Preserved verbatim; flagged in recipe `notes` for owner to resolve.
+- Discrepancies / decisions: SOURCE DEFECT preserved & flagged — the olive ingredient lines are garbled ('1  jar pimento-stuffed' is incomplete; 'green olives, chopped' is separated from it by the black-olive line). Confirmed garbled on the public blimacake.com page too; preserved verbatim, flagged in recipe `notes`, and queued in `.working/review-todo.md` for owner correction.
 
 ### black-bean-salad-with-pineapple
 - Source: https://blimacake.com/black-bean-salad-with-pineapple/ (wp_guid: http://wordpress.blimacake.com/?p=131)
@@ -52,11 +56,18 @@ EXIF/metadata stripped (verified: 0 EXIF tags).
 - WP categories: [Cakes] -> archive categories: [Cakes]
 - Images imported: 1 (orange-cranberry-coffee-cake-01.jpg, 1024×768, from Flickr 6241244177)
 - Quantities verified against source: yes, Claude Code import, 2026-06-22 (pending owner review)
-- Discrepancies / decisions: the post contains a SECOND embedded recipe ('Julia's Cranberry Sauce', credited to 'Julia'). Kept the page as the titular coffee cake (structured ingredient/step fields = coffee cake only); reproduced Julia's sauce verbatim in the body under its own heading. OWNER DECISION NEEDED: split into a separate recipe, or keep as-is? Source typo 'Combine four' (for 'flour') preserved verbatim.
+- Discrepancies / decisions: the post contained a SECOND recipe ('Julia's Cranberry Sauce', credited to 'Julia'). Per owner decision (2026-06-22) it was split into its own recipe — see `recipes/sauces-rubs/julias-cranberry-sauce` below — and the coffee cake now references it as an accompanying sauce. Source typo 'Combine four' (for 'flour') preserved verbatim.
+
+### julias-cranberry-sauce
+- Source: https://blimacake.com/orange-cranberry-coffee-cake/ (wp_guid: http://wordpress.blimacake.com/?p=132 — published within the Orange Cranberry Coffee Cake post)
+- WP categories: [n/a — embedded sub-recipe] -> archive categories: [Sauces & Rubs]
+- Images imported: 0 (no image in source)
+- Quantities verified against source: yes, Claude Code import, 2026-06-22 (pending owner review)
+- Discrepancies / decisions: split out of the coffee cake post per owner decision; attributed to Julia (author: "Julia", rights.status: third_party, source: "Julia"). Cross-referenced from the coffee cake recipe.
 
 ### peach-blueberry-cake
 - Source: https://blimacake.com/peach-blueberry-cake/ (wp_guid: http://wordpress.blimacake.com/?p=259)
 - WP categories: [Cakes] -> archive categories: [Cakes]
 - Images imported: 0 — IMAGE UNAVAILABLE UPSTREAM. The embedded Flickr photo (9678418557, 'IMG_3430') no longer exists (photo page returns 404 / is private); every size URL 404s. No binary could be archived. Recorded in recipe `notes` and `_meta/media-map.csv`.
 - Quantities verified against source: yes, Claude Code import, 2026-06-22 (pending owner review)
-- Discrepancies / decisions: SOURCE DEFECT preserved & flagged — the peach line '6 - 8 firm-ripe peaches sliced lengthwise, and sliced into 8 or 10  pitted' is garbled. Preserved verbatim; flagged in `notes`. Source typo '9--inch springform pan' preserved verbatim.
+- Discrepancies / decisions: SOURCE DEFECT preserved & flagged — the peach line '6 - 8 firm-ripe peaches sliced lengthwise, and sliced into 8 or 10  pitted' is garbled. Confirmed garbled on the public blimacake.com page too; preserved verbatim, flagged in `notes`, and queued in `.working/review-todo.md` for owner correction. Source typo '9--inch springform pan' preserved verbatim.

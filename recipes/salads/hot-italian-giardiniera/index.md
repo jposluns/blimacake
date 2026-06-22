@@ -39,7 +39,7 @@ images:
     alt: "spicy Italian vegtable mix"
     caption: ""
     source_url: "http://www.flickr.com/photos/8542000@N02/8032465815/"
-notes: "Imported from the WXR export and quote-verified against source. SOURCE AMBIGUITY (flagged, not corrected): the olive entries are garbled in the source. The line '1  jar pimento-stuffed' is incomplete, and the line 'green olives, chopped' appears separated from it by the black-olive line; the author most likely intended '1 jar pimento-stuffed green olives, chopped'. Preserved verbatim for the owner to resolve. Source image fetched from Blima's Flickr (best available size 1024x768)."
+notes: "Imported from the WXR export and quote-verified against source. SOURCE DEFECT (flagged, not corrected): the olive entries are garbled. The line '1  jar pimento-stuffed' is incomplete, and the line 'green olives, chopped' appears separated from it by the black-olive line; the author most likely intended '1 jar pimento-stuffed green olives, chopped'. Confirmed garbled on the public blimacake.com page too (not an export artifact); preserved verbatim and queued in .working/review-todo.md for the owner to correct. Source image fetched from Blima's Flickr (best available size 1024x768)."
 license: "CC-BY-4.0"
 rights:
   status: "original"

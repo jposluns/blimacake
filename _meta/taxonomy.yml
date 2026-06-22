@@ -28,6 +28,9 @@ categories:
   salads:
     label: "Salads"
     wp_categories: ["Salads"]
+  sauces-rubs:
+    label: "Sauces & Rubs"
+    wp_categories: ["Sauces & Rubs"]
 
 # Categories deliberately EXCLUDED from the archive (out of scope):
 excluded:

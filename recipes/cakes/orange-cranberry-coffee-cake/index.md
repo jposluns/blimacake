@@ -32,12 +32,12 @@ images:
     alt: "chicken and cake 002"
     caption: ""
     source_url: "http://www.flickr.com/photos/8542000@N02/6241244177/"
-notes: "Imported from the WXR export and quote-verified against source. The frontmatter ingredients/steps cover the titular Orange Cranberry Coffee Cake. The original post ALSO contains a second, optional recipe — 'Julia's Cranberry Sauce', credited to Julia — reproduced verbatim in the body below but kept out of the structured ingredient/step fields (see PR for owner decision on whether it should be split into its own recipe). Source typo 'Combine four' (for 'flour') preserved verbatim. Source image fetched from Blima's Flickr (best available size 1024x768)."
+notes: "Imported from the WXR export and quote-verified against source. The original post also contained a second recipe, 'Julia's Cranberry Sauce' (credited to Julia); per owner decision it has been split into its own recipe at recipes/sauces-rubs/julias-cranberry-sauce/ and is referenced below as an accompanying sauce. Source typo 'Combine four' (for 'flour') preserved verbatim. Source image fetched from Blima's Flickr (best available size 1024x768)."
 license: "CC-BY-4.0"
 rights:
   status: "original"
   source: ""
-  note: "Embedded secondary recipe 'Julia's Cranberry Sauce' is attributed by the author to 'Julia'."
+  note: ""
 verification:
   quantities_verified: true
   verified_by: "Claude Code (automated import); pending owner review"
@@ -69,32 +69,6 @@ This elegant coffee cake is a rich and incredibly satisfying, a medley of orange
 
 ![chicken and cake 002](images/orange-cranberry-coffee-cake-01.jpg)
 
----
+## Accompanying sauce
 
-## Julia's Cranberry Sauce (from the original post)
-
-> The original post includes this second, optional recipe verbatim. It is
-> preserved here for fidelity but is not part of the structured recipe fields
-> above.
-
-or...you can make Julia's Cranberry Sauce, so easy and so much better then the store bought...
-
-As requested, here is my favourite recipe for cranberry sauce. I usually make this for Thanksgiving, but it can be used in cakes, in frozen yogourt, or eaten as-is. It's very tasty, and super easy!
-
-**Ingredients:**
-
-- 1 cup brown sugar
-- 1 cup orange juice
-- 1 package fresh cranberries (12oz or 350g)
-- pinch cinnamon (or to taste)
-- pinch nutmeg (or to taste)
-- (optional) pinch cardamom
-
-1. Combine sugar and orange juice in pot over medium heat.
-2. When mixture is boiling, add cranberries. Bring back to a boil, then reduce heat.
-3. Simmer for 10 minutes or so, until cranberries start to pop.
-4. Allow to cool to room temperature. It will thicken as it cools. Refrigerate until use.
-
-Some recipes call for the addition of other ingredients, which might be interesting to shake things up a bit. These include: walnuts, pecans, blueberries, raisins, currants, allspice, orange zest
-
-Thank you Julia, we all love this recipe.
+or...you can make Julia's Cranberry Sauce, so easy and so much better then the store bought... — see the accompanying recipe: [Julia's Cranberry Sauce](../../sauces-rubs/julias-cranberry-sauce/index.md).
