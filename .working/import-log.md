@@ -311,3 +311,15 @@ to its standalone glaze/marinade, and each fork notes the dish(es) it came from.
   source defect (unnamed "(Japanese sweet rice wine)" = mirin).
 - Still pending (separate PRs): sweet/dessert glazes across Cakes and
   Cookies & Bars, per the owner's "all glazes" scope.
+
+## Component forks — Main Courses round 2 (12 recipes) — 2026-06-22
+
+Following the owner's expansion of the fork rule to rubs, sauces, salsa verde,
+and any accompanying component, extracted the remaining Main Courses components:
+`smoky-spice-rub` (shared by honey-barbecued-chicken + 2185), `sesame-salmon-spice-rub`,
+`saki-pan-sauce`, `soy-wasabi-sauce`, `balsamic-port-rosemary-sauce`,
+`wild-mushroom-and-shallot-sauce`, `salsa-verde`, `gremolata`,
+`black-bean-stir-fry-sauce`, `black-bean-garlic-paste`, `maple-chipotle-spice-rub`,
+`baked-chicken-legs-spice-rub`. Each remains inline in its parent dish and is
+cross-linked. All ingredients/steps verbatim subsets of the parent posts.
+Main Courses is now fully forked under the expanded rule.

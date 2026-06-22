@@ -60,6 +60,8 @@ When it's too cold to grill outside, you can mimic the flavor of barbecued chick
 
 *The sauce used here is also available as a standalone recipe: [Maple-Chipotle Barbecue Sauce](../../sauces-rubs/maple-chipotle-barbecue-sauce/index.md).*
 
+*The rub used here is also available as a standalone recipe: [Maple-Chipotle Spice Rub](../../sauces-rubs/maple-chipotle-spice-rub/index.md).*
+
 ## Ingredients
 
 - 1/2 cup ketchup

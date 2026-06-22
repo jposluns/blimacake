@@ -51,6 +51,8 @@ verification:
 
 ![Baked Chicken legs](images/baked-chicken-legs-01.webp)
 
+*The rub used here is also available as a standalone recipe: [Baked Chicken Legs Spice Rub](../../sauces-rubs/baked-chicken-legs-spice-rub/index.md).*
+
 ## Ingredients
 
 - 6 chicken legs

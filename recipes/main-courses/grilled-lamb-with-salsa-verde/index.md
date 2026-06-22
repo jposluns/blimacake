@@ -51,6 +51,8 @@ verification:
 
 ![Grilled Lamb with Salsa Verde](images/grilled-lamb-with-salsa-verde-01.jpg)
 
+*The salsa verde used here is also available as a standalone recipe: [Salsa Verde (for Grilled Lamb)](../../sauces-rubs/salsa-verde/index.md).*
+
 ## Ingredients
 
 - 1/4 cup salted capers, soaked for 30 minutes, drained, coarsely chopped

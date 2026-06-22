@@ -62,6 +62,8 @@ It is rubbed with a easy and fabulous spice paste and then basted with a tangy h
 
 *The glaze used here is also available as a standalone recipe: [Honey Barbecue Glaze](../../sauces-rubs/honey-barbecue-glaze/index.md).*
 
+*The rub used here is also available as a standalone recipe: [Smoky Spice Rub (for Chicken)](../../sauces-rubs/smoky-spice-rub/index.md).*
+
 ## Ingredients
 
 - 2 Tbs. olive oil

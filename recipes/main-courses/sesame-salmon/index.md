@@ -47,6 +47,10 @@ verification:
 
 This recipe is extremely simple using minimal ingredients. The saki creates an aromatic sauce that you can't get enough of when poured over your perfectly seared salmon. Serve with white rice for a great side.
 
+*The rub used here is also available as a standalone recipe: [Sesame Salmon Spice Rub](../../sauces-rubs/sesame-salmon-spice-rub/index.md).*
+
+*The pan sauce used here is also available as a standalone recipe: [Saki Pan Sauce](../../sauces-rubs/saki-pan-sauce/index.md).*
+
 ## Ingredients
 
 - 1 1/2 tbsp olive oil

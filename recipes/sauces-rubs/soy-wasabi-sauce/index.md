@@ -1,0 +1,52 @@
+---
+title: "Soy-Wasabi Sauce"
+slug: "soy-wasabi-sauce"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/salmon-with-soy-maple-and-wasabi/"
+wp_guid: "http://wordpress.blimacake.com/?p=561"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2 tablespoons soy sauce"
+  - "1/4 cup honey ( I used maple) didnt have honey"
+  - "1 tablespoon fresh lime juice"
+  - "2 teaspoons wasabi powder"
+  - "1 tablespoon water"
+steps:
+  - "Make sauces: Boil soy sauce, honey, and lime juice in a small saucepan, stirring frequently, until thickened, about 4 minutes."
+  - "Stir together wasabi powder and water in a small bowl, add to sauce."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from salmon with soy-maple and wasabi; the sauce also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Soy-Wasabi Sauce
+
+*A sauce forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [salmon with soy-maple and wasabi](../../main-courses/salmon-with-soy-maple-and-wasabi/index.md), where it is originally used.*
+
+## Ingredients
+
+- 2 tablespoons soy sauce
+- 1/4 cup honey ( I used maple) didnt have honey
+- 1 tablespoon fresh lime juice
+- 2 teaspoons wasabi powder
+- 1 tablespoon water
+
+## Method
+
+1. Make sauces: Boil soy sauce, honey, and lime juice in a small saucepan, stirring frequently, until thickened, about 4 minutes.
+2. Stir together wasabi powder and water in a small bowl, add to sauce.
