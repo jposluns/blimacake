@@ -1,0 +1,50 @@
+---
+title: "Frozen Raspberry Layer Cake"
+slug: "frozen-raspberry-layer-cake"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/frozen-raspberry-layer-cake/"
+wp_guid: "http://wordpress.blimacake.com/?p=308"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2 10 3/4-ounce frozen pound cakes, crusts removed, sliced into 1/4-inch-thick slices"
+  - "3 cups vanilla ice cream, slightly softened"
+  - "4 cups raspberry sorbet, slightly softened"
+  - "1 pint fresh raspberries, rinsed and picked over"
+  - "3 tablespoons Chambord or other raspberry-flavored liqueur"
+steps:
+  - "Prepare the pan: Trace and cut out a 9-inch circle from parchment paper and fit it into the bottom of a 9-inch springform pan. Cut out a 3- by 27-inch strip of parchment and fit around the inside of the pan. Tape to secure parchment paper and set aside."
+  - "Assemble the cake: Cover the bottom of the pan with a single layer of pound cake slices and spread the ice cream evenly over the cake. Freeze until ice cream hardens -- about 25 minutes. Spread 2 cups sorbet over the ice cream followed by another layer of pound cake slices. Return cake to the freezer for 10 minutes. Combine the raspberries and the Chambord together in a small bowl. Remove the cake pan from freezer and place the berries evenly over the cake. Top with a final layer of pound cake and the remaining sorbet. Wrap tightly with plastic wrap and freeze until firm -- at least 4 hours"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. No image in source."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Frozen Raspberry Layer Cake
+
+## Ingredients
+
+- 2 10 3/4-ounce frozen pound cakes, crusts removed, sliced into 1/4-inch-thick slices
+- 3 cups vanilla ice cream, slightly softened
+- 4 cups raspberry sorbet, slightly softened
+- 1 pint fresh raspberries, rinsed and picked over
+- 3 tablespoons Chambord or other raspberry-flavored liqueur
+
+## Directions
+
+1. Prepare the pan: Trace and cut out a 9-inch circle from parchment paper and fit it into the bottom of a 9-inch springform pan. Cut out a 3- by 27-inch strip of parchment and fit around the inside of the pan. Tape to secure parchment paper and set aside.
+2. Assemble the cake: Cover the bottom of the pan with a single layer of pound cake slices and spread the ice cream evenly over the cake. Freeze until ice cream hardens -- about 25 minutes. Spread 2 cups sorbet over the ice cream followed by another layer of pound cake slices. Return cake to the freezer for 10 minutes. Combine the raspberries and the Chambord together in a small bowl. Remove the cake pan from freezer and place the berries evenly over the cake. Top with a final layer of pound cake and the remaining sorbet. Wrap tightly with plastic wrap and freeze until firm -- at least 4 hours

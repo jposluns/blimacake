@@ -12,6 +12,10 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- Phase 1 **Cakes** category import (in progress): faithfully transcribed,
+  quote-verified recipes added in chunks. `monicas-cheesecake` is attributed to
+  Monica (`rights: third_party`); mojibake fractions/symbols in the WXR (e.g.
+  `peach-cake`) decoded to the intended characters.
 - Phase 1 full image download: ran `tools/download_media.py` over the whole
   export — 143 recipe images stored (EXIF stripped, `<slug>-NN.ext`), the
   homepage biscotti branding image saved to `assets/branding/`, and the full
