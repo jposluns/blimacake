@@ -19,6 +19,12 @@ Recipe imports are logged both here (summary) and in
   recorded by reference only (no binary); 17 Flickr images are gone upstream
   (deleted/private — verified 404 against a 200 control) so those recipes are
   imported text-only (an image can be added later).
+- Phase 1 categories completed: **Drinks** (3), **Muffins** (3), **Seafood**
+  (1), and **Pies** (8) imported with quote-verified text and their images.
+  Three pies (`berry-yogurt-pie`, `peach-blueberry-pie`,
+  `sour-cherry-pie-with-lattice-crust`) are text-only (Flickr images gone
+  upstream). `sour-cherry-crisp` was reassembled from broken WP Recipe Maker
+  markup to its rendered text (noted in the recipe).
 - Phase 1 Breads category completed: imported the remaining 8 Breads
   (`best-banana-bread`, `pizza-hut-style-pizza-dough`,
   `double-baked-crispsclone-of-raincoast-crisps`, `chalah-bread`,

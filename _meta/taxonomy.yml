@@ -25,12 +25,24 @@ categories:
   cakes:
     label: "Cakes"
     wp_categories: ["Cakes"]
+  drinks:
+    label: "Drinks"
+    wp_categories: ["Drinks"]
+  muffins:
+    label: "Muffins"
+    wp_categories: ["Muffins"]
+  pies:
+    label: "Pies"
+    wp_categories: ["Pies"]
   salads:
     label: "Salads"
     wp_categories: ["Salads"]
   sauces-rubs:
     label: "Sauces & Rubs"
     wp_categories: ["Sauces & Rubs"]
+  seafood:
+    label: "Seafood"
+    wp_categories: ["Seafood"]
 
 # Categories deliberately EXCLUDED from the archive (out of scope):
 excluded:

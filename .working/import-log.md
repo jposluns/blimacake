@@ -147,3 +147,23 @@ new-years-apple-challah from Batch 1). Text assembled faithfully from the WXR
 - Images: 1 (WordPress upload). rights: original.
 - Notes: ingredient lines preserve run-together 'NNunit' formatting; headnote/hydration note kept in body.
 ```
+
+## Batch 3 — 2026-06-22 (Drinks, Muffins, Seafood, Pies completed)
+
+Four categories completed (15 recipes). Text assembled faithfully from the WXR
+`content:encoded`; risky fields quote-verified and confirmed verbatim.
+
+```text
+Drinks (3): ginger-lemonade (img), sour-cherry-vodka-vishnyovka (img),
+  this-is-what-sunshine-tastes-like (no image in source).
+Muffins (3): apple-muffins-2 (img; '1 eggs' quirk preserved),
+  morning-glory-muffins (no image), sour-cream-bran-muffins (no image).
+Seafood (1): salmon-with-capers-and-dill (no embedded image in source).
+Pies (8): blueberry-ice-cream-pie (img), plum-torte (img),
+  raspberry-blueberry-pie-2 (img), graham-wafer-crust (no image),
+  berry-yogurt-pie / peach-blueberry-pie / sour-cherry-pie-with-lattice-crust
+  (Flickr images gone upstream -> text-only), sour-cherry-crisp (no image;
+  source used WP Recipe Maker markup, partly broken -> reassembled to rendered
+  text, noted in the recipe).
+All rights: original (no third-party citations in this batch).
+```
