@@ -1,0 +1,75 @@
+---
+title: "Raspberry Buttermilk  Bundt Cake"
+slug: "raspberry-buttermilk-bundt-cake"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/raspberry-buttermilk-bundt-cake/"
+wp_guid: "https://blimacake.com/?p=1465"
+original_date: "2011-07-08"
+imported_date: "2026-06-22"
+yield: ""
+prep_time: ""
+cook_time: "about 65-70 minutes"
+total_time: ""
+ingredients:
+  - "3/4 cup oil"
+  - "3/4 cup unsalted butter, softened"
+  - "2 cups granulated sugar"
+  - "6 eggs"
+  - "1 tablespoons pure vanilla"
+  - "4 cups all-purpose flour"
+  - "1/2 teaspoon salt"
+  - "4 1/2 teaspoons Baking Powder"
+  - "1/2 teaspoon baking soda"
+  - "1 cup buttermilk"
+  - "3-4 tablespoons raspberry jam and fresh raspberries, I used 1 cup."
+steps:
+  - "Preheat oven to 350 F. Generously spray a 12 cup Bundt pan with non-stick cooking spray. Place on a parchment paper lined baking sheet ( Just in Case) it is a big cake. Preheat oven to 350 F."
+  - "In a mixer bowl, blend the oil, butter and sugar very well. Add eggs, one at a time, and blend thoroughly after each addition. Stir in vanilla. Fold in flour, salt, baking powder and baking soda, add in buttermilk and blend into a smooth batter."
+  - "Pour 1/2 of batter into pan. Into the remaining batter, blend the raspberry jam to make a pink batter. Drizzle some raspberry jam on plain batter then add some fresh raspberries, I add a one cup because my raspberry bushes are all ripe, then top with the pink batter. I used 4 tablespoons of my homemade jam and it wasn’t pink enough for me. Swirl a bit with a knife to marbleize."
+  - "Bake, until top seems set and springs back when gently touched, about 65-70 minutes. Cool well before serving."
+images:
+  - file: "images/raspberry-buttermilk-bundt-cake-01.jpg"
+    alt: "Raspberry Cake"
+    caption: ""
+    source_url: "http://www.flickr.com/photos/8542000@N02/5916583330/"
+notes: "Imported from the WXR export and quote-verified against source. Source quirk '1 tablespoons' preserved verbatim. The author's closing remarks are preserved in the body. Source image fetched from Blima's Flickr."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Raspberry Buttermilk  Bundt Cake
+
+## Ingredients
+
+- 3/4 cup oil
+- 3/4 cup unsalted butter, softened
+- 2 cups granulated sugar
+- 6 eggs
+- 1 tablespoons pure vanilla
+- 4 cups all-purpose flour
+- 1/2 teaspoon salt
+- 4 1/2 teaspoons Baking Powder
+- 1/2 teaspoon baking soda
+- 1 cup buttermilk
+- 3-4 tablespoons raspberry jam and fresh raspberries, I used 1 cup.
+
+## Method
+
+1. Preheat oven to 350 F. Generously spray a 12 cup Bundt pan with non-stick cooking spray. Place on a parchment paper lined baking sheet ( Just in Case) it is a big cake. Preheat oven to 350 F.
+2. In a mixer bowl, blend the oil, butter and sugar very well. Add eggs, one at a time, and blend thoroughly after each addition. Stir in vanilla. Fold in flour, salt, baking powder and baking soda, add in buttermilk and blend into a smooth batter.
+3. Pour 1/2 of batter into pan. Into the remaining batter, blend the raspberry jam to make a pink batter. Drizzle some raspberry jam on plain batter then add some fresh raspberries, I add a one cup because my raspberry bushes are all ripe, then top with the pink batter. I used 4 tablespoons of my homemade jam and it wasn’t pink enough for me. Swirl a bit with a knife to marbleize.
+4. Bake, until top seems set and springs back when gently touched, about 65-70 minutes. Cool well before serving.
+
+I was pleasantly surprised by the simplicity of this recipe.   It also happens to be one of the fluffiest, most flavorful cakes I’ve ever eaten.  Thankfully, friends came over the night I made it and helped us work through this Otherwise, I would have consumed the whole thing myself.
+This is one of those desserts that will not disappoint.  I can pretty much guarantee it.
+
+![Raspberry Cake](images/raspberry-buttermilk-bundt-cake-01.jpg)

@@ -1,0 +1,86 @@
+---
+title: "Pear-Cranberry Crumble"
+slug: "pear-cranberry-crumble"
+author: "Blima Posluns"
+categories: ["Cakes"]
+tags: []
+source_url: "https://blimacake.com/pear-cranberry-crumble/"
+wp_guid: "http://wordpress.blimacake.com/?p=225"
+original_date: "2011-03-06"
+imported_date: "2026-06-22"
+yield: "Serves 8"
+prep_time: ""
+cook_time: "about 40 minutes"
+total_time: ""
+ingredients:
+  - "1 cup all-purpose flour"
+  - "3/4 cup old-fashioned (not quick cooking) oatmeal"
+  - "1/2 cup plus 2 tablespoons packed brown sugar"
+  - "Pinch of kosher salt"
+  - "13 tablespoons unsalted butter, cut into small pieces and well chilled"
+  - "5 cups peeled, sliced ripe pears"
+  - "3/4 cup dried cranberries, plumped in hot water"
+  - "2 tablespoons fresh lemon juice"
+  - "1/2 teaspoon vanilla extract"
+  - "1/2 teaspoon ground cinnamon"
+  - "1/2 cup sugar"
+  - "Pinch of kosher salt"
+  - "2 tablespoons all-purpose flour"
+steps:
+  - "In a stand mixer using the paddle attachment, combine the flour, oatmeal, brown sugar, and salt. Add the cold butter and mix on low speed until the topping just begins to come together and resembles large bits of chunky dough. (Do not mix so long that it comes together completely.)"
+  - "Transfer the topping to a shallow container, breaking it up a bit. Cover and refrigerate for at least 2 hours."
+  - "Heat the oven to 350°F"
+  - "Combine the pears, cranberries, lemon juice, vanilla, cinnamon, nutmeg, sugar, salt, and flour. Toss the ingredients lightly to coat evenly and pour into a 1 1/2 quart baking dish. Top with the crumble topping, breaking up any large clumps with your fingers and spreading it evenly. At this point, there may be areas that aren't completely covered with topping, but don't worry because it will spread a bit as it bakes."
+  - "Bake until the topping begins to brown and the filling is bubbling, about 40 minutes. Remove the crumble from the oven and let it cool somewhat before serving"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (crumble topping; filling) and quantity/unit lines that were split in the source were rejoined. SOURCE DEFECT flagged: the filling step lists 'nutmeg' but no nutmeg appears in the ingredient list — preserved verbatim and queued in review-todo. WXR mojibake '350Â°F' decoded. No image in source."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-22"
+---
+
+# Pear-Cranberry Crumble
+
+Serves 8
+
+You could also make the crumble in individual ramekins; just check on it sooner, as it will likely cook more quickly in the ramekins.
+
+## Ingredients
+
+### For the crumble topping
+
+- 1 cup all-purpose flour
+- 3/4 cup old-fashioned (not quick cooking) oatmeal
+- 1/2 cup plus 2 tablespoons packed brown sugar
+- Pinch of kosher salt
+- 13 tablespoons unsalted butter, cut into small pieces and well chilled
+
+### For the filling
+
+- 5 cups peeled, sliced ripe pears
+- 3/4 cup dried cranberries, plumped in hot water
+- 2 tablespoons fresh lemon juice
+- 1/2 teaspoon vanilla extract
+- 1/2 teaspoon ground cinnamon
+- 1/2 cup sugar
+- Pinch of kosher salt
+- 2 tablespoons all-purpose flour
+
+## Method
+
+### Make the crumble topping
+
+1. In a stand mixer using the paddle attachment, combine the flour, oatmeal, brown sugar, and salt. Add the cold butter and mix on low speed until the topping just begins to come together and resembles large bits of chunky dough. (Do not mix so long that it comes together completely.)
+2. Transfer the topping to a shallow container, breaking it up a bit. Cover and refrigerate for at least 2 hours.
+
+### Make the filling
+
+1. Heat the oven to 350°F
+2. Combine the pears, cranberries, lemon juice, vanilla, cinnamon, nutmeg, sugar, salt, and flour. Toss the ingredients lightly to coat evenly and pour into a 1 1/2 quart baking dish. Top with the crumble topping, breaking up any large clumps with your fingers and spreading it evenly. At this point, there may be areas that aren't completely covered with topping, but don't worry because it will spread a bit as it bakes.
+3. Bake until the topping begins to brown and the filling is bubbling, about 40 minutes. Remove the crumble from the oven and let it cool somewhat before serving
