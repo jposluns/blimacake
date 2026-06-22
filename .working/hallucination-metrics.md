@@ -22,6 +22,7 @@ in review).
 | Date | Recipe / Area | Class | Catch or Escape | Where caught | Notes |
 | --- | --- | --- | --- | --- | --- |
 | 2026-06-22 | — | — | — | — | Log initialised at Phase 0 scaffold. No entries yet. |
+| 2026-06-22 | Batch 1 (5 recipes) | — | n/a | import | No AI fidelity errors (no fabrication/omission/altered quantities) in the review batch. Three SOURCE-LEVEL issues were preserved-and-flagged (not AI errors, so not tallied): giardiniera garbled olive lines, peach-blueberry garbled peach line, peach-blueberry image gone upstream. See import-log Batch 1. |
 
 ## Running tally
 

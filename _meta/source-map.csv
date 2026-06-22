@@ -3,3 +3,8 @@ wp_guid,source_url,wp_categories,repo_path,imported_date,verified
 # WordPress post to its location in the archive so any recipe can be traced
 # back to (and re-verified against) the original. Lines beginning with '#' are
 # comments. Append rows on import; never delete a row (mark superseded ones in notes).
+http://wordpress.blimacake.com/?p=84,https://blimacake.com/new-years-apple-challah/,Breads,recipes/breads/new-years-apple-challah,2026-06-22,yes
+http://wordpress.blimacake.com/?p=116,https://blimacake.com/hot-italian-giardiniera/,Salads,recipes/salads/hot-italian-giardiniera,2026-06-22,yes
+http://wordpress.blimacake.com/?p=131,https://blimacake.com/black-bean-salad-with-pineapple/,Salads,recipes/salads/black-bean-salad-with-pineapple,2026-06-22,yes
+http://wordpress.blimacake.com/?p=132,https://blimacake.com/orange-cranberry-coffee-cake/,Cakes,recipes/cakes/orange-cranberry-coffee-cake,2026-06-22,yes
+http://wordpress.blimacake.com/?p=259,https://blimacake.com/peach-blueberry-cake/,Cakes,recipes/cakes/peach-blueberry-cake,2026-06-22,yes
