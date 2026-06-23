@@ -46,6 +46,8 @@ verification:
 
 # Lemon Yogurt Cake
 
+*The glaze used here is also available as a standalone recipe: [Lemon Glaze (Lemon Yogurt Cake)](../../desserts/lemon-yogurt-cake-glaze/index.md).*
+
 ## Ingredients
 
 - 1 1/2 cups all-purpose flour

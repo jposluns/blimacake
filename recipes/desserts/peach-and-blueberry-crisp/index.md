@@ -47,6 +47,8 @@ verification:
 
 # Peach and Blueberry Crisp
 
+*The crumble topping used here is also available as a standalone recipe: [Peach & Blueberry Crisp Pecan Crumble Topping](../../desserts/peach-and-blueberry-crisp-topping/index.md).*
+
 ## Ingredients
 
 - 6 peaches  pitted and cut into 1/2-inch thick wedges

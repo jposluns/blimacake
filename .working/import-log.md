@@ -359,3 +359,24 @@ ingredient list) and plain melt-and-drizzle chocolate coatings
 (chocolate-pecan-caramel-squares, brownie-bottom-cherry-cheesecake-squares).
 The pre-existing brownie-bottom butter/shortening source defect remains flagged
 in review-todo and preserved verbatim.
+
+## Component forks — smaller imported categories (9 recipes) — 2026-06-23
+
+Reviewed the smaller already-imported categories (Breads, Pies, Muffins, Drinks,
+Seafood) and the originally-imported Desserts posts for forkable accompaniments.
+Extracted 9 components, each kept inline in its parent and cross-linked both ways:
+
+- `blueberry-ice-cream-pie-blueberry-sauce` and `blueberry-ice-cream-pie-whipped-cream` (Desserts)
+- `sour-cherry-crisp-topping` and `peach-and-blueberry-crisp-topping` (crumble toppings → Desserts)
+- `lemon-pudding-cake-lemon-curd` (Desserts; distinct from the existing standalone `desserts/lemon-curd`)
+- `lemon-yogurt-cake-glaze` (Desserts)
+- `the-very-best-lemon-squares-filling` (Desserts)
+- `frozen-key-lime-pie-whipped-cream` (Desserts)
+- `salmon-capers-dill-marinade` (savory → Sauces & Rubs)
+
+All ingredients/steps are verbatim subsets of the parent posts (machine-verified).
+Not forked (no separable accompaniment): Breads (doughs, egg washes, the apple
+challah's integral apple filling), Muffins and Drinks (batters/blends), and the
+primary fillings/crusts of pies, tarts, crisps, cobbler, mousse, and tiramisu
+(main body, per the carve-out). The peach-crisp "vanilla cream"/"ice cream"
+serving-suggestion mismatch is a pre-existing minor source quirk left as-is.
