@@ -1,0 +1,74 @@
+---
+title: "Vegetable Lentil Soup"
+slug: "vegetable-lentil-soup"
+author: "Blima Posluns"
+categories: ["Soups"]
+tags: []
+source_url: "https://blimacake.com/vegetable-lentil-soup/"
+wp_guid: "https://blimacake.com/?p=2763"
+original_date: "2017-08-12"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2 tablespoons olive oil"
+  - "1 cup sweet potato (peeled and cubed)"
+  - "2 cups carrots (peeled and sliced)"
+  - "1 cup potato (chopped)"
+  - "2 cups celery (chopped)"
+  - "1 cup green lentils"
+  - "¾ cup yellow or green split peas (or a mix or just use more lentils)"
+  - "1 onion (chopped)"
+  - "4 cloves garlic (minced)"
+  - "8-10 cups vegetable or chicken broth"
+  - "1/2 teaspoon dried oregano"
+  - "1/2 teaspoon dried basil"
+  - "1 teaspoon salt (more to taste)"
+  - "1/2 teaspoon pepper"
+  - "2 cups kale or spinach (stems removed, chopped)"
+  - "1/2 cup parsley (chopped)"
+steps:
+  - "Heat oil olive in pot, add onions carrots and celery, cook for 5 minutes, add garlic, cook another minute, add rest of vegetables, cook another 5 minutes, add lentils and peas, add stock and spices, cook until peas and melted and lentils are tender about an hour."
+  - "Place about 2 cups of soup in a blender Pulse gently until semi-smooth and creamy-looking, Add back to the pot and stir to combine. Stir in the spinach and parsley. Turn the heat off and let all the flavours come together for a bit before serving. The taste gets better with time and so does the texture."
+  - "Season to taste and to really go next level, serve with crusty wheat bread and a little Parmesan cheese."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/WnVkbq) that is not an embedded image; not archived. Ingredient groupings: main; Add at the end."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Vegetable Lentil Soup
+
+## Ingredients
+
+- 2 tablespoons olive oil
+- 1 cup sweet potato (peeled and cubed)
+- 2 cups carrots (peeled and sliced)
+- 1 cup potato (chopped)
+- 2 cups celery (chopped)
+- 1 cup green lentils
+- ¾ cup yellow or green split peas (or a mix or just use more lentils)
+- 1 onion (chopped)
+- 4 cloves garlic (minced)
+- 8-10 cups vegetable or chicken broth
+- 1/2 teaspoon dried oregano
+- 1/2 teaspoon dried basil
+- 1 teaspoon salt (more to taste)
+- 1/2 teaspoon pepper
+- 2 cups kale or spinach (stems removed, chopped)
+- 1/2 cup parsley (chopped)
+
+## Method
+
+1. Heat oil olive in pot, add onions carrots and celery, cook for 5 minutes, add garlic, cook another minute, add rest of vegetables, cook another 5 minutes, add lentils and peas, add stock and spices, cook until peas and melted and lentils are tender about an hour.
+2. Place about 2 cups of soup in a blender Pulse gently until semi-smooth and creamy-looking, Add back to the pot and stir to combine. Stir in the spinach and parsley. Turn the heat off and let all the flavours come together for a bit before serving. The taste gets better with time and so does the texture.
+3. Season to taste and to really go next level, serve with crusty wheat bread and a little Parmesan cheese.

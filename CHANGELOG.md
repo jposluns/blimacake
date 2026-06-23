@@ -12,6 +12,17 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Soups category imported (14 recipes) + 2 component forks.** Imported all 14
+  Soups posts (`recipes/soups/`) from the WXR export, quote-verified verbatim, with
+  their available images; added the `soups` entry to `_meta/taxonomy.yml`. Extracted
+  2 savory sub-recipes → `recipes/sauces-rubs/` (a warm clam salad from the potato
+  soup, and grilled-cheese croutons from the tomato soup), each kept inline in its
+  parent and cross-linked both ways. `potato-soup-with-warm-clam-salad` (Michael
+  Chiarello), `tomato-soup-with-grilled-cheese-croutons` (Barefoot Contessa), and
+  `creamy-cream-less-cauliflower-soup` (America's Test Kitchen) carry `adapted`
+  attributions from their source headnotes. All ingredients/steps machine-verified
+  verbatim against the source.
+
 - **Side Dishes category imported (18 recipes) + 2 component forks.** Imported all
   18 Side Dishes posts (`recipes/side-dishes/`) from the WXR export, quote-verified
   verbatim, with their available images; added the `side-dishes` entry to
