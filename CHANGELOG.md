@@ -12,6 +12,9 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- Marked Phase 1 import complete in `.working/resume.md` (all 16 categories imported;
+  487 recipes; remaining work is owner review of flagged source defects).
+
 - **Breakfast & Brunch category imported (11 recipes) + 1 component fork.** Imported
   all 11 Breakfast & Brunch posts (`recipes/breakfast-brunch/`) from the WXR export,
   quote-verified verbatim, with their available images; added the `breakfast-brunch`
