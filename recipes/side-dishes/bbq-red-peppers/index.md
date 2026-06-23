@@ -19,7 +19,7 @@ ingredients:
   - "1/2 cup (120 ml) sugar"
   - "1/2 cup (120 ml) honey"
   - "1/2 cup (120 ml) corn syrup"
-  - "1 tesp. salt"
+  - "1 tsp. (5 ml) salt"
   - "1/4 cup (60 ml) veg. oil"
 steps:
   - "mix into 1 gallon (3.78 L) jar the following and add more honey to your taste."
@@ -48,7 +48,7 @@ verification:
 - 1/2 cup (120 ml) sugar
 - 1/2 cup (120 ml) honey
 - 1/2 cup (120 ml) corn syrup
-- 1 tesp. salt
+- 1 tsp. (5 ml) salt
 - 1/4 cup (60 ml) veg. oil
 
 ## Method

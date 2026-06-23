@@ -30,7 +30,7 @@ ingredients:
   - "1 cup (240 ml) whole milk"
   - "1 cup (240 ml) 35% cream"
   - "1/2 lb. (225 g) sweet unsalted butter"
-  - "4 Tbsps cut chives"
+  - "4 Tbsps (60 ml) cut chives"
   - "Salt, pepper"
 steps:
   - "Season meat with a generous amount of salt and pepper."
@@ -84,7 +84,7 @@ This is the best Sheppard's Pie we ever had, 5 out of 5 forks from this house, w
 - 1 cup (240 ml) whole milk
 - 1 cup (240 ml) 35% cream
 - 1/2 lb. (225 g) sweet unsalted butter
-- 4 Tbsps cut chives
+- 4 Tbsps (60 ml) cut chives
 - Salt, pepper
 
 ## Method

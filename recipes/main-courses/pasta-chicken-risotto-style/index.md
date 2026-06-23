@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 TBLSP Olive Oil, or a little more as needed"
+  - "2 TBLSP (30 ml) Olive Oil, or a little more as needed"
   - "1 small onion chopped"
-  - "1 TBLSP minced garlic"
+  - "1 TBLSP (15 ml) minced garlic"
   - "2 cups (480 ml) of crimini, shitake, baby bello, or buttom mushrooms trimmed and sliced"
   - "1/2 lb (225 g) cut pasta like penne"
   - "1/2 dry white wine ( or water if u like, but why?)"
@@ -53,9 +53,9 @@ TIP: This can be a meatless side dish if you prefer. Feel free to play with diff
 
 ## Ingredients
 
-- 2 TBLSP Olive Oil, or a little more as needed
+- 2 TBLSP (30 ml) Olive Oil, or a little more as needed
 - 1 small onion chopped
-- 1 TBLSP minced garlic
+- 1 TBLSP (15 ml) minced garlic
 - 2 cups (480 ml) of crimini, shitake, baby bello, or buttom mushrooms trimmed and sliced
 - 1/2 lb (225 g) cut pasta like penne
 - 1/2 dry white wine ( or water if u like, but why?)

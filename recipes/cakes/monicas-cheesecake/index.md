@@ -20,7 +20,7 @@ ingredients:
   - "1 c. (240 ml) sugar"
   - "1 can of E.D.Smith pie filling( I usually use raspberry)"
   - "1 small sour cream"
-  - "3/4 c.sugar"
+  - "3/4 c. (180 ml) sugar"
   - "1/2 tsp. (2.5 ml) vanilla"
 steps:
   - "Mix butter together with crumbs and press 2/3 of the mixture into the bottom of a 9 or 10 inch (25 cm) springform pan."
@@ -53,7 +53,7 @@ verification:
 - 1 c. (240 ml) sugar
 - 1 can of E.D.Smith pie filling( I usually use raspberry)
 - 1 small sour cream
-- 3/4 c.sugar
+- 3/4 c. (180 ml) sugar
 - 1/2 tsp. (2.5 ml) vanilla
 
 ## Method
