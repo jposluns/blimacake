@@ -66,14 +66,15 @@ def fmt_g(g):
     return f"{round_nice(g):g} g"
 
 # unit -> (kind, factor-to-base)   base: ml for volume, g for weight
-VOL = {'cup':240,'cups':240,'tablespoon':15,'tablespoons':15,'tbsp':15,'tbs':15,
-       'tbls':15,'teaspoon':5,'teaspoons':5,'tsp':5,'teasp':5,'pint':473,'pints':473,
+VOL = {'cup':240,'cups':240,'tablespoon':15,'tablespoons':15,'tbsp':15,'tbsps':15,
+       'tbls':15,'tblsp':15,'tbs':15,'teaspoon':5,'teaspoons':5,'tsp':5,'tsps':5,
+       'teasp':5,'pint':473,'pints':473,
        'pt':473,'quart':946,'quarts':946,'qt':946,'gallon':3785,'gallons':3785}
 WT  = {'ounce':28.35,'ounces':28.35,'oz':28.35,'pound':453.6,'pounds':453.6,
        'lb':453.6,'lbs':453.6,'stick':113,'sticks':113}
 
 QTY = r'\d+\s+\d+[/⁄]\d+|\d+\s*[½¼¾⅓⅔⅛⅜⅝⅞⅙⅚⅕]|\d+[/⁄]\d+|[½¼¾⅓⅔⅛⅜⅝⅞⅙⅚⅕]|\d+(?:\.\d+)?'
-UNIT = (r'cups?|tablespoons?|tbsp|tbs|tbls|teaspoons?|tsp|teasp|ounces?|oz|'
+UNIT = (r'cups?|tablespoons?|tbsps?|tblsp|tbs|tbls|teaspoons?|tsps?|teasp|ounces?|oz|'
         r'pounds?|lbs?|sticks?|pints?|pt|quarts?|qt|gallons?')
 SEP = r'\s*(?:to|–|—|-)\s*'
 

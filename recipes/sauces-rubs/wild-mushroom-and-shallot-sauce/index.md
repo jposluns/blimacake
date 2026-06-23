@@ -15,8 +15,8 @@ total_time: ""
 ingredients:
   - "3 oz (85 g) portabella or shiitake mushrooms diced"
   - "2 shallots, diced"
-  - "2 TBLSP butter"
-  - "2 TBLSP flour"
+  - "2 TBLSP (30 ml) butter"
+  - "2 TBLSP (30 ml) flour"
   - "2 cups (480 ml) beef broth"
 steps:
   - "Heat the butter in a saucepan. Add the mushrooms and shallots and cook until limp. Whisk in the flour and cook for 3 minutes. Whisk in the broth, bring to just a boil, reduce heat and simmer 20 minutes."
@@ -41,8 +41,8 @@ verification:
 
 - 3 oz (85 g) portabella or shiitake mushrooms diced
 - 2 shallots, diced
-- 2 TBLSP butter
-- 2 TBLSP flour
+- 2 TBLSP (30 ml) butter
+- 2 TBLSP (30 ml) flour
 - 2 cups (480 ml) beef broth
 
 ## Method

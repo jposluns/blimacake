@@ -10,6 +10,21 @@ Recipe imports are logged both here (summary) and in
 
 ## [Unreleased]
 
+### Fixed
+
+- **Corrected clear measurement defects + widened the converter (curation phase).**
+  Added `tools/fix_measurement_defects.py` (explicit allowlist, idempotent) and
+  corrected three unambiguous source unit defects: `teasoons`→`teaspoons`
+  (`blueberry-lemon-crumble-cake`), `tesp.`→`tsp.` (`bbq-red-peppers`), and the
+  glued `c.sugar`→`c. sugar` (`monicas-cheesecake`). In each case the unit was
+  present and the reading certain — no value was invented. Also taught
+  `tools/add_measurements.py` four valid-but-unrecognised abbreviations
+  (`TBLSP`/`tblsp`, `Tbsps`, `tsps`) so those recipes' amounts now carry metric
+  conversions. Genuinely ambiguous missing-unit ingredients (e.g.
+  `olive-oil-cake-2`, `coffee-cake`) were left flagged in
+  `.working/review-todo.md`, not guessed (ADR 0002 §2). Logged in
+  `.working/hallucination-metrics.md`.
+
 ### Added
 
 - **Controlled tags on every recipe + a tag index (curation phase).** Added a

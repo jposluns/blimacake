@@ -17,7 +17,7 @@ ingredients:
   - "1 cup (240 ml) sugar"
   - "2 large eggs"
   - "1 teaspoon (5 ml) vanilla extract"
-  - "2 teasoons lemon juice"
+  - "2 teaspoons (10 ml) lemon juice"
   - "2 cups (480 ml) all-purpose flour"
   - "1 teaspoon (5 ml) baking powder"
   - "1 teaspoon (5 ml) baking soda"
@@ -41,7 +41,7 @@ steps:
   - "Assemble and Bake: Spread half of the batter into the prepared pan. Sprinkle with a layer of the streusel. Top with remaining batter, then top with another layer of streusel. Bake for approximately 55 minutes. Cake will be done when golden brown, sides of cake pull away slightly from edge of pan and toothpick inserted in center comes out clean. Remove pan from oven and cool on a rack for 45 minutes. Unmold onto rack streusel side down and allow to cool completely. Then invert, streusel side up onto a cake plate. Serve dusted with confectioners sugar or with blueberry sauce."
   - "Sauce: In a saucepan over medium low heat add blueberries, sugar mixed with cornstarch, vanilla bean seeds and lemon juice. Heat to a boil, stirring occasionally. Cool completely. Serve with cake, over ice cream"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (Cake; Streusel Topping; Blueberry Sauce). Source typo '2 teasoons' preserved verbatim. No image in source."
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (Cake; Streusel Topping; Blueberry Sauce). Source typo '2 teasoons' corrected to '2 teaspoons' in the curation phase (clear unit misspelling; ADR 0002). No image in source."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -67,7 +67,7 @@ verification:
 - 1 cup (240 ml) sugar
 - 2 large eggs
 - 1 teaspoon (5 ml) vanilla extract
-- 2 teasoons lemon juice
+- 2 teaspoons (10 ml) lemon juice
 - 2 cups (480 ml) all-purpose flour
 - 1 teaspoon (5 ml) baking powder
 - 1 teaspoon (5 ml) baking soda
