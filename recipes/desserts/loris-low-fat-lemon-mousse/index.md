@@ -13,7 +13,7 @@ prep_time: ""
 cook_time: "5 to 7 min"
 total_time: ""
 ingredients:
-  - "1 1/2 graham cracker crumbs"
+  - "1 1/2 cups (360 ml) graham cracker crumbs"
   - "3 tbsp. (45 ml) margarine, melted"
   - "3 tbsp (45 ml) orange juice"
   - "2 tbsp (30 ml) sugar"
@@ -28,7 +28,7 @@ steps:
   - "In a mixmaster beat chilled milk with the juice of a lemon untill soft peaks form, about 5 min."
   - "In another bowl using mixmaster beat up jello mixture until light and blended. Pour jello mixture into bowl of whipped milk mixture and fold together well using mixmaster at low speed untill all blended, pour over crumb base. Sprinkle with reserved crumbs. refrigerate for 6 to 8 hours before serving."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Graham Wafer Crust; Mousse Mixture) and quirks (e.g. '1 1/2 graham cracker crumbs' as written). The author's closing remarks are preserved in the body. No image in source."
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Graham Wafer Crust; Mousse Mixture). CURATION (ADR 0002): the source's '1 1/2 graham cracker crumbs' was missing its unit; filled to '1 1/2 cups' by best inference (graham-cracker crumbs for a crust are measured in cups) at the owner's direction — no published original was available to cross-reference. The author's closing remarks are preserved in the body. No image in source."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -46,7 +46,7 @@ verification:
 
 ### Graham Wafer Crust
 
-- 1 1/2 graham cracker crumbs
+- 1 1/2 cups (360 ml) graham cracker crumbs
 - 3 tbsp. (45 ml) margarine, melted
 - 3 tbsp (45 ml) orange juice
 - 2 tbsp (30 ml) sugar

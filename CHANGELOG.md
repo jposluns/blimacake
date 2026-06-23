@@ -343,6 +343,16 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **Filled the last missing units by owner-approved inference (curation phase).**
+  The three missing-unit ingredients with no confirmable original and no
+  recipe-internal anchor were filled with the conventional unit at the owner's
+  direction (rather than left flagged): `flourless-chocolate-cake` `½ granulated
+  sugar`→`½ cup`, Lori's lemon mousse `1 1/2 graham cracker crumbs`→`1 1/2 cups`,
+  `pasta-chicken-risotto-style` `1/2 dry white wine`→`1/2 cup`. Each is labelled an
+  explicit `Inference:` in `tools/fix_measurement_defects.py` and the recipe notes
+  (owner-approved, not source-verified). `review-todo.md`,
+  `hallucination-metrics.md` updated.
+
 - **Filled missing measurement units from original sources (curation phase).** For
   ingredients that had a quantity but no unit, took each unit from the recipe's
   **published original** or unambiguous **recipe-internal** evidence — never guessed

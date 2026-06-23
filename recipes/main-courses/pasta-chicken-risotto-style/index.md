@@ -18,7 +18,7 @@ ingredients:
   - "1 TBLSP (15 ml) minced garlic"
   - "2 cups (480 ml) of crimini, shitake, baby bello, or buttom mushrooms trimmed and sliced"
   - "1/2 lb (225 g) cut pasta like penne"
-  - "1/2 dry white wine ( or water if u like, but why?)"
+  - "1/2 cup (120 ml) dry white wine ( or water if u like, but why?)"
   - "3-4 cups (720–960 ml) chicken broth"
   - "2 chicken thighs ( or breasts) bite sized diced"
   - "salt & pepper"
@@ -31,7 +31,7 @@ steps:
   - "Begin tasting pasta about 10 minutes in. You are looking for tender, but al dente, to the tooth crunch:) When pasta is on its last liquid addition, add chicken pieces and cook until white inside when cut ( 3-4 min)"
   - "Adjust seasonings, garnish with parsley, and serve with cheese."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. "
+notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): the source's '1/2 dry white wine' was missing its unit; filled to '1/2 cup' by best inference (wine to deglaze a risotto-style pan is measured in cups) at the owner's direction."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -58,7 +58,7 @@ TIP: This can be a meatless side dish if you prefer. Feel free to play with diff
 - 1 TBLSP (15 ml) minced garlic
 - 2 cups (480 ml) of crimini, shitake, baby bello, or buttom mushrooms trimmed and sliced
 - 1/2 lb (225 g) cut pasta like penne
-- 1/2 dry white wine ( or water if u like, but why?)
+- 1/2 cup (120 ml) dry white wine ( or water if u like, but why?)
 - 3-4 cups (720–960 ml) chicken broth
 - 2 chicken thighs ( or breasts) bite sized diced
 - salt & pepper

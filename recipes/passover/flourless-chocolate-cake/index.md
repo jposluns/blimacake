@@ -16,7 +16,7 @@ ingredients:
   - "10 ounces (280 g)  bittersweet chocolate"
   - "1/3 cup (80 ml) water"
   - "5 large eggs"
-  - "½ granulated sugar"
+  - "½ cup (120 ml) granulated sugar"
   - "¼ teaspoon (1 ml) salt"
   - "2/3 cup (160 ml) heavy cream"
   - "3 ounces (85 g) bittersweet chocolate, coarsely chopped"
@@ -43,7 +43,7 @@ images:
     alt: "Passover desserts 002"
     caption: ""
     source_url: "https://www.flickr.com/photos/8542000@N02/8527272819"
-notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr. Ingredient groupings: Flourless Chocolate Cake; Chocolate Glaze; Milk Chocolate Drizzle."
+notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr. Ingredient groupings: Flourless Chocolate Cake; Chocolate Glaze; Milk Chocolate Drizzle. CURATION (ADR 0002): the source's '½ granulated sugar' was missing its unit; filled to '½ cup' by best inference (sugar by volume in a cake is measured in cups) at the owner's direction — no authoritative published original could be confirmed (flourless-cake sugar varies ½–1 cup across versions)."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -66,7 +66,7 @@ verification:
 - 10 ounces (280 g)  bittersweet chocolate
 - 1/3 cup (80 ml) water
 - 5 large eggs
-- ½ granulated sugar
+- ½ cup (120 ml) granulated sugar
 - ¼ teaspoon (1 ml) salt
 - 2/3 cup (160 ml) heavy cream
 - 3 ounces (85 g) bittersweet chocolate, coarsely chopped
