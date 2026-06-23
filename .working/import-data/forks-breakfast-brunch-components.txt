@@ -1,0 +1,13 @@
+@@sticky-bun-cinnamon-filling
+.dir: desserts
+.catname: Desserts
+.title: Cinnamon-Pecan Sticky Bun Filling
+.source_of: sticky-cinnamon-buns
+.kind: filling
+.ings
+1 cup unsalted butter, room temperature
+1 cup brown sugar
+1 tbsp cinnamon
+1 cup pecans or walnuts
+.steps
+Combine butter, sugar and cinnamon . Chop pecans and add to mixture.

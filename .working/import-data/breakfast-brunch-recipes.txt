@@ -1,0 +1,241 @@
+@@hot-pepper-jelly
+.dir: breakfast-brunch
+.catname: Breakfast & Brunch
+.yield: Makes about 7 cups
+.ings
+3 large red bell peppers
+1 large green bell peppers
+6 1/2 cups sugar
+1 1/2 cups cider vinegar
+2 teaspoon dried hot red pepper flakes
+9 ounces liquid pectin
+.steps
+Cut the bell peppers into 1-inch pieces and in a food processor chop them vety fine. Transfer the chopped peppers to a deep kettle, ad the sugar, the vinegar, and the red pepper flakes, and bring the mixture to a boil, stirring until the sugar is dissolved. Stir in the pectin and boil the mixture over moderately high heat, stirring, until it reaches the jelly stage (222°F. on a candy thermometer). Transfer the jelly to sterilizes Mason-type jars (sterilizing procedure below), filling the jars to within 1/4 inch of the tops, wipe the rims with a dampened towel, and seal the jars. The jelly keeps, sealed, in a cool dark place indefinitely. Serve the jelly as a condiment with grilled meats or with cream cheese on crackers.
+.tail
+To Sterilize Jars and Glasses For Pickling and Preserving:
+Wash the jars in hot suds and rinse them in scalding water. Put the jars in a kettle and cover them with hot water. Bring the water to a boil, covered, and boil the jars for 15 minutes from the time that steam emerges from the kettle. Turn off the heat and let the jars stand in the hot water. Just before they are to be filled invert the jars onto a kitchen towel to dry. (The jars should be filled while they are still hot.) Sterilize the jar lids for 5 minutes, or according to the manufacturer's instructions.
+
+@@perfect-pancakes
+.dir: breakfast-brunch
+.catname: Breakfast & Brunch
+.ings
+1 1/2 cups all-purpose flour
+3 tablespoons sugar
+2 teaspoons baking powder
+1 teaspoons salt
+1/2 cup plain yogurt
+3/4 cup milk
+2 extra-large eggs
+1 teaspoon pure vanilla extract
+Unsalted butter
+Pure maple syrup
+.steps
+In a medium bowl, sift together the flour, sugar, baking powder, and salt. Whisk together the yougurt, milk, eggs and vanilla. Add the wet ingredients to the dry ones, mixing only until combined.
+Melt 1 tablespoon of butter in a large skillet over medium-low heat until it bubbles. Ladle the pancake batter into the pan. Cook for 2 to 3 minutes, until bubbles appear on top and the underside is nicely browned. Flip the pancakes and then cook for another minute, until browned. Wipe out the pan with a paper towel, add more butter to the pan, and continue cooking pancakes until all the batter is used. Serve with maple syrup.
+
+@@blueberry-buttermilk-pancakes
+.dir: breakfast-brunch
+.catname: Breakfast & Brunch
+.ings
+2 cups flour
+1/4 cup sugar
+2 1/4 tsp baking powder
+1/2 tsp baking soda
+1/2 tsp salt
+2 x eggs
+2 cups buttermilk
+1/4 cup melted unsalted butter, plus some for frying
+1 cup blueberries, fresh or frozen
+.steps
+In a large bowl sift together the flour, sugar, baking powder, baking soda and salt.
+Beat the eggs with the buttermilk and melted butter.
+Combine the dry and the wet ingredients into a lumpy batter, being careful not to overmix.
+Heat some butter in a skillet.
+Spoon 1/3 cup of batter into the skillet and sprinkle the top with some of the blueberries.
+Cook for 2 to 3 minutes on each side.
+Serve with your favorite topping and maple syrup
+
+@@moms-granola
+.dir: breakfast-brunch
+.catname: Breakfast & Brunch
+.source_of: mom%e2%80%99s-granola
+.notes: Imported under the slug `moms-granola`; the original WordPress slug URL-encodes a curly apostrophe (`mom%e2%80%99s-granola`) and is preserved in `source_url`.
+.ings
+3 cups large flake oatmeal, (not quick cooking)
+¼ cup chopped pecans
+¼ cup slivered almonds
+¼ cup sunflower seeds
+¼ cup dried cranberries
+¼ cup pumpkin seeds
+¼ cup raisins or currents
+¼ cup coconut
+½ teaspoon cinnamon (optional)
+½ cup honey or maple syrup
+¼ cup vegetable oil.
+.steps
+Combine all ingredients except dried fruit, oil and honey in a large bowl
+Heat honey and oil together till warm, Not hot and pour over mixture, mix well, spread on a parchment lined cookie sheet and bake @ 325 deg until toasted, 15 – 20 min depending on your oven. Stir every 10 min,  when done add the dried fruit.
+
+@@sticky-cinnamon-buns
+.dir: breakfast-brunch
+.catname: Breakfast & Brunch
+.yield: 12
+.groups: Sticky Bun Dough; Sticky Bun Filling
+.ings
+2 tsp dry active yeast
+4 tbsp warm water
+1/2 cup milk, room temperature
+1 egg, room temperature
+2 tbsp sugar
+2 1/2 cups all purpose flour
+1/2 tsp salt
+1/2 cup unsalted butter, room temperature
+1/2 cup cream cheese
+1 cup unsalted butter, room temperature
+1 cup brown sugar
+1 tbsp cinnamon
+1 cup pecans or walnuts
+.steps
+Using a mixer, dissolve yeast in water and allow to sit for 5 minutes.
+Add milk, egg and sugar and blend. Add flour and salt and mix for 1 minute to combine. Add butter and cream cheese and knead for 5 minutes on medium speed.
+Place dough in a lightly oiled bowl, cover and let rest 1 hour.
+Combine butter, sugar and cinnamon . Chop pecans and add to mixture.
+Spread half of the filling in a 9-by-13 inch baking pan.
+Preheat oven to 350 F.
+On a lightly floured surface, roll out dough into a rectangle 1/2- inch thick.
+Spread remaining filling over the dough and roll up lengthwise. Slice dough into 12 equal portions and arrange them in baking pan, leaving some room between buns. Allow to rise for 1/2 hour. Bake 30 minutes.
+
+@@hash-brown-potatoes
+.dir: breakfast-brunch
+.catname: Breakfast & Brunch
+.flickr: https://flic.kr/p/GZzr3N
+.ings
+2 tablespoons unsalted butter
+2 tablespoons olive oil
+1 1/2 pounds russet potatoes, peeled and 1/2-inch diced
+1 1/2 cups chopped yellow onions (2 onions)
+2 teaspoons kosher salt
+1 teaspoon freshly ground black pepper
+2 tablespoons minced fresh flat-leaf parsley
+2 tablespoons minced scallions (white and green parts)
+.steps
+Melt the butter with olive oil in a large (10 to 12-inch) saute pan. Add the potatoes, onions, salt, and pepper and cook over medium-low heat for  25 minutes, turning occasionally with a flat spatula, until the potatoes are evenly browned and cooked through. (Allow the potatoes to cook for 5 minutes before turning.) Turn off the heat and add the parsley and scallions. Serve hot.
+
+@@prune-cake
+.dir: breakfast-brunch
+.catname: Breakfast & Brunch
+.flickr: https://flic.kr/p/SnTprT
+.groups: Cake; Honey Glaze; Prune Puree
+.ings
+2 cups  unbleached all-purpose flour
+1 teaspoon  baking soda
+1 teaspoon baking powder
+1/4 teaspoon salt
+1 cup prune purée
+1/2 cup  plain yogurt
+1/4 cup  unsalted butter, softened
+1/4 cup canola oil
+3/4 cup  brown sugar
+1 teaspoon  vanilla extract
+2 eggs
+1 cup  walnuts, chopped and toasted
+3/4 cup  dried prunes, pitted and diced
+1/4 cup  honey
+1/4 cup icing sugar
+2 tablespoons  butter
+1  cup lightly packed pitted prunes
+1 cup water
+.steps
+With the rack in the middle position, preheat the oven to350 °F. Line the bottom of a  (8-inch) springform pan or 9x5 loaf pan.
+In a bowl, combine the flour, baking soda, baking powder, salt, and cinnamon. Set aside.
+In another bowl, combine the prune purée and yogurt. Set aside.
+In another bowl, cream the butter with the oil, brown sugar, and vanilla with an electric mixer. Add the eggs, one at a time, beating until smooth. At low speed, add the dry ingredients alternately with the yogurt mixture. With a spatula, stir in the walnuts and prunes.
+Pour the batter into the prepared pan. Bake for about 45 - 50 minutes or until a toothpick inserted in the centre of the cake comes out clean. Let cool. Unmould and cool completely on a rack.
+In a blender, purée the prunes with the water.
+
+@@lemon-blueberry-yogurt-loaf
+.dir: breakfast-brunch
+.catname: Breakfast & Brunch
+.ings
+1 1/2 cups + 1 tablespoon all-purpose flour (if you're skipping the fruit, you can also skip the last tablespoon of flour)
+2 teaspoons baking powder
+1/2 teaspoon kosher salt
+1 cup plain whole-milk yogurt
+1 cup plus 1 tablespoon sugar
+3 extra-large eggs
+2 teaspoons grated lemon zest (approximately 2 lemons)
+1/2 teaspoon pure vanilla extract
+1/2 cup vegetable oil
+1 1/2 cups blueberries, fresh or frozen, thawed and rinsed (miniature wild blueberries are great for this, and pose the least risk of sinking)
+1/3 cup freshly squeezed lemon juice
+.steps
+Preheat the oven to 350 degrees F. Grease an 8 1/2 by 4 1/4 by 2 1/2-inch loaf pan. Line the bottom with parchment paper. Grease and flour the pan. Sift together 1 1/2 cups flour, baking powder, and salt into 1 bowl. In another bowl, whisk together the yogurt, 1 cup sugar, the eggs, lemon zest, vanilla and oil. Slowly whisk the dry ingredients into the wet ingredients. Mix the blueberries with the remaining tablespoon of flour, and fold them very gently into the batter. Pour the batter into the prepared pan and bake for about 50 (+) minutes, or until a cake tester placed in the center of the loaf comes out clean. Meanwhile, cook the 1/3 cup lemon juice and remaining 1 tablespoon sugar in a small pan until the sugar dissolves and the mixture is clear. Set aside. When the cake is done, allow it to cool in the pan for 10 minutes before flipping out onto a cooling rack. Carefully place on a baking rack over a sheet pan. While the cake is still warm, pour the lemon-sugar mixture over the cake and allow it to soak in (a pastry brush works great for this, as does using a toothpick to make tiny holes that draw the syrup in better). Cool.
+
+@@blueberry-muffins
+.dir: breakfast-brunch
+.catname: Breakfast & Brunch
+.yield: Makes 18 muffins (or 12 large bakery style muffins)
+.rights: adapted|Joanne Chang|Source headnote credits Flour Bakery's (Joanne Chang) blueberry muffin recipe.
+.headnote
+I got this recipe online for Flour Bakery’s Blueberry Muffin recipe. I don’t yet have any of Joanne Chang’s cookbooks, but rest assured, I will  be getting them soon.
+.ings
+3 1/2 cups unbleached all-purpose flour
+4 teaspoons baking powder
+1/2 teaspoon baking soda
+1/2 teaspoon salt
+1 1/3 cups granulated sugar
+5 ounces butter melted and cooled slightly
+1 cup whole milk
+1 teaspoon vanilla
+1 teaspoon lemon zest
+1 cup sour cream
+2 large egg at room temperature
+1 large egg yolk
+2 cups  fresh or frozen blueberries
+.steps
+Preheat oven to 350 degrees F. Grease 18 muffins cups or line with paper liners.
+In a large mixing bowl, sift together the flour, baking powder, baking soda and salt; mix well.
+In a medium mixing bowl, whisk together the sugar, butter, milk, vanilla, lemon zest, sour cream, eggs and yolk.
+Pour the wet ingredients into the dry and fold gently with a rubber spatula until the dry ingredients are mostly moistened. The batter will be lumpy and there will be streaks of flour. Add blueberries
+Using a measuring spoon for scooping, scoop batter into tins. It should be slightly stiff and go up and over the top by about 3/4 inch. Bake for 30-35 minutes. Let the tin cool on a rack for 15 to 20 minutes.
+
+@@blueberry-ricotta-breakfast-cake
+.dir: breakfast-brunch
+.catname: Breakfast & Brunch
+.rights: adapted|Ina Garten|Source headnote: "by Ina Garten".
+.headnote
+Everyone who makes this cake can’t believe how easy it is! The ricotta and sour cream keep the cake moist and the blueberries and lemon zest give it lots of flavor. Even if you’re having breakfast for dinner, you still need to have dessert, right?
+.ings
+10 tablespoons (1 1/4 sticks) unsalted butter, at room temperature
+1 cup granulated sugar
+3 extra-large eggs, at room temperature
+1 cup whole-milk ricotta
+2 tablespoons sour cream
+1 teaspoon pure vanilla extract, such as Nielsen-Massey
+1 teaspoon grated lemon zest
+1 1/4 cups all-purpose flour
+1 tablespoon baking powder
+Kosher salt
+12 ounces fresh blueberries (1 pint), divided
+Sifted confectioners’ sugar, for dusting
+.steps
+Preheat the oven to 350 degrees F. Grease and flour a 9-inch round springform pan, shaking out any excess flour.
+Place the butter and granulated sugar in the bowl of an electric mixer fitted with the paddle attachment and beat on medium speed for 3 minutes, until light and fluffy, scraping down the sides of the bowl as needed. With the mixer on low, add the eggs one at time, mixing until combined. Add the ricotta, sour cream, vanilla, and lemon zest and mix well. (The batter will look curdled.)
+In a small bowl, stir together the flour, baking powder, and 1 teaspoon salt. With the mixer on low, slowly add the dry ingredients to the batter, mixing just until incorporated. With a rubber spatula, fold 8 ounces of the blueberries into the batter. Transfer the batter to the prepared springform pan and smooth the top. Scatter the remaining 4 ounces of blueberries on the cake, pressing them lightly.
+Bake for 45 to 55 minutes, until a toothpick inserted in the center comes out clean. Transfer to a wire rack and allow to cool for 15 minutes. When ready to serve, remove the sides of the pan and lightly dust the top with the confectioners’ sugar. Serve warm or at room temperature.
+
+@@ginger-lemon-jam
+.dir: breakfast-brunch
+.catname: Breakfast & Brunch
+.headnote
+A sweet and spicy jam that is perfect with savory dishes.
+.ings
+2 cups grated ginger
+2 cups water
+Juice and zest from 2 lemons
+2 cups sugar
+.steps
+Wash, peel, and grate ginger into fine threads.  Peeling ginger is easiest with the edge of a spoon. Place ginger into a heavy bottomed 2 quart saucepan.
+Add water, lemon juice and zest.  Stir in sugar until it is fully dissolved.
+Put pan over medium heat and  bring to a rapid boil.   Cook till jam reaches 220°F on a candy thermometer.
+Remove from heat and skim off any foam, until the surface of the jam is clear.

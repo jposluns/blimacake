@@ -12,6 +12,18 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Breakfast & Brunch category imported (11 recipes) + 1 component fork.** Imported
+  all 11 Breakfast & Brunch posts (`recipes/breakfast-brunch/`) from the WXR export,
+  quote-verified verbatim, with their available images; added the `breakfast-brunch`
+  entry to `_meta/taxonomy.yml`. **This completes the Phase 1 category imports — all
+  16 recipe categories are now imported.** Extracted 1 component → `recipes/desserts/`
+  (the cinnamon-pecan sticky-bun filling), kept inline in its parent and cross-linked.
+  The `mom's granola` post (WordPress slug URL-encodes a curly apostrophe) was
+  imported under the clean ASCII slug `moms-granola`, with its image renamed to match
+  and the original slug preserved in `source_url`. `blueberry-ricotta-breakfast-cake`
+  (Ina Garten) and `blueberry-muffins` (Joanne Chang / Flour Bakery) carry `adapted`
+  attributions. All ingredients/steps machine-verified verbatim against the source.
+
 - **Sauces & Rubs category imported (12 recipes).** Imported the 12 actual Sauces &
   Rubs category posts (`recipes/sauces-rubs/`) from the WXR export, quote-verified
   verbatim — BBQ sauces, a piri-piri sauce, butterscotch sauce, apple butter, two

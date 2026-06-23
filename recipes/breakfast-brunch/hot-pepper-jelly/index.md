@@ -1,0 +1,54 @@
+---
+title: "Hot Pepper Jelly"
+slug: "hot-pepper-jelly"
+author: "Blima Posluns"
+categories: ["Breakfast & Brunch"]
+tags: []
+source_url: "https://blimacake.com/hot-pepper-jelly/"
+wp_guid: "http://wordpress.blimacake.com/?p=348"
+original_date: "2011-03-06"
+imported_date: "2026-06-23"
+yield: "Makes about 7 cups"
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "3 large red bell peppers"
+  - "1 large green bell peppers"
+  - "6 1/2 cups sugar"
+  - "1 1/2 cups cider vinegar"
+  - "2 teaspoon dried hot red pepper flakes"
+  - "9 ounces liquid pectin"
+steps:
+  - "Cut the bell peppers into 1-inch pieces and in a food processor chop them vety fine. Transfer the chopped peppers to a deep kettle, ad the sugar, the vinegar, and the red pepper flakes, and bring the mixture to a boil, stirring until the sugar is dissolved. Stir in the pectin and boil the mixture over moderately high heat, stirring, until it reaches the jelly stage (222°F. on a candy thermometer). Transfer the jelly to sterilizes Mason-type jars (sterilizing procedure below), filling the jars to within 1/4 inch of the tops, wipe the rims with a dampened towel, and seal the jars. The jelly keeps, sealed, in a cool dark place indefinitely. Serve the jelly as a condiment with grilled meats or with cream cheese on crackers."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. "
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Hot Pepper Jelly
+
+## Ingredients
+
+- 3 large red bell peppers
+- 1 large green bell peppers
+- 6 1/2 cups sugar
+- 1 1/2 cups cider vinegar
+- 2 teaspoon dried hot red pepper flakes
+- 9 ounces liquid pectin
+
+## Method
+
+1. Cut the bell peppers into 1-inch pieces and in a food processor chop them vety fine. Transfer the chopped peppers to a deep kettle, ad the sugar, the vinegar, and the red pepper flakes, and bring the mixture to a boil, stirring until the sugar is dissolved. Stir in the pectin and boil the mixture over moderately high heat, stirring, until it reaches the jelly stage (222°F. on a candy thermometer). Transfer the jelly to sterilizes Mason-type jars (sterilizing procedure below), filling the jars to within 1/4 inch of the tops, wipe the rims with a dampened towel, and seal the jars. The jelly keeps, sealed, in a cool dark place indefinitely. Serve the jelly as a condiment with grilled meats or with cream cheese on crackers.
+
+To Sterilize Jars and Glasses For Pickling and Preserving:
+
+Wash the jars in hot suds and rinse them in scalding water. Put the jars in a kettle and cover them with hot water. Bring the water to a boil, covered, and boil the jars for 15 minutes from the time that steam emerges from the kettle. Turn off the heat and let the jars stand in the hot water. Just before they are to be filled invert the jars onto a kitchen towel to dry. (The jars should be filled while they are still hot.) Sterilize the jar lids for 5 minutes, or according to the manufacturer's instructions.
