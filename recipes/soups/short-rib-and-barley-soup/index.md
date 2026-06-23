@@ -13,21 +13,21 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 pounds boneless beef short ribs, cut into 1-inch chunks"
+  - "2 pounds (910 g) boneless beef short ribs, cut into 1-inch (3 cm) chunks"
   - "Kosher salt and freshly ground black pepper"
-  - "2 tablespoons canola oil"
-  - "2 medium carrots, split in half and sliced into 1/2-inch chunks"
-  - "2 medium ribs celery, split in half and sliced into 1/2-inch chunks"
+  - "2 tablespoons (30 ml) canola oil"
+  - "2 medium carrots, split in half and sliced into 1/2-inch (1 cm) chunks"
+  - "2 medium ribs celery, split in half and sliced into 1/2-inch (1 cm) chunks"
   - "1 large onion, finely diced"
-  - "8 oz packages of mushrooms sliced"
-  - "1 teaspoon soy sauce"
+  - "8 oz (225 g) packages of mushrooms sliced"
+  - "1 teaspoon (5 ml) soy sauce"
   - "2 medium cloves garlic, grated on a microplane grater"
-  - "1 tablespoon tomato paste"
-  - "3 quarts low-sodium chicken broth"
-  - "2 cups  canned diced tomatoes, drained"
-  - "1 cup pearl barley"
+  - "1 tablespoon (15 ml) tomato paste"
+  - "3 quarts (2.84 L) low-sodium chicken broth"
+  - "2 cups (480 ml)  canned diced tomatoes, drained"
+  - "1 cup (240 ml) pearl barley"
   - "2 bay leaves"
-  - "4 cups loosely packed kale or spinach leaves, roughly torn"
+  - "4 cups (960 ml) loosely packed kale or spinach leaves, roughly torn"
 steps:
   - "Season short ribs with salt and pepper and toss in a large bowl to coat. Heat the oil in a Dutch oven or large saucepan over high heat until smoking. Add the beef and cook without moving until well-browned on first side, about 5 minutes. Stir beef and continue cooking, stirring occasionally until browned all over, about 10 minutes total, reducing heat if bottom of pan begins to burn. Return meat to bowl and set aside."
   - "Return pan to medium-high heat and add carrots, celery, mushrooms and onion. Cook, stirring frequently until vegetables begin to brown, about 4 minutes total. Add , soy sace, garlic, and tomato paste and cook, stirring constantly, until fragrant, about 30 seconds."
@@ -49,21 +49,21 @@ verification:
 
 ## Ingredients
 
-- 2 pounds boneless beef short ribs, cut into 1-inch chunks
+- 2 pounds (910 g) boneless beef short ribs, cut into 1-inch (3 cm) chunks
 - Kosher salt and freshly ground black pepper
-- 2 tablespoons canola oil
-- 2 medium carrots, split in half and sliced into 1/2-inch chunks
-- 2 medium ribs celery, split in half and sliced into 1/2-inch chunks
+- 2 tablespoons (30 ml) canola oil
+- 2 medium carrots, split in half and sliced into 1/2-inch (1 cm) chunks
+- 2 medium ribs celery, split in half and sliced into 1/2-inch (1 cm) chunks
 - 1 large onion, finely diced
-- 8 oz packages of mushrooms sliced
-- 1 teaspoon soy sauce
+- 8 oz (225 g) packages of mushrooms sliced
+- 1 teaspoon (5 ml) soy sauce
 - 2 medium cloves garlic, grated on a microplane grater
-- 1 tablespoon tomato paste
-- 3 quarts low-sodium chicken broth
-- 2 cups  canned diced tomatoes, drained
-- 1 cup pearl barley
+- 1 tablespoon (15 ml) tomato paste
+- 3 quarts (2.84 L) low-sodium chicken broth
+- 2 cups (480 ml)  canned diced tomatoes, drained
+- 1 cup (240 ml) pearl barley
 - 2 bay leaves
-- 4 cups loosely packed kale or spinach leaves, roughly torn
+- 4 cups (960 ml) loosely packed kale or spinach leaves, roughly torn
 
 ## Method
 

@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 pounds sour cherries, fresh or frozen and defrosted"
-  - "1 cup sugar"
-  - "3 cups vodka"
+  - "2 pounds (910 g) sour cherries, fresh or frozen and defrosted"
+  - "1 cup (240 ml) sugar"
+  - "3 cups (720 ml) vodka"
 steps:
   - "Rinse and dry the cherries, no need to pit them, it will all be strained,  Place in a large jar with the sugar . Seal the jar and store for 3-5 days."
   - "Add the vodka, reseal and shake well. Store for 5 days in a dark, dry place."
@@ -41,9 +41,9 @@ verification:
 
 ## Ingredients
 
-- 2 pounds sour cherries, fresh or frozen and defrosted
-- 1 cup sugar
-- 3 cups vodka
+- 2 pounds (910 g) sour cherries, fresh or frozen and defrosted
+- 1 cup (240 ml) sugar
+- 3 cups (720 ml) vodka
 
 ## Instructions
 

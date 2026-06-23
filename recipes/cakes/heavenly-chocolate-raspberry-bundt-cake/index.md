@@ -13,23 +13,23 @@ prep_time: ""
 cook_time: "about 1 1/4 hours"
 total_time: ""
 ingredients:
-  - "1 cup melted butter"
+  - "1 cup (240 ml) melted butter"
   - "2 eggs"
-  - "2 cups sugar"
-  - "1 cup milk"
-  - "1 cup water"
-  - "1 teaspoon vanilla"
-  - "3 cups flour"
-  - "3/4 cup cocoa"
-  - "2 teaspoons baking powder"
-  - "1/4 teaspoon salt"
-  - "12 ounces cream cheese"
-  - "1/3 cup sugar"
-  - "1 cup chocolate chips"
-  - "1 teaspoon vanilla"
-  - "1 1/2 cups fresh raspberries"
+  - "2 cups (480 ml) sugar"
+  - "1 cup (240 ml) milk"
+  - "1 cup (240 ml) water"
+  - "1 teaspoon (5 ml) vanilla"
+  - "3 cups (720 ml) flour"
+  - "3/4 cup (180 ml) cocoa"
+  - "2 teaspoons (10 ml) baking powder"
+  - "1/4 teaspoon (1 ml) salt"
+  - "12 ounces (340 g) cream cheese"
+  - "1/3 cup (80 ml) sugar"
+  - "1 cup (240 ml) chocolate chips"
+  - "1 teaspoon (5 ml) vanilla"
+  - "1 1/2 cups (360 ml) fresh raspberries"
 steps:
-  - "Preheat oven to 375 degrees."
+  - "Preheat oven to 375 degrees (190°C)."
   - "Grease a bundt or tube pan."
   - "Make filling by creaming together, cream cheese with sugar and vanilla."
   - "Mix in chocolate chips and set aside."
@@ -41,7 +41,7 @@ steps:
   - "Drop spoonfuls of the cream cheese filling evenly over the batter."
   - "Sprinkle raspberries over the top."
   - "Cover with remaining batter."
-  - "Bake at 375 degrees for about 1 1/4 hours."
+  - "Bake at 375 degrees (190°C) for about 1 1/4 hours."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Cake; Filling). The author's closing glaze note is preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -63,28 +63,28 @@ verification:
 
 ### Cake
 
-- 1 cup melted butter
+- 1 cup (240 ml) melted butter
 - 2 eggs
-- 2 cups sugar
-- 1 cup milk
-- 1 cup water
-- 1 teaspoon vanilla
-- 3 cups flour
-- 3/4 cup cocoa
-- 2 teaspoons baking powder
-- 1/4 teaspoon salt
+- 2 cups (480 ml) sugar
+- 1 cup (240 ml) milk
+- 1 cup (240 ml) water
+- 1 teaspoon (5 ml) vanilla
+- 3 cups (720 ml) flour
+- 3/4 cup (180 ml) cocoa
+- 2 teaspoons (10 ml) baking powder
+- 1/4 teaspoon (1 ml) salt
 
 ### Filling
 
-- 12 ounces cream cheese
-- 1/3 cup sugar
-- 1 cup chocolate chips
-- 1 teaspoon vanilla
-- 1 1/2 cups fresh raspberries
+- 12 ounces (340 g) cream cheese
+- 1/3 cup (80 ml) sugar
+- 1 cup (240 ml) chocolate chips
+- 1 teaspoon (5 ml) vanilla
+- 1 1/2 cups (360 ml) fresh raspberries
 
 ## Method
 
-1. Preheat oven to 375 degrees.
+1. Preheat oven to 375 degrees (190°C).
 2. Grease a bundt or tube pan.
 3. Make filling by creaming together, cream cheese with sugar and vanilla.
 4. Mix in chocolate chips and set aside.
@@ -96,6 +96,6 @@ verification:
 10. Drop spoonfuls of the cream cheese filling evenly over the batter.
 11. Sprinkle raspberries over the top.
 12. Cover with remaining batter.
-13. Bake at 375 degrees for about 1 1/4 hours.
+13. Bake at 375 degrees (190°C) for about 1 1/4 hours.
 
 Needs a glaze..chocolate and white chocolate for effect

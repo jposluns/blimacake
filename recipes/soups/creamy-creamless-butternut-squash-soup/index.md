@@ -16,14 +16,14 @@ ingredients:
   - "1 celery rib, chopped"
   - "1 medium carrot, chopped"
   - "1 medium onion, chopped"
-  - "2 tablespoons fine-quality extra-virgin olive oil"
-  - "1 lb winter squash such as butternut, peeled, seeded, and cut into 1/2-inch cubes"
-  - "1/2 lb boiling potatoes, peeled and cut into 1/2-inch cubes"
-  - "1/2 teaspoon dried hot red pepper flakes"
-  - "1 teaspoons salt"
-  - "4 cups boiling water ( I USE ONE BOX OF CHICKEN SOUP OR 4 CUPS)"
+  - "2 tablespoons (30 ml) fine-quality extra-virgin olive oil"
+  - "1 lb (450 g) winter squash such as butternut, peeled, seeded, and cut into 1/2-inch (1 cm) cubes"
+  - "1/2 lb (225 g) boiling potatoes, peeled and cut into 1/2-inch (1 cm) cubes"
+  - "1/2 teaspoon (2.5 ml) dried hot red pepper flakes"
+  - "1 teaspoons (5 ml) salt"
+  - "4 cups (960 ml) boiling water ( I USE ONE BOX OF CHICKEN SOUP OR 4 CUPS (960 ml))"
 steps:
-  - "Cook celery, carrot, and onion in 2 tablespoons oil in a 3-quart heavy saucepan over low heat, stirring occasionally, until tender but not browned, 10 to 12 minutes. Add squash, potatoes, pepper flakes and salt. Stir in 4 cups boiling water or broth and simmer, covered, until vegetables are very tender, about 20 minutes."
+  - "Cook celery, carrot, and onion in 2 tablespoons (30 ml) oil in a 3-quart (2.84 L) heavy saucepan over low heat, stirring occasionally, until tender but not browned, 10 to 12 minutes. Add squash, potatoes, pepper flakes and salt. Stir in 4 cups (960 ml) boiling water or broth and simmer, covered, until vegetables are very tender, about 20 minutes."
   - "Purée soup in batches in a blender (use caution when blending hot liquids), adding water to thin to desired consistency."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
@@ -45,14 +45,14 @@ verification:
 - 1 celery rib, chopped
 - 1 medium carrot, chopped
 - 1 medium onion, chopped
-- 2 tablespoons fine-quality extra-virgin olive oil
-- 1 lb winter squash such as butternut, peeled, seeded, and cut into 1/2-inch cubes
-- 1/2 lb boiling potatoes, peeled and cut into 1/2-inch cubes
-- 1/2 teaspoon dried hot red pepper flakes
-- 1 teaspoons salt
-- 4 cups boiling water ( I USE ONE BOX OF CHICKEN SOUP OR 4 CUPS)
+- 2 tablespoons (30 ml) fine-quality extra-virgin olive oil
+- 1 lb (450 g) winter squash such as butternut, peeled, seeded, and cut into 1/2-inch (1 cm) cubes
+- 1/2 lb (225 g) boiling potatoes, peeled and cut into 1/2-inch (1 cm) cubes
+- 1/2 teaspoon (2.5 ml) dried hot red pepper flakes
+- 1 teaspoons (5 ml) salt
+- 4 cups (960 ml) boiling water ( I USE ONE BOX OF CHICKEN SOUP OR 4 CUPS (960 ml))
 
 ## Method
 
-1. Cook celery, carrot, and onion in 2 tablespoons oil in a 3-quart heavy saucepan over low heat, stirring occasionally, until tender but not browned, 10 to 12 minutes. Add squash, potatoes, pepper flakes and salt. Stir in 4 cups boiling water or broth and simmer, covered, until vegetables are very tender, about 20 minutes.
+1. Cook celery, carrot, and onion in 2 tablespoons (30 ml) oil in a 3-quart (2.84 L) heavy saucepan over low heat, stirring occasionally, until tender but not browned, 10 to 12 minutes. Add squash, potatoes, pepper flakes and salt. Stir in 4 cups (960 ml) boiling water or broth and simmer, covered, until vegetables are very tender, about 20 minutes.
 2. Purée soup in batches in a blender (use caution when blending hot liquids), adding water to thin to desired consistency.

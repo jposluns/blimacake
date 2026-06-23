@@ -13,19 +13,19 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 lbs short ribs or 4 thick slices"
-  - "1/2 cup water"
-  - "2 lb carrots, peeled & sliced"
+  - "2 lbs (910 g) short ribs or 4 thick slices"
+  - "1/2 cup (120 ml) water"
+  - "2 lb (910 g) carrots, peeled & sliced"
   - "2 sweet potatoes, sliced in 4,"
   - "2 whole onions"
-  - "1 cup honey or brown sugar (more if desired) I use ½ cup br. sugar, 1/2 cup honey."
-  - "3/4 lb prunes (about a cup) make sure no pits"
+  - "1 cup (240 ml) honey or brown sugar (more if desired) I use ½ cup (120 ml) br. sugar, 1/2 cup (120 ml) honey."
+  - "3/4 lb (340 g) prunes (about a cup) make sure no pits"
   - "Juice of 1/2 lemon"
   - "salt and pepper to taste (lots of fresh black pepper)"
 steps:
-  - "Sprinkle short ribs with salt and pepper, in a fry pan with 2 tablespoons hot oil, sear on all side, remove and place in roasting pan with all other ingredients."
+  - "Sprinkle short ribs with salt and pepper, in a fry pan with 2 tablespoons (30 ml) hot oil, sear on all side, remove and place in roasting pan with all other ingredients."
   - "Cover and cook for 2 hours at 350. Uncover, stir and let brown about 1 hour more."
-  - "If the sauce hasn’t thickened enough add 2 tablespoons of flour to ¼ cup of cold water, stir until smooth, add to tzimmes, mix well and bake for a few minutes more."
+  - "If the sauce hasn’t thickened enough add 2 tablespoons (30 ml) of flour to ¼ cup (60 ml) of cold water, stir until smooth, add to tzimmes, mix well and bake for a few minutes more."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -49,21 +49,21 @@ With love and care from my Bubby, to you and yours. Enjoy
 
 ## Ingredients
 
-- 2 lbs short ribs or 4 thick slices
-- 1/2 cup water
-- 2 lb carrots, peeled & sliced
+- 2 lbs (910 g) short ribs or 4 thick slices
+- 1/2 cup (120 ml) water
+- 2 lb (910 g) carrots, peeled & sliced
 - 2 sweet potatoes, sliced in 4,
 - 2 whole onions
-- 1 cup honey or brown sugar (more if desired) I use ½ cup br. sugar, 1/2 cup honey.
-- 3/4 lb prunes (about a cup) make sure no pits
+- 1 cup (240 ml) honey or brown sugar (more if desired) I use ½ cup (120 ml) br. sugar, 1/2 cup (120 ml) honey.
+- 3/4 lb (340 g) prunes (about a cup) make sure no pits
 - Juice of 1/2 lemon
 - salt and pepper to taste (lots of fresh black pepper)
 
 ## Method
 
-1. Sprinkle short ribs with salt and pepper, in a fry pan with 2 tablespoons hot oil, sear on all side, remove and place in roasting pan with all other ingredients.
+1. Sprinkle short ribs with salt and pepper, in a fry pan with 2 tablespoons (30 ml) hot oil, sear on all side, remove and place in roasting pan with all other ingredients.
 2. Cover and cook for 2 hours at 350. Uncover, stir and let brown about 1 hour more.
-3. If the sauce hasn’t thickened enough add 2 tablespoons of flour to ¼ cup of cold water, stir until smooth, add to tzimmes, mix well and bake for a few minutes more.
+3. If the sauce hasn’t thickened enough add 2 tablespoons (30 ml) of flour to ¼ cup (60 ml) of cold water, stir until smooth, add to tzimmes, mix well and bake for a few minutes more.
 
 Enjoy!
 

@@ -14,10 +14,10 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "4 large cloves garlic, peeled and crushed"
-  - "4 teaspoons black bean sauce,"
-  - "4 tablespoons peanut oil"
-  - "1 teaspoon ginger, grated"
-  - "1/2 teaspoon salt"
+  - "4 teaspoons (20 ml) black bean sauce,"
+  - "4 tablespoons (60 ml) peanut oil"
+  - "1 teaspoon (5 ml) ginger, grated"
+  - "1/2 teaspoon (2.5 ml) salt"
 steps:
   - "add garlic-black bean paste, stir, cook until paste releases its fragrance, about 30 seconds."
 images: []
@@ -40,10 +40,10 @@ verification:
 ## Ingredients
 
 - 4 large cloves garlic, peeled and crushed
-- 4 teaspoons black bean sauce,
-- 4 tablespoons peanut oil
-- 1 teaspoon ginger, grated
-- 1/2 teaspoon salt
+- 4 teaspoons (20 ml) black bean sauce,
+- 4 tablespoons (60 ml) peanut oil
+- 1 teaspoon (5 ml) ginger, grated
+- 1/2 teaspoon (2.5 ml) salt
 
 ## Method
 

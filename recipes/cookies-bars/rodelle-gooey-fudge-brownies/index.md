@@ -13,17 +13,17 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup + 2 tbsp butter"
-  - "2 1/4 cup sugar"
+  - "1 cup (240 ml) + 2 tbsp (30 ml) butter"
+  - "2 1/4 cup (540 ml) sugar"
   - "5 eggs"
-  - "1/2 tbsp"
-  - "3/4 cup + 1 tbsp flour"
-  - "3/4 cup + 1 tbsp"
-  - "3/4 tsp salt"
-  - "1/2 cup semisweet chocolate chips (add 1/4 cups more if you want a chocolatier brownie!)"
-  - "3/4 cup chopped nuts (optional"
+  - "1/2 tbsp (7.5 ml)"
+  - "3/4 cup (180 ml) + 1 tbsp (15 ml) flour"
+  - "3/4 cup (180 ml) + 1 tbsp (15 ml)"
+  - "3/4 tsp (4 ml) salt"
+  - "1/2 cup (120 ml) semisweet chocolate chips (add 1/4 cups (60 ml) more if you want a chocolatier brownie!)"
+  - "3/4 cup (180 ml) chopped nuts (optional"
 steps:
-  - "Preheat oven to 350 degrees F."
+  - "Preheat oven to 350 degrees F (175°C)."
   - "Line 9x13 pan with parchment paper and spray lightly with cooking spray."
   - "Melt butter and sugar in a heavy saucepan on very low heat. Let the mixture slightly cool and transfer to a large bowl."
   - "Add eggs gradually, mixing well."
@@ -57,19 +57,19 @@ Tip – make a regular batch and then make a batch with walnuts or even pecans! 
 
 ## Ingredients
 
-- 1 cup + 2 tbsp butter
-- 2 1/4 cup sugar
+- 1 cup (240 ml) + 2 tbsp (30 ml) butter
+- 2 1/4 cup (540 ml) sugar
 - 5 eggs
-- 1/2 tbsp
-- 3/4 cup + 1 tbsp flour
-- 3/4 cup + 1 tbsp
-- 3/4 tsp salt
-- 1/2 cup semisweet chocolate chips (add 1/4 cups more if you want a chocolatier brownie!)
-- 3/4 cup chopped nuts (optional
+- 1/2 tbsp (7.5 ml)
+- 3/4 cup (180 ml) + 1 tbsp (15 ml) flour
+- 3/4 cup (180 ml) + 1 tbsp (15 ml)
+- 3/4 tsp (4 ml) salt
+- 1/2 cup (120 ml) semisweet chocolate chips (add 1/4 cups (60 ml) more if you want a chocolatier brownie!)
+- 3/4 cup (180 ml) chopped nuts (optional
 
 ## Method
 
-1. Preheat oven to 350 degrees F.
+1. Preheat oven to 350 degrees F (175°C).
 2. Line 9x13 pan with parchment paper and spray lightly with cooking spray.
 3. Melt butter and sugar in a heavy saucepan on very low heat. Let the mixture slightly cool and transfer to a large bowl.
 4. Add eggs gradually, mixing well.

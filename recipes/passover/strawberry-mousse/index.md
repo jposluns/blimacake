@@ -14,8 +14,8 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "1 egg white"
-  - "1/2 cup granulated sugar"
-  - "2 cups chopped fresh strawberries"
+  - "1/2 cup (120 ml) granulated sugar"
+  - "2 cups (480 ml) chopped fresh strawberries"
   - "Fresh fruit for garnish"
 steps:
   - "Place egg white in a large bowl of a stand up mixer, full power for  2 minutes until light and foamy."
@@ -45,8 +45,8 @@ verification:
 ## Ingredients
 
 - 1 egg white
-- 1/2 cup granulated sugar
-- 2 cups chopped fresh strawberries
+- 1/2 cup (120 ml) granulated sugar
+- 2 cups (480 ml) chopped fresh strawberries
 - Fresh fruit for garnish
 
 ## Method

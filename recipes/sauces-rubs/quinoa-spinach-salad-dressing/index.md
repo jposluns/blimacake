@@ -13,12 +13,12 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "3 tablespoons olive oil"
-  - "2 tablespoons orange juice"
-  - "1 tablespoon red wine vinegar"
-  - "1 tablespoon maple syrup"
-  - "1/2 teaspoon salt"
-  - "1/8 teaspoon pepper"
+  - "3 tablespoons (45 ml) olive oil"
+  - "2 tablespoons (30 ml) orange juice"
+  - "1 tablespoon (15 ml) red wine vinegar"
+  - "1 tablespoon (15 ml) maple syrup"
+  - "1/2 teaspoon (2.5 ml) salt"
+  - "1/8 teaspoon (0.5 ml) pepper"
   - "1 green onion, finely chopped"
 steps:
   - "For dressing, in a small bowl, whisk the oil, orange juice, vinegar, maple syrup,  salt and pepper. Stir in onion."
@@ -41,12 +41,12 @@ verification:
 
 ## Ingredients
 
-- 3 tablespoons olive oil
-- 2 tablespoons orange juice
-- 1 tablespoon red wine vinegar
-- 1 tablespoon maple syrup
-- 1/2 teaspoon salt
-- 1/8 teaspoon pepper
+- 3 tablespoons (45 ml) olive oil
+- 2 tablespoons (30 ml) orange juice
+- 1 tablespoon (15 ml) red wine vinegar
+- 1 tablespoon (15 ml) maple syrup
+- 1/2 teaspoon (2.5 ml) salt
+- 1/8 teaspoon (0.5 ml) pepper
 - 1 green onion, finely chopped
 
 ## Method

@@ -13,21 +13,21 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "6 tablespoons olive oil"
+  - "6 tablespoons (90 ml) olive oil"
   - "2 red bell peppers, cut into thin slices"
   - "1/2 orange and 1/2 yellow bell peppers cut into thin slices"
-  - "1 1/2 pounds portobello mushrooms, stems removed cut into 1/4-inch slices"
-  - "1 teaspoon salt"
-  - "1 pound store-bought or homemade pizza dough I used the recipe on this site for pizza huts dough."
+  - "1 1/2 pounds (680 g) portobello mushrooms, stems removed cut into 1/4-inch (1 cm) slices"
+  - "1 teaspoon (5 ml) salt"
+  - "1 pound (450 g) store-bought or homemade pizza dough I used the recipe on this site for pizza huts dough."
   - "4 cloves garlic, minced"
-  - "1/4 teaspoon fresh-ground black pepper"
-  - "1 cup lightly packed baby spinach leaves, chopped"
+  - "1/4 teaspoon (1 ml) fresh-ground black pepper"
+  - "1 cup (240 ml) lightly packed baby spinach leaves, chopped"
   - "2 handfuls mozzarella cheese"
-  - "1/2 cup grated Parmesan divided."
+  - "1/2 cup (120 ml) grated Parmesan divided."
 steps:
-  - "Heat the oven to 450°. In a large frying pan, heat 3 tablespoons of the oil over moderately high heat. Put the peppers in the pan and cook, stirring occasionally, for 10 minutes. Add the mushrooms and the salt and cook, stirring occasionally, until the mushrooms are golden, about 10 minutes more."
-  - "Meanwhile, oil 2 pizza pans or large baking sheet. Press the pizza dough onto the pan in an approximately 14-inch round or 9-by-13-inch rectangle."
-  - "Spread the peppers and mushrooms on the pizza crust. Bake for 10 minutes. Sprinkle on the garlic,2 cloves for each pie, black pepper, and spinach. Top with the mozzarella and then with the Parmesan. Drizzle with the remaining 3 tablespoons oil. Bake until the cheese is bubbling and beginning to brown, about 5 minutes longer."
+  - "Heat the oven to 450° (230°C). In a large frying pan, heat 3 tablespoons (45 ml) of the oil over moderately high heat. Put the peppers in the pan and cook, stirring occasionally, for 10 minutes. Add the mushrooms and the salt and cook, stirring occasionally, until the mushrooms are golden, about 10 minutes more."
+  - "Meanwhile, oil 2 pizza pans or large baking sheet. Press the pizza dough onto the pan in an approximately 14-inch (36 cm) round or 9-by-13-inch (33 cm) rectangle."
+  - "Spread the peppers and mushrooms on the pizza crust. Bake for 10 minutes. Sprinkle on the garlic,2 cloves for each pie, black pepper, and spinach. Top with the mozzarella and then with the Parmesan. Drizzle with the remaining 3 tablespoons (45 ml) oil. Bake until the cheese is bubbling and beginning to brown, about 5 minutes longer."
 images:
   - file: "images/peppers-and-portobella-mushroom-pizza-01.jpg"
     alt: "IMG_4501"
@@ -51,20 +51,20 @@ verification:
 
 ## Ingredients
 
-- 6 tablespoons olive oil
+- 6 tablespoons (90 ml) olive oil
 - 2 red bell peppers, cut into thin slices
 - 1/2 orange and 1/2 yellow bell peppers cut into thin slices
-- 1 1/2 pounds portobello mushrooms, stems removed cut into 1/4-inch slices
-- 1 teaspoon salt
-- 1 pound store-bought or homemade pizza dough I used the recipe on this site for pizza huts dough.
+- 1 1/2 pounds (680 g) portobello mushrooms, stems removed cut into 1/4-inch (1 cm) slices
+- 1 teaspoon (5 ml) salt
+- 1 pound (450 g) store-bought or homemade pizza dough I used the recipe on this site for pizza huts dough.
 - 4 cloves garlic, minced
-- 1/4 teaspoon fresh-ground black pepper
-- 1 cup lightly packed baby spinach leaves, chopped
+- 1/4 teaspoon (1 ml) fresh-ground black pepper
+- 1 cup (240 ml) lightly packed baby spinach leaves, chopped
 - 2 handfuls mozzarella cheese
-- 1/2 cup grated Parmesan divided.
+- 1/2 cup (120 ml) grated Parmesan divided.
 
 ## Method
 
-1. Heat the oven to 450°. In a large frying pan, heat 3 tablespoons of the oil over moderately high heat. Put the peppers in the pan and cook, stirring occasionally, for 10 minutes. Add the mushrooms and the salt and cook, stirring occasionally, until the mushrooms are golden, about 10 minutes more.
-2. Meanwhile, oil 2 pizza pans or large baking sheet. Press the pizza dough onto the pan in an approximately 14-inch round or 9-by-13-inch rectangle.
-3. Spread the peppers and mushrooms on the pizza crust. Bake for 10 minutes. Sprinkle on the garlic,2 cloves for each pie, black pepper, and spinach. Top with the mozzarella and then with the Parmesan. Drizzle with the remaining 3 tablespoons oil. Bake until the cheese is bubbling and beginning to brown, about 5 minutes longer.
+1. Heat the oven to 450° (230°C). In a large frying pan, heat 3 tablespoons (45 ml) of the oil over moderately high heat. Put the peppers in the pan and cook, stirring occasionally, for 10 minutes. Add the mushrooms and the salt and cook, stirring occasionally, until the mushrooms are golden, about 10 minutes more.
+2. Meanwhile, oil 2 pizza pans or large baking sheet. Press the pizza dough onto the pan in an approximately 14-inch (36 cm) round or 9-by-13-inch (33 cm) rectangle.
+3. Spread the peppers and mushrooms on the pizza crust. Bake for 10 minutes. Sprinkle on the garlic,2 cloves for each pie, black pepper, and spinach. Top with the mozzarella and then with the Parmesan. Drizzle with the remaining 3 tablespoons (45 ml) oil. Bake until the cheese is bubbling and beginning to brown, about 5 minutes longer.

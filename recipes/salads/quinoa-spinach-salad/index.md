@@ -13,18 +13,18 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 cups water"
-  - "1 cup quinoa, rinsed"
+  - "2 cups (480 ml) water"
+  - "1 cup (240 ml) quinoa, rinsed"
   - "1 package (6 ounces) fresh baby spinach, torn"
-  - "1/2 cup dried cranberries"
-  - "3 tablespoons olive oil"
-  - "2 tablespoons orange juice"
-  - "1 tablespoon red wine vinegar"
-  - "1 tablespoon maple syrup"
-  - "1/2 teaspoon salt"
-  - "1/8 teaspoon pepper"
+  - "1/2 cup (120 ml) dried cranberries"
+  - "3 tablespoons (45 ml) olive oil"
+  - "2 tablespoons (30 ml) orange juice"
+  - "1 tablespoon (15 ml) red wine vinegar"
+  - "1 tablespoon (15 ml) maple syrup"
+  - "1/2 teaspoon (2.5 ml) salt"
+  - "1/8 teaspoon (0.5 ml) pepper"
   - "1 green onion, finely chopped"
-  - "1/2 cup chopped pecans, toasted"
+  - "1/2 cup (120 ml) chopped pecans, toasted"
 steps:
   - "In a small saucepan, bring water to a boil. Add rinsed quinoa. Reduce heat; cover and simmer for 12-15 minutes or until water is absorbed. Remove from the heat; fluff with a fork."
   - "In a large bowl, combine the  quinoa, spinach and cranberries. For dressing, in a small bowl, whisk the oil, orange juice, vinegar, maple syrup,  salt and pepper. Stir in onion. Pour over quinoa mixture; toss to coat. Sprinkle with pecans."
@@ -47,18 +47,18 @@ verification:
 
 ## Ingredients
 
-- 2 cups water
-- 1 cup quinoa, rinsed
+- 2 cups (480 ml) water
+- 1 cup (240 ml) quinoa, rinsed
 - 1 package (6 ounces) fresh baby spinach, torn
-- 1/2 cup dried cranberries
-- 3 tablespoons olive oil
-- 2 tablespoons orange juice
-- 1 tablespoon red wine vinegar
-- 1 tablespoon maple syrup
-- 1/2 teaspoon salt
-- 1/8 teaspoon pepper
+- 1/2 cup (120 ml) dried cranberries
+- 3 tablespoons (45 ml) olive oil
+- 2 tablespoons (30 ml) orange juice
+- 1 tablespoon (15 ml) red wine vinegar
+- 1 tablespoon (15 ml) maple syrup
+- 1/2 teaspoon (2.5 ml) salt
+- 1/8 teaspoon (0.5 ml) pepper
 - 1 green onion, finely chopped
-- 1/2 cup chopped pecans, toasted
+- 1/2 cup (120 ml) chopped pecans, toasted
 
 ## Method
 

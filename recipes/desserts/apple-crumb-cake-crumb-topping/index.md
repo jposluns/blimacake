@@ -13,12 +13,12 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup  unsalted butter, melted"
-  - "1/3 cup  light or dark brown sugar"
-  - "1/3 cup  granulated sugar"
-  - "1 teaspoon ground cinnamon"
-  - "1/4 teaspoon kosher salt"
-  - "1 1/3 cups all-purpose flour"
+  - "1/2 cup (120 ml)  unsalted butter, melted"
+  - "1/3 cup (80 ml)  light or dark brown sugar"
+  - "1/3 cup (80 ml)  granulated sugar"
+  - "1 teaspoon (5 ml) ground cinnamon"
+  - "1/4 teaspoon (1 ml) kosher salt"
+  - "1 1/3 cups (320 ml) all-purpose flour"
 steps:
   - "Make crumbs: Whisk butter, sugars, cinnamon, and salt together until evenly mixed. Add flour and mix until it disappears. It’s going to be very thick; set it it aside."
 images: []
@@ -40,12 +40,12 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup  unsalted butter, melted
-- 1/3 cup  light or dark brown sugar
-- 1/3 cup  granulated sugar
-- 1 teaspoon ground cinnamon
-- 1/4 teaspoon kosher salt
-- 1 1/3 cups all-purpose flour
+- 1/2 cup (120 ml)  unsalted butter, melted
+- 1/3 cup (80 ml)  light or dark brown sugar
+- 1/3 cup (80 ml)  granulated sugar
+- 1 teaspoon (5 ml) ground cinnamon
+- 1/4 teaspoon (1 ml) kosher salt
+- 1 1/3 cups (320 ml) all-purpose flour
 
 ## Method
 

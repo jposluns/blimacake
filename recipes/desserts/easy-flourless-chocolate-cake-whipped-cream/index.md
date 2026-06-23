@@ -13,8 +13,8 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup whipping cream"
-  - "3 tbsp. sugar"
+  - "1 cup (240 ml) whipping cream"
+  - "3 tbsp. (45 ml) sugar"
 steps:
   - "Whip cream with sugar until soft peaks form. Spread over top of cake, covering preserves, shortly before serving."
 images: []
@@ -36,8 +36,8 @@ verification:
 
 ## Ingredients
 
-- 1 cup whipping cream
-- 3 tbsp. sugar
+- 1 cup (240 ml) whipping cream
+- 3 tbsp. (45 ml) sugar
 
 ## Method
 

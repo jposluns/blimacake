@@ -15,7 +15,7 @@ total_time: ""
 ingredients:
   - "1 medium yellow onion (minced)"
   - "1 clove garlic (minced)"
-  - "1/4 cup olive oil"
+  - "1/4 cup (60 ml) olive oil"
   - "1 can crushed tomatoes (28 ounces)"
   - "kosher salt and black pepper"
   - "1 bunch fresh basil (torn)"
@@ -42,7 +42,7 @@ verification:
 
 - 1 medium yellow onion (minced)
 - 1 clove garlic (minced)
-- 1/4 cup olive oil
+- 1/4 cup (60 ml) olive oil
 - 1 can crushed tomatoes (28 ounces)
 - kosher salt and black pepper
 - 1 bunch fresh basil (torn)

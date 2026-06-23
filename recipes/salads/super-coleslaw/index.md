@@ -13,16 +13,16 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 head cabbage (about 3 lbs.)"
+  - "1 head cabbage (about 3 lbs. (1.36 kg))"
   - "1 green pepper, cut in chunks"
   - "3 carrots (or 12 mini carrots)"
   - "2 cloves garlic"
   - "3 green onions, cut in chunks"
-  - "1 cup white vinegar"
-  - "1/2 cup sugar"
-  - "3/4 cup oil"
-  - "1 tsp. salt"
-  - "1/4 tsp. pepper"
+  - "1 cup (240 ml) white vinegar"
+  - "1/2 cup (120 ml) sugar"
+  - "3/4 cup (180 ml) oil"
+  - "1 tsp. (5 ml) salt"
+  - "1/4 tsp. (1 ml) pepper"
 steps:
   - "Slicer: Discard soft, outer leaves. Cut cabbage into wedges to fit feed tube. Discard core. Slice, using very light pressure. If too thick, chop in batches on the Steel Blade, using quick on/off pulses. Slice green pepper, using medium pressure. Empty into a large bowl."
   - "Grater: Use the mini tube if your machine has one. Grate carrots, using firm pressure. Add to cabbage."
@@ -55,16 +55,16 @@ I’ve made this family favorite for years – it’s a winner! The hot marinade
 
 ## Ingredients
 
-- 1 head cabbage (about 3 lbs.)
+- 1 head cabbage (about 3 lbs. (1.36 kg))
 - 1 green pepper, cut in chunks
 - 3 carrots (or 12 mini carrots)
 - 2 cloves garlic
 - 3 green onions, cut in chunks
-- 1 cup white vinegar
-- 1/2 cup sugar
-- 3/4 cup oil
-- 1 tsp. salt
-- 1/4 tsp. pepper
+- 1 cup (240 ml) white vinegar
+- 1/2 cup (120 ml) sugar
+- 3/4 cup (180 ml) oil
+- 1 tsp. (5 ml) salt
+- 1/4 tsp. (1 ml) pepper
 
 ## Method
 

@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2/3 cup almonds sliced"
+  - "2/3 cup (160 ml) almonds sliced"
 steps:
-  - "Bring the remaining 1/4 teaspoon salt, remaining 1/4 cup honey and remaining 4 tablespoons of butter to a simmer in a small saucepan over medium heat and whisk to combine."
+  - "Bring the remaining 1/4 teaspoon (1 ml) salt, remaining 1/4 cup (60 ml) honey and remaining 4 tablespoons (60 ml) of butter to a simmer in a small saucepan over medium heat and whisk to combine."
   - "Once simmering, stir in almonds to coat. Spread almond mixture evenly over the top of batter."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone topping extracted (a \"fork\") from Honey Almond Coffee Cake; the topping also remains inline in the parent recipe(s). The honey, butter and salt are the \"remaining\" portions of divided quantities in the parent recipe (1/4 cup honey, 4 tablespoons butter, 1/4 teaspoon salt); the method below specifies them."
@@ -36,9 +36,9 @@ verification:
 
 ## Ingredients
 
-- 2/3 cup almonds sliced
+- 2/3 cup (160 ml) almonds sliced
 
 ## Method
 
-1. Bring the remaining 1/4 teaspoon salt, remaining 1/4 cup honey and remaining 4 tablespoons of butter to a simmer in a small saucepan over medium heat and whisk to combine.
+1. Bring the remaining 1/4 teaspoon (1 ml) salt, remaining 1/4 cup (60 ml) honey and remaining 4 tablespoons (60 ml) of butter to a simmer in a small saucepan over medium heat and whisk to combine.
 2. Once simmering, stir in almonds to coat. Spread almond mixture evenly over the top of batter.

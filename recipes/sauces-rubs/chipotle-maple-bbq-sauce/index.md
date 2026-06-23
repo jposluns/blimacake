@@ -13,18 +13,18 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "One 28-ounce can crushed tomatoes"
-  - "1/2 cup maple syrup"
-  - "1/2 cup packed light brown sugar"
+  - "One 28-ounce (790 g) can crushed tomatoes"
+  - "1/2 cup (120 ml) maple syrup"
+  - "1/2 cup (120 ml) packed light brown sugar"
   - "3 chipotle peppers in adobo, diced"
-  - "1 cup white vinegar"
-  - "1/4 cup Worcestershire sauce"
-  - "1/2 cup unfiltered apple juice ( I used apple sauce)"
+  - "1 cup (240 ml) white vinegar"
+  - "1/4 cup (60 ml) Worcestershire sauce"
+  - "1/2 cup (120 ml) unfiltered apple juice ( I used apple sauce)"
   - "Juice of 2 lemons"
   - "4 garlic cloves, minced"
-  - "2 tablespoons  dry mustard"
-  - "2 teaspoons  salt"
-  - "2 teaspoons black pepper"
+  - "2 tablespoons (30 ml)  dry mustard"
+  - "2 teaspoons (10 ml)  salt"
+  - "2 teaspoons (10 ml) black pepper"
 steps:
   - "Combine all of the ingredients in a heavy-bottomed saucepan and stir to combine."
   - "Bring the sauce to a boil over medium-high heat."
@@ -49,18 +49,18 @@ This sauce has the  sweetness of maple syrup and the  spice of chipotle peppers.
 
 ## Ingredients
 
-- One 28-ounce can crushed tomatoes
-- 1/2 cup maple syrup
-- 1/2 cup packed light brown sugar
+- One 28-ounce (790 g) can crushed tomatoes
+- 1/2 cup (120 ml) maple syrup
+- 1/2 cup (120 ml) packed light brown sugar
 - 3 chipotle peppers in adobo, diced
-- 1 cup white vinegar
-- 1/4 cup Worcestershire sauce
-- 1/2 cup unfiltered apple juice ( I used apple sauce)
+- 1 cup (240 ml) white vinegar
+- 1/4 cup (60 ml) Worcestershire sauce
+- 1/2 cup (120 ml) unfiltered apple juice ( I used apple sauce)
 - Juice of 2 lemons
 - 4 garlic cloves, minced
-- 2 tablespoons  dry mustard
-- 2 teaspoons  salt
-- 2 teaspoons black pepper
+- 2 tablespoons (30 ml)  dry mustard
+- 2 teaspoons (10 ml)  salt
+- 2 teaspoons (10 ml) black pepper
 
 ## Method
 

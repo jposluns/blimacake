@@ -13,23 +13,23 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 pounds fresh stewing meat"
-  - "2 cups diced carrots, peeled"
-  - "1 cup Diced onion"
-  - "1 cup cut celery"
+  - "2 pounds (910 g) fresh stewing meat"
+  - "2 cups (480 ml) diced carrots, peeled"
+  - "1 cup (240 ml) Diced onion"
+  - "1 cup (240 ml) cut celery"
   - "1/2 bottle of dry red wine"
-  - "2 cups veal or chicken stock"
-  - "1 tsp Cracked pepper"
+  - "2 cups (480 ml) veal or chicken stock"
+  - "1 tsp (5 ml) Cracked pepper"
   - "Salt to taste"
   - "1 x ripe plum tomato chopped rough"
   - "4 smashed garlic cloves"
-  - "1/4 ounces olive oil"
-  - "1 teaspoon dried rosemary"
-  - "1 teaspoon dried thyme"
+  - "1/4 ounces (7 g) olive oil"
+  - "1 teaspoon (5 ml) dried rosemary"
+  - "1 teaspoon (5 ml) dried thyme"
   - "6 x large potatoes peeled and diced in 1” cubes"
-  - "1 cup whole milk"
-  - "1 cup 35% cream"
-  - "1/2 lb. sweet unsalted butter"
+  - "1 cup (240 ml) whole milk"
+  - "1 cup (240 ml) 35% cream"
+  - "1/2 lb. (225 g) sweet unsalted butter"
   - "4 Tbsps cut chives"
   - "Salt, pepper"
 steps:
@@ -37,8 +37,8 @@ steps:
   - "Add oil to pan and allow to heat. Once hot add beef in one even layer and don’t move for 4-5 minutes, controlling the heat at medium high. Stir meat once browned and again don't move until ready. Continue until all sides are golden brown."
   - "Add onion, garlic, thyme, rosemary and cook until onions are soft and supple, approx. 5 minutes."
   - "Add tomato and fry for 3-4 minutes. Deglaze with 1/2 bottle of red wine and allow wine to reduce by 75%."
-  - "Add 1 cup of stock and reduce by half, repeat with remaining stock. Simmer slowly until meat is cooked and falling apart. Once completed strain off excess liquid and shred meat into small pieces, and reserve to the side."
-  - "Place liquid back on stove and reduce until approx. 2 cups remain,"
+  - "Add 1 cup (240 ml) of stock and reduce by half, repeat with remaining stock. Simmer slowly until meat is cooked and falling apart. Once completed strain off excess liquid and shred meat into small pieces, and reserve to the side."
+  - "Place liquid back on stove and reduce until approx. 2 cups (480 ml) remain,"
   - "( i didnt get enough liquid to strain I guess I cooked it to long but i wanted the meat very tender)"
   - "Place carrots and celery on roasted pan drizzle with olive oil, mix well season with salt and pepper and roast in oven until soft and golden brown. Remove from oven and then add to shredded meat."
   - "Boil potatoes in salted water until tender but well cooked. Once cooked strain carefully and return to pot. Season with salt, pepper, and mash"
@@ -67,23 +67,23 @@ This is the best Sheppard's Pie we ever had, 5 out of 5 forks from this house, w
 
 ## Ingredients
 
-- 2 pounds fresh stewing meat
-- 2 cups diced carrots, peeled
-- 1 cup Diced onion
-- 1 cup cut celery
+- 2 pounds (910 g) fresh stewing meat
+- 2 cups (480 ml) diced carrots, peeled
+- 1 cup (240 ml) Diced onion
+- 1 cup (240 ml) cut celery
 - 1/2 bottle of dry red wine
-- 2 cups veal or chicken stock
-- 1 tsp Cracked pepper
+- 2 cups (480 ml) veal or chicken stock
+- 1 tsp (5 ml) Cracked pepper
 - Salt to taste
 - 1 x ripe plum tomato chopped rough
 - 4 smashed garlic cloves
-- 1/4 ounces olive oil
-- 1 teaspoon dried rosemary
-- 1 teaspoon dried thyme
+- 1/4 ounces (7 g) olive oil
+- 1 teaspoon (5 ml) dried rosemary
+- 1 teaspoon (5 ml) dried thyme
 - 6 x large potatoes peeled and diced in 1” cubes
-- 1 cup whole milk
-- 1 cup 35% cream
-- 1/2 lb. sweet unsalted butter
+- 1 cup (240 ml) whole milk
+- 1 cup (240 ml) 35% cream
+- 1/2 lb. (225 g) sweet unsalted butter
 - 4 Tbsps cut chives
 - Salt, pepper
 
@@ -93,8 +93,8 @@ This is the best Sheppard's Pie we ever had, 5 out of 5 forks from this house, w
 2. Add oil to pan and allow to heat. Once hot add beef in one even layer and don’t move for 4-5 minutes, controlling the heat at medium high. Stir meat once browned and again don't move until ready. Continue until all sides are golden brown.
 3. Add onion, garlic, thyme, rosemary and cook until onions are soft and supple, approx. 5 minutes.
 4. Add tomato and fry for 3-4 minutes. Deglaze with 1/2 bottle of red wine and allow wine to reduce by 75%.
-5. Add 1 cup of stock and reduce by half, repeat with remaining stock. Simmer slowly until meat is cooked and falling apart. Once completed strain off excess liquid and shred meat into small pieces, and reserve to the side.
-6. Place liquid back on stove and reduce until approx. 2 cups remain,
+5. Add 1 cup (240 ml) of stock and reduce by half, repeat with remaining stock. Simmer slowly until meat is cooked and falling apart. Once completed strain off excess liquid and shred meat into small pieces, and reserve to the side.
+6. Place liquid back on stove and reduce until approx. 2 cups (480 ml) remain,
 7. ( i didnt get enough liquid to strain I guess I cooked it to long but i wanted the meat very tender)
 8. Place carrots and celery on roasted pan drizzle with olive oil, mix well season with salt and pepper and roast in oven until soft and golden brown. Remove from oven and then add to shredded meat.
 9. Boil potatoes in salted water until tender but well cooked. Once cooked strain carefully and return to pot. Season with salt, pepper, and mash

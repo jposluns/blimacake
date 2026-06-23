@@ -14,18 +14,18 @@ cook_time: "50 minutes"
 total_time: ""
 ingredients:
   - "3 eggs"
-  - "1 cup sugar"
-  - "1 cup vegetable oil"
-  - "1 cup plain yogurt"
-  - "1 3/4 cup flour"
-  - "1 teaspoon baking powder"
-  - "1 teaspoon baking soda"
-  - "1 tablespoon  orange rind finely chopped"
-  - "1/3 cup sugar"
-  - "2 tablespoons baking cocoa"
-  - "2-3 teaspoons cinnamon"
-  - "1/3 cup concentrated orange juice"
-  - "1/3 cup sugar"
+  - "1 cup (240 ml) sugar"
+  - "1 cup (240 ml) vegetable oil"
+  - "1 cup (240 ml) plain yogurt"
+  - "1 3/4 cup (420 ml) flour"
+  - "1 teaspoon (5 ml) baking powder"
+  - "1 teaspoon (5 ml) baking soda"
+  - "1 tablespoon (15 ml)  orange rind finely chopped"
+  - "1/3 cup (80 ml) sugar"
+  - "2 tablespoons (30 ml) baking cocoa"
+  - "2-3 teaspoons (10–15 ml) cinnamon"
+  - "1/3 cup (80 ml) concentrated orange juice"
+  - "1/3 cup (80 ml) sugar"
 steps:
   - "beat eggs in a stand up mixer for a few minutes add sugar, oil and plain yogurt, beat well, add flour, baking powder and baking soda, add orange rind."
   - "Spoon 1/3 of the batter in a  bundt pan that is sprayed with Pam, alternated with the cinnamon mixture, marble gently with a knife."
@@ -55,24 +55,24 @@ My mom has been making this cake for years.
 ## Ingredients
 
 - 3 eggs
-- 1 cup sugar
-- 1 cup vegetable oil
-- 1 cup plain yogurt
-- 1 3/4 cup flour
-- 1 teaspoon baking powder
-- 1 teaspoon baking soda
-- 1 tablespoon  orange rind finely chopped
+- 1 cup (240 ml) sugar
+- 1 cup (240 ml) vegetable oil
+- 1 cup (240 ml) plain yogurt
+- 1 3/4 cup (420 ml) flour
+- 1 teaspoon (5 ml) baking powder
+- 1 teaspoon (5 ml) baking soda
+- 1 tablespoon (15 ml)  orange rind finely chopped
 
 ### make the filling
 
-- 1/3 cup sugar
-- 2 tablespoons baking cocoa
-- 2-3 teaspoons cinnamon
+- 1/3 cup (80 ml) sugar
+- 2 tablespoons (30 ml) baking cocoa
+- 2-3 teaspoons (10–15 ml) cinnamon
 
 ### make the glaze
 
-- 1/3 cup concentrated orange juice
-- 1/3 cup sugar
+- 1/3 cup (80 ml) concentrated orange juice
+- 1/3 cup (80 ml) sugar
 
 ## Method
 

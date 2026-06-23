@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "4 cups pitted sour cherries fresh and pitted, then frozen and drained"
-  - "2 cup cherry juice (I got more than 2 cups when my frozen cherries thawed)"
-  - "⅓ cup cornstarch"
-  - "⅓ cup brown sugar"
-  - "⅓ cup white sugar"
-  - "1 teaspoon almond extract"
-  - "2 teaspoons vanilla"
+  - "4 cups (960 ml) pitted sour cherries fresh and pitted, then frozen and drained"
+  - "2 cup (480 ml) cherry juice (I got more than 2 cups (480 ml) when my frozen cherries thawed)"
+  - "⅓ cup (80 ml) cornstarch"
+  - "⅓ cup (80 ml) brown sugar"
+  - "⅓ cup (80 ml) white sugar"
+  - "1 teaspoon (5 ml) almond extract"
+  - "2 teaspoons (10 ml) vanilla"
 steps:
   - "Thaw cherries, and hang in sieve over a bowl for a couple hours to separate cherries from juice"
   - "Blend cornstarch with both sugars; place juice in a medium saucepan, and whisk in dry ingredients as you sprinkle them over the juice via a sieve"
@@ -50,13 +50,13 @@ This is the cherry pie filling recipe you have been looking for. The one exactly
 
 ## Ingredients
 
-- 4 cups pitted sour cherries fresh and pitted, then frozen and drained
-- 2 cup cherry juice (I got more than 2 cups when my frozen cherries thawed)
-- ⅓ cup cornstarch
-- ⅓ cup brown sugar
-- ⅓ cup white sugar
-- 1 teaspoon almond extract
-- 2 teaspoons vanilla
+- 4 cups (960 ml) pitted sour cherries fresh and pitted, then frozen and drained
+- 2 cup (480 ml) cherry juice (I got more than 2 cups (480 ml) when my frozen cherries thawed)
+- ⅓ cup (80 ml) cornstarch
+- ⅓ cup (80 ml) brown sugar
+- ⅓ cup (80 ml) white sugar
+- 1 teaspoon (5 ml) almond extract
+- 2 teaspoons (10 ml) vanilla
 
 ## Instructions
 

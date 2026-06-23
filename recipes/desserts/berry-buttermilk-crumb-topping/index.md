@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup  all-purpose flour"
-  - "1/3 cup firmly packed light brown sugar"
-  - "1/4 tsp. kosher salt"
-  - "1/4 cup unsalted butter, chilled"
+  - "1/2 cup (120 ml)  all-purpose flour"
+  - "1/3 cup (80 ml) firmly packed light brown sugar"
+  - "1/4 tsp. (1 ml) kosher salt"
+  - "1/4 cup (60 ml) unsalted butter, chilled"
 steps:
   - "Mix the flour, brown sugar, and salt in a medium bowl. Cut the butter into chunks and add to the dry mixture. Rub the flour and butter between your fingers until the mixture just comes together and has a nice crumbly texture."
 images: []
@@ -38,10 +38,10 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup  all-purpose flour
-- 1/3 cup firmly packed light brown sugar
-- 1/4 tsp. kosher salt
-- 1/4 cup unsalted butter, chilled
+- 1/2 cup (120 ml)  all-purpose flour
+- 1/3 cup (80 ml) firmly packed light brown sugar
+- 1/4 tsp. (1 ml) kosher salt
+- 1/4 cup (60 ml) unsalted butter, chilled
 
 ## Method
 

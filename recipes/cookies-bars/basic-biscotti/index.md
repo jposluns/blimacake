@@ -13,21 +13,21 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup unsalted butter"
-  - "3/4 cup sugar"
+  - "1/2 cup (120 ml) unsalted butter"
+  - "3/4 cup (180 ml) sugar"
   - "2 eggs"
-  - "2 tablespoons Liqueur– Kahlua, Frangelico my favourite is Grand Marnier."
-  - "1/4 teaspoon vanilla"
-  - "2 cups unbleached flour"
-  - "1 1/2 teaspoons baking powder"
-  - "1/4 teaspoon salt"
-  - "1 cup of unsalted nuts toasted for 8 minutes, cooled then chopped, I gave them a whirl in my food processor –I prefer almonds, but you can use any, pistachios or hazelnuts"
-  - "4 oz of bittersweet chocolate OR I used...1/2 cup of dried cranberries OR any fruit you like that has been soaked in 2 teaspoons of vodka"
+  - "2 tablespoons (30 ml) Liqueur– Kahlua, Frangelico my favourite is Grand Marnier."
+  - "1/4 teaspoon (1 ml) vanilla"
+  - "2 cups (480 ml) unbleached flour"
+  - "1 1/2 teaspoons (7.5 ml) baking powder"
+  - "1/4 teaspoon (1 ml) salt"
+  - "1 cup (240 ml) of unsalted nuts toasted for 8 minutes, cooled then chopped, I gave them a whirl in my food processor –I prefer almonds, but you can use any, pistachios or hazelnuts"
+  - "4 oz (115 g) of bittersweet chocolate OR I used...1/2 cup (120 ml) of dried cranberries OR any fruit you like that has been soaked in 2 teaspoons (10 ml) of vodka"
 steps:
   - "In a mixing bowl, cream butter and sugar until light and fluffy. Beat in eggs and liqueur and vanilla. Add the flour, baking powder and salt. Mix until well blended. Fold in nuts, fruit and/or chocolate."
   - "Line your baking sheet with parchment paper. Create a loaf on the parchment paper."
-  - "Bake in a preheated 325 degree oven between 25 and 40 minutes. My oven took 25 min, The surface of the loaf should be lightly browned when you take it out. Let cool for a minimum of 10 minutes. If you have chocolate, cool longer."
-  - "Slice crossways to create individual biscotti. Stand the biscotti up on the bottom edge (as if they were still in the loaf) with some space between them. Then bake again at 325 degrees for 10 minutes. Let cool. If you like them drier or harder bake longer the second time."
+  - "Bake in a preheated 325 degree (165°C) oven between 25 and 40 minutes. My oven took 25 min, The surface of the loaf should be lightly browned when you take it out. Let cool for a minimum of 10 minutes. If you have chocolate, cool longer."
+  - "Slice crossways to create individual biscotti. Stand the biscotti up on the bottom edge (as if they were still in the loaf) with some space between them. Then bake again at 325 degrees (165°C) for 10 minutes. Let cool. If you like them drier or harder bake longer the second time."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. This page contained more than one recipe; see cross-reference in the body."
 license: "CC-BY-4.0"
@@ -49,20 +49,20 @@ Here is another I tried that I like a tad more :) enjoy and let me know what you
 
 ## Ingredients
 
-- 1/2 cup unsalted butter
-- 3/4 cup sugar
+- 1/2 cup (120 ml) unsalted butter
+- 3/4 cup (180 ml) sugar
 - 2 eggs
-- 2 tablespoons Liqueur– Kahlua, Frangelico my favourite is Grand Marnier.
-- 1/4 teaspoon vanilla
-- 2 cups unbleached flour
-- 1 1/2 teaspoons baking powder
-- 1/4 teaspoon salt
-- 1 cup of unsalted nuts toasted for 8 minutes, cooled then chopped, I gave them a whirl in my food processor –I prefer almonds, but you can use any, pistachios or hazelnuts
-- 4 oz of bittersweet chocolate OR I used...1/2 cup of dried cranberries OR any fruit you like that has been soaked in 2 teaspoons of vodka
+- 2 tablespoons (30 ml) Liqueur– Kahlua, Frangelico my favourite is Grand Marnier.
+- 1/4 teaspoon (1 ml) vanilla
+- 2 cups (480 ml) unbleached flour
+- 1 1/2 teaspoons (7.5 ml) baking powder
+- 1/4 teaspoon (1 ml) salt
+- 1 cup (240 ml) of unsalted nuts toasted for 8 minutes, cooled then chopped, I gave them a whirl in my food processor –I prefer almonds, but you can use any, pistachios or hazelnuts
+- 4 oz (115 g) of bittersweet chocolate OR I used...1/2 cup (120 ml) of dried cranberries OR any fruit you like that has been soaked in 2 teaspoons (10 ml) of vodka
 
 ## Method
 
 1. In a mixing bowl, cream butter and sugar until light and fluffy. Beat in eggs and liqueur and vanilla. Add the flour, baking powder and salt. Mix until well blended. Fold in nuts, fruit and/or chocolate.
 2. Line your baking sheet with parchment paper. Create a loaf on the parchment paper.
-3. Bake in a preheated 325 degree oven between 25 and 40 minutes. My oven took 25 min, The surface of the loaf should be lightly browned when you take it out. Let cool for a minimum of 10 minutes. If you have chocolate, cool longer.
-4. Slice crossways to create individual biscotti. Stand the biscotti up on the bottom edge (as if they were still in the loaf) with some space between them. Then bake again at 325 degrees for 10 minutes. Let cool. If you like them drier or harder bake longer the second time.
+3. Bake in a preheated 325 degree (165°C) oven between 25 and 40 minutes. My oven took 25 min, The surface of the loaf should be lightly browned when you take it out. Let cool for a minimum of 10 minutes. If you have chocolate, cool longer.
+4. Slice crossways to create individual biscotti. Stand the biscotti up on the bottom edge (as if they were still in the loaf) with some space between them. Then bake again at 325 degrees (165°C) for 10 minutes. Let cool. If you like them drier or harder bake longer the second time.

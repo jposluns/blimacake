@@ -13,12 +13,12 @@ prep_time: ""
 cook_time: "8 minutes"
 total_time: ""
 ingredients:
-  - "18 single graham wafers (about 1 1/2 cup crumbs)"
-  - "6 tablespoons butter or margarine"
-  - "3 tablespoons white or brown sugar"
+  - "18 single graham wafers (about 1 1/2 cup (360 ml) crumbs)"
+  - "6 tablespoons (90 ml) butter or margarine"
+  - "3 tablespoons (45 ml) white or brown sugar"
 steps:
-  - "break wafers into chunks, Use a food processor, the steel blade until coarse crumbs are formed. Add butter or margarine, and sugar process a few seconds longer, until blended. Put into the bottom and up the sides of a lightly greased 9 inch pie plate."
-  - "bake at 375 deg F for 8 minutes."
+  - "break wafers into chunks, Use a food processor, the steel blade until coarse crumbs are formed. Add butter or margarine, and sugar process a few seconds longer, until blended. Put into the bottom and up the sides of a lightly greased 9 inch (23 cm) pie plate."
+  - "bake at 375 deg F (190°C) for 8 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. No image in source."
 license: "CC-BY-4.0"
@@ -36,11 +36,11 @@ verification:
 
 ## Ingredients
 
-- 18 single graham wafers (about 1 1/2 cup crumbs)
-- 6 tablespoons butter or margarine
-- 3 tablespoons white or brown sugar
+- 18 single graham wafers (about 1 1/2 cup (360 ml) crumbs)
+- 6 tablespoons (90 ml) butter or margarine
+- 3 tablespoons (45 ml) white or brown sugar
 
 ## Method
 
-1. break wafers into chunks, Use a food processor, the steel blade until coarse crumbs are formed. Add butter or margarine, and sugar process a few seconds longer, until blended. Put into the bottom and up the sides of a lightly greased 9 inch pie plate.
-2. bake at 375 deg F for 8 minutes.
+1. break wafers into chunks, Use a food processor, the steel blade until coarse crumbs are formed. Add butter or margarine, and sugar process a few seconds longer, until blended. Put into the bottom and up the sides of a lightly greased 9 inch (23 cm) pie plate.
+2. bake at 375 deg F (190°C) for 8 minutes.

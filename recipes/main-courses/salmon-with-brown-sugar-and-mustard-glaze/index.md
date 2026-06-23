@@ -13,16 +13,16 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "3 tablespoons light brown sugar"
-  - "1 tablespoon honey"
-  - "2 tablespoons butter"
-  - "1/4 cup Dijon mustard"
-  - "2 tablespoons soy sauce"
-  - "2 tablespoons olive oil"
-  - "1 tablespoon finely grated ginger"
+  - "3 tablespoons (45 ml) light brown sugar"
+  - "1 tablespoon (15 ml) honey"
+  - "2 tablespoons (30 ml) butter"
+  - "1/4 cup (60 ml) Dijon mustard"
+  - "2 tablespoons (30 ml) soy sauce"
+  - "2 tablespoons (30 ml) olive oil"
+  - "1 tablespoon (15 ml) finely grated ginger"
   - "Vegetable oil"
   - "Salt and freshly ground black pepper"
-  - "8 salmon fillets, 6 ounces each"
+  - "8 salmon fillets, 6 ounces (170 g) each"
 steps:
   - "On the side burner, melt the brown sugar, honey and butter in a small saute pan over medium-high heat. Remove from the heat and whisk in the mustard, soy sauce, olive oil and ginger. Let cool."
   - "Preheat grill to medium heat. Brush salmon with vegetable oil and season with salt and pepper to taste. Place the salmon skin side down on the grill. Coat the flesh of the salmon fillets with the brown sugar mixture. Grill for 6 to 8 minutes to medium doneness, turning once after 5 to 6 minutes."
@@ -45,16 +45,16 @@ verification:
 
 ## Ingredients
 
-- 3 tablespoons light brown sugar
-- 1 tablespoon honey
-- 2 tablespoons butter
-- 1/4 cup Dijon mustard
-- 2 tablespoons soy sauce
-- 2 tablespoons olive oil
-- 1 tablespoon finely grated ginger
+- 3 tablespoons (45 ml) light brown sugar
+- 1 tablespoon (15 ml) honey
+- 2 tablespoons (30 ml) butter
+- 1/4 cup (60 ml) Dijon mustard
+- 2 tablespoons (30 ml) soy sauce
+- 2 tablespoons (30 ml) olive oil
+- 1 tablespoon (15 ml) finely grated ginger
 - Vegetable oil
 - Salt and freshly ground black pepper
-- 8 salmon fillets, 6 ounces each
+- 8 salmon fillets, 6 ounces (170 g) each
 
 ## Method
 

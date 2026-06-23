@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup kosher-for-Passover vinegar"
-  - "1 teaspoon sweet paprika"
-  - "1/4 teaspoon hot pepper flakes"
+  - "1/4 cup (60 ml) kosher-for-Passover vinegar"
+  - "1 teaspoon (5 ml) sweet paprika"
+  - "1/4 teaspoon (1 ml) hot pepper flakes"
   - "1 head garlic, cloves peeled and crushed"
-  - "2 teaspoons chopped fresh oregano (I used 1 teaspoon dried)"
-  - "1/2 cup kosher-for-Passover vegetable or olive oil"
-  - "Salt and freshly ground black pepper to taste ( 1 teaspoon kosher salt & 1/2 teaspoon black pepper)"
+  - "2 teaspoons (10 ml) chopped fresh oregano (I used 1 teaspoon (5 ml) dried)"
+  - "1/2 cup (120 ml) kosher-for-Passover vegetable or olive oil"
+  - "Salt and freshly ground black pepper to taste ( 1 teaspoon (5 ml) kosher salt & 1/2 teaspoon (2.5 ml) black pepper)"
 steps:
   - "Combine vinegar, paprika, hot pepper flakes, crushed garlic and oregano in a small bowl. Whisk in oil. Season to taste with salt and pepper."
 images: []
@@ -41,13 +41,13 @@ verification:
 
 ## Ingredients
 
-- 1/4 cup kosher-for-Passover vinegar
-- 1 teaspoon sweet paprika
-- 1/4 teaspoon hot pepper flakes
+- 1/4 cup (60 ml) kosher-for-Passover vinegar
+- 1 teaspoon (5 ml) sweet paprika
+- 1/4 teaspoon (1 ml) hot pepper flakes
 - 1 head garlic, cloves peeled and crushed
-- 2 teaspoons chopped fresh oregano (I used 1 teaspoon dried)
-- 1/2 cup kosher-for-Passover vegetable or olive oil
-- Salt and freshly ground black pepper to taste ( 1 teaspoon kosher salt & 1/2 teaspoon black pepper)
+- 2 teaspoons (10 ml) chopped fresh oregano (I used 1 teaspoon (5 ml) dried)
+- 1/2 cup (120 ml) kosher-for-Passover vegetable or olive oil
+- Salt and freshly ground black pepper to taste ( 1 teaspoon (5 ml) kosher salt & 1/2 teaspoon (2.5 ml) black pepper)
 
 ## Method
 

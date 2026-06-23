@@ -15,9 +15,9 @@ total_time: ""
 ingredients:
   - "1 container of seedless red grapes, rinsed and dried completely"
   - "1 small or medium butternut squash, peeled, cut and diced small"
-  - "1 cup of cooked barley,  then cool."
+  - "1 cup (240 ml) of cooked barley,  then cool."
   - "a good handful of fresh spinach"
-  - "a good handful of whole pecans or any nuts of your choice toasted, 350 deg for 8 minutes."
+  - "a good handful of whole pecans or any nuts of your choice toasted, 350 deg (175°C) for 8 minutes."
   - "fresh lemon juice"
   - "extra virgin olive oil"
   - "1 finely grated garlic clove"
@@ -55,9 +55,9 @@ verification:
 
 - 1 container of seedless red grapes, rinsed and dried completely
 - 1 small or medium butternut squash, peeled, cut and diced small
-- 1 cup of cooked barley,  then cool.
+- 1 cup (240 ml) of cooked barley,  then cool.
 - a good handful of fresh spinach
-- a good handful of whole pecans or any nuts of your choice toasted, 350 deg for 8 minutes.
+- a good handful of whole pecans or any nuts of your choice toasted, 350 deg (175°C) for 8 minutes.
 - fresh lemon juice
 - extra virgin olive oil
 - 1 finely grated garlic clove

@@ -14,10 +14,10 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "4 Whole Heads Of Garlic"
-  - "1/2 Cup Olive Oil"
+  - "1/2 Cup (120 ml) Olive Oil"
   - "Salt & Pepper"
 steps:
-  - "Remove the outer leaves of the heads of garlic, keeping the bulbs intact. Cut off the top 1/2 inch of the bulbs. Place the bulbs in a small baking pan, and drizzle with the olive oil. Fill the pan with water or broth until the bulbs are half covered. Cover with aluminum foil, and bake in a 450 degree F. oven for around one hour, or until the garlic is soft. Season to taste."
+  - "Remove the outer leaves of the heads of garlic, keeping the bulbs intact. Cut off the top 1/2 inch (1 cm) of the bulbs. Place the bulbs in a small baking pan, and drizzle with the olive oil. Fill the pan with water or broth until the bulbs are half covered. Cover with aluminum foil, and bake in a 450 degree F (230°C). oven for around one hour, or until the garlic is soft. Season to taste."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -40,9 +40,9 @@ Roasted garlic makes a very tasty spread for crusty bread. It is also yummy in m
 ## Ingredients
 
 - 4 Whole Heads Of Garlic
-- 1/2 Cup Olive Oil
+- 1/2 Cup (120 ml) Olive Oil
 - Salt & Pepper
 
 ## Method
 
-1. Remove the outer leaves of the heads of garlic, keeping the bulbs intact. Cut off the top 1/2 inch of the bulbs. Place the bulbs in a small baking pan, and drizzle with the olive oil. Fill the pan with water or broth until the bulbs are half covered. Cover with aluminum foil, and bake in a 450 degree F. oven for around one hour, or until the garlic is soft. Season to taste.
+1. Remove the outer leaves of the heads of garlic, keeping the bulbs intact. Cut off the top 1/2 inch (1 cm) of the bulbs. Place the bulbs in a small baking pan, and drizzle with the olive oil. Fill the pan with water or broth until the bulbs are half covered. Cover with aluminum foil, and bake in a 450 degree F (230°C). oven for around one hour, or until the garlic is soft. Season to taste.

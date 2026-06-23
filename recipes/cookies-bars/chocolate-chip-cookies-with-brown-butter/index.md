@@ -13,23 +13,23 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 3/4 cups of unbleached, all purpose flour"
-  - "1/2 teaspoon of baking Soda"
-  - "14 Tablespoons of butter ( that's 1 and 3/4 sticks)"
-  - "1/2 cup of granulated sugar"
-  - "3/4 cup of packed dark brown sugar"
-  - "1 teaspoon of table salt"
-  - "2 teaspoons of vanilla extract"
+  - "1 3/4 cups (420 ml) of unbleached, all purpose flour"
+  - "1/2 teaspoon (2.5 ml) of baking Soda"
+  - "14 Tablespoons (210 ml) of butter ( that's 1 and 3/4 sticks (85 g))"
+  - "1/2 cup (120 ml) of granulated sugar"
+  - "3/4 cup (180 ml) of packed dark brown sugar"
+  - "1 teaspoon (5 ml) of table salt"
+  - "2 teaspoons (10 ml) of vanilla extract"
   - "1 large egg"
   - "1 large egg yolk"
-  - "1 1/4 cups of semi sweet chips or chunks (I used bittersweet chips)"
-  - "3/4 cup of chopped pecans or walnuts (optional)"
+  - "1 1/4 cups (300 ml) of semi sweet chips or chunks (I used bittersweet chips)"
+  - "3/4 cup (180 ml) of chopped pecans or walnuts (optional)"
 steps:
   - "In a medium bowl, whisk together the flour and baking Soda. Set is aside."
-  - "Heat 10 tablespoons butter in 10-inch skillet over medium-high heat until melted, about 2 minutes. Continue cooking, swirling pan constantly until butter is dark golden brown and has nutty aroma, 1 to 3 minutes. Remove skillet from heat and, using heatproof spatula, transfer browned butter to large heatproof bowl. Stir remaining 4 tablespoons butter into hot butter until completely melted."
+  - "Heat 10 tablespoons (150 ml) butter in 10-inch (25 cm) skillet over medium-high heat until melted, about 2 minutes. Continue cooking, swirling pan constantly until butter is dark golden brown and has nutty aroma, 1 to 3 minutes. Remove skillet from heat and, using heatproof spatula, transfer browned butter to large heatproof bowl. Stir remaining 4 tablespoons (60 ml) butter into hot butter until completely melted."
   - "Add both sugars, salt, and vanilla to bowl with butter and whisk until fully incorporated. Add egg and yolk and whisk until mixture is smooth with no sugar lumps remaining, about 30 seconds. Let mixture stand 3 minutes, then whisk for 30 seconds. Repeat process of resting and whisking 2 more times until mixture is thick, smooth, and shiny. Using rubber spatula or wooden spoon, stir in flour mixture until just combined, about 1 minute. Stir in chocolate chips and nuts (if using), giving dough final stir to ensure no flour pockets remain."
   - "Preheat the oven to 375F. Line baking sheets with parchment paper."
-  - "Divide dough into 16 portions, each about 3 tablespoons (or use #24 cookie scoop). Arrange 2 inches apart on prepared baking sheets, 8 dough balls per sheet. (Smaller baking sheets can be used, but will require 3 batches.)"
+  - "Divide dough into 16 portions, each about 3 tablespoons (or use #24 cookie scoop). Arrange 2 inches (5 cm) apart on prepared baking sheets, 8 dough balls per sheet. (Smaller baking sheets can be used, but will require 3 batches.)"
   - "Bake cookies 1 tray at a time until cookies are golden brown and still puffy, and edges have begun to set but centers are still soft, 10 to 12 minutes, rotating baking sheet halfway through baking. Transfer baking sheet to wire rack; cool cookies completely before serving."
 images:
   - file: "images/chocolate-chip-cookies-with-brown-butter-01.jpg"
@@ -66,25 +66,25 @@ Cooks Illustrated takes a portion of the butter in this recipe and browns it to 
 
 ## Ingredients
 
-- 1 3/4 cups of unbleached, all purpose flour
-- 1/2 teaspoon of baking Soda
-- 14 Tablespoons of butter ( that's 1 and 3/4 sticks)
-- 1/2 cup of granulated sugar
-- 3/4 cup of packed dark brown sugar
-- 1 teaspoon of table salt
-- 2 teaspoons of vanilla extract
+- 1 3/4 cups (420 ml) of unbleached, all purpose flour
+- 1/2 teaspoon (2.5 ml) of baking Soda
+- 14 Tablespoons (210 ml) of butter ( that's 1 and 3/4 sticks (85 g))
+- 1/2 cup (120 ml) of granulated sugar
+- 3/4 cup (180 ml) of packed dark brown sugar
+- 1 teaspoon (5 ml) of table salt
+- 2 teaspoons (10 ml) of vanilla extract
 - 1 large egg
 - 1 large egg yolk
-- 1 1/4 cups of semi sweet chips or chunks (I used bittersweet chips)
-- 3/4 cup of chopped pecans or walnuts (optional)
+- 1 1/4 cups (300 ml) of semi sweet chips or chunks (I used bittersweet chips)
+- 3/4 cup (180 ml) of chopped pecans or walnuts (optional)
 
 ## Method
 
 1. In a medium bowl, whisk together the flour and baking Soda. Set is aside.
-2. Heat 10 tablespoons butter in 10-inch skillet over medium-high heat until melted, about 2 minutes. Continue cooking, swirling pan constantly until butter is dark golden brown and has nutty aroma, 1 to 3 minutes. Remove skillet from heat and, using heatproof spatula, transfer browned butter to large heatproof bowl. Stir remaining 4 tablespoons butter into hot butter until completely melted.
+2. Heat 10 tablespoons (150 ml) butter in 10-inch (25 cm) skillet over medium-high heat until melted, about 2 minutes. Continue cooking, swirling pan constantly until butter is dark golden brown and has nutty aroma, 1 to 3 minutes. Remove skillet from heat and, using heatproof spatula, transfer browned butter to large heatproof bowl. Stir remaining 4 tablespoons (60 ml) butter into hot butter until completely melted.
 3. Add both sugars, salt, and vanilla to bowl with butter and whisk until fully incorporated. Add egg and yolk and whisk until mixture is smooth with no sugar lumps remaining, about 30 seconds. Let mixture stand 3 minutes, then whisk for 30 seconds. Repeat process of resting and whisking 2 more times until mixture is thick, smooth, and shiny. Using rubber spatula or wooden spoon, stir in flour mixture until just combined, about 1 minute. Stir in chocolate chips and nuts (if using), giving dough final stir to ensure no flour pockets remain.
 4. Preheat the oven to 375F. Line baking sheets with parchment paper.
-5. Divide dough into 16 portions, each about 3 tablespoons (or use #24 cookie scoop). Arrange 2 inches apart on prepared baking sheets, 8 dough balls per sheet. (Smaller baking sheets can be used, but will require 3 batches.)
+5. Divide dough into 16 portions, each about 3 tablespoons (or use #24 cookie scoop). Arrange 2 inches (5 cm) apart on prepared baking sheets, 8 dough balls per sheet. (Smaller baking sheets can be used, but will require 3 batches.)
 6. Bake cookies 1 tray at a time until cookies are golden brown and still puffy, and edges have begun to set but centers are still soft, 10 to 12 minutes, rotating baking sheet halfway through baking. Transfer baking sheet to wire rack; cool cookies completely before serving.
 
 Makes 16 cookies I got 22 :) enjoy!

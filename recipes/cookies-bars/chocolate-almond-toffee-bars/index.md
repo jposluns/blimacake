@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 1/2 cups rolled oats"
-  - "1/2 cup graham cracker crumbs"
-  - "1/4 tsp fine salt"
-  - "1/2 cup unsalted butter, melted"
-  - "1 cup Skor toffee bits"
-  - "1 cup chocolate chips"
-  - "1 cup sliced almonds"
+  - "1 1/2 cups (360 ml) rolled oats"
+  - "1/2 cup (120 ml) graham cracker crumbs"
+  - "1/4 tsp (1 ml) fine salt"
+  - "1/2 cup (120 ml) unsalted butter, melted"
+  - "1 cup (240 ml) Skor toffee bits"
+  - "1 cup (240 ml) chocolate chips"
+  - "1 cup (240 ml) sliced almonds"
   - "300-mL can sweetened condensed milk"
 steps:
   - "Preheat the oven to 350°F (180°C). Grease and line an 8-inch (2 L) square pan with parchment paper so that the paper hangs over the sides of the pan."
@@ -48,13 +48,13 @@ verification:
 
 ## Ingredients
 
-- 1 1/2 cups rolled oats
-- 1/2 cup graham cracker crumbs
-- 1/4 tsp fine salt
-- 1/2 cup unsalted butter, melted
-- 1 cup Skor toffee bits
-- 1 cup chocolate chips
-- 1 cup sliced almonds
+- 1 1/2 cups (360 ml) rolled oats
+- 1/2 cup (120 ml) graham cracker crumbs
+- 1/4 tsp (1 ml) fine salt
+- 1/2 cup (120 ml) unsalted butter, melted
+- 1 cup (240 ml) Skor toffee bits
+- 1 cup (240 ml) chocolate chips
+- 1 cup (240 ml) sliced almonds
 - 300-mL can sweetened condensed milk
 
 ## Method

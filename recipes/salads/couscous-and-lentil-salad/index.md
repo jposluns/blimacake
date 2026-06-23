@@ -13,23 +13,23 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup brown lentils"
-  - "3 tablespoons  lemon juice"
-  - "1 1/4 cups water"
-  - "1 cup couscous I used israeli couscous,"
-  - "1/2 teaspoons salt"
-  - "1/4 cup olive oil"
-  - "1 large garlic clove, minced and mashed to a paste with 1/4 teaspoon salt"
-  - "1/2 cup finely chopped fresh parsley"
-  - "2 cups vine-ripened cherry tomatoes, halved"
-  - "1 cup cucumber small dice"
+  - "1 cup (240 ml) brown lentils"
+  - "3 tablespoons (45 ml)  lemon juice"
+  - "1 1/4 cups (300 ml) water"
+  - "1 cup (240 ml) couscous I used israeli couscous,"
+  - "1/2 teaspoons (2.5 ml) salt"
+  - "1/4 cup (60 ml) olive oil"
+  - "1 large garlic clove, minced and mashed to a paste with 1/4 teaspoon (1 ml) salt"
+  - "1/2 cup (120 ml) finely chopped fresh parsley"
+  - "2 cups (480 ml) vine-ripened cherry tomatoes, halved"
+  - "1 cup (240 ml) cucumber small dice"
   - "1 green onion small dice"
-  - "1/2 cup sliced olives"
+  - "1/2 cup (120 ml) sliced olives"
 steps:
-  - "In a small saucepan simmer lentils in water to cover by 2 inches until tender but not falling apart, 15 to 20 minutes, and drain well. Transfer hot lentils to a bowl and stir in 1 tablespoon lemon juice and salt and pepper to taste. Cool lentils completely, stirring occasionally."
-  - "In a saucepan bring water to a boil and add couscous and salt. Remove pan from heat and let couscous stand, covered, 5 minutes. Fluff couscous with a fork and transfer to a large bowl. Stir in 1 tablespoon oil and cool completely, stirring occasionally."
+  - "In a small saucepan simmer lentils in water to cover by 2 inches (5 cm) until tender but not falling apart, 15 to 20 minutes, and drain well. Transfer hot lentils to a bowl and stir in 1 tablespoon (15 ml) lemon juice and salt and pepper to taste. Cool lentils completely, stirring occasionally."
+  - "In a saucepan bring water to a boil and add couscous and salt. Remove pan from heat and let couscous stand, covered, 5 minutes. Fluff couscous with a fork and transfer to a large bowl. Stir in 1 tablespoon (15 ml) oil and cool completely, stirring occasionally."
   - "If using Israeli couscous, follow instructions on package."
-  - "In a small bowl whisk together garlic paste, remaining 2 tablespoons lemon juice, remaining 3 tablespoons oil, and salt and pepper to taste. Stir lentils and dressing into couscous. Chill salad, covered, at least 3 hours and up to 24."
+  - "In a small bowl whisk together garlic paste, remaining 2 tablespoons (30 ml) lemon juice, remaining 3 tablespoons (45 ml) oil, and salt and pepper to taste. Stir lentils and dressing into couscous. Chill salad, covered, at least 3 hours and up to 24."
   - "Just before serving, stir in remaining ingredients and season with salt and pepper"
 images:
   - file: "images/couscous-and-lentil-salad-01.jpg"
@@ -54,23 +54,23 @@ verification:
 
 ## Ingredients
 
-- 1 cup brown lentils
-- 3 tablespoons  lemon juice
-- 1 1/4 cups water
-- 1 cup couscous I used israeli couscous,
-- 1/2 teaspoons salt
-- 1/4 cup olive oil
-- 1 large garlic clove, minced and mashed to a paste with 1/4 teaspoon salt
-- 1/2 cup finely chopped fresh parsley
-- 2 cups vine-ripened cherry tomatoes, halved
-- 1 cup cucumber small dice
+- 1 cup (240 ml) brown lentils
+- 3 tablespoons (45 ml)  lemon juice
+- 1 1/4 cups (300 ml) water
+- 1 cup (240 ml) couscous I used israeli couscous,
+- 1/2 teaspoons (2.5 ml) salt
+- 1/4 cup (60 ml) olive oil
+- 1 large garlic clove, minced and mashed to a paste with 1/4 teaspoon (1 ml) salt
+- 1/2 cup (120 ml) finely chopped fresh parsley
+- 2 cups (480 ml) vine-ripened cherry tomatoes, halved
+- 1 cup (240 ml) cucumber small dice
 - 1 green onion small dice
-- 1/2 cup sliced olives
+- 1/2 cup (120 ml) sliced olives
 
 ## Method
 
-1. In a small saucepan simmer lentils in water to cover by 2 inches until tender but not falling apart, 15 to 20 minutes, and drain well. Transfer hot lentils to a bowl and stir in 1 tablespoon lemon juice and salt and pepper to taste. Cool lentils completely, stirring occasionally.
-2. In a saucepan bring water to a boil and add couscous and salt. Remove pan from heat and let couscous stand, covered, 5 minutes. Fluff couscous with a fork and transfer to a large bowl. Stir in 1 tablespoon oil and cool completely, stirring occasionally.
+1. In a small saucepan simmer lentils in water to cover by 2 inches (5 cm) until tender but not falling apart, 15 to 20 minutes, and drain well. Transfer hot lentils to a bowl and stir in 1 tablespoon (15 ml) lemon juice and salt and pepper to taste. Cool lentils completely, stirring occasionally.
+2. In a saucepan bring water to a boil and add couscous and salt. Remove pan from heat and let couscous stand, covered, 5 minutes. Fluff couscous with a fork and transfer to a large bowl. Stir in 1 tablespoon (15 ml) oil and cool completely, stirring occasionally.
 3. If using Israeli couscous, follow instructions on package.
-4. In a small bowl whisk together garlic paste, remaining 2 tablespoons lemon juice, remaining 3 tablespoons oil, and salt and pepper to taste. Stir lentils and dressing into couscous. Chill salad, covered, at least 3 hours and up to 24.
+4. In a small bowl whisk together garlic paste, remaining 2 tablespoons (30 ml) lemon juice, remaining 3 tablespoons (45 ml) oil, and salt and pepper to taste. Stir lentils and dressing into couscous. Chill salad, covered, at least 3 hours and up to 24.
 5. Just before serving, stir in remaining ingredients and season with salt and pepper

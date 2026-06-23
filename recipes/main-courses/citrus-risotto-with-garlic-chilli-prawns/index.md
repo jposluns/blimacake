@@ -13,20 +13,20 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "6 cups chicken stock"
-  - "1 tablespoon olive oil"
+  - "6 cups (1.44 L) chicken stock"
+  - "1 tablespoon (15 ml) olive oil"
   - "1 small brown onion, finely diced"
-  - "1 teaspoon sea salt"
-  - "1 3/4 ounces butter"
-  - "1 1/2 cups arborio rice"
+  - "1 teaspoon (5 ml) sea salt"
+  - "1 3/4 ounces (50 g) butter"
+  - "1 1/2 cups (360 ml) arborio rice"
   - "1 lemon, finely grated zest"
-  - "1 tablespoon lemon juice"
+  - "1 tablespoon (15 ml) lemon juice"
   - "Freshly ground black pepper"
   - "2 small red chillies"
   - "2 garlic cloves"
-  - "2 tablespoons olive oil, extra"
+  - "2 tablespoons (30 ml) olive oil, extra"
   - "20 green prawns (shrimp), shelled with tails intact, and deveined"
-  - "1 cup roughly chopped flat-leaf (Italian) parsley"
+  - "1 cup (240 ml) roughly chopped flat-leaf (Italian) parsley"
   - "Lemon wedges"
 steps:
   - "Place the stock in a large saucepan and bring to the boil over a high heat. Reduce the heat and keep at simmering point. Place a large heavy-based saucepan over a medium heat and add the olive oil, onion, salt, and half the butter. Stir until the onions are translucent. Add the rice and stir for 1 to 2 minutes, or until the rice is well coated."
@@ -50,20 +50,20 @@ verification:
 
 ## Ingredients
 
-- 6 cups chicken stock
-- 1 tablespoon olive oil
+- 6 cups (1.44 L) chicken stock
+- 1 tablespoon (15 ml) olive oil
 - 1 small brown onion, finely diced
-- 1 teaspoon sea salt
-- 1 3/4 ounces butter
-- 1 1/2 cups arborio rice
+- 1 teaspoon (5 ml) sea salt
+- 1 3/4 ounces (50 g) butter
+- 1 1/2 cups (360 ml) arborio rice
 - 1 lemon, finely grated zest
-- 1 tablespoon lemon juice
+- 1 tablespoon (15 ml) lemon juice
 - Freshly ground black pepper
 - 2 small red chillies
 - 2 garlic cloves
-- 2 tablespoons olive oil, extra
+- 2 tablespoons (30 ml) olive oil, extra
 - 20 green prawns (shrimp), shelled with tails intact, and deveined
-- 1 cup roughly chopped flat-leaf (Italian) parsley
+- 1 cup (240 ml) roughly chopped flat-leaf (Italian) parsley
 - Lemon wedges
 
 ## Method

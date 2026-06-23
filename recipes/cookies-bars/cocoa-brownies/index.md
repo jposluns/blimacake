@@ -13,20 +13,20 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "10 tablespoons (1 1/4 sticks) unsalted butter"
-  - "1 1/4 cups sugar"
-  - "3/4 cup plus 2 tablespoons unsweetened cocoa powder (natural or Dutch-process)"
-  - "1/4 teaspoon salt"
-  - "1/2 teaspoon pure vanilla extract"
+  - "10 tablespoons (1 1/4 sticks (30 g)) unsalted butter"
+  - "1 1/4 cups (300 ml) sugar"
+  - "3/4 cup (180 ml) plus 2 tablespoons (30 ml) unsweetened cocoa powder (natural or Dutch-process)"
+  - "1/4 teaspoon (1 ml) salt"
+  - "1/2 teaspoon (2.5 ml) pure vanilla extract"
   - "2 cold large eggs"
-  - "1/2 cup all-purpose flour"
-  - "2/3 cup walnut or pecan pieces (optional)"
-  - "4 ounces about 20 carmels the soft ones, salted butter caramels I used werthers chewy carmels."
-  - "3 tablespoons heavy cream"
-  - "4 1/2 ounces bittersweet chocolate, chopped or chocolate chips"
-  - "6 tablespoons heavy cream"
+  - "1/2 cup (120 ml) all-purpose flour"
+  - "2/3 cup (160 ml) walnut or pecan pieces (optional)"
+  - "4 ounces (115 g) about 20 carmels the soft ones, salted butter caramels I used werthers chewy carmels."
+  - "3 tablespoons (45 ml) heavy cream"
+  - "4 1/2 ounces (130 g) bittersweet chocolate, chopped or chocolate chips"
+  - "6 tablespoons (90 ml) heavy cream"
 steps:
-  - "Position a rack in the lower third of the oven and preheat the oven to 325°F. Line the bottom and sides of the baking pan with parchment paper or foil, leaving an overhang on two opposite sides."
+  - "Position a rack in the lower third of the oven and preheat the oven to 325°F (165°C). Line the bottom and sides of the baking pan with parchment paper or foil, leaving an overhang on two opposite sides."
   - "Combine the butter, sugar, cocoa, and salt in a medium heatproof bowl and set the bowl in a wide skillet of barely simmering water. Stir from time to time until the butter is melted and the mixture is smooth and hot enough that you want to remove your finger fairly quickly after dipping it in to test. Remove the bowl from the skillet and set aside briefly until the mixture is only warm, not hot."
   - "Stir in the vanilla with a wooden spoon. Add the eggs one at a time, stirring vigorously after each one. When the batter looks thick, shiny, and well blended, add the flour and stir until you cannot see it any longer, then beat vigorously for 40 strokes with the wooden spoon or a rubber spatula. Stir in the nuts, if using. Spread evenly in the lined pan."
   - "Bake until a toothpick plunged into the center emerges slightly moist with batter, 20 to 25 minutes. Let cool completely on a rack."
@@ -67,22 +67,22 @@ Use the best cocoa you know for these fabulous brownies. Alice Medrich
 
 ## Ingredients
 
-- 10 tablespoons (1 1/4 sticks) unsalted butter
-- 1 1/4 cups sugar
-- 3/4 cup plus 2 tablespoons unsweetened cocoa powder (natural or Dutch-process)
-- 1/4 teaspoon salt
-- 1/2 teaspoon pure vanilla extract
+- 10 tablespoons (1 1/4 sticks (30 g)) unsalted butter
+- 1 1/4 cups (300 ml) sugar
+- 3/4 cup (180 ml) plus 2 tablespoons (30 ml) unsweetened cocoa powder (natural or Dutch-process)
+- 1/4 teaspoon (1 ml) salt
+- 1/2 teaspoon (2.5 ml) pure vanilla extract
 - 2 cold large eggs
-- 1/2 cup all-purpose flour
-- 2/3 cup walnut or pecan pieces (optional)
-- 4 ounces about 20 carmels the soft ones, salted butter caramels I used werthers chewy carmels.
-- 3 tablespoons heavy cream
-- 4 1/2 ounces bittersweet chocolate, chopped or chocolate chips
-- 6 tablespoons heavy cream
+- 1/2 cup (120 ml) all-purpose flour
+- 2/3 cup (160 ml) walnut or pecan pieces (optional)
+- 4 ounces (115 g) about 20 carmels the soft ones, salted butter caramels I used werthers chewy carmels.
+- 3 tablespoons (45 ml) heavy cream
+- 4 1/2 ounces (130 g) bittersweet chocolate, chopped or chocolate chips
+- 6 tablespoons (90 ml) heavy cream
 
 ## Method
 
-1. Position a rack in the lower third of the oven and preheat the oven to 325°F. Line the bottom and sides of the baking pan with parchment paper or foil, leaving an overhang on two opposite sides.
+1. Position a rack in the lower third of the oven and preheat the oven to 325°F (165°C). Line the bottom and sides of the baking pan with parchment paper or foil, leaving an overhang on two opposite sides.
 2. Combine the butter, sugar, cocoa, and salt in a medium heatproof bowl and set the bowl in a wide skillet of barely simmering water. Stir from time to time until the butter is melted and the mixture is smooth and hot enough that you want to remove your finger fairly quickly after dipping it in to test. Remove the bowl from the skillet and set aside briefly until the mixture is only warm, not hot.
 3. Stir in the vanilla with a wooden spoon. Add the eggs one at a time, stirring vigorously after each one. When the batter looks thick, shiny, and well blended, add the flour and stir until you cannot see it any longer, then beat vigorously for 40 strokes with the wooden spoon or a rubber spatula. Stir in the nuts, if using. Spread evenly in the lined pan.
 4. Bake until a toothpick plunged into the center emerges slightly moist with batter, 20 to 25 minutes. Let cool completely on a rack.

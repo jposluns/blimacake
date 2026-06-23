@@ -13,12 +13,12 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "Four 1/2-inch-thick slices country white bread"
-  - "2 tablespoons unsalted butter, melted"
-  - "4 ounces Gruyère cheese, grated"
+  - "Four 1/2-inch (1 cm)-thick slices country white bread"
+  - "2 tablespoons (30 ml) unsalted butter, melted"
+  - "4 ounces (115 g) Gruyère cheese, grated"
 steps:
   - "Heat a panini grill or place a skillet over medium heat. Place the bread on a cutting board and lightly brush each with the melted butter, being sure to butter the corners. Turn the slices over and pile Gruyère on 2 of the slices. Place the remaining 2 slices of bread on top of the Gruyère, buttered sides up."
-  - "Grill the sandwiches on the panini grill or in the pan for about 5 minutes total, flipping once if using a skillet, until nicely browned. Place on the cutting board, allow to rest for 1 minute, and cut into 1-inch cubes. Dunk into soup, being mindful that if you don’t care for soggy grilled cheese, you’re going to want to add just a couple croutons at a time to your bowlful of steaming tomato goodness"
+  - "Grill the sandwiches on the panini grill or in the pan for about 5 minutes total, flipping once if using a skillet, until nicely browned. Place on the cutting board, allow to rest for 1 minute, and cut into 1-inch (3 cm) cubes. Dunk into soup, being mindful that if you don’t care for soggy grilled cheese, you’re going to want to add just a couple croutons at a time to your bowlful of steaming tomato goodness"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone croutons extracted (a \"fork\") from Tomato Soup with Grilled Cheese Croutons; the croutons also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -38,11 +38,11 @@ verification:
 
 ## Ingredients
 
-- Four 1/2-inch-thick slices country white bread
-- 2 tablespoons unsalted butter, melted
-- 4 ounces Gruyère cheese, grated
+- Four 1/2-inch (1 cm)-thick slices country white bread
+- 2 tablespoons (30 ml) unsalted butter, melted
+- 4 ounces (115 g) Gruyère cheese, grated
 
 ## Method
 
 1. Heat a panini grill or place a skillet over medium heat. Place the bread on a cutting board and lightly brush each with the melted butter, being sure to butter the corners. Turn the slices over and pile Gruyère on 2 of the slices. Place the remaining 2 slices of bread on top of the Gruyère, buttered sides up.
-2. Grill the sandwiches on the panini grill or in the pan for about 5 minutes total, flipping once if using a skillet, until nicely browned. Place on the cutting board, allow to rest for 1 minute, and cut into 1-inch cubes. Dunk into soup, being mindful that if you don’t care for soggy grilled cheese, you’re going to want to add just a couple croutons at a time to your bowlful of steaming tomato goodness
+2. Grill the sandwiches on the panini grill or in the pan for about 5 minutes total, flipping once if using a skillet, until nicely browned. Place on the cutting board, allow to rest for 1 minute, and cut into 1-inch (3 cm) cubes. Dunk into soup, being mindful that if you don’t care for soggy grilled cheese, you’re going to want to add just a couple croutons at a time to your bowlful of steaming tomato goodness

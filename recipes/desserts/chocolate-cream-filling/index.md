@@ -13,12 +13,12 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "6 ounces bittersweet chocolate, cut into 1/2-inch pieces"
-  - "2 tablespoons unsalted butter"
-  - "2 tablespoons water"
-  - "1 1/2 cups heavy cream"
-  - "3 tablespoons confectioners' sugar"
-  - "1 teaspoon pure vanilla extract"
+  - "6 ounces (170 g) bittersweet chocolate, cut into 1/2-inch (1 cm) pieces"
+  - "2 tablespoons (30 ml) unsalted butter"
+  - "2 tablespoons (30 ml) water"
+  - "1 1/2 cups (360 ml) heavy cream"
+  - "3 tablespoons (45 ml) confectioners' sugar"
+  - "1 teaspoon (5 ml) pure vanilla extract"
 steps:
   - "In a small saucepan, combine the chocolate with the butter and water. Cook over very low heat, stirring constantly, until melted and shiny. Scrape into a bowl and let cool. Using an electric mixer, beat the cream with the confectioners' sugar and vanilla until firm. Using a rubber spatula, fold in the cooled chocolate."
 images: []
@@ -40,12 +40,12 @@ verification:
 
 ## Ingredients
 
-- 6 ounces bittersweet chocolate, cut into 1/2-inch pieces
-- 2 tablespoons unsalted butter
-- 2 tablespoons water
-- 1 1/2 cups heavy cream
-- 3 tablespoons confectioners' sugar
-- 1 teaspoon pure vanilla extract
+- 6 ounces (170 g) bittersweet chocolate, cut into 1/2-inch (1 cm) pieces
+- 2 tablespoons (30 ml) unsalted butter
+- 2 tablespoons (30 ml) water
+- 1 1/2 cups (360 ml) heavy cream
+- 3 tablespoons (45 ml) confectioners' sugar
+- 1 teaspoon (5 ml) pure vanilla extract
 
 ## Method
 

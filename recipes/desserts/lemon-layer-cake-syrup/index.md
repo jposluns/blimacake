@@ -13,11 +13,11 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup sugar"
-  - "1/2 cup boiling water"
-  - "1/4 cup fresh lemon juice"
+  - "1/2 cup (120 ml) sugar"
+  - "1/2 cup (120 ml) boiling water"
+  - "1/4 cup (60 ml) fresh lemon juice"
 steps:
-  - "For syrup: Place sugar in small metal bowl. Add 1/2 cup boiling water; stir to dissolve sugar. Stir in lemon juice."
+  - "For syrup: Place sugar in small metal bowl. Add 1/2 cup (120 ml) boiling water; stir to dissolve sugar. Stir in lemon juice."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone syrup extracted (a \"fork\") from Lemon Layer Cake; the syrup also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -37,10 +37,10 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup sugar
-- 1/2 cup boiling water
-- 1/4 cup fresh lemon juice
+- 1/2 cup (120 ml) sugar
+- 1/2 cup (120 ml) boiling water
+- 1/4 cup (60 ml) fresh lemon juice
 
 ## Method
 
-1. For syrup: Place sugar in small metal bowl. Add 1/2 cup boiling water; stir to dissolve sugar. Stir in lemon juice.
+1. For syrup: Place sugar in small metal bowl. Add 1/2 cup (120 ml) boiling water; stir to dissolve sugar. Stir in lemon juice.

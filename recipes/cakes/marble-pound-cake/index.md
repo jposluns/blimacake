@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: "about 60 minutes"
 total_time: ""
 ingredients:
-  - "3/4 cup - unsalted butter -  room temperature"
-  - "1 cup - sugar"
+  - "3/4 cup (180 ml) - unsalted butter -  room temperature"
+  - "1 cup (240 ml) - sugar"
   - "4 large eggs  room temperature"
-  - "2/3 cup - sour cream ( I used plain yogurt)"
-  - "2 teaspoons - vanilla extract"
-  - "2 cups - all-purpose flour"
-  - "1 1/4 teaspoon - baking powder"
-  - "1/4 teaspoon - salt"
-  - "4 ounces - bittersweet chocolate - melted and cooled"
+  - "2/3 cup (160 ml) - sour cream ( I used plain yogurt)"
+  - "2 teaspoons (10 ml) - vanilla extract"
+  - "2 cups (480 ml) - all-purpose flour"
+  - "1 1/4 teaspoon (6 ml) - baking powder"
+  - "1/4 teaspoon (1 ml) - salt"
+  - "4 ounces (115 g) - bittersweet chocolate - melted and cooled"
 steps:
   - "Preheat the oven to 325 F. Grease and flour a 9 x 5  pan  tapping out any excess flour."
   - "Beat the butter and sugar using electric beaters or in a stand mixer fitted with the paddle attachment, until fluffy. add eggs one at a time while mixing on medium speed. Stir the sour cream and vanilla together and beat in."
@@ -48,15 +48,15 @@ adapted from Anna Olson
 
 ## Ingredients
 
-- 3/4 cup - unsalted butter -  room temperature
-- 1 cup - sugar
+- 3/4 cup (180 ml) - unsalted butter -  room temperature
+- 1 cup (240 ml) - sugar
 - 4 large eggs  room temperature
-- 2/3 cup - sour cream ( I used plain yogurt)
-- 2 teaspoons - vanilla extract
-- 2 cups - all-purpose flour
-- 1 1/4 teaspoon - baking powder
-- 1/4 teaspoon - salt
-- 4 ounces - bittersweet chocolate - melted and cooled
+- 2/3 cup (160 ml) - sour cream ( I used plain yogurt)
+- 2 teaspoons (10 ml) - vanilla extract
+- 2 cups (480 ml) - all-purpose flour
+- 1 1/4 teaspoon (6 ml) - baking powder
+- 1/4 teaspoon (1 ml) - salt
+- 4 ounces (115 g) - bittersweet chocolate - melted and cooled
 
 ## Method
 

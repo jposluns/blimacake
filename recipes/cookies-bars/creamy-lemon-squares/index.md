@@ -13,21 +13,21 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup all-purpose flour"
-  - "¼ cup sugar"
-  - "½ cup cold unsalted butter, cut into pieces"
+  - "1 cup (240 ml) all-purpose flour"
+  - "¼ cup (60 ml) sugar"
+  - "½ cup (120 ml) cold unsalted butter, cut into pieces"
   - "½ pkg (4 oz) Kraft Philadelphia™ hard cream cheese, at room temperature . Brick"
-  - "1 ½ cups sugar"
-  - "¼ cup all-purpose flour"
-  - "2 tsp finely grated lemon zest"
-  - "½ tsp baking powder"
-  - "½ cup lemon juice"
+  - "1 ½ cups (360 ml) sugar"
+  - "¼ cup (60 ml) all-purpose flour"
+  - "2 tsp (10 ml) finely grated lemon zest"
+  - "½ tsp (2.5 ml) baking powder"
+  - "½ cup (120 ml) lemon juice"
   - "4 eggs"
 steps:
-  - "Preheat the oven to 350 °F. Grease and line an 8-inch square pan with parchment paper so that the paper comes up the sides."
+  - "Preheat the oven to 350 °F (175°C). Grease and line an 8-inch (20 cm) square pan with parchment paper so that the paper comes up the sides."
   - "To prepare the base, pulse the flour and sugar in a food processor to combine. Add the butter and pulse it until the mixture is an even crumbly texture, but the dough should not come together. Press this into the prepared pan."
   - "Bake for 15 to 18 minutes until the base turns golden around the edges. Prepare the filling while the crust cools."
-  - "In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1cup of sugar, the flour, lemon zest and baking powder and blend. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust."
+  - "In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1cup (240 ml) of sugar, the flour, lemon zest and baking powder and blend. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust."
   - "Bake for 35 to 40 minutes, until the edges are set and just show signs of soufflé-ing a little, but the centre should still have a bit of a jiggle to it. Cool the squares to room temperature before chilling for at least 3 hours before slicing."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as Base and Filling; source also notes \"Cuts into squares\"."
@@ -50,23 +50,23 @@ From one of my favorite chef's Anna Olsen
 
 ## Ingredients
 
-- 1 cup all-purpose flour
-- ¼ cup sugar
-- ½ cup cold unsalted butter, cut into pieces
+- 1 cup (240 ml) all-purpose flour
+- ¼ cup (60 ml) sugar
+- ½ cup (120 ml) cold unsalted butter, cut into pieces
 - ½ pkg (4 oz) Kraft Philadelphia™ hard cream cheese, at room temperature . Brick
-- 1 ½ cups sugar
-- ¼ cup all-purpose flour
-- 2 tsp finely grated lemon zest
-- ½ tsp baking powder
-- ½ cup lemon juice
+- 1 ½ cups (360 ml) sugar
+- ¼ cup (60 ml) all-purpose flour
+- 2 tsp (10 ml) finely grated lemon zest
+- ½ tsp (2.5 ml) baking powder
+- ½ cup (120 ml) lemon juice
 - 4 eggs
 
 ## Method
 
-1. Preheat the oven to 350 °F. Grease and line an 8-inch square pan with parchment paper so that the paper comes up the sides.
+1. Preheat the oven to 350 °F (175°C). Grease and line an 8-inch (20 cm) square pan with parchment paper so that the paper comes up the sides.
 2. To prepare the base, pulse the flour and sugar in a food processor to combine. Add the butter and pulse it until the mixture is an even crumbly texture, but the dough should not come together. Press this into the prepared pan.
 3. Bake for 15 to 18 minutes until the base turns golden around the edges. Prepare the filling while the crust cools.
-4. In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1cup of sugar, the flour, lemon zest and baking powder and blend. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust.
+4. In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1cup (240 ml) of sugar, the flour, lemon zest and baking powder and blend. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust.
 5. Bake for 35 to 40 minutes, until the edges are set and just show signs of soufflé-ing a little, but the centre should still have a bit of a jiggle to it. Cool the squares to room temperature before chilling for at least 3 hours before slicing.
 
 The square can be kept refrigerated for up to 3 days.

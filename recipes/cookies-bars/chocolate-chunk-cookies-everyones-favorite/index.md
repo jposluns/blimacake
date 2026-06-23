@@ -14,18 +14,18 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "2 eggs"
-  - "1/2 cup butter"
-  - "1/2 cup shortening"
-  - "1 cup sugar"
-  - "1 cup brown sugar"
-  - "1 cup pecans"
-  - "1/2 teaspoon water"
-  - "2 cups sifted flour"
-  - "1 teaspoon baking soda"
-  - "1 teaspoon salt"
-  - "1 teaspoon vanilla"
-  - "1 cup BitterSweet Chocolate Chips"
-  - "1cup oatmeal"
+  - "1/2 cup (120 ml) butter"
+  - "1/2 cup (120 ml) shortening"
+  - "1 cup (240 ml) sugar"
+  - "1 cup (240 ml) brown sugar"
+  - "1 cup (240 ml) pecans"
+  - "1/2 teaspoon (2.5 ml) water"
+  - "2 cups (480 ml) sifted flour"
+  - "1 teaspoon (5 ml) baking soda"
+  - "1 teaspoon (5 ml) salt"
+  - "1 teaspoon (5 ml) vanilla"
+  - "1 cup (240 ml) BitterSweet Chocolate Chips"
+  - "1cup (240 ml) oatmeal"
 steps:
   - "Cream eggs, sugars, butter and shortening."
   - "Add water and vanilla"
@@ -49,18 +49,18 @@ verification:
 ## Ingredients
 
 - 2 eggs
-- 1/2 cup butter
-- 1/2 cup shortening
-- 1 cup sugar
-- 1 cup brown sugar
-- 1 cup pecans
-- 1/2 teaspoon water
-- 2 cups sifted flour
-- 1 teaspoon baking soda
-- 1 teaspoon salt
-- 1 teaspoon vanilla
-- 1 cup BitterSweet Chocolate Chips
-- 1cup oatmeal
+- 1/2 cup (120 ml) butter
+- 1/2 cup (120 ml) shortening
+- 1 cup (240 ml) sugar
+- 1 cup (240 ml) brown sugar
+- 1 cup (240 ml) pecans
+- 1/2 teaspoon (2.5 ml) water
+- 2 cups (480 ml) sifted flour
+- 1 teaspoon (5 ml) baking soda
+- 1 teaspoon (5 ml) salt
+- 1 teaspoon (5 ml) vanilla
+- 1 cup (240 ml) BitterSweet Chocolate Chips
+- 1cup (240 ml) oatmeal
 
 ## Method
 

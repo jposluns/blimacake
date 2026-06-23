@@ -13,23 +13,23 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "⅔ Cup all purpose unbleached flour"
-  - "1 tsp cornstarch"
-  - "½ Cup sugar"
-  - "⅔ Cup cocoa powder"
-  - "1 tsp. kosher salt"
-  - "6 Tbsp. unsalted butter, melted"
-  - "16 Tbsp unsalted butter at room temperature"
+  - "⅔ Cup (160 ml) all purpose unbleached flour"
+  - "1 tsp (5 ml) cornstarch"
+  - "½ Cup (120 ml) sugar"
+  - "⅔ Cup (160 ml) cocoa powder"
+  - "1 tsp. (5 ml) kosher salt"
+  - "6 Tbsp. (90 ml) unsalted butter, melted"
+  - "16 Tbsp (240 ml) unsalted butter at room temperature"
   - "1½ C sugar"
-  - "2 Tbsp. corn syrup"
+  - "2 Tbsp. (30 ml) corn syrup"
   - "1 egg"
-  - "¼ tsp. vanilla extract"
-  - "2 oz. 55% chocolate (semi-sweet), melted"
-  - "1¼ Cups all purpose unbleached flour"
-  - "¾ Cup cocoa powder,"
-  - "¾ tsp. baking powder"
-  - "¼ tsp. baking soda"
-  - "1¾ tsp. kosher salt"
+  - "¼ tsp. (1 ml) vanilla extract"
+  - "2 oz. (55 g) 55% chocolate (semi-sweet), melted"
+  - "1¼ Cups (300 ml) all purpose unbleached flour"
+  - "¾ Cup (180 ml) cocoa powder,"
+  - "¾ tsp. (4 ml) baking powder"
+  - "¼ tsp. (1 ml) baking soda"
+  - "1¾ tsp. (9 ml) kosher salt"
   - "½ recipe of the Chocolate Crumbs"
 steps:
   - "Heat the oven to 300F. Combine the flour, cornstarch, sugar, cocoa powder and salt in the bowl of a stand mixer fitted with the paddle and paddle on low speed until mixed."
@@ -39,9 +39,9 @@ steps:
   - "Combine the butter, sugar and corn syrup in a stand ixer fitted with the paddle and cream together on medium-high for 2-3 minutes. Scrape the sides of the bowl, add the egg, vanilla and melted chocolate and beat for 7-8 minutes."
   - "Reduce the mixer speed to low and add the flour, cocoa powder, baking powder, baking soda and salt. Mix just until the dough comes together, no longer than 1 minutes. Scrape down the sides of the bowl."
   - "Still on low, add the chocolate crumbs and mix just until incorporated, about 30 seconds."
-  - "Using a 2¾ ounce ice cream scoop (or a ⅓ cup measure), portion out the dough onto a parchment lined sheet pan. Pat the tops of the cookie dough flat. Wrap tightly in plastic wrap and refrigerate for an hour or up to 1 week. Do not bake the cookies from room temperature or they will not bake properly!"
+  - "Using a 2¾ ounce (80 g) ice cream scoop (or a ⅓ cup (80 ml) measure), portion out the dough onto a parchment lined sheet pan. Pat the tops of the cookie dough flat. Wrap tightly in plastic wrap and refrigerate for an hour or up to 1 week. Do not bake the cookies from room temperature or they will not bake properly!"
   - "Heat the oven to 375F."
-  - "Arrange the chilled dough at least 4 inches apart on parchment lined sheet pans. Bake for 18 minutes. The cookies will puff, crackle and spread. It's hard to tell when dark chocolate cookies are done. IF they still seem doughy in the center, give them 1 more minute but no more than that."
+  - "Arrange the chilled dough at least 4 inches (10 cm) apart on parchment lined sheet pans. Bake for 18 minutes. The cookies will puff, crackle and spread. It's hard to tell when dark chocolate cookies are done. IF they still seem doughy in the center, give them 1 more minute but no more than that."
   - "Cool the cookies completely on the sheet pan before transferring to a storage container."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/PLAWXP) that is not an embedded image; not archived. Ingredient groupings: source groups ingredients as Chocolate Crumb and the cookies."
@@ -62,23 +62,23 @@ Deep and dark chocolate cookies with a salty bite and crunchy chocolate crumbs.
 
 ## Ingredients
 
-- ⅔ Cup all purpose unbleached flour
-- 1 tsp cornstarch
-- ½ Cup sugar
-- ⅔ Cup cocoa powder
-- 1 tsp. kosher salt
-- 6 Tbsp. unsalted butter, melted
-- 16 Tbsp unsalted butter at room temperature
+- ⅔ Cup (160 ml) all purpose unbleached flour
+- 1 tsp (5 ml) cornstarch
+- ½ Cup (120 ml) sugar
+- ⅔ Cup (160 ml) cocoa powder
+- 1 tsp. (5 ml) kosher salt
+- 6 Tbsp. (90 ml) unsalted butter, melted
+- 16 Tbsp (240 ml) unsalted butter at room temperature
 - 1½ C sugar
-- 2 Tbsp. corn syrup
+- 2 Tbsp. (30 ml) corn syrup
 - 1 egg
-- ¼ tsp. vanilla extract
-- 2 oz. 55% chocolate (semi-sweet), melted
-- 1¼ Cups all purpose unbleached flour
-- ¾ Cup cocoa powder,
-- ¾ tsp. baking powder
-- ¼ tsp. baking soda
-- 1¾ tsp. kosher salt
+- ¼ tsp. (1 ml) vanilla extract
+- 2 oz. (55 g) 55% chocolate (semi-sweet), melted
+- 1¼ Cups (300 ml) all purpose unbleached flour
+- ¾ Cup (180 ml) cocoa powder,
+- ¾ tsp. (4 ml) baking powder
+- ¼ tsp. (1 ml) baking soda
+- 1¾ tsp. (9 ml) kosher salt
 - ½ recipe of the Chocolate Crumbs
 
 ## Method
@@ -90,9 +90,9 @@ Deep and dark chocolate cookies with a salty bite and crunchy chocolate crumbs.
 5. Combine the butter, sugar and corn syrup in a stand ixer fitted with the paddle and cream together on medium-high for 2-3 minutes. Scrape the sides of the bowl, add the egg, vanilla and melted chocolate and beat for 7-8 minutes.
 6. Reduce the mixer speed to low and add the flour, cocoa powder, baking powder, baking soda and salt. Mix just until the dough comes together, no longer than 1 minutes. Scrape down the sides of the bowl.
 7. Still on low, add the chocolate crumbs and mix just until incorporated, about 30 seconds.
-8. Using a 2¾ ounce ice cream scoop (or a ⅓ cup measure), portion out the dough onto a parchment lined sheet pan. Pat the tops of the cookie dough flat. Wrap tightly in plastic wrap and refrigerate for an hour or up to 1 week. Do not bake the cookies from room temperature or they will not bake properly!
+8. Using a 2¾ ounce (80 g) ice cream scoop (or a ⅓ cup (80 ml) measure), portion out the dough onto a parchment lined sheet pan. Pat the tops of the cookie dough flat. Wrap tightly in plastic wrap and refrigerate for an hour or up to 1 week. Do not bake the cookies from room temperature or they will not bake properly!
 9. Heat the oven to 375F.
-10. Arrange the chilled dough at least 4 inches apart on parchment lined sheet pans. Bake for 18 minutes. The cookies will puff, crackle and spread. It's hard to tell when dark chocolate cookies are done. IF they still seem doughy in the center, give them 1 more minute but no more than that.
+10. Arrange the chilled dough at least 4 inches (10 cm) apart on parchment lined sheet pans. Bake for 18 minutes. The cookies will puff, crackle and spread. It's hard to tell when dark chocolate cookies are done. IF they still seem doughy in the center, give them 1 more minute but no more than that.
 11. Cool the cookies completely on the sheet pan before transferring to a storage container.
 
 Kosher salt is a larger grained salt and is less salty than the same amount of table salt. If you don’t have Kosher salt, be sure to reduce the amount of salt you use or the cookies will be too salty.

@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 1/2 tablespoons paprika"
-  - "2 tablespoons salt"
-  - "2 tablespoons garlic powder"
-  - "1 tablespoon black pepper"
-  - "1 tablespoon onion powder"
-  - "1 tablespoon cayenne pepper"
-  - "1 tablespoon dried leaf oregano"
-  - "1 tablespoon dried thyme"
+  - "2 1/2 tablespoons (40 ml) paprika"
+  - "2 tablespoons (30 ml) salt"
+  - "2 tablespoons (30 ml) garlic powder"
+  - "1 tablespoon (15 ml) black pepper"
+  - "1 tablespoon (15 ml) onion powder"
+  - "1 tablespoon (15 ml) cayenne pepper"
+  - "1 tablespoon (15 ml) dried leaf oregano"
+  - "1 tablespoon (15 ml) dried thyme"
 steps:
   - "Combine all ingredients thoroughly and store in an airtight jar or container."
 images: []
@@ -42,14 +42,14 @@ verification:
 
 ## Ingredients
 
-- 2 1/2 tablespoons paprika
-- 2 tablespoons salt
-- 2 tablespoons garlic powder
-- 1 tablespoon black pepper
-- 1 tablespoon onion powder
-- 1 tablespoon cayenne pepper
-- 1 tablespoon dried leaf oregano
-- 1 tablespoon dried thyme
+- 2 1/2 tablespoons (40 ml) paprika
+- 2 tablespoons (30 ml) salt
+- 2 tablespoons (30 ml) garlic powder
+- 1 tablespoon (15 ml) black pepper
+- 1 tablespoon (15 ml) onion powder
+- 1 tablespoon (15 ml) cayenne pepper
+- 1 tablespoon (15 ml) dried leaf oregano
+- 1 tablespoon (15 ml) dried thyme
 
 ## Method
 

@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup olive oil"
+  - "1/2 cup (120 ml) olive oil"
   - "2 garlic cloves, finely chopped"
   - "2 lemons, juiced"
-  - "2 tablespoons small capers, drained, chopped"
-  - "1/3 cup dill leaves, finely chopped"
+  - "2 tablespoons (30 ml) small capers, drained, chopped"
+  - "1/3 cup (80 ml) dill leaves, finely chopped"
   - "sea salt"
 steps:
-  - "Combine oil, garlic, 1/3 cup lemon juice, capers and dill  in a 9x12 pan . Season with sea salt and pepper."
+  - "Combine oil, garlic, 1/3 cup (80 ml) lemon juice, capers and dill  in a 9x12 pan . Season with sea salt and pepper."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from Salmon with Capers and Dill; the marinade also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -40,13 +40,13 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup olive oil
+- 1/2 cup (120 ml) olive oil
 - 2 garlic cloves, finely chopped
 - 2 lemons, juiced
-- 2 tablespoons small capers, drained, chopped
-- 1/3 cup dill leaves, finely chopped
+- 2 tablespoons (30 ml) small capers, drained, chopped
+- 1/3 cup (80 ml) dill leaves, finely chopped
 - sea salt
 
 ## Method
 
-1. Combine oil, garlic, 1/3 cup lemon juice, capers and dill  in a 9x12 pan . Season with sea salt and pepper.
+1. Combine oil, garlic, 1/3 cup (80 ml) lemon juice, capers and dill  in a 9x12 pan . Season with sea salt and pepper.

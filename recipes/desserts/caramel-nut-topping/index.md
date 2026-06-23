@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "3/4 cup packed dark brown sugar"
-  - "2-1/2 oz. (5 Tbs.) unsalted butter"
-  - "3 Tbs. water"
-  - "1-1/4 cups toasted assorted unsalted nuts (see note above)"
+  - "3/4 cup (180 ml) packed dark brown sugar"
+  - "2-1/2 oz (55–15 g). (5 Tbs.) unsalted butter"
+  - "3 Tbs. (45 ml) water"
+  - "1-1/4 cups (240–60 ml) toasted assorted unsalted nuts (see note above)"
 steps:
   - "In a small saucepan, combine the brown sugar, butter, and water. Cook over medium heat, stirring often, until the butter is melted and the mixture is smooth. Bring to a boil and pour into the prepared pan, swirling to coat the bottom evenly. Scatter in the nuts evenly and gently press them in."
 images: []
@@ -38,10 +38,10 @@ verification:
 
 ## Ingredients
 
-- 3/4 cup packed dark brown sugar
-- 2-1/2 oz. (5 Tbs.) unsalted butter
-- 3 Tbs. water
-- 1-1/4 cups toasted assorted unsalted nuts (see note above)
+- 3/4 cup (180 ml) packed dark brown sugar
+- 2-1/2 oz (55–15 g). (5 Tbs.) unsalted butter
+- 3 Tbs. (45 ml) water
+- 1-1/4 cups (240–60 ml) toasted assorted unsalted nuts (see note above)
 
 ## Method
 

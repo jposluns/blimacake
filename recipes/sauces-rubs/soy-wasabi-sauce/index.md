@@ -13,11 +13,11 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 tablespoons soy sauce"
-  - "1/4 cup honey ( I used maple) didnt have honey"
-  - "1 tablespoon fresh lime juice"
-  - "2 teaspoons wasabi powder"
-  - "1 tablespoon water"
+  - "2 tablespoons (30 ml) soy sauce"
+  - "1/4 cup (60 ml) honey ( I used maple) didnt have honey"
+  - "1 tablespoon (15 ml) fresh lime juice"
+  - "2 teaspoons (10 ml) wasabi powder"
+  - "1 tablespoon (15 ml) water"
 steps:
   - "Make sauces: Boil soy sauce, honey, and lime juice in a small saucepan, stirring frequently, until thickened, about 4 minutes."
   - "Stir together wasabi powder and water in a small bowl, add to sauce."
@@ -40,11 +40,11 @@ verification:
 
 ## Ingredients
 
-- 2 tablespoons soy sauce
-- 1/4 cup honey ( I used maple) didnt have honey
-- 1 tablespoon fresh lime juice
-- 2 teaspoons wasabi powder
-- 1 tablespoon water
+- 2 tablespoons (30 ml) soy sauce
+- 1/4 cup (60 ml) honey ( I used maple) didnt have honey
+- 1 tablespoon (15 ml) fresh lime juice
+- 2 teaspoons (10 ml) wasabi powder
+- 1 tablespoon (15 ml) water
 
 ## Method
 

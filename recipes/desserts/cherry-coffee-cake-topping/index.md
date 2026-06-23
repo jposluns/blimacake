@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup all-purpose flour"
-  - "1/4 cup sugar"
-  - "1/4 cup chopped pecans"
-  - "1 teaspoon ground cinnamon"
-  - "3 tablespoons Butter"
+  - "1/4 cup (60 ml) all-purpose flour"
+  - "1/4 cup (60 ml) sugar"
+  - "1/4 cup (60 ml) chopped pecans"
+  - "1 teaspoon (5 ml) ground cinnamon"
+  - "3 tablespoons (45 ml) Butter"
 steps:
-  - "Stir together 1/4 cup flour, 1/4 cup sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown."
+  - "Stir together 1/4 cup (60 ml) flour, 1/4 cup (60 ml) sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons (45 ml) butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone topping extracted (a \"fork\") from CHERRY COFFEE CAKE; the topping also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -39,12 +39,12 @@ verification:
 
 ## Ingredients
 
-- 1/4 cup all-purpose flour
-- 1/4 cup sugar
-- 1/4 cup chopped pecans
-- 1 teaspoon ground cinnamon
-- 3 tablespoons Butter
+- 1/4 cup (60 ml) all-purpose flour
+- 1/4 cup (60 ml) sugar
+- 1/4 cup (60 ml) chopped pecans
+- 1 teaspoon (5 ml) ground cinnamon
+- 3 tablespoons (45 ml) Butter
 
 ## Method
 
-1. Stir together 1/4 cup flour, 1/4 cup sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown.
+1. Stir together 1/4 cup (60 ml) flour, 1/4 cup (60 ml) sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons (45 ml) butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown.

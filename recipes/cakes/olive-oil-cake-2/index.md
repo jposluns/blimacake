@@ -13,8 +13,8 @@ prep_time: ""
 cook_time: "1 hour"
 total_time: ""
 ingredients:
-  - "2 cups all-purpose flour"
-  - "1 1/2 cups sugar"
+  - "2 cups (480 ml) all-purpose flour"
+  - "1 1/2 cups (360 ml) sugar"
   - "1 1/2 kosher salt"
   - "1/2  baking soda"
   - "1/2 baking powder"
@@ -25,7 +25,7 @@ ingredients:
   - "1/4 fresh orange juice"
   - "1/4 Grand Marnier"
 steps:
-  - "Heat the oven to 350° F. Oil, butter, or spray a 9-inch cake pan that is at least 2 inches deep with cooking spray and line the bottom with parchment paper."
+  - "Heat the oven to 350° F (175°C). Oil, butter, or spray a 9-inch (23 cm) cake pan that is at least 2 inches (5 cm) deep with cooking spray and line the bottom with parchment paper."
   - "In a bowl, whisk the flour, sugar, salt, baking soda and powder. In another bowl, whisk the olive oil, milk, eggs, orange zest and juice and Grand Marnier. Add the dry ingredients; whisk until just combined."
   - "Pour the batter into the prepared pan and bake for 1 hour, until the top is golden and a cake tester comes out clean. Transfer the cake to a rack and let cool for 30 minutes."
   - "Run a knife around the edge of the pan, invert the cake onto the rack and let cool completely, 2 hours"
@@ -54,8 +54,8 @@ Makes a 9-inch round cake
 
 ## Ingredients
 
-- 2 cups all-purpose flour
-- 1 1/2 cups sugar
+- 2 cups (480 ml) all-purpose flour
+- 1 1/2 cups (360 ml) sugar
 - 1 1/2 kosher salt
 - 1/2  baking soda
 - 1/2 baking powder
@@ -73,7 +73,7 @@ Makes a 9-inch round cake
 
 ## Method
 
-1. Heat the oven to 350° F. Oil, butter, or spray a 9-inch cake pan that is at least 2 inches deep with cooking spray and line the bottom with parchment paper.
+1. Heat the oven to 350° F (175°C). Oil, butter, or spray a 9-inch (23 cm) cake pan that is at least 2 inches (5 cm) deep with cooking spray and line the bottom with parchment paper.
 2. In a bowl, whisk the flour, sugar, salt, baking soda and powder. In another bowl, whisk the olive oil, milk, eggs, orange zest and juice and Grand Marnier. Add the dry ingredients; whisk until just combined.
 3. Pour the batter into the prepared pan and bake for 1 hour, until the top is golden and a cake tester comes out clean. Transfer the cake to a rack and let cool for 30 minutes.
 4. Run a knife around the edge of the pan, invert the cake onto the rack and let cool completely, 2 hours

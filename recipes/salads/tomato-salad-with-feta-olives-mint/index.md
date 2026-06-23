@@ -13,16 +13,16 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "6 oz. feta cheese"
-  - "1/4 cup chopped fresh mint, plus sprigs for garnish"
-  - "4 large ripe tomatoes, cut into 1/4-inch slices"
+  - "6 oz. (170 g) feta cheese"
+  - "1/4 cup (60 ml) chopped fresh mint, plus sprigs for garnish"
+  - "4 large ripe tomatoes, cut into 1/4-inch (1 cm) slices"
   - "Kosher salt"
-  - "1/2 lb. cucumber, peeled, seeded, and cut into small dice"
-  - "1/2 lb. bite-size tomatoes (cherry, pear, or grape) in assorted colors, halved"
-  - "1/2 cup niçoise or kalamata olives (about 15), pitted and halved"
-  - "1/4 cup extra-virgin olive oil"
-  - "1/2 tsp. grated lemon zest"
-  - "4 tsp. fresh lemon juice"
+  - "1/2 lb. (225 g) cucumber, peeled, seeded, and cut into small dice"
+  - "1/2 lb. (225 g) bite-size tomatoes (cherry, pear, or grape) in assorted colors, halved"
+  - "1/2 cup (120 ml) niçoise or kalamata olives (about 15), pitted and halved"
+  - "1/4 cup (60 ml) extra-virgin olive oil"
+  - "1/2 tsp. (2.5 ml) grated lemon zest"
+  - "4 tsp. (20 ml) fresh lemon juice"
   - "Freshly ground black pepper"
 steps:
   - "Crumble the feta into a small bowl. Add the chopped mint and toss; set aside."
@@ -46,16 +46,16 @@ verification:
 
 ## Ingredients
 
-- 6 oz. feta cheese
-- 1/4 cup chopped fresh mint, plus sprigs for garnish
-- 4 large ripe tomatoes, cut into 1/4-inch slices
+- 6 oz. (170 g) feta cheese
+- 1/4 cup (60 ml) chopped fresh mint, plus sprigs for garnish
+- 4 large ripe tomatoes, cut into 1/4-inch (1 cm) slices
 - Kosher salt
-- 1/2 lb. cucumber, peeled, seeded, and cut into small dice
-- 1/2 lb. bite-size tomatoes (cherry, pear, or grape) in assorted colors, halved
-- 1/2 cup niçoise or kalamata olives (about 15), pitted and halved
-- 1/4 cup extra-virgin olive oil
-- 1/2 tsp. grated lemon zest
-- 4 tsp. fresh lemon juice
+- 1/2 lb. (225 g) cucumber, peeled, seeded, and cut into small dice
+- 1/2 lb. (225 g) bite-size tomatoes (cherry, pear, or grape) in assorted colors, halved
+- 1/2 cup (120 ml) niçoise or kalamata olives (about 15), pitted and halved
+- 1/4 cup (60 ml) extra-virgin olive oil
+- 1/2 tsp. (2.5 ml) grated lemon zest
+- 4 tsp. (20 ml) fresh lemon juice
 - Freshly ground black pepper
 
 ## Method

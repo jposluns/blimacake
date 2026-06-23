@@ -13,8 +13,8 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup mango puree (fresh or tinned)"
-  - "3 tbsp sugar"
+  - "1/2 cup (120 ml) mango puree (fresh or tinned)"
+  - "3 tbsp (45 ml) sugar"
   - "1 egg yolk"
 steps:
   - "For mango swirl, whisk together mango purée, sugar and egg yolk. Drizzle or spoon over cheesecake, and with a skewer or paring knife swirl the puree through."
@@ -37,8 +37,8 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup mango puree (fresh or tinned)
-- 3 tbsp sugar
+- 1/2 cup (120 ml) mango puree (fresh or tinned)
+- 3 tbsp (45 ml) sugar
 - 1 egg yolk
 
 ## Method

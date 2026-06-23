@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 cups basil leaves"
-  - "3 cups flat-leaf parsley leaves"
-  - "1/4 cup plus 2 tablespoons chopped cornichons"
-  - "2 tablespoons drained capers"
+  - "2 cups (480 ml) basil leaves"
+  - "3 cups (720 ml) flat-leaf parsley leaves"
+  - "1/4 cup (60 ml) plus 2 tablespoons (30 ml) chopped cornichons"
+  - "2 tablespoons (30 ml) drained capers"
   - "1 medium shallot, chopped"
-  - "1 tablespoon chopped garlic"
-  - "2 tablespoons fresh lemon juice"
-  - "1 cup extra-virgin olive oil"
-  - "3/4 cup vegetable oil"
+  - "1 tablespoon (15 ml) chopped garlic"
+  - "2 tablespoons (30 ml) fresh lemon juice"
+  - "1 cup (240 ml) extra-virgin olive oil"
+  - "3/4 cup (180 ml) vegetable oil"
   - "Salt and freshly ground pepper"
 steps:
   - "In a food processor, combine all of the ingredients except the salt and pepper. Puree until smooth. Scrape the salsa into a bowl and season with salt and pepper."
@@ -44,15 +44,15 @@ this emerald-colored condiment is Italy’s quintessential dipping sauce. the ri
 
 ## Ingredients
 
-- 2 cups basil leaves
-- 3 cups flat-leaf parsley leaves
-- 1/4 cup plus 2 tablespoons chopped cornichons
-- 2 tablespoons drained capers
+- 2 cups (480 ml) basil leaves
+- 3 cups (720 ml) flat-leaf parsley leaves
+- 1/4 cup (60 ml) plus 2 tablespoons (30 ml) chopped cornichons
+- 2 tablespoons (30 ml) drained capers
 - 1 medium shallot, chopped
-- 1 tablespoon chopped garlic
-- 2 tablespoons fresh lemon juice
-- 1 cup extra-virgin olive oil
-- 3/4 cup vegetable oil
+- 1 tablespoon (15 ml) chopped garlic
+- 2 tablespoons (30 ml) fresh lemon juice
+- 1 cup (240 ml) extra-virgin olive oil
+- 3/4 cup (180 ml) vegetable oil
 - Salt and freshly ground pepper
 
 ## Method

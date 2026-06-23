@@ -13,18 +13,18 @@ prep_time: ""
 cook_time: "about 18-20 minutes"
 total_time: ""
 ingredients:
-  - "4 1/2 ounces of butter"
-  - "7 1/2 ounces of sugar"
-  - "1/4 teaspoon of salt"
-  - "3 ounces melted unsweetened chocolate"
+  - "4 1/2 ounces (130 g) of butter"
+  - "7 1/2 ounces (215 g) of sugar"
+  - "1/4 teaspoon (1 ml) of salt"
+  - "3 ounces (85 g) melted unsweetened chocolate"
   - "2 large eggs"
-  - "3/4 cup of cake flour"
-  - "1 1/2 teaspoons baking powder"
-  - "7 ounces milk"
-  - "3/4 teaspoons vanilla extract"
+  - "3/4 cup (180 ml) of cake flour"
+  - "1 1/2 teaspoons (7.5 ml) baking powder"
+  - "7 ounces (200 g) milk"
+  - "3/4 teaspoons (4 ml) vanilla extract"
 steps:
   - "Measure out all your ingredients before hand and bring them to room temperature."
-  - "Preheat your oven to 385 degrees Fahrenheit."
+  - "Preheat your oven to 385 degrees (195°C) Fahrenheit."
   - "Mix flour and baking powder in a bowl."
   - "Mix milk and vanilla in a bowl a separate bowl."
   - "Using your stand mixer with the paddle attachment, beat the butter on the slow setting until it is smooth and silky."
@@ -60,22 +60,22 @@ In the world of cupcakes there are many options beyond the usual vanilla or choc
 
 ## Ingredients
 
-- 4 1/2 ounces of butter
-- 7 1/2 ounces of sugar
-- 1/4 teaspoon of salt
-- 3 ounces melted unsweetened chocolate
+- 4 1/2 ounces (130 g) of butter
+- 7 1/2 ounces (215 g) of sugar
+- 1/4 teaspoon (1 ml) of salt
+- 3 ounces (85 g) melted unsweetened chocolate
 - 2 large eggs
-- 3/4 cup of cake flour
-- 1 1/2 teaspoons baking powder
-- 7 ounces milk
-- 3/4 teaspoons vanilla extract
+- 3/4 cup (180 ml) of cake flour
+- 1 1/2 teaspoons (7.5 ml) baking powder
+- 7 ounces (200 g) milk
+- 3/4 teaspoons (4 ml) vanilla extract
 
 ## Method
 
 This batter is prepared in the creaming method, which follows:
 
 1. Measure out all your ingredients before hand and bring them to room temperature.
-2. Preheat your oven to 385 degrees Fahrenheit.
+2. Preheat your oven to 385 degrees (195°C) Fahrenheit.
 3. Mix flour and baking powder in a bowl.
 4. Mix milk and vanilla in a bowl a separate bowl.
 5. Using your stand mixer with the paddle attachment, beat the butter on the slow setting until it is smooth and silky.

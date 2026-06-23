@@ -14,10 +14,10 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "6 extra-large eggs at room temp."
-  - "3 cups granulated sugar"
-  - "2 TBSP. grated lemon zest (about 4 lemons)"
-  - "1 cup freshly squeezed lemon juice"
-  - "1 cup all-purpose flour"
+  - "3 cups (720 ml) granulated sugar"
+  - "2 TBSP. (30 ml) grated lemon zest (about 4 lemons)"
+  - "1 cup (240 ml) freshly squeezed lemon juice"
+  - "1 cup (240 ml) all-purpose flour"
   - "Confectioners' sugar, for dusting"
 steps:
   - "For the filling, whisk together the eggs, sugar, lemon zest, lemon juice and flour. Pour over the crust and bake for 30 to 35 minutes until the filling is set. Let cool to room temp"
@@ -41,10 +41,10 @@ verification:
 ## Ingredients
 
 - 6 extra-large eggs at room temp.
-- 3 cups granulated sugar
-- 2 TBSP. grated lemon zest (about 4 lemons)
-- 1 cup freshly squeezed lemon juice
-- 1 cup all-purpose flour
+- 3 cups (720 ml) granulated sugar
+- 2 TBSP. (30 ml) grated lemon zest (about 4 lemons)
+- 1 cup (240 ml) freshly squeezed lemon juice
+- 1 cup (240 ml) all-purpose flour
 - Confectioners' sugar, for dusting
 
 ## Method

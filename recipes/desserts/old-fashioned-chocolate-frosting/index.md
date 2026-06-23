@@ -13,16 +13,16 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 pound semisweet chocolate, chopped fine"
-  - "8 tablespoons unsalted butter"
-  - "1/3 cup (2 1/3 ounces) sugar"
-  - "2 tablespoons corn syrup"
-  - "2 teaspoons vanilla extract"
-  - "¼ teaspoon salt"
-  - "1¼ cups heavy cream"
+  - "1 pound (450 g) semisweet chocolate, chopped fine"
+  - "8 tablespoons (120 ml) unsalted butter"
+  - "1/3 cup (2 1/3 ounces (9.5 g)) sugar"
+  - "2 tablespoons (30 ml) corn syrup"
+  - "2 teaspoons (10 ml) vanilla extract"
+  - "¼ teaspoon (1 ml) salt"
+  - "1¼ cups (300 ml) heavy cream"
 steps:
-  - "For the frosting:  Melt chocolate in heatproof bowl set over saucepan containing 1 inch of barely simmering water, stirring occasionally until smooth.  Remove from heat and set aside.  Meanwhile, melt butter in small saucepan over medium-low heat.  Increase heat to medium, add sugar, corn syrup, vanilla, and salt and stir with heatproof rubber spatula until sugar is dissolved, 4 to 5 minutes.  In bowl of sand mixer, combine melted chocolate, butter mixture, and cream and stir until thoroughly combined."
-  - "Place mixer bowl over ice bath and stir mixture constantly with rubber spatula until frosting is thick and just beginning to harden against bowl, 1 to 2 minutes (frosting should be 70 degrees).  Fit stand mixer with paddle and beat frosting on medium-high speed until frosting is light and fluffy, 1 to 2 minutes.  Using rubber spatula, stir until completely smooth."
+  - "For the frosting:  Melt chocolate in heatproof bowl set over saucepan containing 1 inch (3 cm) of barely simmering water, stirring occasionally until smooth.  Remove from heat and set aside.  Meanwhile, melt butter in small saucepan over medium-low heat.  Increase heat to medium, add sugar, corn syrup, vanilla, and salt and stir with heatproof rubber spatula until sugar is dissolved, 4 to 5 minutes.  In bowl of sand mixer, combine melted chocolate, butter mixture, and cream and stir until thoroughly combined."
+  - "Place mixer bowl over ice bath and stir mixture constantly with rubber spatula until frosting is thick and just beginning to harden against bowl, 1 to 2 minutes (frosting should be 70 degrees (20°C)).  Fit stand mixer with paddle and beat frosting on medium-high speed until frosting is light and fluffy, 1 to 2 minutes.  Using rubber spatula, stir until completely smooth."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone frosting extracted (a \"fork\") from Old-Fashioned Chocolate Layer Cake; the frosting also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -42,15 +42,15 @@ verification:
 
 ## Ingredients
 
-- 1 pound semisweet chocolate, chopped fine
-- 8 tablespoons unsalted butter
-- 1/3 cup (2 1/3 ounces) sugar
-- 2 tablespoons corn syrup
-- 2 teaspoons vanilla extract
-- ¼ teaspoon salt
-- 1¼ cups heavy cream
+- 1 pound (450 g) semisweet chocolate, chopped fine
+- 8 tablespoons (120 ml) unsalted butter
+- 1/3 cup (2 1/3 ounces (9.5 g)) sugar
+- 2 tablespoons (30 ml) corn syrup
+- 2 teaspoons (10 ml) vanilla extract
+- ¼ teaspoon (1 ml) salt
+- 1¼ cups (300 ml) heavy cream
 
 ## Method
 
-1. For the frosting:  Melt chocolate in heatproof bowl set over saucepan containing 1 inch of barely simmering water, stirring occasionally until smooth.  Remove from heat and set aside.  Meanwhile, melt butter in small saucepan over medium-low heat.  Increase heat to medium, add sugar, corn syrup, vanilla, and salt and stir with heatproof rubber spatula until sugar is dissolved, 4 to 5 minutes.  In bowl of sand mixer, combine melted chocolate, butter mixture, and cream and stir until thoroughly combined.
-2. Place mixer bowl over ice bath and stir mixture constantly with rubber spatula until frosting is thick and just beginning to harden against bowl, 1 to 2 minutes (frosting should be 70 degrees).  Fit stand mixer with paddle and beat frosting on medium-high speed until frosting is light and fluffy, 1 to 2 minutes.  Using rubber spatula, stir until completely smooth.
+1. For the frosting:  Melt chocolate in heatproof bowl set over saucepan containing 1 inch (3 cm) of barely simmering water, stirring occasionally until smooth.  Remove from heat and set aside.  Meanwhile, melt butter in small saucepan over medium-low heat.  Increase heat to medium, add sugar, corn syrup, vanilla, and salt and stir with heatproof rubber spatula until sugar is dissolved, 4 to 5 minutes.  In bowl of sand mixer, combine melted chocolate, butter mixture, and cream and stir until thoroughly combined.
+2. Place mixer bowl over ice bath and stir mixture constantly with rubber spatula until frosting is thick and just beginning to harden against bowl, 1 to 2 minutes (frosting should be 70 degrees (20°C)).  Fit stand mixer with paddle and beat frosting on medium-high speed until frosting is light and fluffy, 1 to 2 minutes.  Using rubber spatula, stir until completely smooth.

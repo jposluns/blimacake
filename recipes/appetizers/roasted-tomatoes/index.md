@@ -14,13 +14,13 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "8-10 tomatoes, sliced thick, I get 4 slices for each tomato, fill a sheet pan in a single layer."
-  - "4 tablespoons  olive oil"
+  - "4 tablespoons (60 ml)  olive oil"
   - "2 large garlic cloves, minced"
-  - "2 teaspoons sugar"
-  - "1 1/2 teaspoons kosher salt"
-  - "1/2 teaspoon freshly ground black pepper"
+  - "2 teaspoons (10 ml) sugar"
+  - "1 1/2 teaspoons (7.5 ml) kosher salt"
+  - "1/2 teaspoon (2.5 ml) freshly ground black pepper"
 steps:
-  - "Preheat the oven to 450 degrees F."
+  - "Preheat the oven to 450 degrees F (230°C)."
   - "Arrange the tomatoes on a sheet pan, cut sides up, in a single layer. Drizzle with olive oil,  Sprinkle the garlic, sugar, salt, and pepper over the tomatoes. Roast for 25 to 30 minutes, until the tomatoes are concentrated and beginning to caramelize. Serve warm or at room temperature."
   - "serve with fresh bread and your favourite hummus."
 images: []
@@ -41,14 +41,14 @@ verification:
 ## Ingredients
 
 - 8-10 tomatoes, sliced thick, I get 4 slices for each tomato, fill a sheet pan in a single layer.
-- 4 tablespoons  olive oil
+- 4 tablespoons (60 ml)  olive oil
 - 2 large garlic cloves, minced
-- 2 teaspoons sugar
-- 1 1/2 teaspoons kosher salt
-- 1/2 teaspoon freshly ground black pepper
+- 2 teaspoons (10 ml) sugar
+- 1 1/2 teaspoons (7.5 ml) kosher salt
+- 1/2 teaspoon (2.5 ml) freshly ground black pepper
 
 ## Method
 
-1. Preheat the oven to 450 degrees F.
+1. Preheat the oven to 450 degrees F (230°C).
 2. Arrange the tomatoes on a sheet pan, cut sides up, in a single layer. Drizzle with olive oil,  Sprinkle the garlic, sugar, salt, and pepper over the tomatoes. Roast for 25 to 30 minutes, until the tomatoes are concentrated and beginning to caramelize. Serve warm or at room temperature.
 3. serve with fresh bread and your favourite hummus.

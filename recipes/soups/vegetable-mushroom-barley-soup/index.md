@@ -14,19 +14,19 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "1 can (1-pound) tomatoes, chopped, with the juice"
-  - "8 cups water"
+  - "8 cups (1.92 L) water"
   - "1 onion, thinly sliced"
   - "2 stalk celery with leaves, diced"
-  - "2 tablespoons chopped fresh flat-leaf parsley"
+  - "2 tablespoons (30 ml) chopped fresh flat-leaf parsley"
   - "1/2 green pepper, chopped"
-  - "1/2 cup whole barley"
-  - "1/2 cup small dried lima beans"
-  - "1/2 cup carrot, sliced"
-  - "1 pound mushrooms, sliced"
+  - "1/2 cup (120 ml) whole barley"
+  - "1/2 cup (120 ml) small dried lima beans"
+  - "1/2 cup (120 ml) carrot, sliced"
+  - "1 pound (450 g) mushrooms, sliced"
   - "1 small russet potatoe diced"
-  - "1 teaspoon salt"
-  - "1/2 teaspoon pepper"
-  - "2 tablespoon snipped fresh dill"
+  - "1 teaspoon (5 ml) salt"
+  - "1/2 teaspoon (2.5 ml) pepper"
+  - "2 tablespoon (30 ml) snipped fresh dill"
 steps:
   - "In a large saucepan combine the tomatoes, juice, water, onion, celery, parsley, green pepper, barley, and lima beans. Bring to a boil. Simmer, covered, 1 1/2 hours."
   - "Add the carrot, mushrooms, salt, and dill. Continue simmering until the carrot is tender, about 20 minutes."
@@ -57,19 +57,19 @@ Where I live Fall is in the air, and I had the urge to make soup today, soup soo
 ## Ingredients
 
 - 1 can (1-pound) tomatoes, chopped, with the juice
-- 8 cups water
+- 8 cups (1.92 L) water
 - 1 onion, thinly sliced
 - 2 stalk celery with leaves, diced
-- 2 tablespoons chopped fresh flat-leaf parsley
+- 2 tablespoons (30 ml) chopped fresh flat-leaf parsley
 - 1/2 green pepper, chopped
-- 1/2 cup whole barley
-- 1/2 cup small dried lima beans
-- 1/2 cup carrot, sliced
-- 1 pound mushrooms, sliced
+- 1/2 cup (120 ml) whole barley
+- 1/2 cup (120 ml) small dried lima beans
+- 1/2 cup (120 ml) carrot, sliced
+- 1 pound (450 g) mushrooms, sliced
 - 1 small russet potatoe diced
-- 1 teaspoon salt
-- 1/2 teaspoon pepper
-- 2 tablespoon snipped fresh dill
+- 1 teaspoon (5 ml) salt
+- 1/2 teaspoon (2.5 ml) pepper
+- 2 tablespoon (30 ml) snipped fresh dill
 
 ## Method
 

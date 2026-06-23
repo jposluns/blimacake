@@ -13,20 +13,20 @@ prep_time: ""
 cook_time: "65-70 minutes"
 total_time: ""
 ingredients:
-  - "3/4 cup butter - at room temperature"
-  - "1-1/2 cups sugar"
+  - "3/4 cup (180 ml) butter - at room temperature"
+  - "1-1/2 cups (240–120 ml) sugar"
   - "3 eggs - room temperature"
-  - "2 teaspoons almond extract"
-  - "1- zest of one orange (substitute 1 teaspoon Grand Marnier) I added both."
-  - "¾ cup minced dried cranberries"
-  - "3 cups all purpose flour"
-  - "1-1/2 teaspoons baking soda"
-  - "1-1/2 teaspoons baking powder"
-  - "1/2 teaspoon salt"
-  - "1-1/2 cups of sour cream - room temperature"
+  - "2 teaspoons (10 ml) almond extract"
+  - "1- zest of one orange (substitute 1 teaspoon (5 ml) Grand Marnier) I added both."
+  - "¾ cup (180 ml) minced dried cranberries"
+  - "3 cups (720 ml) all purpose flour"
+  - "1-1/2 teaspoons (5–2.5 ml) baking soda"
+  - "1-1/2 teaspoons (5–2.5 ml) baking powder"
+  - "1/2 teaspoon (2.5 ml) salt"
+  - "1-1/2 cups (240–120 ml) of sour cream - room temperature"
   - "1 can whole berry cranberry sauce - removed from can. loosely tossed to separate"
 steps:
-  - "Butter and flour 12 inch bundt or tube pan. Preheat oven to 350 degrees. Using a stand mixer with paddle attachment, cream butter and sugar together. Add eggs one at a time and beat at medium speed for 2 minutes. Scrape down sides of bowl. Add extract, zest and minced cranberries; mix to incorporate. Combine four, baking soda, baking powder and salt. Add half to butter mixture with half of the sour cream and mix well. Scrape down sides of the bowl. Repeat with the remaining flour mixture and sour cream and mix until incorporated. Spread approximately 1/3 of the cake batter into pan and top with 1/3 of cranberry sauce. Be careful to spread cranberry sauce into middle of the pan, avoiding contact with sides and center of pan. It will stick. Repeat twice more. Bake at 350' for 65-70 minutes, or until toothpick inserted into center comes out clean. Cool cake for 20 minutes and remove to wire rack."
+  - "Butter and flour 12 inch (30 cm) bundt or tube pan. Preheat oven to 350 degrees (175°C). Using a stand mixer with paddle attachment, cream butter and sugar together. Add eggs one at a time and beat at medium speed for 2 minutes. Scrape down sides of bowl. Add extract, zest and minced cranberries; mix to incorporate. Combine four, baking soda, baking powder and salt. Add half to butter mixture with half of the sour cream and mix well. Scrape down sides of the bowl. Repeat with the remaining flour mixture and sour cream and mix until incorporated. Spread approximately 1/3 of the cake batter into pan and top with 1/3 of cranberry sauce. Be careful to spread cranberry sauce into middle of the pan, avoiding contact with sides and center of pan. It will stick. Repeat twice more. Bake at 350' for 65-70 minutes, or until toothpick inserted into center comes out clean. Cool cake for 20 minutes and remove to wire rack."
 images:
   - file: "images/orange-cranberry-coffee-cake-01.jpg"
     alt: "chicken and cake 002"
@@ -50,22 +50,22 @@ This elegant coffee cake is a rich and incredibly satisfying, a medley of orange
 
 ## Ingredients
 
-- 3/4 cup butter - at room temperature
-- 1-1/2 cups sugar
+- 3/4 cup (180 ml) butter - at room temperature
+- 1-1/2 cups (240–120 ml) sugar
 - 3 eggs - room temperature
-- 2 teaspoons almond extract
-- 1- zest of one orange (substitute 1 teaspoon Grand Marnier) I added both.
-- ¾ cup minced dried cranberries
-- 3 cups all purpose flour
-- 1-1/2 teaspoons baking soda
-- 1-1/2 teaspoons baking powder
-- 1/2 teaspoon salt
-- 1-1/2 cups of sour cream - room temperature
+- 2 teaspoons (10 ml) almond extract
+- 1- zest of one orange (substitute 1 teaspoon (5 ml) Grand Marnier) I added both.
+- ¾ cup (180 ml) minced dried cranberries
+- 3 cups (720 ml) all purpose flour
+- 1-1/2 teaspoons (5–2.5 ml) baking soda
+- 1-1/2 teaspoons (5–2.5 ml) baking powder
+- 1/2 teaspoon (2.5 ml) salt
+- 1-1/2 cups (240–120 ml) of sour cream - room temperature
 - 1 can whole berry cranberry sauce - removed from can. loosely tossed to separate
 
 ## Method
 
-1. Butter and flour 12 inch bundt or tube pan. Preheat oven to 350 degrees. Using a stand mixer with paddle attachment, cream butter and sugar together. Add eggs one at a time and beat at medium speed for 2 minutes. Scrape down sides of bowl. Add extract, zest and minced cranberries; mix to incorporate. Combine four, baking soda, baking powder and salt. Add half to butter mixture with half of the sour cream and mix well. Scrape down sides of the bowl. Repeat with the remaining flour mixture and sour cream and mix until incorporated. Spread approximately 1/3 of the cake batter into pan and top with 1/3 of cranberry sauce. Be careful to spread cranberry sauce into middle of the pan, avoiding contact with sides and center of pan. It will stick. Repeat twice more. Bake at 350' for 65-70 minutes, or until toothpick inserted into center comes out clean. Cool cake for 20 minutes and remove to wire rack.
+1. Butter and flour 12 inch (30 cm) bundt or tube pan. Preheat oven to 350 degrees (175°C). Using a stand mixer with paddle attachment, cream butter and sugar together. Add eggs one at a time and beat at medium speed for 2 minutes. Scrape down sides of bowl. Add extract, zest and minced cranberries; mix to incorporate. Combine four, baking soda, baking powder and salt. Add half to butter mixture with half of the sour cream and mix well. Scrape down sides of the bowl. Repeat with the remaining flour mixture and sour cream and mix until incorporated. Spread approximately 1/3 of the cake batter into pan and top with 1/3 of cranberry sauce. Be careful to spread cranberry sauce into middle of the pan, avoiding contact with sides and center of pan. It will stick. Repeat twice more. Bake at 350' for 65-70 minutes, or until toothpick inserted into center comes out clean. Cool cake for 20 minutes and remove to wire rack.
 
 ![chicken and cake 002](images/orange-cranberry-coffee-cake-01.jpg)
 

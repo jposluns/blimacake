@@ -13,12 +13,12 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2/3 cup minced garlic (about 3 heads)"
-  - "1/2 cup lemon juice"
-  - "1/4 cup olive oil"
-  - "2 1/2 tablespoons dried oregano"
-  - "2 tablespoons coarse-ground pepper"
-  - "1 tablespoon salt"
+  - "2/3 cup (160 ml) minced garlic (about 3 heads)"
+  - "1/2 cup (120 ml) lemon juice"
+  - "1/4 cup (60 ml) olive oil"
+  - "2 1/2 tablespoons (40 ml) dried oregano"
+  - "2 tablespoons (30 ml) coarse-ground pepper"
+  - "1 tablespoon (15 ml) salt"
 steps:
   - "In a bowl, mix minced garlic, lemon juice, olive oil, oregano, pepper, and salt. Smear garlic mixture evenly over chicken, then arrange legs, cut side down, in a single layer."
 images: []
@@ -40,12 +40,12 @@ verification:
 
 ## Ingredients
 
-- 2/3 cup minced garlic (about 3 heads)
-- 1/2 cup lemon juice
-- 1/4 cup olive oil
-- 2 1/2 tablespoons dried oregano
-- 2 tablespoons coarse-ground pepper
-- 1 tablespoon salt
+- 2/3 cup (160 ml) minced garlic (about 3 heads)
+- 1/2 cup (120 ml) lemon juice
+- 1/4 cup (60 ml) olive oil
+- 2 1/2 tablespoons (40 ml) dried oregano
+- 2 tablespoons (30 ml) coarse-ground pepper
+- 1 tablespoon (15 ml) salt
 
 ## Method
 

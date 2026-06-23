@@ -13,23 +13,23 @@ prep_time: ""
 cook_time: "50-55 minutes"
 total_time: ""
 ingredients:
-  - "3/4 cup dark brown sugar"
-  - "1 Tablespoon cinnamon"
-  - "1 Tablespoon cocoa"
-  - "3 Tablespoons raisons processed fine"
-  - "1 cup toasted walnuts, processed to a fine flour"
-  - "3 cups all-purpose flour"
-  - "1 1/2 teaspoons baking powder"
+  - "3/4 cup (180 ml) dark brown sugar"
+  - "1 Tablespoon (15 ml) cinnamon"
+  - "1 Tablespoon (15 ml) cocoa"
+  - "3 Tablespoons (45 ml) raisons processed fine"
+  - "1 cup (240 ml) toasted walnuts, processed to a fine flour"
+  - "3 cups (720 ml) all-purpose flour"
+  - "1 1/2 teaspoons (7.5 ml) baking powder"
   - "1 1/2 baking soda"
-  - "1/2 teaspoon salt"
-  - "3/4 cup unsalted butter, room temperature"
-  - "2 teaspoons vanilla"
-  - "1 1/2 cups granulated sugar"
+  - "1/2 teaspoon (2.5 ml) salt"
+  - "3/4 cup (180 ml) unsalted butter, room temperature"
+  - "2 teaspoons (10 ml) vanilla"
+  - "1 1/2 cups (360 ml) granulated sugar"
   - "3 large eggs, room temp."
-  - "2 cups sour cream, room temperature"
+  - "2 cups (480 ml) sour cream, room temperature"
 steps:
-  - "Preheat oven to 350 degrees F."
-  - "Butter a 10-inch Bundt pan. Set aside."
+  - "Preheat oven to 350 degrees F (175°C)."
+  - "Butter a 10-inch (25 cm) Bundt pan. Set aside."
   - "To make the filling: Combine the brown sugar, cinnamon, and cocoa in a small bowl. Mix thoroughly. Stir in ground nuts and raisons. Set aside."
   - "To make the batter: Sift flour, baking soda, baking powder, and salt, into a large bowl."
   - "Cream the butter in bowl of an electric stand mixer, using a paddle attachment."
@@ -64,28 +64,28 @@ verification:
 
 ### filling
 
-- 3/4 cup dark brown sugar
-- 1 Tablespoon cinnamon
-- 1 Tablespoon cocoa
-- 3 Tablespoons raisons processed fine
-- 1 cup toasted walnuts, processed to a fine flour
+- 3/4 cup (180 ml) dark brown sugar
+- 1 Tablespoon (15 ml) cinnamon
+- 1 Tablespoon (15 ml) cocoa
+- 3 Tablespoons (45 ml) raisons processed fine
+- 1 cup (240 ml) toasted walnuts, processed to a fine flour
 
 ### cake
 
-- 3 cups all-purpose flour
-- 1 1/2 teaspoons baking powder
+- 3 cups (720 ml) all-purpose flour
+- 1 1/2 teaspoons (7.5 ml) baking powder
 - 1 1/2 baking soda
-- 1/2 teaspoon salt
-- 3/4 cup unsalted butter, room temperature
-- 2 teaspoons vanilla
-- 1 1/2 cups granulated sugar
+- 1/2 teaspoon (2.5 ml) salt
+- 3/4 cup (180 ml) unsalted butter, room temperature
+- 2 teaspoons (10 ml) vanilla
+- 1 1/2 cups (360 ml) granulated sugar
 - 3 large eggs, room temp.
-- 2 cups sour cream, room temperature
+- 2 cups (480 ml) sour cream, room temperature
 
 ## Method
 
-1. Preheat oven to 350 degrees F.
-2. Butter a 10-inch Bundt pan. Set aside.
+1. Preheat oven to 350 degrees F (175°C).
+2. Butter a 10-inch (25 cm) Bundt pan. Set aside.
 3. To make the filling: Combine the brown sugar, cinnamon, and cocoa in a small bowl. Mix thoroughly. Stir in ground nuts and raisons. Set aside.
 4. To make the batter: Sift flour, baking soda, baking powder, and salt, into a large bowl.
 5. Cream the butter in bowl of an electric stand mixer, using a paddle attachment.

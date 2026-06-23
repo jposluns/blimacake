@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 pound bow tie pasta"
+  - "1 pound (450 g) bow tie pasta"
   - "1 recipe pesto (following)"
-  - "1 pint cherry tomatoes, halved"
-  - "¾ cup crumbled feta cheese or more to taste"
+  - "1 pint (470 ml) cherry tomatoes, halved"
+  - "¾ cup (180 ml) crumbled feta cheese or more to taste"
   - "Freshly ground black pepper to taste"
 steps:
   - "To make the pasta: Heat a large pot of salted water to a boil. Stir in the pasta and cook, stirring occasionally, until al dente, about 10 minutes. Drain,  Shake the pasta around to get rid of as much water as you can."
@@ -48,10 +48,10 @@ The pesto coats the warm pasta to make a creamy, rich sauce, which is accented b
 
 ## Ingredients
 
-- 1 pound bow tie pasta
+- 1 pound (450 g) bow tie pasta
 - 1 recipe pesto (following)
-- 1 pint cherry tomatoes, halved
-- ¾ cup crumbled feta cheese or more to taste
+- 1 pint (470 ml) cherry tomatoes, halved
+- ¾ cup (180 ml) crumbled feta cheese or more to taste
 - Freshly ground black pepper to taste
 
 ## Method

@@ -13,25 +13,25 @@ prep_time: ""
 cook_time: "8 to 12 minutes"
 total_time: ""
 ingredients:
-  - "1 1/2 cups slivered almonds"
-  - "2 Tbsp. packed light brown sugar"
-  - "1/2 tsp. kosher salt"
-  - "3 Tbsp. unsalted butter, melted"
-  - "3 cups blueberries, rinsed, well drained, and carefully picked over for damaged berries"
-  - "1/3 cup granulated sugar"
-  - "1 tsp. cornstarch"
-  - "1/4 tsp. kosher salt"
-  - "1 tsp. grated lemon zest"
-  - "2 tsp. freshly squeezed lemon juice"
-  - "1 Tbsp. water"
-  - "1 qt. homemade or purchased vanilla ice cream"
-  - "3/4 cup of the Blueberry Sauce, chilled"
-  - "1 cup heavy cream"
-  - "1 Tbsp. sugar"
-  - "2 cups fresh blueberries, rinsed, picked over, and well dried on paper towel-lined baking sheets"
+  - "1 1/2 cups (360 ml) slivered almonds"
+  - "2 Tbsp. (30 ml) packed light brown sugar"
+  - "1/2 tsp. (2.5 ml) kosher salt"
+  - "3 Tbsp. (45 ml) unsalted butter, melted"
+  - "3 cups (720 ml) blueberries, rinsed, well drained, and carefully picked over for damaged berries"
+  - "1/3 cup (80 ml) granulated sugar"
+  - "1 tsp. (5 ml) cornstarch"
+  - "1/4 tsp. (1 ml) kosher salt"
+  - "1 tsp. (5 ml) grated lemon zest"
+  - "2 tsp. (10 ml) freshly squeezed lemon juice"
+  - "1 Tbsp. (15 ml) water"
+  - "1 qt. (950 ml) homemade or purchased vanilla ice cream"
+  - "3/4 cup (180 ml) of the Blueberry Sauce, chilled"
+  - "1 cup (240 ml) heavy cream"
+  - "1 Tbsp. (15 ml) sugar"
+  - "2 cups (480 ml) fresh blueberries, rinsed, picked over, and well dried on paper towel-lined baking sheets"
   - "Remaining Blueberry Sauce, heated"
 steps:
-  - "Preheat oven to 350 degrees F. In bowl of food processor fitted with a steel blade combine almonds, brown sugar, and salt. Pulse until coarsely ground. Transfer to bowl and stir in melted butter. Turn into 9-inch pie plate. With fingers press onto bottom and sides to form a firm, even layer."
+  - "Preheat oven to 350 degrees F (175°C). In bowl of food processor fitted with a steel blade combine almonds, brown sugar, and salt. Pulse until coarsely ground. Transfer to bowl and stir in melted butter. Turn into 9-inch (23 cm) pie plate. With fingers press onto bottom and sides to form a firm, even layer."
   - "Bake 8 to 12 minutes until lightly golden. \"Don't overbrown or the crust will have an overpowering flavor,\" Allow to completely cool on a rack. Transfer to freezer until ready to use"
   - "In large, wide, skillet combine blueberries, sugar, cornstarch, and salt, stirring well with a spoon to distribute the sugar and cornstarch. Add zest, lemon juice and water, stir again to blend."
   - "Cook and stir over medium heat until blueberries begin to pop, give off juice, and come to a full simmer. Simmer, stirring gently for 1 additional minute until sauce is lightly thickened and cornstarch is well cooked."
@@ -67,33 +67,33 @@ verification:
 
 ### Almond-Brown Sugar Crust
 
-- 1 1/2 cups slivered almonds
-- 2 Tbsp. packed light brown sugar
-- 1/2 tsp. kosher salt
-- 3 Tbsp. unsalted butter, melted
+- 1 1/2 cups (360 ml) slivered almonds
+- 2 Tbsp. (30 ml) packed light brown sugar
+- 1/2 tsp. (2.5 ml) kosher salt
+- 3 Tbsp. (45 ml) unsalted butter, melted
 
 ### Blueberry Sauce
 
-- 3 cups blueberries, rinsed, well drained, and carefully picked over for damaged berries
-- 1/3 cup granulated sugar
-- 1 tsp. cornstarch
-- 1/4 tsp. kosher salt
-- 1 tsp. grated lemon zest
-- 2 tsp. freshly squeezed lemon juice
-- 1 Tbsp. water
+- 3 cups (720 ml) blueberries, rinsed, well drained, and carefully picked over for damaged berries
+- 1/3 cup (80 ml) granulated sugar
+- 1 tsp. (5 ml) cornstarch
+- 1/4 tsp. (1 ml) kosher salt
+- 1 tsp. (5 ml) grated lemon zest
+- 2 tsp. (10 ml) freshly squeezed lemon juice
+- 1 Tbsp. (15 ml) water
 
 ### Assemble and Serve
 
-- 1 qt. homemade or purchased vanilla ice cream
-- 3/4 cup of the Blueberry Sauce, chilled
-- 1 cup heavy cream
-- 1 Tbsp. sugar
-- 2 cups fresh blueberries, rinsed, picked over, and well dried on paper towel-lined baking sheets
+- 1 qt. (950 ml) homemade or purchased vanilla ice cream
+- 3/4 cup (180 ml) of the Blueberry Sauce, chilled
+- 1 cup (240 ml) heavy cream
+- 1 Tbsp. (15 ml) sugar
+- 2 cups (480 ml) fresh blueberries, rinsed, picked over, and well dried on paper towel-lined baking sheets
 - Remaining Blueberry Sauce, heated
 
 ## Directions
 
-1. Preheat oven to 350 degrees F. In bowl of food processor fitted with a steel blade combine almonds, brown sugar, and salt. Pulse until coarsely ground. Transfer to bowl and stir in melted butter. Turn into 9-inch pie plate. With fingers press onto bottom and sides to form a firm, even layer.
+1. Preheat oven to 350 degrees F (175°C). In bowl of food processor fitted with a steel blade combine almonds, brown sugar, and salt. Pulse until coarsely ground. Transfer to bowl and stir in melted butter. Turn into 9-inch (23 cm) pie plate. With fingers press onto bottom and sides to form a firm, even layer.
 2. Bake 8 to 12 minutes until lightly golden. "Don't overbrown or the crust will have an overpowering flavor," Allow to completely cool on a rack. Transfer to freezer until ready to use
 3. In large, wide, skillet combine blueberries, sugar, cornstarch, and salt, stirring well with a spoon to distribute the sugar and cornstarch. Add zest, lemon juice and water, stir again to blend.
 4. Cook and stir over medium heat until blueberries begin to pop, give off juice, and come to a full simmer. Simmer, stirring gently for 1 additional minute until sauce is lightly thickened and cornstarch is well cooked.

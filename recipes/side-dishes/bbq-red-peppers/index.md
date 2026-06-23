@@ -14,17 +14,17 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "3 doz, red peppers, (only red, I tried with all others and not as good)"
-  - "3 cups vinegar"
-  - "1 cup water"
-  - "1/2 cup sugar"
-  - "1/2 cup honey"
-  - "1/2 cup corn syrup"
+  - "3 cups (720 ml) vinegar"
+  - "1 cup (240 ml) water"
+  - "1/2 cup (120 ml) sugar"
+  - "1/2 cup (120 ml) honey"
+  - "1/2 cup (120 ml) corn syrup"
   - "1 tesp. salt"
-  - "1/4 cup veg. oil"
+  - "1/4 cup (60 ml) veg. oil"
 steps:
-  - "mix into 1 gallon jar the following and add more honey to your taste."
+  - "mix into 1 gallon (3.78 L) jar the following and add more honey to your taste."
   - "BBQ peppers till black on all sides, put into a plastic bag and sprinkle with salt, the salt helps the skin come off easier, let steam for 10 min, peel, and quickly rinse with cold water to get any black off, and let them drain in a colainder for a few minuites, I try to leave them as whole as possible, I think it looks prettier that way in the jar."
-  - "add the peppers to the marinade, pour the 1/4 cup of oil on top, give a shake, (not you, the jar) and marinade in fridge for 4 days till done. lasts for months."
+  - "add the peppers to the marinade, pour the 1/4 cup (60 ml) of oil on top, give a shake, (not you, the jar) and marinade in fridge for 4 days till done. lasts for months."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -43,18 +43,18 @@ verification:
 ## Ingredients
 
 - 3 doz, red peppers, (only red, I tried with all others and not as good)
-- 3 cups vinegar
-- 1 cup water
-- 1/2 cup sugar
-- 1/2 cup honey
-- 1/2 cup corn syrup
+- 3 cups (720 ml) vinegar
+- 1 cup (240 ml) water
+- 1/2 cup (120 ml) sugar
+- 1/2 cup (120 ml) honey
+- 1/2 cup (120 ml) corn syrup
 - 1 tesp. salt
-- 1/4 cup veg. oil
+- 1/4 cup (60 ml) veg. oil
 
 ## Method
 
-1. mix into 1 gallon jar the following and add more honey to your taste.
+1. mix into 1 gallon (3.78 L) jar the following and add more honey to your taste.
 2. BBQ peppers till black on all sides, put into a plastic bag and sprinkle with salt, the salt helps the skin come off easier, let steam for 10 min, peel, and quickly rinse with cold water to get any black off, and let them drain in a colainder for a few minuites, I try to leave them as whole as possible, I think it looks prettier that way in the jar.
-3. add the peppers to the marinade, pour the 1/4 cup of oil on top, give a shake, (not you, the jar) and marinade in fridge for 4 days till done. lasts for months.
+3. add the peppers to the marinade, pour the 1/4 cup (60 ml) of oil on top, give a shake, (not you, the jar) and marinade in fridge for 4 days till done. lasts for months.
 
 enjoy

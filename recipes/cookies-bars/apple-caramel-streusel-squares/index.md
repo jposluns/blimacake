@@ -13,24 +13,24 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 1/4 cups Flour"
-  - "1 1/3 cups quick-cooking oats"
-  - "2/3 cup firmly packed light brown sugar"
-  - "1 teaspoon ground cinnamon"
-  - "3/4 teaspoon baking soda"
-  - "3/4 teaspoon salt"
-  - "1 cup cold butter, cut up"
+  - "2 1/4 cups (540 ml) Flour"
+  - "1 1/3 cups (320 ml) quick-cooking oats"
+  - "2/3 cup (160 ml) firmly packed light brown sugar"
+  - "1 teaspoon (5 ml) ground cinnamon"
+  - "3/4 teaspoon (4 ml) baking soda"
+  - "3/4 teaspoon (4 ml) salt"
+  - "1 cup (240 ml) cold butter, cut up"
   - "6 medium cooking apples, peeled, cored and diced small"
   - "juice of 1/2 lemon"
   - "1 (14 oz.) can Eagle Brand® Sweetened Condensed Milk"
-  - "1 (12 1/4 oz.) jar Smucker's® Caramel Flavored Topping"
-  - "1 cup chopped walnuts"
+  - "1 (12 1/4 oz. (7 g)) jar Smucker's® Caramel Flavored Topping"
+  - "1 cup (240 ml) chopped walnuts"
   - "Vanilla ice cream"
 steps:
-  - "HEAT oven to 350°F. Combine flour, oats, brown sugar, cinnamon, baking soda and salt in large bowl. Cut in butter with pastry blender or two knives until mixture resembles coarse crumbs. Reserve 1 3/4 cups crumb mixture; press remaining crumb mixture onto bottom of an ungreased 13 x 9-inch baking pan. Bake 15 minutes."
+  - "HEAT oven to 350°F (175°C). Combine flour, oats, brown sugar, cinnamon, baking soda and salt in large bowl. Cut in butter with pastry blender or two knives until mixture resembles coarse crumbs. Reserve 1 3/4 cups (420 ml) crumb mixture; press remaining crumb mixture onto bottom of an ungreased 13 x 9-inch (33x23 cm) baking pan. Bake 15 minutes."
   - "peel core and dice the apples, toss them in a bowl with the juice of the lemon, this prevents them from turning brown."
   - "ARRANGE apples over partially baked crust."
-  - "Mix sweetened condensed milk and 1/2 cup caramel topping until blended. Pour evenly over apples. Add walnuts to reserved crumb mixture; sprinkle over apple layer."
+  - "Mix sweetened condensed milk and 1/2 cup (120 ml) caramel topping until blended. Pour evenly over apples. Add walnuts to reserved crumb mixture; sprinkle over apple layer."
   - "BAKE 45 to 50 minutes or until apples are tender. Cool in pan on wire rack. Serve warm topped with vanilla ice cream and remaining caramel topping."
 images:
   - file: "images/apple-caramel-streusel-squares-01.jpg"
@@ -61,24 +61,24 @@ verification:
 
 ## Ingredients
 
-- 2 1/4 cups Flour
-- 1 1/3 cups quick-cooking oats
-- 2/3 cup firmly packed light brown sugar
-- 1 teaspoon ground cinnamon
-- 3/4 teaspoon baking soda
-- 3/4 teaspoon salt
-- 1 cup cold butter, cut up
+- 2 1/4 cups (540 ml) Flour
+- 1 1/3 cups (320 ml) quick-cooking oats
+- 2/3 cup (160 ml) firmly packed light brown sugar
+- 1 teaspoon (5 ml) ground cinnamon
+- 3/4 teaspoon (4 ml) baking soda
+- 3/4 teaspoon (4 ml) salt
+- 1 cup (240 ml) cold butter, cut up
 - 6 medium cooking apples, peeled, cored and diced small
 - juice of 1/2 lemon
 - 1 (14 oz.) can Eagle Brand® Sweetened Condensed Milk
-- 1 (12 1/4 oz.) jar Smucker's® Caramel Flavored Topping
-- 1 cup chopped walnuts
+- 1 (12 1/4 oz. (7 g)) jar Smucker's® Caramel Flavored Topping
+- 1 cup (240 ml) chopped walnuts
 - Vanilla ice cream
 
 ## Method
 
-1. HEAT oven to 350°F. Combine flour, oats, brown sugar, cinnamon, baking soda and salt in large bowl. Cut in butter with pastry blender or two knives until mixture resembles coarse crumbs. Reserve 1 3/4 cups crumb mixture; press remaining crumb mixture onto bottom of an ungreased 13 x 9-inch baking pan. Bake 15 minutes.
+1. HEAT oven to 350°F (175°C). Combine flour, oats, brown sugar, cinnamon, baking soda and salt in large bowl. Cut in butter with pastry blender or two knives until mixture resembles coarse crumbs. Reserve 1 3/4 cups (420 ml) crumb mixture; press remaining crumb mixture onto bottom of an ungreased 13 x 9-inch (33x23 cm) baking pan. Bake 15 minutes.
 2. peel core and dice the apples, toss them in a bowl with the juice of the lemon, this prevents them from turning brown.
 3. ARRANGE apples over partially baked crust.
-4. Mix sweetened condensed milk and 1/2 cup caramel topping until blended. Pour evenly over apples. Add walnuts to reserved crumb mixture; sprinkle over apple layer.
+4. Mix sweetened condensed milk and 1/2 cup (120 ml) caramel topping until blended. Pour evenly over apples. Add walnuts to reserved crumb mixture; sprinkle over apple layer.
 5. BAKE 45 to 50 minutes or until apples are tender. Cool in pan on wire rack. Serve warm topped with vanilla ice cream and remaining caramel topping.

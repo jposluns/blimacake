@@ -13,11 +13,11 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup white vinegar"
-  - "1/2 cup sugar"
-  - "3/4 cup oil"
-  - "1 tsp. salt"
-  - "1/4 tsp. pepper"
+  - "1 cup (240 ml) white vinegar"
+  - "1/2 cup (120 ml) sugar"
+  - "3/4 cup (180 ml) oil"
+  - "1 tsp. (5 ml) salt"
+  - "1/4 tsp. (1 ml) pepper"
 steps:
   - "Combine ingredients for marinade in a saucepan or microsafe bowl. Heat until almost boiling (2 to 3 minutes on HIGH in the microwave), stirring occasionally. Pour hot marinade over coleslaw mixture and mix well. Refrigerate."
 images: []
@@ -39,11 +39,11 @@ verification:
 
 ## Ingredients
 
-- 1 cup white vinegar
-- 1/2 cup sugar
-- 3/4 cup oil
-- 1 tsp. salt
-- 1/4 tsp. pepper
+- 1 cup (240 ml) white vinegar
+- 1/2 cup (120 ml) sugar
+- 3/4 cup (180 ml) oil
+- 1 tsp. (5 ml) salt
+- 1/4 tsp. (1 ml) pepper
 
 ## Method
 

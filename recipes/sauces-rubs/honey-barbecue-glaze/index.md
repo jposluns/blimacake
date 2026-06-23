@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup honey"
-  - "1 Tbs. soy sauce"
-  - "1 Tbs. ketchup"
-  - "2 tsp. Dijon mustard"
-  - "2 tsp. Worcestershire sauce"
-  - "1 tsp. cider vinegar"
-  - "1/2 to 1 tsp. Asian chile paste, like Sriracha"
+  - "1/4 cup (60 ml) honey"
+  - "1 Tbs. (15 ml) soy sauce"
+  - "1 Tbs. (15 ml) ketchup"
+  - "2 tsp. (10 ml) Dijon mustard"
+  - "2 tsp. (10 ml) Worcestershire sauce"
+  - "1 tsp. (5 ml) cider vinegar"
+  - "1/2 to 1 tsp (2.5–5 ml). Asian chile paste, like Sriracha"
 steps:
-  - "In a small bowl, mix all the ingredients. Set aside 1/4 cup of the glaze for drizzling over the cooked chicken."
+  - "In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone glaze extracted (a \"fork\") from Honey Barbecued Chicken, Grilled Honey Chicken; the glaze also remains inline in the parent recipe(s). Grilled Honey Chicken (post 2185) uses the same glaze but lists \"1 tsp. vinegar\" in place of the cider vinegar; this shared recipe follows the Honey Barbecued Chicken wording."
 license: "CC-BY-4.0"
@@ -41,14 +41,14 @@ verification:
 
 ## Ingredients
 
-- 1/4 cup honey
-- 1 Tbs. soy sauce
-- 1 Tbs. ketchup
-- 2 tsp. Dijon mustard
-- 2 tsp. Worcestershire sauce
-- 1 tsp. cider vinegar
-- 1/2 to 1 tsp. Asian chile paste, like Sriracha
+- 1/4 cup (60 ml) honey
+- 1 Tbs. (15 ml) soy sauce
+- 1 Tbs. (15 ml) ketchup
+- 2 tsp. (10 ml) Dijon mustard
+- 2 tsp. (10 ml) Worcestershire sauce
+- 1 tsp. (5 ml) cider vinegar
+- 1/2 to 1 tsp (2.5–5 ml). Asian chile paste, like Sriracha
 
 ## Method
 
-1. In a small bowl, mix all the ingredients. Set aside 1/4 cup of the glaze for drizzling over the cooked chicken.
+1. In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken.

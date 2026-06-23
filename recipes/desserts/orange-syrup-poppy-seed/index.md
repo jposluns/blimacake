@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup fresh orange juice"
-  - "1/4 cup plus 2 tablespoons Grand Marnier or other orange-flavored liqueur"
-  - "3 tablespoons sugar"
-  - "1/4 cup julienne strips of orange zest (preferably removed with a zester)"
+  - "1 cup (240 ml) fresh orange juice"
+  - "1/4 cup (60 ml) plus 2 tablespoons (30 ml) Grand Marnier or other orange-flavored liqueur"
+  - "3 tablespoons (45 ml) sugar"
+  - "1/4 cup (60 ml) julienne strips of orange zest (preferably removed with a zester)"
 steps:
   - "Make the syrup while the cake is baking: In a small saucepan combine the juice, the liqueur, the sugar, and the zest, heat the mixture over moderately high heat, stirring, until the sugar is dissolved, and remove the pan from the heat."
 images: []
@@ -38,10 +38,10 @@ verification:
 
 ## Ingredients
 
-- 1 cup fresh orange juice
-- 1/4 cup plus 2 tablespoons Grand Marnier or other orange-flavored liqueur
-- 3 tablespoons sugar
-- 1/4 cup julienne strips of orange zest (preferably removed with a zester)
+- 1 cup (240 ml) fresh orange juice
+- 1/4 cup (60 ml) plus 2 tablespoons (30 ml) Grand Marnier or other orange-flavored liqueur
+- 3 tablespoons (45 ml) sugar
+- 1/4 cup (60 ml) julienne strips of orange zest (preferably removed with a zester)
 
 ## Method
 

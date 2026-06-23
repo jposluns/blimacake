@@ -13,22 +13,22 @@ prep_time: ""
 cook_time: "20 - 25 min"
 total_time: ""
 ingredients:
-  - "1/2 cup melted and cooled unsalted butter"
-  - "1 1/2 cups white sugar"
-  - "1 teaspoon vanilla"
+  - "1/2 cup (120 ml) melted and cooled unsalted butter"
+  - "1 1/2 cups (360 ml) white sugar"
+  - "1 teaspoon (5 ml) vanilla"
   - "1 eggs beaten"
-  - "2 cups all purpose flour"
-  - "2 teaspoons baking soda"
-  - "2 teaspoons baking powder"
-  - "1/2 teaspoon salt"
-  - "1 teaspoon cinnamon"
-  - "3 cups chopped apples"
-  - "2 tablespoons milk or cream"
+  - "2 cups (480 ml) all purpose flour"
+  - "2 teaspoons (10 ml) baking soda"
+  - "2 teaspoons (10 ml) baking powder"
+  - "1/2 teaspoon (2.5 ml) salt"
+  - "1 teaspoon (5 ml) cinnamon"
+  - "3 cups (720 ml) chopped apples"
+  - "2 tablespoons (30 ml) milk or cream"
 steps:
   - "cream butter and sugar, add vanilla and eggs"
   - "Stir together dry ingredients and add wet ingredients just to moisten"
   - "Add apples and fold gently."
-  - "Fill greased muffin cups and bake @ 350 deg for 20 - 25 min."
+  - "Fill greased muffin cups and bake @ 350 deg (175°C) for 20 - 25 min."
 images:
   - file: "images/apple-muffins-2-01.jpg"
     alt: "IMG_5173"
@@ -50,24 +50,24 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup melted and cooled unsalted butter
-- 1 1/2 cups white sugar
-- 1 teaspoon vanilla
+- 1/2 cup (120 ml) melted and cooled unsalted butter
+- 1 1/2 cups (360 ml) white sugar
+- 1 teaspoon (5 ml) vanilla
 - 1 eggs beaten
-- 2 cups all purpose flour
-- 2 teaspoons baking soda
-- 2 teaspoons baking powder
-- 1/2 teaspoon salt
-- 1 teaspoon cinnamon
-- 3 cups chopped apples
-- 2 tablespoons milk or cream
+- 2 cups (480 ml) all purpose flour
+- 2 teaspoons (10 ml) baking soda
+- 2 teaspoons (10 ml) baking powder
+- 1/2 teaspoon (2.5 ml) salt
+- 1 teaspoon (5 ml) cinnamon
+- 3 cups (720 ml) chopped apples
+- 2 tablespoons (30 ml) milk or cream
 
 ## Method
 
 1. cream butter and sugar, add vanilla and eggs
 2. Stir together dry ingredients and add wet ingredients just to moisten
 3. Add apples and fold gently.
-4. Fill greased muffin cups and bake @ 350 deg for 20 - 25 min.
+4. Fill greased muffin cups and bake @ 350 deg (175°C) for 20 - 25 min.
 
 The batter is very thick and these muffins do not rise high but are moist and delicious.
 

@@ -13,26 +13,26 @@ prep_time: ""
 cook_time: "about 55 minutes"
 total_time: ""
 ingredients:
-  - "1/2 cup unbleached all-purpose flour"
-  - "1/2 cup light brown sugar"
+  - "1/2 cup (120 ml) unbleached all-purpose flour"
+  - "1/2 cup (120 ml) light brown sugar"
   - "1 pinch table salt"
-  - "4 tablespoons unsalted butter, cut into 8 pieces, softened but still cool (1/2 stick)"
-  - "1 1/2 cups unbleached all-purpose flour"
-  - "1 1/2 teaspoons baking powder"
-  - "10 tablespoons unsalted butter, softened but still cool"
-  - "2/3 cup granulated sugar"
-  - "1/2 teaspoon table salt"
-  - "1/2 teaspoon lemon zest"
-  - "1 1/2 teaspoons vanilla extract"
+  - "4 tablespoons (60 ml) unsalted butter, cut into 8 pieces, softened but still cool (1/2 stick (225 g))"
+  - "1 1/2 cups (360 ml) unbleached all-purpose flour"
+  - "1 1/2 teaspoons (7.5 ml) baking powder"
+  - "10 tablespoons (150 ml) unsalted butter, softened but still cool"
+  - "2/3 cup (160 ml) granulated sugar"
+  - "1/2 teaspoon (2.5 ml) table salt"
+  - "1/2 teaspoon (2.5 ml) lemon zest"
+  - "1 1/2 teaspoons (7.5 ml) vanilla extract"
   - "2 large eggs, room temperature"
-  - "4 cups fresh blueberries, picked over"
+  - "4 cups (960 ml) fresh blueberries, picked over"
 steps:
   - "For the streusel:."
   - "In standing mixer fitted with flat beater, combine flour, sugars, and salt on low speed until well combined and no large brown sugar lumps remain, about 45 seconds."
   - "Add butter and mix on low until mixture resembles wet sand and no large butter pieces remain, about 2 1/2 minutes."
   - "Transfer streusel to small bowl and set aside."
   - "For the cake:."
-  - "Adjust oven rack to lower-middle position; heat oven to 350 degrees. Spray Pam into a 9-inch round springform cake pan."
+  - "Adjust oven rack to lower-middle position; heat oven to 350 degrees (175°C). Spray Pam into a 9-inch (23 cm) round springform cake pan."
   - "Whisk flour and baking powder in small bowl to combine; set aside."
   - "In standing mixer fitted with flat beater, cream butter, sugar, salt, and lemon zest at medium-high speed until light and fluffy, about 3 minutes; using rubber spatula, scrape down bowl."
   - "Beat in vanilla until combined, about 30 seconds."
@@ -71,22 +71,22 @@ Despite the lengthy directions it takes about 10 minutes to put together.
 
 ### Streusel Topping
 
-- 1/2 cup unbleached all-purpose flour
-- 1/2 cup light brown sugar
+- 1/2 cup (120 ml) unbleached all-purpose flour
+- 1/2 cup (120 ml) light brown sugar
 - 1 pinch table salt
-- 4 tablespoons unsalted butter, cut into 8 pieces, softened but still cool (1/2 stick)
+- 4 tablespoons (60 ml) unsalted butter, cut into 8 pieces, softened but still cool (1/2 stick (225 g))
 
 ### Cake
 
-- 1 1/2 cups unbleached all-purpose flour
-- 1 1/2 teaspoons baking powder
-- 10 tablespoons unsalted butter, softened but still cool
-- 2/3 cup granulated sugar
-- 1/2 teaspoon table salt
-- 1/2 teaspoon lemon zest
-- 1 1/2 teaspoons vanilla extract
+- 1 1/2 cups (360 ml) unbleached all-purpose flour
+- 1 1/2 teaspoons (7.5 ml) baking powder
+- 10 tablespoons (150 ml) unsalted butter, softened but still cool
+- 2/3 cup (160 ml) granulated sugar
+- 1/2 teaspoon (2.5 ml) table salt
+- 1/2 teaspoon (2.5 ml) lemon zest
+- 1 1/2 teaspoons (7.5 ml) vanilla extract
 - 2 large eggs, room temperature
-- 4 cups fresh blueberries, picked over
+- 4 cups (960 ml) fresh blueberries, picked over
 
 ## Method
 
@@ -95,7 +95,7 @@ Despite the lengthy directions it takes about 10 minutes to put together.
 3. Add butter and mix on low until mixture resembles wet sand and no large butter pieces remain, about 2 1/2 minutes.
 4. Transfer streusel to small bowl and set aside.
 5. For the cake:.
-6. Adjust oven rack to lower-middle position; heat oven to 350 degrees. Spray Pam into a 9-inch round springform cake pan.
+6. Adjust oven rack to lower-middle position; heat oven to 350 degrees (175°C). Spray Pam into a 9-inch (23 cm) round springform cake pan.
 7. Whisk flour and baking powder in small bowl to combine; set aside.
 8. In standing mixer fitted with flat beater, cream butter, sugar, salt, and lemon zest at medium-high speed until light and fluffy, about 3 minutes; using rubber spatula, scrape down bowl.
 9. Beat in vanilla until combined, about 30 seconds.

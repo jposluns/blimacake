@@ -13,17 +13,17 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 1/3 cups packed brown sugar"
-  - "1/2 cup maple syrup"
-  - "2 tablespoons unsalted butter, melted"
-  - "1 tablespoon vanilla extract"
-  - "1 teaspoon fresh lemon juice"
-  - "1/8 teaspoon salt"
+  - "1 1/3 cups (320 ml) packed brown sugar"
+  - "1/2 cup (120 ml) maple syrup"
+  - "2 tablespoons (30 ml) unsalted butter, melted"
+  - "1 tablespoon (15 ml) vanilla extract"
+  - "1 teaspoon (5 ml) fresh lemon juice"
+  - "1/8 teaspoon (0.5 ml) salt"
   - "3 large eggs"
-  - "1/2 cup flaked sweetened coconut ( or chocolate chips, or both)"
-  - "1/2 cup finely chopped pecans"
+  - "1/2 cup (120 ml) flaked sweetened coconut ( or chocolate chips, or both)"
+  - "1/2 cup (120 ml) finely chopped pecans"
 steps:
-  - "To prepare the filling, combine 1 1/3 cups brown sugar and next 7 ingredients (brown sugar through 3 large eggs) in medium bowl, stirring well with a whisk. Stir in coconut and pecans. Pour over the prepared crust. Bake at 350° for 30 minutes or until set. Cool to room temperature. Cover and chill at least 1 hour. Cut into bars"
+  - "To prepare the filling, combine 1 1/3 cups (320 ml) brown sugar and next 7 ingredients (brown sugar through 3 large eggs) in medium bowl, stirring well with a whisk. Stir in coconut and pecans. Pour over the prepared crust. Bake at 350° for 30 minutes or until set. Cool to room temperature. Cover and chill at least 1 hour. Cut into bars"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone filling extracted (a \"fork\") from Passover Pecan Bars; the filling also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -43,16 +43,16 @@ verification:
 
 ## Ingredients
 
-- 1 1/3 cups packed brown sugar
-- 1/2 cup maple syrup
-- 2 tablespoons unsalted butter, melted
-- 1 tablespoon vanilla extract
-- 1 teaspoon fresh lemon juice
-- 1/8 teaspoon salt
+- 1 1/3 cups (320 ml) packed brown sugar
+- 1/2 cup (120 ml) maple syrup
+- 2 tablespoons (30 ml) unsalted butter, melted
+- 1 tablespoon (15 ml) vanilla extract
+- 1 teaspoon (5 ml) fresh lemon juice
+- 1/8 teaspoon (0.5 ml) salt
 - 3 large eggs
-- 1/2 cup flaked sweetened coconut ( or chocolate chips, or both)
-- 1/2 cup finely chopped pecans
+- 1/2 cup (120 ml) flaked sweetened coconut ( or chocolate chips, or both)
+- 1/2 cup (120 ml) finely chopped pecans
 
 ## Method
 
-1. To prepare the filling, combine 1 1/3 cups brown sugar and next 7 ingredients (brown sugar through 3 large eggs) in medium bowl, stirring well with a whisk. Stir in coconut and pecans. Pour over the prepared crust. Bake at 350° for 30 minutes or until set. Cool to room temperature. Cover and chill at least 1 hour. Cut into bars
+1. To prepare the filling, combine 1 1/3 cups (320 ml) brown sugar and next 7 ingredients (brown sugar through 3 large eggs) in medium bowl, stirring well with a whisk. Stir in coconut and pecans. Pour over the prepared crust. Bake at 350° for 30 minutes or until set. Cool to room temperature. Cover and chill at least 1 hour. Cut into bars

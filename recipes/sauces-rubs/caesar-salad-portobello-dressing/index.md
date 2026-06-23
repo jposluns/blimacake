@@ -14,12 +14,12 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "9 drained canned anchovy fillets, minced"
-  - "3 tablespoons fresh lemon juice"
-  - "1 1/2 tablespoons Dijon mustard"
+  - "3 tablespoons (45 ml) fresh lemon juice"
+  - "1 1/2 tablespoons (20 ml) Dijon mustard"
   - "2 garlic cloves, minced"
-  - "1/2 cup plus 3 tablespoons olive oil"
+  - "1/2 cup (120 ml) plus 3 tablespoons (45 ml) olive oil"
 steps:
-  - "Combine minced anchovy fillets, fresh lemon juice, Dijon mustard and minced garlic in small bowl. Gradually whisk in 1/2 cup olive oil."
+  - "Combine minced anchovy fillets, fresh lemon juice, Dijon mustard and minced garlic in small bowl. Gradually whisk in 1/2 cup (120 ml) olive oil."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone caesar dressing extracted (a \"fork\") from Caesar Salad with Portobello Mushrooms; the caesar dressing also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -40,11 +40,11 @@ verification:
 ## Ingredients
 
 - 9 drained canned anchovy fillets, minced
-- 3 tablespoons fresh lemon juice
-- 1 1/2 tablespoons Dijon mustard
+- 3 tablespoons (45 ml) fresh lemon juice
+- 1 1/2 tablespoons (20 ml) Dijon mustard
 - 2 garlic cloves, minced
-- 1/2 cup plus 3 tablespoons olive oil
+- 1/2 cup (120 ml) plus 3 tablespoons (45 ml) olive oil
 
 ## Method
 
-1. Combine minced anchovy fillets, fresh lemon juice, Dijon mustard and minced garlic in small bowl. Gradually whisk in 1/2 cup olive oil.
+1. Combine minced anchovy fillets, fresh lemon juice, Dijon mustard and minced garlic in small bowl. Gradually whisk in 1/2 cup (120 ml) olive oil.

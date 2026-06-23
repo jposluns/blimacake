@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "3 ounces bittersweet chocolate, coarsely chopped"
-  - "1/3 cup heavy cream"
-  - "½ teaspoon vanilla extract"
+  - "3 ounces (85 g) bittersweet chocolate, coarsely chopped"
+  - "1/3 cup (80 ml) heavy cream"
+  - "½ teaspoon (2.5 ml) vanilla extract"
 steps:
   - "Place the chocolate in the bowl of a food processor and process just until finely ground."
   - "Place the cream in a small saucepan and bring to a boil. Remove from heat and add the chocolate to the pan. Stir until the chocolate is completely melted and the mixture is smooth. Stir in the vanilla extract. Transfer the glaze to a small bowl. Cover the surface of the glaze with a piece of plastic wrap and let it cool for about 10 minutes before using."
@@ -38,9 +38,9 @@ verification:
 
 ## Ingredients
 
-- 3 ounces bittersweet chocolate, coarsely chopped
-- 1/3 cup heavy cream
-- ½ teaspoon vanilla extract
+- 3 ounces (85 g) bittersweet chocolate, coarsely chopped
+- 1/3 cup (80 ml) heavy cream
+- ½ teaspoon (2.5 ml) vanilla extract
 
 ## Method
 

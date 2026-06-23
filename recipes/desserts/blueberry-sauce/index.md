@@ -13,11 +13,11 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 cups blueberries"
-  - "1/2 cup granulated sugar"
-  - "1 tablespoon cornstarch"
+  - "2 cups (480 ml) blueberries"
+  - "1/2 cup (120 ml) granulated sugar"
+  - "1 tablespoon (15 ml) cornstarch"
   - "1/2 vanilla bean, seeded"
-  - "2 teaspoons lemon juice"
+  - "2 teaspoons (10 ml) lemon juice"
 steps:
   - "Sauce: In a saucepan over medium low heat add blueberries, sugar mixed with cornstarch, vanilla bean seeds and lemon juice. Heat to a boil, stirring occasionally. Cool completely. Serve with cake, over ice cream"
 images: []
@@ -39,11 +39,11 @@ verification:
 
 ## Ingredients
 
-- 2 cups blueberries
-- 1/2 cup granulated sugar
-- 1 tablespoon cornstarch
+- 2 cups (480 ml) blueberries
+- 1/2 cup (120 ml) granulated sugar
+- 1 tablespoon (15 ml) cornstarch
 - 1/2 vanilla bean, seeded
-- 2 teaspoons lemon juice
+- 2 teaspoons (10 ml) lemon juice
 
 ## Method
 

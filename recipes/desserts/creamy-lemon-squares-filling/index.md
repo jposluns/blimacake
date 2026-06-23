@@ -14,14 +14,14 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "½ pkg (4 oz) Kraft Philadelphia™ hard cream cheese, at room temperature . Brick"
-  - "1 ½ cups sugar"
-  - "¼ cup all-purpose flour"
-  - "2 tsp finely grated lemon zest"
-  - "½ tsp baking powder"
-  - "½ cup lemon juice"
+  - "1 ½ cups (360 ml) sugar"
+  - "¼ cup (60 ml) all-purpose flour"
+  - "2 tsp (10 ml) finely grated lemon zest"
+  - "½ tsp (2.5 ml) baking powder"
+  - "½ cup (120 ml) lemon juice"
   - "4 eggs"
 steps:
-  - "In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1cup of sugar, the flour, lemon zest and baking powder and blend. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust."
+  - "In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1cup (240 ml) of sugar, the flour, lemon zest and baking powder and blend. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone lemon cream-cheese filling extracted (a \"fork\") from Creamy Lemon Squares; the lemon cream-cheese filling also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -42,13 +42,13 @@ verification:
 ## Ingredients
 
 - ½ pkg (4 oz) Kraft Philadelphia™ hard cream cheese, at room temperature . Brick
-- 1 ½ cups sugar
-- ¼ cup all-purpose flour
-- 2 tsp finely grated lemon zest
-- ½ tsp baking powder
-- ½ cup lemon juice
+- 1 ½ cups (360 ml) sugar
+- ¼ cup (60 ml) all-purpose flour
+- 2 tsp (10 ml) finely grated lemon zest
+- ½ tsp (2.5 ml) baking powder
+- ½ cup (120 ml) lemon juice
 - 4 eggs
 
 ## Method
 
-1. In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1cup of sugar, the flour, lemon zest and baking powder and blend. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust.
+1. In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1cup (240 ml) of sugar, the flour, lemon zest and baking powder and blend. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust.

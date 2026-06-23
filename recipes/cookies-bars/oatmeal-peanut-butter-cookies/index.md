@@ -13,18 +13,18 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup white sugar,"
-  - "1 cup brown sugar,"
-  - "1/2 cup unsalted butter,"
-  - "1 1/2 cups chunky peanut butter (not the sugar free kind),"
-  - "4 1/2 cups rolled oats (can do all old fashioned or do half old fashioned and half instant depending on your texture preferences),"
-  - "2 tsp. vanilla extract,"
+  - "1 cup (240 ml) white sugar,"
+  - "1 cup (240 ml) brown sugar,"
+  - "1/2 cup (120 ml) unsalted butter,"
+  - "1 1/2 cups (360 ml) chunky peanut butter (not the sugar free kind),"
+  - "4 1/2 cups (1.08 L) rolled oats (can do all old fashioned or do half old fashioned and half instant depending on your texture preferences),"
+  - "2 tsp. (10 ml) vanilla extract,"
   - "3 whole eggs,"
-  - "2 tsp baking soda,"
+  - "2 tsp (10 ml) baking soda,"
   - "1 bag of butterscotch chips,or chocolate chips"
-  - "3/4 cup chopped pecans."
+  - "3/4 cup (180 ml) chopped pecans."
 steps:
-  - "Cream butter, peanut butter and sugars. Add eggs and vanilla. Stir in oats, soda, butterscotch chips and nuts until combined. Drop by spoonful on a greased cookie sheet or use parchment paper. Bake 350 degrees for 12 minutes (brown on bottom and some browning on top). Cool on cookie sheet 5 minutes before removing to cooling rack."
+  - "Cream butter, peanut butter and sugars. Add eggs and vanilla. Stir in oats, soda, butterscotch chips and nuts until combined. Drop by spoonful on a greased cookie sheet or use parchment paper. Bake 350 degrees (175°C) for 12 minutes (brown on bottom and some browning on top). Cool on cookie sheet 5 minutes before removing to cooling rack."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -42,19 +42,19 @@ verification:
 
 ## Ingredients
 
-- 1 cup white sugar,
-- 1 cup brown sugar,
-- 1/2 cup unsalted butter,
-- 1 1/2 cups chunky peanut butter (not the sugar free kind),
-- 4 1/2 cups rolled oats (can do all old fashioned or do half old fashioned and half instant depending on your texture preferences),
-- 2 tsp. vanilla extract,
+- 1 cup (240 ml) white sugar,
+- 1 cup (240 ml) brown sugar,
+- 1/2 cup (120 ml) unsalted butter,
+- 1 1/2 cups (360 ml) chunky peanut butter (not the sugar free kind),
+- 4 1/2 cups (1.08 L) rolled oats (can do all old fashioned or do half old fashioned and half instant depending on your texture preferences),
+- 2 tsp. (10 ml) vanilla extract,
 - 3 whole eggs,
-- 2 tsp baking soda,
+- 2 tsp (10 ml) baking soda,
 - 1 bag of butterscotch chips,or chocolate chips
-- 3/4 cup chopped pecans.
+- 3/4 cup (180 ml) chopped pecans.
 
 ## Method
 
-1. Cream butter, peanut butter and sugars. Add eggs and vanilla. Stir in oats, soda, butterscotch chips and nuts until combined. Drop by spoonful on a greased cookie sheet or use parchment paper. Bake 350 degrees for 12 minutes (brown on bottom and some browning on top). Cool on cookie sheet 5 minutes before removing to cooling rack.
+1. Cream butter, peanut butter and sugars. Add eggs and vanilla. Stir in oats, soda, butterscotch chips and nuts until combined. Drop by spoonful on a greased cookie sheet or use parchment paper. Bake 350 degrees (175°C) for 12 minutes (brown on bottom and some browning on top). Cool on cookie sheet 5 minutes before removing to cooling rack.
 
 These cookies are rich in flavor, chewy and crispy. Anyone who enjoys peanut butter, adores these cookies

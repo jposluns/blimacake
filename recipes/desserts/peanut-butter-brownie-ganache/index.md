@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "7 ounces bittersweet or semisweet chocolate, chopped"
+  - "7 ounces (200 g) bittersweet or semisweet chocolate, chopped"
   - "1/2 cup (1 stick) unsalted butter, divided, room temperature"
 steps:
-  - "Stir chocolate and 1/4 cup butter in heavy small saucepan over low heat until smooth. Drop ganache all over frosting; spread to cover. Chill until set, about 1 1/2 hours. Do ahead Can be made 1 day ahead. Cover and keep chilled."
+  - "Stir chocolate and 1/4 cup (60 ml) butter in heavy small saucepan over low heat until smooth. Drop ganache all over frosting; spread to cover. Chill until set, about 1 1/2 hours. Do ahead Can be made 1 day ahead. Cover and keep chilled."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone chocolate ganache extracted (a \"fork\") from Peanutbutter Brownies; the chocolate ganache also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -36,9 +36,9 @@ verification:
 
 ## Ingredients
 
-- 7 ounces bittersweet or semisweet chocolate, chopped
+- 7 ounces (200 g) bittersweet or semisweet chocolate, chopped
 - 1/2 cup (1 stick) unsalted butter, divided, room temperature
 
 ## Method
 
-1. Stir chocolate and 1/4 cup butter in heavy small saucepan over low heat until smooth. Drop ganache all over frosting; spread to cover. Chill until set, about 1 1/2 hours. Do ahead Can be made 1 day ahead. Cover and keep chilled.
+1. Stir chocolate and 1/4 cup (60 ml) butter in heavy small saucepan over low heat until smooth. Drop ganache all over frosting; spread to cover. Chill until set, about 1 1/2 hours. Do ahead Can be made 1 day ahead. Cover and keep chilled.

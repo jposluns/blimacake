@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/3 cup sugar"
-  - "1/3 cup flour"
-  - "1/2 tsp cinnamon"
-  - "3 tbsp unsalted butter"
+  - "1/3 cup (80 ml) sugar"
+  - "1/3 cup (80 ml) flour"
+  - "1/2 tsp (2.5 ml) cinnamon"
+  - "3 tbsp (45 ml) unsalted butter"
 steps:
   - "In small bowl blend sugar, flour and cinnamon. Cut in butter with your fingers until crumbly and no large bits of butter are visible."
 images: []
@@ -38,10 +38,10 @@ verification:
 
 ## Ingredients
 
-- 1/3 cup sugar
-- 1/3 cup flour
-- 1/2 tsp cinnamon
-- 3 tbsp unsalted butter
+- 1/3 cup (80 ml) sugar
+- 1/3 cup (80 ml) flour
+- 1/2 tsp (2.5 ml) cinnamon
+- 3 tbsp (45 ml) unsalted butter
 
 ## Method
 

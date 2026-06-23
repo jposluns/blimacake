@@ -14,21 +14,21 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "1/2 cup (Japanese sweet rice wine)"
-  - "2 tablespoons soy sauce"
-  - "1/4 cup rice vinegar (not seasoned)"
-  - "1 tablespoon finely grated peeled fresh ginger"
+  - "2 tablespoons (30 ml) soy sauce"
+  - "1/4 cup (60 ml) rice vinegar (not seasoned)"
+  - "1 tablespoon (15 ml) finely grated peeled fresh ginger"
   - "4 (6-oz) pieces salmon fillet"
-  - "2 tablespoons soy sauce"
-  - "1/4 cup honey ( I used maple) didnt have honey"
-  - "1 tablespoon fresh lime juice"
-  - "2 teaspoons wasabi powder"
-  - "1 tablespoon water"
+  - "2 tablespoons (30 ml) soy sauce"
+  - "1/4 cup (60 ml) honey ( I used maple) didnt have honey"
+  - "1 tablespoon (15 ml) fresh lime juice"
+  - "2 teaspoons (10 ml) wasabi powder"
+  - "1 tablespoon (15 ml) water"
 steps:
   - "Marinate salmon:, Stir together mirin, soy sauce, vinegar, and ginger in a shallow dish. Add fish, skin sides up, and marinate, covered, at room temperature 10 minutes."
   - "Preheat broiler."
   - "Make sauces: Boil soy sauce, honey, and lime juice in a small saucepan, stirring frequently, until thickened, about 4 minutes."
   - "Stir together wasabi powder and water in a small bowl, add to sauce."
-  - "Broil fish, skin sides down, on oiled rack of a broiler pan 5 to 7 inches from heat until fish is just cooked through, about 6 minutes."
+  - "Broil fish, skin sides down, on oiled rack of a broiler pan 5 to 7 inches (18 cm) from heat until fish is just cooked through, about 6 minutes."
   - "Serve salmon drizzled with sauces"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as \"For salmon\" and \"For sauces\". One ingredient line reads \"1/2 cup (Japanese sweet rice wine)\" — the word \"mirin\" is missing from the source (the method does call for mirin); preserved verbatim.."
@@ -52,15 +52,15 @@ verification:
 ## Ingredients
 
 - 1/2 cup (Japanese sweet rice wine)
-- 2 tablespoons soy sauce
-- 1/4 cup rice vinegar (not seasoned)
-- 1 tablespoon finely grated peeled fresh ginger
+- 2 tablespoons (30 ml) soy sauce
+- 1/4 cup (60 ml) rice vinegar (not seasoned)
+- 1 tablespoon (15 ml) finely grated peeled fresh ginger
 - 4 (6-oz) pieces salmon fillet
-- 2 tablespoons soy sauce
-- 1/4 cup honey ( I used maple) didnt have honey
-- 1 tablespoon fresh lime juice
-- 2 teaspoons wasabi powder
-- 1 tablespoon water
+- 2 tablespoons (30 ml) soy sauce
+- 1/4 cup (60 ml) honey ( I used maple) didnt have honey
+- 1 tablespoon (15 ml) fresh lime juice
+- 2 teaspoons (10 ml) wasabi powder
+- 1 tablespoon (15 ml) water
 
 ## Method
 
@@ -68,7 +68,7 @@ verification:
 2. Preheat broiler.
 3. Make sauces: Boil soy sauce, honey, and lime juice in a small saucepan, stirring frequently, until thickened, about 4 minutes.
 4. Stir together wasabi powder and water in a small bowl, add to sauce.
-5. Broil fish, skin sides down, on oiled rack of a broiler pan 5 to 7 inches from heat until fish is just cooked through, about 6 minutes.
+5. Broil fish, skin sides down, on oiled rack of a broiler pan 5 to 7 inches (18 cm) from heat until fish is just cooked through, about 6 minutes.
 6. Serve salmon drizzled with sauces
 
 excellent!!

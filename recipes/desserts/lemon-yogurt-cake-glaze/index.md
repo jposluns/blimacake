@@ -13,8 +13,8 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup confectioners' sugar"
-  - "2 tablespoons freshly squeezed lemon juice"
+  - "1 cup (240 ml) confectioners' sugar"
+  - "2 tablespoons (30 ml) freshly squeezed lemon juice"
 steps:
   - "For the glaze, combine the confectioners' sugar and lemon juice and pour over the cake."
 images: []
@@ -36,8 +36,8 @@ verification:
 
 ## Ingredients
 
-- 1 cup confectioners' sugar
-- 2 tablespoons freshly squeezed lemon juice
+- 1 cup (240 ml) confectioners' sugar
+- 2 tablespoons (30 ml) freshly squeezed lemon juice
 
 ## Method
 

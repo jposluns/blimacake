@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup heavy cream"
-  - "½ cup granulated sugar"
-  - "¼ teaspoon salt"
-  - "½ cup unsalted butter"
-  - "6 ounces semi-sweet or bittersweet chocolate finely chopped"
-  - "¼ cup unsweetened natural cocoa powder"
-  - "1 teaspoon vanilla extract"
+  - "1 cup (240 ml) heavy cream"
+  - "½ cup (120 ml) granulated sugar"
+  - "¼ teaspoon (1 ml) salt"
+  - "½ cup (120 ml) unsalted butter"
+  - "6 ounces (170 g) semi-sweet or bittersweet chocolate finely chopped"
+  - "¼ cup (60 ml) unsweetened natural cocoa powder"
+  - "1 teaspoon (5 ml) vanilla extract"
 steps:
   - "Combine the cream, sugar, salt, and butter in a small pot the place over medium heat, stirring frequently until the butter melts and the mixture starts to simmer."
   - "Simmer for just under a minute then reduce heat to medium-low. Add the chocolate in and stir until melted."
@@ -50,13 +50,13 @@ THIS is a fabulous Recipe over ice cream, brownies, waffles, and more!
 
 ## Ingredients
 
-- 1 cup heavy cream
-- ½ cup granulated sugar
-- ¼ teaspoon salt
-- ½ cup unsalted butter
-- 6 ounces semi-sweet or bittersweet chocolate finely chopped
-- ¼ cup unsweetened natural cocoa powder
-- 1 teaspoon vanilla extract
+- 1 cup (240 ml) heavy cream
+- ½ cup (120 ml) granulated sugar
+- ¼ teaspoon (1 ml) salt
+- ½ cup (120 ml) unsalted butter
+- 6 ounces (170 g) semi-sweet or bittersweet chocolate finely chopped
+- ¼ cup (60 ml) unsweetened natural cocoa powder
+- 1 teaspoon (5 ml) vanilla extract
 
 ## Instructions
 

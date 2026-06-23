@@ -13,25 +13,25 @@ prep_time: "30 min"
 cook_time: "45 min"
 total_time: ""
 ingredients:
-  - "1 cup sugar"
-  - "1/2 cup Butter, softened"
-  - "1 cup Sour Cream or plain yogurt"
+  - "1 cup (240 ml) sugar"
+  - "1/2 cup (120 ml) Butter, softened"
+  - "1 cup (240 ml) Sour Cream or plain yogurt"
   - "2 eggs"
-  - "1 teaspoon vanilla"
-  - "2 cups all-purpose flour"
-  - "1 1/2 teaspoons baking powder"
-  - "1/2 teaspoon baking soda"
-  - "1/2 teaspoon salt"
+  - "1 teaspoon (5 ml) vanilla"
+  - "2 cups (480 ml) all-purpose flour"
+  - "1 1/2 teaspoons (7.5 ml) baking powder"
+  - "1/2 teaspoon (2.5 ml) baking soda"
+  - "1/2 teaspoon (2.5 ml) salt"
   - "1 (21-ounce) can cherry pie filling*"
-  - "1/4 cup all-purpose flour"
-  - "1/4 cup sugar"
-  - "1/4 cup chopped pecans"
-  - "1 teaspoon ground cinnamon"
-  - "3 tablespoons Butter"
+  - "1/4 cup (60 ml) all-purpose flour"
+  - "1/4 cup (60 ml) sugar"
+  - "1/4 cup (60 ml) chopped pecans"
+  - "1 teaspoon (5 ml) ground cinnamon"
+  - "3 tablespoons (45 ml) Butter"
 steps:
-  - "Heat oven to 325°F. Combine 1 cup sugar and 1/2 cup butter in large mixer bowl . Beat at medium speed until creamy (1 to 2 minutes). Add sour cream, eggs and vanilla. Continue beating until well mixed. Reduce speed to low; add 2 cups flour, baking powder, baking soda and salt. Beat until well mixed (1 to 2 minutes)."
-  - "Spread half of batter into greased and floured 13x9-inch baking pan. Spoon cherry pie filling over batter. Spoon remaining batter over pie filling; spread carefully."
-  - "Stir together 1/4 cup flour, 1/4 cup sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown."
+  - "Heat oven to 325°F (165°C). Combine 1 cup (240 ml) sugar and 1/2 cup (120 ml) butter in large mixer bowl . Beat at medium speed until creamy (1 to 2 minutes). Add sour cream, eggs and vanilla. Continue beating until well mixed. Reduce speed to low; add 2 cups (480 ml) flour, baking powder, baking soda and salt. Beat until well mixed (1 to 2 minutes)."
+  - "Spread half of batter into greased and floured 13x9-inch (33x23 cm) baking pan. Spoon cherry pie filling over batter. Spoon remaining batter over pie filling; spread carefully."
+  - "Stir together 1/4 cup (60 ml) flour, 1/4 cup (60 ml) sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons (45 ml) butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Coffee Cake; Topping). WXR mojibake '325Â°F' decoded to '325°F'. The pie-filling substitution footnote is preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -55,29 +55,29 @@ Prep: 30 min Baking 45 min
 
 ### Coffee Cake Ingredients
 
-- 1 cup sugar
-- 1/2 cup Butter, softened
-- 1 cup Sour Cream or plain yogurt
+- 1 cup (240 ml) sugar
+- 1/2 cup (120 ml) Butter, softened
+- 1 cup (240 ml) Sour Cream or plain yogurt
 - 2 eggs
-- 1 teaspoon vanilla
-- 2 cups all-purpose flour
-- 1 1/2 teaspoons baking powder
-- 1/2 teaspoon baking soda
-- 1/2 teaspoon salt
+- 1 teaspoon (5 ml) vanilla
+- 2 cups (480 ml) all-purpose flour
+- 1 1/2 teaspoons (7.5 ml) baking powder
+- 1/2 teaspoon (2.5 ml) baking soda
+- 1/2 teaspoon (2.5 ml) salt
 - 1 (21-ounce) can cherry pie filling*
 
 ### Topping Ingredients
 
-- 1/4 cup all-purpose flour
-- 1/4 cup sugar
-- 1/4 cup chopped pecans
-- 1 teaspoon ground cinnamon
-- 3 tablespoons Butter
+- 1/4 cup (60 ml) all-purpose flour
+- 1/4 cup (60 ml) sugar
+- 1/4 cup (60 ml) chopped pecans
+- 1 teaspoon (5 ml) ground cinnamon
+- 3 tablespoons (45 ml) Butter
 
 ## Method
 
-1. Heat oven to 325°F. Combine 1 cup sugar and 1/2 cup butter in large mixer bowl . Beat at medium speed until creamy (1 to 2 minutes). Add sour cream, eggs and vanilla. Continue beating until well mixed. Reduce speed to low; add 2 cups flour, baking powder, baking soda and salt. Beat until well mixed (1 to 2 minutes).
-2. Spread half of batter into greased and floured 13x9-inch baking pan. Spoon cherry pie filling over batter. Spoon remaining batter over pie filling; spread carefully.
-3. Stir together 1/4 cup flour, 1/4 cup sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown.
+1. Heat oven to 325°F (165°C). Combine 1 cup (240 ml) sugar and 1/2 cup (120 ml) butter in large mixer bowl . Beat at medium speed until creamy (1 to 2 minutes). Add sour cream, eggs and vanilla. Continue beating until well mixed. Reduce speed to low; add 2 cups (480 ml) flour, baking powder, baking soda and salt. Beat until well mixed (1 to 2 minutes).
+2. Spread half of batter into greased and floured 13x9-inch (33x23 cm) baking pan. Spoon cherry pie filling over batter. Spoon remaining batter over pie filling; spread carefully.
+3. Stir together 1/4 cup (60 ml) flour, 1/4 cup (60 ml) sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons (45 ml) butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown.
 
 \*Substitute 1 (21-ounce) can your favorite flavor pie filling

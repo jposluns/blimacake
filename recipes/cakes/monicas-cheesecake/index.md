@@ -13,17 +13,17 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "34 graham wafers(make into crumbs-about 4 cups)"
-  - "1/4 lb. butter, melted"
+  - "34 graham wafers(make into crumbs-about 4 cups (960 ml))"
+  - "1/4 lb. (115 g) butter, melted"
   - "2 large pkgs. cream cheese"
   - "3 eggs"
-  - "1 c. sugar"
+  - "1 c. (240 ml) sugar"
   - "1 can of E.D.Smith pie filling( I usually use raspberry)"
   - "1 small sour cream"
   - "3/4 c.sugar"
-  - "1/2 tsp. vanilla"
+  - "1/2 tsp. (2.5 ml) vanilla"
 steps:
-  - "Mix butter together with crumbs and press 2/3 of the mixture into the bottom of a 9 or 10 inch springform pan."
+  - "Mix butter together with crumbs and press 2/3 of the mixture into the bottom of a 9 or 10 inch (25 cm) springform pan."
   - "Mix together until smooth and pour over graham crust. Bake for approximately 20 mins. (I find it takes more like 30) , until semi-firm."
   - "Spread fruit filling over mixture."
   - "Mix separately and spread over fruit filling."
@@ -46,19 +46,19 @@ verification:
 
 ## Ingredients
 
-- 34 graham wafers(make into crumbs-about 4 cups)
-- 1/4 lb. butter, melted
+- 34 graham wafers(make into crumbs-about 4 cups (960 ml))
+- 1/4 lb. (115 g) butter, melted
 - 2 large pkgs. cream cheese
 - 3 eggs
-- 1 c. sugar
+- 1 c. (240 ml) sugar
 - 1 can of E.D.Smith pie filling( I usually use raspberry)
 - 1 small sour cream
 - 3/4 c.sugar
-- 1/2 tsp. vanilla
+- 1/2 tsp. (2.5 ml) vanilla
 
 ## Method
 
-1. Mix butter together with crumbs and press 2/3 of the mixture into the bottom of a 9 or 10 inch springform pan.
+1. Mix butter together with crumbs and press 2/3 of the mixture into the bottom of a 9 or 10 inch (25 cm) springform pan.
 2. Mix together until smooth and pour over graham crust. Bake for approximately 20 mins. (I find it takes more like 30) , until semi-firm.
 3. Spread fruit filling over mixture.
 4. Mix separately and spread over fruit filling.

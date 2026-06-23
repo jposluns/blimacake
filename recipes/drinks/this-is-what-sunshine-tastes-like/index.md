@@ -15,8 +15,8 @@ total_time: ""
 ingredients:
   - "2 quarts (8 cups) boiling water, removed from heat"
   - "3 tea bags"
-  - "3/4 cups sugar"
-  - "1/3 cup plus 2 tablespoons lemon juice"
+  - "3/4 cups (180 ml) sugar"
+  - "1/3 cup (80 ml) plus 2 tablespoons (30 ml) lemon juice"
 steps:
   - "Bring the water to a boil, add tea bags, take off the heat and Steep tea bags in a covered container for 1 hour."
   - "Remove tea bags. Stir in sugar and lemon juice. Chill."
@@ -49,8 +49,8 @@ here's one for Snapple-type iced tea. Not surprisingly, it's a lot of sugar but 
 
 - 2 quarts (8 cups) boiling water, removed from heat
 - 3 tea bags
-- 3/4 cups sugar
-- 1/3 cup plus 2 tablespoons lemon juice
+- 3/4 cups (180 ml) sugar
+- 1/3 cup (80 ml) plus 2 tablespoons (30 ml) lemon juice
 
 ## Method
 

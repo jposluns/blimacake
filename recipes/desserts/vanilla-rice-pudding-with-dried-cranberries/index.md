@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: "1 ¼ hours"
 total_time: ""
 ingredients:
-  - "6 cups 2% milk"
-  - "¾ cup granulated sugar"
-  - "¾ cup Arborio Rice (Italian short-grain rice)"
-  - "½ cup dried cranberries or raisins"
-  - "¼ teaspoon salt"
-  - "1 tablespoon vanilla"
+  - "6 cups (1.44 L) 2% milk"
+  - "¾ cup (180 ml) granulated sugar"
+  - "¾ cup (180 ml) Arborio Rice (Italian short-grain rice)"
+  - "½ cup (120 ml) dried cranberries or raisins"
+  - "¼ teaspoon (1 ml) salt"
+  - "1 tablespoon (15 ml) vanilla"
 steps:
-  - "In a 4 quart saucepan, add milk and sugar heat to a boil over medium high heat, stirring occasionally. Stir in rice, bring to a boil. Reduce heat to low, cover and simmer for 1 ¼ hours or until very creamy and slightly thickened, stirring occasionally."
+  - "In a 4 quart (3.78 L) saucepan, add milk and sugar heat to a boil over medium high heat, stirring occasionally. Stir in rice, bring to a boil. Reduce heat to low, cover and simmer for 1 ¼ hours or until very creamy and slightly thickened, stirring occasionally."
   - "Remove pan from heat, stir in cranberries, vanilla and salt. Cover and refrigerate at least 6 hours"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The WXR stored the fraction characters as mojibake (e.g. 'Â¾', 'Â¼' — UTF-8 double-encoding corruption); decoded here to the intended ¾/½/¼. Logged in .working/review-todo.md. No image in source."
@@ -39,14 +39,14 @@ verification:
 
 ## Ingredients
 
-- 6 cups 2% milk
-- ¾ cup granulated sugar
-- ¾ cup Arborio Rice (Italian short-grain rice)
-- ½ cup dried cranberries or raisins
-- ¼ teaspoon salt
-- 1 tablespoon vanilla
+- 6 cups (1.44 L) 2% milk
+- ¾ cup (180 ml) granulated sugar
+- ¾ cup (180 ml) Arborio Rice (Italian short-grain rice)
+- ½ cup (120 ml) dried cranberries or raisins
+- ¼ teaspoon (1 ml) salt
+- 1 tablespoon (15 ml) vanilla
 
 ## Method
 
-1. In a 4 quart saucepan, add milk and sugar heat to a boil over medium high heat, stirring occasionally. Stir in rice, bring to a boil. Reduce heat to low, cover and simmer for 1 ¼ hours or until very creamy and slightly thickened, stirring occasionally.
+1. In a 4 quart (3.78 L) saucepan, add milk and sugar heat to a boil over medium high heat, stirring occasionally. Stir in rice, bring to a boil. Reduce heat to low, cover and simmer for 1 ¼ hours or until very creamy and slightly thickened, stirring occasionally.
 2. Remove pan from heat, stir in cranberries, vanilla and salt. Cover and refrigerate at least 6 hours

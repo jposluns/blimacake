@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup unsweetened cocoa powder"
-  - "1 cup sugar"
+  - "1 cup (240 ml) unsweetened cocoa powder"
+  - "1 cup (240 ml) sugar"
   - "4 large eggs"
-  - "1/2 cup vegetable oil"
-  - "1 tsp vanilla  extract"
-  - "1/4 tsp salt"
-  - "1 cup chocolate chips"
+  - "1/2 cup (120 ml) vegetable oil"
+  - "1 tsp (5 ml) vanilla  extract"
+  - "1/4 tsp (1 ml) salt"
+  - "1 cup (240 ml) chocolate chips"
 steps:
-  - "Prep Your Oven: Start by preheating your  oven to 350°F . Greasing an 8×8 inch baking pan with oil or lining it with parchment paper will help with easy removal."
+  - "Prep Your Oven: Start by preheating your  oven to 350°F (175°C) . Greasing an 8×8 inch (20x20 cm) baking pan with oil or lining it with parchment paper will help with easy removal."
   - "Mix Ingredients: In a medium bowl whisk together the cocoa powder, sugar, and salt. Then add the eggs, oil, and vanilla extract, mixing until smooth."
   - "Add Chocolate Chips: If you love chocolate, fold in the chocolate chips at this stage for extra richness."
   - "Bake: Pour the mixture into your prepared pan. bake for 25 minutes or until the top looks set and a toothpick inserted comes out with a few moist crumbs."
@@ -49,17 +49,17 @@ verification:
 
 ## Ingredients
 
-- 1 cup unsweetened cocoa powder
-- 1 cup sugar
+- 1 cup (240 ml) unsweetened cocoa powder
+- 1 cup (240 ml) sugar
 - 4 large eggs
-- 1/2 cup vegetable oil
-- 1 tsp vanilla  extract
-- 1/4 tsp salt
-- 1 cup chocolate chips
+- 1/2 cup (120 ml) vegetable oil
+- 1 tsp (5 ml) vanilla  extract
+- 1/4 tsp (1 ml) salt
+- 1 cup (240 ml) chocolate chips
 
 ## Method
 
-1. Prep Your Oven: Start by preheating your  oven to 350°F . Greasing an 8×8 inch baking pan with oil or lining it with parchment paper will help with easy removal.
+1. Prep Your Oven: Start by preheating your  oven to 350°F (175°C) . Greasing an 8×8 inch (20x20 cm) baking pan with oil or lining it with parchment paper will help with easy removal.
 2. Mix Ingredients: In a medium bowl whisk together the cocoa powder, sugar, and salt. Then add the eggs, oil, and vanilla extract, mixing until smooth.
 3. Add Chocolate Chips: If you love chocolate, fold in the chocolate chips at this stage for extra richness.
 4. Bake: Pour the mixture into your prepared pan. bake for 25 minutes or until the top looks set and a toothpick inserted comes out with a few moist crumbs.

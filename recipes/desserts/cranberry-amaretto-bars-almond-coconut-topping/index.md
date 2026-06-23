@@ -13,12 +13,12 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup dried cranberries"
-  - "3 tbsp Amaretto"
-  - "2 cups slivered almonds, slightly crushed"
-  - "1 cup flaked coconut"
-  - "1 tsp cinnamon"
-  - "1/2 cup brown sugar"
+  - "1/2 cup (120 ml) dried cranberries"
+  - "3 tbsp (45 ml) Amaretto"
+  - "2 cups (480 ml) slivered almonds, slightly crushed"
+  - "1 cup (240 ml) flaked coconut"
+  - "1 tsp (5 ml) cinnamon"
+  - "1/2 cup (120 ml) brown sugar"
 steps:
   - "Soak dried cranberries in a small bowl with Amaretto. Let stand for 15 minutes."
   - "In a medium sized bowl, thoroughly combine slivered almonds, flaked coconut, cinnamon and sugar."
@@ -42,12 +42,12 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup dried cranberries
-- 3 tbsp Amaretto
-- 2 cups slivered almonds, slightly crushed
-- 1 cup flaked coconut
-- 1 tsp cinnamon
-- 1/2 cup brown sugar
+- 1/2 cup (120 ml) dried cranberries
+- 3 tbsp (45 ml) Amaretto
+- 2 cups (480 ml) slivered almonds, slightly crushed
+- 1 cup (240 ml) flaked coconut
+- 1 tsp (5 ml) cinnamon
+- 1/2 cup (120 ml) brown sugar
 
 ## Method
 

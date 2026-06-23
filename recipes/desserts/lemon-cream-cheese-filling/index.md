@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "6 ounces cream cheese, softened"
-  - "4 tablespoons confectioners’ sugar"
-  - "1 tablespoon juice from one lemon"
+  - "6 ounces (170 g) cream cheese, softened"
+  - "4 tablespoons (60 ml) confectioners’ sugar"
+  - "1 tablespoon (15 ml) juice from one lemon"
 steps:
   - "For the Filling: In medium bowl, stir softened cream cheese, confectioners’ sugar, and lemon juice until smooth; set aside."
 images: []
@@ -37,9 +37,9 @@ verification:
 
 ## Ingredients
 
-- 6 ounces cream cheese, softened
-- 4 tablespoons confectioners’ sugar
-- 1 tablespoon juice from one lemon
+- 6 ounces (170 g) cream cheese, softened
+- 4 tablespoons (60 ml) confectioners’ sugar
+- 1 tablespoon (15 ml) juice from one lemon
 
 ## Method
 

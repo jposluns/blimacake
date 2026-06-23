@@ -14,11 +14,11 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "1/2 cup (packed) golden brown sugar"
-  - "1/4 cup (1/2 stick) unsalted butter"
-  - "1/4 cup whipping cream"
-  - "1/2 teaspoon vanilla extract"
-  - "1/2 teaspoon fresh lemon juice"
-  - "1/4 teaspoon salt"
+  - "1/4 cup (1/2 stick (225 g)) unsalted butter"
+  - "1/4 cup (60 ml) whipping cream"
+  - "1/2 teaspoon (2.5 ml) vanilla extract"
+  - "1/2 teaspoon (2.5 ml) fresh lemon juice"
+  - "1/4 teaspoon (1 ml) salt"
 steps:
   - "Meanwhile, prepare glaze: Stir all ingredients in small nonstick skillet over medium-high heat until sugar dissolves and mixture comes to boil. Reduce heat to medium; whisk until glaze is smooth, about 1 minute. Remove from heat. Invert cake onto rack set over baking sheet. Using small skewer, pierce holes all over top of warm cake. Pour glaze over top, allowing it to be absorbed before adding more. Cool cake 30 minutes. Serve warm or at room temperature"
 images: []
@@ -41,11 +41,11 @@ verification:
 ## Ingredients
 
 - 1/2 cup (packed) golden brown sugar
-- 1/4 cup (1/2 stick) unsalted butter
-- 1/4 cup whipping cream
-- 1/2 teaspoon vanilla extract
-- 1/2 teaspoon fresh lemon juice
-- 1/4 teaspoon salt
+- 1/4 cup (1/2 stick (225 g)) unsalted butter
+- 1/4 cup (60 ml) whipping cream
+- 1/2 teaspoon (2.5 ml) vanilla extract
+- 1/2 teaspoon (2.5 ml) fresh lemon juice
+- 1/4 teaspoon (1 ml) salt
 
 ## Method
 

@@ -13,19 +13,19 @@ prep_time: ""
 cook_time: ""
 total_time: "about 1 hour"
 ingredients:
-  - "1 1/4 cups rolled oats"
-  - "1 1/4 cups all-purpose flour"
-  - "3/4 cup sweetened flaked dried coconut"
-  - "1/4 cup plus 2/3 cup sugar"
-  - "1/2 teaspoon salt"
-  - "3/4 cup (3/8 lb.) butter, melted"
-  - "3/4 cup raspberry jam"
+  - "1 1/4 cups (300 ml) rolled oats"
+  - "1 1/4 cups (300 ml) all-purpose flour"
+  - "3/4 cup (180 ml) sweetened flaked dried coconut"
+  - "1/4 cup (60 ml) plus 2/3 cup (160 ml) sugar"
+  - "1/2 teaspoon (2.5 ml) salt"
+  - "3/4 cup (3/8 lb. (3.63 kg)) butter, melted"
+  - "3/4 cup (180 ml) raspberry jam"
   - "3 large egg whites"
-  - "1/4 teaspoon cream of tartar"
+  - "1/4 teaspoon (1 ml) cream of tartar"
 steps:
-  - "In a bowl, mix oats, flour, coconut, 1/4 cup sugar, and the salt. Add melted butter and stir until well blended. Press dough evenly into the bottom of a 9- by 13-inch baking pan."
-  - "Bake in a 325° oven until edges begin to brown, 15 to 18 minutes. Let cool about 5 minutes, then spread jam evenly over warm crust."
-  - "In a large bowl, with an electric mixer on high speed, beat egg whites and cream of tartar until thick and foamy. Gradually add remaining 2/3 cup sugar and continue to beat until mixture holds soft, shiny peaks. With a spatula, spread meringue evenly over jam."
+  - "In a bowl, mix oats, flour, coconut, 1/4 cup (60 ml) sugar, and the salt. Add melted butter and stir until well blended. Press dough evenly into the bottom of a 9- by 13-inch (33 cm) baking pan."
+  - "Bake in a 325° (165°C) oven until edges begin to brown, 15 to 18 minutes. Let cool about 5 minutes, then spread jam evenly over warm crust."
+  - "In a large bowl, with an electric mixer on high speed, beat egg whites and cream of tartar until thick and foamy. Gradually add remaining 2/3 cup (160 ml) sugar and continue to beat until mixture holds soft, shiny peaks. With a spatula, spread meringue evenly over jam."
   - "Bake until meringue is lightly browned, about 20 minutes. Let cool 5 minutes, then cut into 24 bars. Let cool completely in pan."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
@@ -44,19 +44,19 @@ verification:
 
 ## Ingredients
 
-- 1 1/4 cups rolled oats
-- 1 1/4 cups all-purpose flour
-- 3/4 cup sweetened flaked dried coconut
-- 1/4 cup plus 2/3 cup sugar
-- 1/2 teaspoon salt
-- 3/4 cup (3/8 lb.) butter, melted
-- 3/4 cup raspberry jam
+- 1 1/4 cups (300 ml) rolled oats
+- 1 1/4 cups (300 ml) all-purpose flour
+- 3/4 cup (180 ml) sweetened flaked dried coconut
+- 1/4 cup (60 ml) plus 2/3 cup (160 ml) sugar
+- 1/2 teaspoon (2.5 ml) salt
+- 3/4 cup (3/8 lb. (3.63 kg)) butter, melted
+- 3/4 cup (180 ml) raspberry jam
 - 3 large egg whites
-- 1/4 teaspoon cream of tartar
+- 1/4 teaspoon (1 ml) cream of tartar
 
 ## Method
 
-1. In a bowl, mix oats, flour, coconut, 1/4 cup sugar, and the salt. Add melted butter and stir until well blended. Press dough evenly into the bottom of a 9- by 13-inch baking pan.
-2. Bake in a 325° oven until edges begin to brown, 15 to 18 minutes. Let cool about 5 minutes, then spread jam evenly over warm crust.
-3. In a large bowl, with an electric mixer on high speed, beat egg whites and cream of tartar until thick and foamy. Gradually add remaining 2/3 cup sugar and continue to beat until mixture holds soft, shiny peaks. With a spatula, spread meringue evenly over jam.
+1. In a bowl, mix oats, flour, coconut, 1/4 cup (60 ml) sugar, and the salt. Add melted butter and stir until well blended. Press dough evenly into the bottom of a 9- by 13-inch (33 cm) baking pan.
+2. Bake in a 325° (165°C) oven until edges begin to brown, 15 to 18 minutes. Let cool about 5 minutes, then spread jam evenly over warm crust.
+3. In a large bowl, with an electric mixer on high speed, beat egg whites and cream of tartar until thick and foamy. Gradually add remaining 2/3 cup (160 ml) sugar and continue to beat until mixture holds soft, shiny peaks. With a spatula, spread meringue evenly over jam.
 4. Bake until meringue is lightly browned, about 20 minutes. Let cool 5 minutes, then cut into 24 bars. Let cool completely in pan.

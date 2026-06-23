@@ -17,19 +17,19 @@ ingredients:
   - "2 chickens, cut into eighths"
   - "Kosher salt"
   - "Freshly ground black pepper"
-  - "1 tablespoon unsalted butter"
-  - "2 tablespoons good olive oil"
-  - "1 1/2 cups dry white wine"
-  - "1 tablespoon fresh oregano leaves or 1 teaspoon dried"
-  - "2 tablespoons all-purpose flour"
-  - "2 tablespoons heavy cream"
+  - "1 tablespoon (15 ml) unsalted butter"
+  - "2 tablespoons (30 ml) good olive oil"
+  - "1 1/2 cups (360 ml) dry white wine"
+  - "1 tablespoon (15 ml) fresh oregano leaves or 1 teaspoon (5 ml) dried"
+  - "2 tablespoons (30 ml) all-purpose flour"
+  - "2 tablespoons (30 ml) heavy cream"
 steps:
   - "Separate the cloves of garlic and drop them into a pot of boiling water for 60 seconds. Drain the garlic and peel. Set aside."
   - "Dry the chicken with paper towels. Season liberally with salt and pepper on both sides."
   - "Heat the butter and oil in a large pot or Dutch oven over medium-high heat. In batches, saute the chicken in the fat, skin side down first, until nicely browned, about 3 to 5 minutes on each side. Turn with tongs or a spatula; you don't want to pierce the skin with a fork. If the fat is burning, turn the heat down to medium. When a batch is done, transfer it to a plate and continue to saute all the chicken in batches."
   - "Remove the last chicken to the plate and add all of the garlic to the pot. Lower the heat and saute for 5 to 10 minutes, turning often, until evenly browned, add the wine, return to a boil, and scrape the brown bits from the bottom of the pan."
   - "Return the chicken to the pot with the juices and sprinkle with the oregano leaves. Cover and simmer over the lowest heat for about 30 minutes, until all the chicken is done."
-  - "Remove the chicken to a platter and cover with aluminum foil to keep warm. In a small bowl, whisk together 1/2 cup of the sauce and the flour and then whisk it back into the sauce in the pot, breaking up the large pieces of garlic. Raise the heat, add the cream, and boil for 3 minutes. Add salt and pepper, to taste; it should be very flavorful because chicken tends to be bland. Pour the sauce over the chicken and serve hot"
+  - "Remove the chicken to a platter and cover with aluminum foil to keep warm. In a small bowl, whisk together 1/2 cup (120 ml) of the sauce and the flour and then whisk it back into the sauce in the pot, breaking up the large pieces of garlic. Raise the heat, add the cream, and boil for 3 minutes. Add salt and pepper, to taste; it should be very flavorful because chicken tends to be bland. Pour the sauce over the chicken and serve hot"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -51,12 +51,12 @@ verification:
 - 2 chickens, cut into eighths
 - Kosher salt
 - Freshly ground black pepper
-- 1 tablespoon unsalted butter
-- 2 tablespoons good olive oil
-- 1 1/2 cups dry white wine
-- 1 tablespoon fresh oregano leaves or 1 teaspoon dried
-- 2 tablespoons all-purpose flour
-- 2 tablespoons heavy cream
+- 1 tablespoon (15 ml) unsalted butter
+- 2 tablespoons (30 ml) good olive oil
+- 1 1/2 cups (360 ml) dry white wine
+- 1 tablespoon (15 ml) fresh oregano leaves or 1 teaspoon (5 ml) dried
+- 2 tablespoons (30 ml) all-purpose flour
+- 2 tablespoons (30 ml) heavy cream
 
 ## Method
 
@@ -65,4 +65,4 @@ verification:
 3. Heat the butter and oil in a large pot or Dutch oven over medium-high heat. In batches, saute the chicken in the fat, skin side down first, until nicely browned, about 3 to 5 minutes on each side. Turn with tongs or a spatula; you don't want to pierce the skin with a fork. If the fat is burning, turn the heat down to medium. When a batch is done, transfer it to a plate and continue to saute all the chicken in batches.
 4. Remove the last chicken to the plate and add all of the garlic to the pot. Lower the heat and saute for 5 to 10 minutes, turning often, until evenly browned, add the wine, return to a boil, and scrape the brown bits from the bottom of the pan.
 5. Return the chicken to the pot with the juices and sprinkle with the oregano leaves. Cover and simmer over the lowest heat for about 30 minutes, until all the chicken is done.
-6. Remove the chicken to a platter and cover with aluminum foil to keep warm. In a small bowl, whisk together 1/2 cup of the sauce and the flour and then whisk it back into the sauce in the pot, breaking up the large pieces of garlic. Raise the heat, add the cream, and boil for 3 minutes. Add salt and pepper, to taste; it should be very flavorful because chicken tends to be bland. Pour the sauce over the chicken and serve hot
+6. Remove the chicken to a platter and cover with aluminum foil to keep warm. In a small bowl, whisk together 1/2 cup (120 ml) of the sauce and the flour and then whisk it back into the sauce in the pot, breaking up the large pieces of garlic. Raise the heat, add the cream, and boil for 3 minutes. Add salt and pepper, to taste; it should be very flavorful because chicken tends to be bland. Pour the sauce over the chicken and serve hot

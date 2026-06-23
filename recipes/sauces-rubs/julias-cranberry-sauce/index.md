@@ -13,8 +13,8 @@ prep_time: ""
 cook_time: "10 minutes or so"
 total_time: ""
 ingredients:
-  - "1 cup brown sugar"
-  - "1 cup orange juice"
+  - "1 cup (240 ml) brown sugar"
+  - "1 cup (240 ml) orange juice"
   - "1 package fresh cranberries (12oz or 350g)"
   - "pinch cinnamon (or to taste)"
   - "pinch nutmeg (or to taste)"
@@ -43,8 +43,8 @@ As requested, here is my favourite recipe for cranberry sauce. I usually make th
 
 ## Ingredients
 
-- 1 cup brown sugar
-- 1 cup orange juice
+- 1 cup (240 ml) brown sugar
+- 1 cup (240 ml) orange juice
 - 1 package fresh cranberries (12oz or 350g)
 - pinch cinnamon (or to taste)
 - pinch nutmeg (or to taste)

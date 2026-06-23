@@ -54,11 +54,13 @@ in review).
 | 2026-06-23 | Appetizers component forks (7) | — | n/a | import | Extracted 7 savory components (spicy chickpeas, three tomato/sweet-and-sour sauces, two Greek-wings marinade/finishing sauces, a balsamic marinade) → Sauces & Rubs per the fork rule; each kept inline in its parent with two-way links. All verbatim-verified subsets of parent posts. Dips that are the whole recipe, the pizza dough, the pickling brine, and store-bought/for-serving items left inline-only. |
 | 2026-06-23 | Passover component forks (5) | — | n/a | import | Extracted a glaze, a filling, two whipped-cream/glaze toppings (→ Desserts) and a marinade (→ Sauces & Rubs) per the fork rule; each kept inline in its parent with two-way links. All verbatim-verified subsets of parent posts. Cake/cookie/kugel bodies, crusts, the marble batters, the tart's primary mango mousse, and plain melt-and-drizzle chocolate left inline-only. |
 
+| 2026-06-23 | Measurement conversion pass (all recipes) | quantity | Catch | converter QA before commit | Added inline metric conversions via tools/add_measurements.py (dimension-preserving exact). During tool development, caught three converter bugs before applying to committed data: U+2044 fraction slash (3⁄4) mis-parsed as a whole number (would have given 960 ml for 3/4 cup), Fahrenheit "degree F" forms double-converting on re-run, and abbreviation periods (tbsp.) breaking spacing. All fixed; final pass verified idempotent (0 changes on re-run) and gates green. |
+
 ## Running tally
 
 | Class | Catches | Escapes |
 | --- | --- | --- |
-| quantity | 1 | 0 |
+| quantity | 2 | 0 |
 | fabrication | 3 | 0 |
 | omission | 1 | 0 |
 | provenance | 2 | 0 |

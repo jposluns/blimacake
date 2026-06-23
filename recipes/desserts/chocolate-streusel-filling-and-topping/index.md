@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup firmly packed light brown sugar"
-  - "1 cup pecans"
-  - "1 teaspoon ground cinnamon"
-  - "2 oz bitter sweet chocolate chopped or 1/4 cup chocolate chips"
-  - "1/4 cup  flour"
-  - "1/4 cup unsweetened cocoa powder"
-  - "4 tablespoons unsalted butter"
+  - "1/2 cup (120 ml) firmly packed light brown sugar"
+  - "1 cup (240 ml) pecans"
+  - "1 teaspoon (5 ml) ground cinnamon"
+  - "2 oz (55 g) bitter sweet chocolate chopped or 1/4 cup (60 ml) chocolate chips"
+  - "1/4 cup (60 ml)  flour"
+  - "1/4 cup (60 ml) unsweetened cocoa powder"
+  - "4 tablespoons (60 ml) unsalted butter"
 steps:
-  - "Place sugar, pecans and cinnamon in food processor. Cover and pulse until nuts are coarsely chopped. Transfer 3/4 cup of mixture to small bowl and stir in chocolate for filling. To remaining mixture in food processor add flour, cocoa powder and butter and pulse until mixture is crumbly for topping."
+  - "Place sugar, pecans and cinnamon in food processor. Cover and pulse until nuts are coarsely chopped. Transfer 3/4 cup (180 ml) of mixture to small bowl and stir in chocolate for filling. To remaining mixture in food processor add flour, cocoa powder and butter and pulse until mixture is crumbly for topping."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone streusel extracted (a \"fork\") from Chocolate Swirl Coffee Cake; the streusel also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -41,14 +41,14 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup firmly packed light brown sugar
-- 1 cup pecans
-- 1 teaspoon ground cinnamon
-- 2 oz bitter sweet chocolate chopped or 1/4 cup chocolate chips
-- 1/4 cup  flour
-- 1/4 cup unsweetened cocoa powder
-- 4 tablespoons unsalted butter
+- 1/2 cup (120 ml) firmly packed light brown sugar
+- 1 cup (240 ml) pecans
+- 1 teaspoon (5 ml) ground cinnamon
+- 2 oz (55 g) bitter sweet chocolate chopped or 1/4 cup (60 ml) chocolate chips
+- 1/4 cup (60 ml)  flour
+- 1/4 cup (60 ml) unsweetened cocoa powder
+- 4 tablespoons (60 ml) unsalted butter
 
 ## Method
 
-1. Place sugar, pecans and cinnamon in food processor. Cover and pulse until nuts are coarsely chopped. Transfer 3/4 cup of mixture to small bowl and stir in chocolate for filling. To remaining mixture in food processor add flour, cocoa powder and butter and pulse until mixture is crumbly for topping.
+1. Place sugar, pecans and cinnamon in food processor. Cover and pulse until nuts are coarsely chopped. Transfer 3/4 cup (180 ml) of mixture to small bowl and stir in chocolate for filling. To remaining mixture in food processor add flour, cocoa powder and butter and pulse until mixture is crumbly for topping.

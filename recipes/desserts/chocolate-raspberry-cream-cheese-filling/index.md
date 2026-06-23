@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "12 ounces cream cheese"
-  - "1/3 cup sugar"
-  - "1 cup chocolate chips"
-  - "1 teaspoon vanilla"
+  - "12 ounces (340 g) cream cheese"
+  - "1/3 cup (80 ml) sugar"
+  - "1 cup (240 ml) chocolate chips"
+  - "1 teaspoon (5 ml) vanilla"
 steps:
   - "Make filling by creaming together, cream cheese with sugar and vanilla."
   - "Mix in chocolate chips and set aside."
@@ -39,10 +39,10 @@ verification:
 
 ## Ingredients
 
-- 12 ounces cream cheese
-- 1/3 cup sugar
-- 1 cup chocolate chips
-- 1 teaspoon vanilla
+- 12 ounces (340 g) cream cheese
+- 1/3 cup (80 ml) sugar
+- 1 cup (240 ml) chocolate chips
+- 1 teaspoon (5 ml) vanilla
 
 ## Method
 

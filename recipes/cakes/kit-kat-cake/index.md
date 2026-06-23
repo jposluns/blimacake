@@ -16,8 +16,8 @@ ingredients:
   - "1 box chocolate cake mix"
   - "Or your favourite cake from scratch"
   - "CHOCOLATE FROSTING: Store bought or your favourite"
-  - "36 Kit Kat candy bar sticks (13.5 ounces of Kit Kats)"
-  - "1 12-ounce bag M&M's"
+  - "36 Kit Kat candy bar sticks (13.5 ounces (140 g) of Kit Kats)"
+  - "1 12-ounce (340 g) bag M&M's"
 steps:
   - "Follow directions on the box"
   - "Frost a layer cake just as you would normally do- first one layer, then add the second and frost all the way around. Then stick Kit Kat's all the way around the cake- they will just stick to the frosting. Then pour M&M's on top. That's it!"
@@ -55,8 +55,8 @@ It’s really very simple to make. You’ll just need your favourite layer cake 
 
 ### DECOR
 
-- 36 Kit Kat candy bar sticks (13.5 ounces of Kit Kats)
-- 1 12-ounce bag M&M's
+- 36 Kit Kat candy bar sticks (13.5 ounces (140 g) of Kit Kats)
+- 1 12-ounce (340 g) bag M&M's
 
 ## Instructions
 

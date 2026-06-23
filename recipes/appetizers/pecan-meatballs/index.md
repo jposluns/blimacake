@@ -15,23 +15,23 @@ total_time: ""
 ingredients:
   - "1 clove garlic (minced)"
   - "1 medium yellow onion (minced)"
-  - "1/4 cup olive oil"
-  - "2 cups pecan meal"
-  - "1 1/2 cups breadcrumbs"
-  - "1 tablespoon dried oregano"
+  - "1/4 cup (60 ml) olive oil"
+  - "2 cups (480 ml) pecan meal"
+  - "1 1/2 cups (360 ml) breadcrumbs"
+  - "1 tablespoon (15 ml) dried oregano"
   - "1/2 bunch flat parsley (chopped)"
-  - "1 cup mozzarella (shredded)"
-  - "1/2 cup parmesan cheese (grated)"
+  - "1 cup (240 ml) mozzarella (shredded)"
+  - "1/2 cup (120 ml) parmesan cheese (grated)"
   - "4 large eggs"
-  - "1/2 teaspoon hot pepper flakes"
+  - "1/2 teaspoon (2.5 ml) hot pepper flakes"
   - "salt and pepper (to taste)"
   - "1 medium yellow onion (minced)"
   - "1 clove garlic (minced)"
-  - "1/4 cup olive oil"
+  - "1/4 cup (60 ml) olive oil"
   - "1 can crushed tomatoes (28 ounces)"
   - "kosher salt and black pepper"
   - "1 bunch fresh basil (torn)"
-  - "1 pound spaghetti"
+  - "1 pound (450 g) spaghetti"
 steps:
   - "For the Meatballs: preheat oven to 400ºF. Line a baking sheet with parchment paper."
   - "In a medium sauté pan over medium-high heat, add olive oil, onion and garlic, cook until soft and translucent., about 3 minutes. Remove from heat and set aside."
@@ -59,23 +59,23 @@ verification:
 
 - 1 clove garlic (minced)
 - 1 medium yellow onion (minced)
-- 1/4 cup olive oil
-- 2 cups pecan meal
-- 1 1/2 cups breadcrumbs
-- 1 tablespoon dried oregano
+- 1/4 cup (60 ml) olive oil
+- 2 cups (480 ml) pecan meal
+- 1 1/2 cups (360 ml) breadcrumbs
+- 1 tablespoon (15 ml) dried oregano
 - 1/2 bunch flat parsley (chopped)
-- 1 cup mozzarella (shredded)
-- 1/2 cup parmesan cheese (grated)
+- 1 cup (240 ml) mozzarella (shredded)
+- 1/2 cup (120 ml) parmesan cheese (grated)
 - 4 large eggs
-- 1/2 teaspoon hot pepper flakes
+- 1/2 teaspoon (2.5 ml) hot pepper flakes
 - salt and pepper (to taste)
 - 1 medium yellow onion (minced)
 - 1 clove garlic (minced)
-- 1/4 cup olive oil
+- 1/4 cup (60 ml) olive oil
 - 1 can crushed tomatoes (28 ounces)
 - kosher salt and black pepper
 - 1 bunch fresh basil (torn)
-- 1 pound spaghetti
+- 1 pound (450 g) spaghetti
 
 ## Method
 

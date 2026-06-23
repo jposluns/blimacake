@@ -13,11 +13,11 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup icing sugar"
-  - "1 tbsp boiling water"
-  - "1 tbsp lemon juice"
-  - "1 tbsp butter"
-  - "1/2 tsp almond extract"
+  - "1 cup (240 ml) icing sugar"
+  - "1 tbsp (15 ml) boiling water"
+  - "1 tbsp (15 ml) lemon juice"
+  - "1 tbsp (15 ml) butter"
+  - "1/2 tsp (2.5 ml) almond extract"
 steps:
   - "In a small bowl, combine sugar, boiling water, lemon juice, butter and almond extract."
   - "With electric mixer beat lightly until the mixture is completely smooth."
@@ -40,11 +40,11 @@ verification:
 
 ## Ingredients
 
-- 1 cup icing sugar
-- 1 tbsp boiling water
-- 1 tbsp lemon juice
-- 1 tbsp butter
-- 1/2 tsp almond extract
+- 1 cup (240 ml) icing sugar
+- 1 tbsp (15 ml) boiling water
+- 1 tbsp (15 ml) lemon juice
+- 1 tbsp (15 ml) butter
+- 1/2 tsp (2.5 ml) almond extract
 
 ## Method
 

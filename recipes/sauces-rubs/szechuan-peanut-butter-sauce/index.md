@@ -14,13 +14,13 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "2 cloves garlic"
-  - "1/4 cup smooth peanut butter"
-  - "2 teaspoons oriental sesame oil"
-  - "2 tablespoons light soya sauce"
-  - "3 tablespoons cold water"
-  - "1 teaspoon chili sauce or chili oil"
-  - "2 tablespoons sugar"
-  - "1 tablespoon rice wine, Mirin or Sake."
+  - "1/4 cup (60 ml) smooth peanut butter"
+  - "2 teaspoons (10 ml) oriental sesame oil"
+  - "2 tablespoons (30 ml) light soya sauce"
+  - "3 tablespoons (45 ml) cold water"
+  - "1 teaspoon (5 ml) chili sauce or chili oil"
+  - "2 tablespoons (30 ml) sugar"
+  - "1 tablespoon (15 ml) rice wine, Mirin or Sake."
 steps:
   - "In your Food processor give the garlic a buzz, then add remaining ingredients, process until smooth."
 images: []
@@ -43,13 +43,13 @@ This sauce is fabulous, it is traditionally served with boiled dumplings in rest
 ## Ingredients
 
 - 2 cloves garlic
-- 1/4 cup smooth peanut butter
-- 2 teaspoons oriental sesame oil
-- 2 tablespoons light soya sauce
-- 3 tablespoons cold water
-- 1 teaspoon chili sauce or chili oil
-- 2 tablespoons sugar
-- 1 tablespoon rice wine, Mirin or Sake.
+- 1/4 cup (60 ml) smooth peanut butter
+- 2 teaspoons (10 ml) oriental sesame oil
+- 2 tablespoons (30 ml) light soya sauce
+- 3 tablespoons (45 ml) cold water
+- 1 teaspoon (5 ml) chili sauce or chili oil
+- 2 tablespoons (30 ml) sugar
+- 1 tablespoon (15 ml) rice wine, Mirin or Sake.
 
 ## Method
 

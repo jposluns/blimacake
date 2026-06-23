@@ -13,7 +13,7 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "½ cup sugar"
+  - "½ cup (120 ml) sugar"
   - "¹/³ cup fresh orange juice"
 steps:
   - "To make the orange syrup, heat the sugar and orange juice in a medium saucepan. Cook for 3 to 5 minutes over medium heat, stirring constantly, until the mixture becomes a clear syrup. Brush the hot syrup on the top of loaves. Do this several times, using all the syrup. Cool the cakes for 30 minutes while you make the chocolate glaze."
@@ -36,7 +36,7 @@ verification:
 
 ## Ingredients
 
-- ½ cup sugar
+- ½ cup (120 ml) sugar
 - ¹/³ cup fresh orange juice
 
 ## Method

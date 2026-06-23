@@ -13,20 +13,20 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "4 teaspoons salt"
-  - "2 teaspoons paprika"
-  - "1 teaspoon onion powder"
-  - "1 teaspoon dried thyme"
-  - "1 teaspoon white pepper"
-  - "1/2 teaspoon cayenne pepper"
-  - "1/2 teaspoon black pepper"
-  - "1/2 teaspoon garlic powder"
+  - "4 teaspoons (20 ml) salt"
+  - "2 teaspoons (10 ml) paprika"
+  - "1 teaspoon (5 ml) onion powder"
+  - "1 teaspoon (5 ml) dried thyme"
+  - "1 teaspoon (5 ml) white pepper"
+  - "1/2 teaspoon (2.5 ml) cayenne pepper"
+  - "1/2 teaspoon (2.5 ml) black pepper"
+  - "1/2 teaspoon (2.5 ml) garlic powder"
   - "2 onions, quartered"
   - "2 (4 pound) whole chickens"
 steps:
   - "In a small bowl, mix together salt, paprika, onion powder, thyme, white pepper, black pepper, cayenne pepper, and garlic powder. Remove and discard giblets from chicken. Rinse chicken cavity, and pat dry with paper towel. Rub each chicken inside and out with spice mixture. Place 1 onion into the cavity of each chicken. Place chickens in a resealable bag or double wrap with plastic wrap. Refrigerate overnight, or at least 4 to 6 hours."
-  - "Preheat oven to 250 degrees F (120 degrees C)."
-  - "Place chickens in a roasting pan. Bake uncovered for 5 hours, to a minimum internal temperature of 180 degrees F (85 degrees C). Let the chickens stand for 10 minutes before carving"
+  - "Preheat oven to 250 degrees F (120°C) (120 degrees (50°C) C)."
+  - "Place chickens in a roasting pan. Bake uncovered for 5 hours, to a minimum internal temperature of 180 degrees F (80°C) (85 degrees (30°C) C). Let the chickens stand for 10 minutes before carving"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. One source ingredient line glued two items together — \"1 teaspoon white pepper 1/2 teaspoon cayenne pepper\"; separated here, content unchanged."
 license: "CC-BY-4.0"
@@ -46,19 +46,19 @@ verification:
 
 ## Ingredients
 
-- 4 teaspoons salt
-- 2 teaspoons paprika
-- 1 teaspoon onion powder
-- 1 teaspoon dried thyme
-- 1 teaspoon white pepper
-- 1/2 teaspoon cayenne pepper
-- 1/2 teaspoon black pepper
-- 1/2 teaspoon garlic powder
+- 4 teaspoons (20 ml) salt
+- 2 teaspoons (10 ml) paprika
+- 1 teaspoon (5 ml) onion powder
+- 1 teaspoon (5 ml) dried thyme
+- 1 teaspoon (5 ml) white pepper
+- 1/2 teaspoon (2.5 ml) cayenne pepper
+- 1/2 teaspoon (2.5 ml) black pepper
+- 1/2 teaspoon (2.5 ml) garlic powder
 - 2 onions, quartered
 - 2 (4 pound) whole chickens
 
 ## Method
 
 1. In a small bowl, mix together salt, paprika, onion powder, thyme, white pepper, black pepper, cayenne pepper, and garlic powder. Remove and discard giblets from chicken. Rinse chicken cavity, and pat dry with paper towel. Rub each chicken inside and out with spice mixture. Place 1 onion into the cavity of each chicken. Place chickens in a resealable bag or double wrap with plastic wrap. Refrigerate overnight, or at least 4 to 6 hours.
-2. Preheat oven to 250 degrees F (120 degrees C).
-3. Place chickens in a roasting pan. Bake uncovered for 5 hours, to a minimum internal temperature of 180 degrees F (85 degrees C). Let the chickens stand for 10 minutes before carving
+2. Preheat oven to 250 degrees F (120°C) (120 degrees (50°C) C).
+3. Place chickens in a roasting pan. Bake uncovered for 5 hours, to a minimum internal temperature of 180 degrees F (80°C) (85 degrees (30°C) C). Let the chickens stand for 10 minutes before carving

@@ -13,25 +13,25 @@ prep_time: ""
 cook_time: "22-24 minutes"
 total_time: ""
 ingredients:
-  - "1 1/2 cups all-purpose flour"
-  - "2 teaspoons ground cinnamon"
-  - "1 1/2 teaspoons baking powder"
-  - "1/2 teaspoon baking soda"
-  - "1/2 teaspoon salt divided"
-  - "3/4 cup sour cream"
-  - "1/2 cup honey divided"
+  - "1 1/2 cups (360 ml) all-purpose flour"
+  - "2 teaspoons (10 ml) ground cinnamon"
+  - "1 1/2 teaspoons (7.5 ml) baking powder"
+  - "1/2 teaspoon (2.5 ml) baking soda"
+  - "1/2 teaspoon (2.5 ml) salt divided"
+  - "3/4 cup (180 ml) sour cream"
+  - "1/2 cup (120 ml) honey divided"
   - "2 eggs large"
-  - "7 tablespoons unsalted butter divided, melted and cooled"
-  - "2 teaspoons pure vanilla extract"
-  - "1/2 teaspoon almond extract"
-  - "1/2 teaspoon lemon zest"
-  - "2/3 cup almonds sliced"
+  - "7 tablespoons (105 ml) unsalted butter divided, melted and cooled"
+  - "2 teaspoons (10 ml) pure vanilla extract"
+  - "1/2 teaspoon (2.5 ml) almond extract"
+  - "1/2 teaspoon (2.5 ml) lemon zest"
+  - "2/3 cup (160 ml) almonds sliced"
 steps:
-  - "Adjust oven rack to middle position and preheat oven to 350F. Great a 9-inch cake pan  place a round parchment paper on the bottom to prevent any kind of sticking."
-  - "Whisk the four, cinnamon, baking powder, baking sod and 1/4 teaspoon of the salt together in a large bowl."
-  - "In a separate bowl, whisk sour cream, 1/4 cup honey, eggs, 3 tablespoons melted butter, vanilla, almond extract and lemon zest until smooth."
+  - "Adjust oven rack to middle position and preheat oven to 350F. Great a 9-inch (23 cm) cake pan  place a round parchment paper on the bottom to prevent any kind of sticking."
+  - "Whisk the four, cinnamon, baking powder, baking sod and 1/4 teaspoon (1 ml) of the salt together in a large bowl."
+  - "In a separate bowl, whisk sour cream, 1/4 cup (60 ml) honey, eggs, 3 tablespoons (45 ml) melted butter, vanilla, almond extract and lemon zest until smooth."
   - "Whisk or stir in the sour cream mixture into the dry ingredients until the mixture is just combined.  The mixture will be very thick. Scrape the batter into the prepared pan and smooth the top. Set aside."
-  - "Bring the remaining 1/4 teaspoon salt, remaining 1/4 cup honey and remaining 4 tablespoons of butter to a simmer in a small saucepan over medium heat and whisk to combine."
+  - "Bring the remaining 1/4 teaspoon (1 ml) salt, remaining 1/4 cup (60 ml) honey and remaining 4 tablespoons (60 ml) of butter to a simmer in a small saucepan over medium heat and whisk to combine."
   - "Once simmering, stir in almonds to coat. Spread almond mixture evenly over the top of batter."
   - "Bake until the top is golden brown and a toothpick, inserted into the center, comes out out with a few moist crumbs attached– 22-24minutes (mine took 22 minutes), rotating the pan halfway through baking."
   - "Let the cake cool in the pan for 30 minutes.  Run a knife around the edge of the cake to loosen.  Place either a cooling rack or plat on top and gently flip over. If using parchment paper, remove it and toss away."
@@ -62,32 +62,32 @@ This cake is sweetened only with honey. The cake has a perfect balance of cinnam
 
 ## Ingredients
 
-- 1 1/2 cups all-purpose flour
-- 2 teaspoons ground cinnamon
-- 1 1/2 teaspoons baking powder
-- 1/2 teaspoon baking soda
-- 1/2 teaspoon salt divided
-- 3/4 cup sour cream
-- 1/2 cup honey divided
+- 1 1/2 cups (360 ml) all-purpose flour
+- 2 teaspoons (10 ml) ground cinnamon
+- 1 1/2 teaspoons (7.5 ml) baking powder
+- 1/2 teaspoon (2.5 ml) baking soda
+- 1/2 teaspoon (2.5 ml) salt divided
+- 3/4 cup (180 ml) sour cream
+- 1/2 cup (120 ml) honey divided
 - 2 eggs large
-- 7 tablespoons unsalted butter divided, melted and cooled
-- 2 teaspoons pure vanilla extract
-- 1/2 teaspoon almond extract
-- 1/2 teaspoon lemon zest
-- 2/3 cup almonds sliced
+- 7 tablespoons (105 ml) unsalted butter divided, melted and cooled
+- 2 teaspoons (10 ml) pure vanilla extract
+- 1/2 teaspoon (2.5 ml) almond extract
+- 1/2 teaspoon (2.5 ml) lemon zest
+- 2/3 cup (160 ml) almonds sliced
 
 ## Instructions
 
 ### For the cake
 
-1. Adjust oven rack to middle position and preheat oven to 350F. Great a 9-inch cake pan  place a round parchment paper on the bottom to prevent any kind of sticking.
-2. Whisk the four, cinnamon, baking powder, baking sod and 1/4 teaspoon of the salt together in a large bowl.
-3. In a separate bowl, whisk sour cream, 1/4 cup honey, eggs, 3 tablespoons melted butter, vanilla, almond extract and lemon zest until smooth.
+1. Adjust oven rack to middle position and preheat oven to 350F. Great a 9-inch (23 cm) cake pan  place a round parchment paper on the bottom to prevent any kind of sticking.
+2. Whisk the four, cinnamon, baking powder, baking sod and 1/4 teaspoon (1 ml) of the salt together in a large bowl.
+3. In a separate bowl, whisk sour cream, 1/4 cup (60 ml) honey, eggs, 3 tablespoons (45 ml) melted butter, vanilla, almond extract and lemon zest until smooth.
 4. Whisk or stir in the sour cream mixture into the dry ingredients until the mixture is just combined.  The mixture will be very thick. Scrape the batter into the prepared pan and smooth the top. Set aside.
 
 ### For the topping
 
-1. Bring the remaining 1/4 teaspoon salt, remaining 1/4 cup honey and remaining 4 tablespoons of butter to a simmer in a small saucepan over medium heat and whisk to combine.
+1. Bring the remaining 1/4 teaspoon (1 ml) salt, remaining 1/4 cup (60 ml) honey and remaining 4 tablespoons (60 ml) of butter to a simmer in a small saucepan over medium heat and whisk to combine.
 2. Once simmering, stir in almonds to coat. Spread almond mixture evenly over the top of batter.
 3. Bake until the top is golden brown and a toothpick, inserted into the center, comes out out with a few moist crumbs attached– 22-24minutes (mine took 22 minutes), rotating the pan halfway through baking.
 4. Let the cake cool in the pan for 30 minutes.  Run a knife around the edge of the cake to loosen.  Place either a cooling rack or plat on top and gently flip over. If using parchment paper, remove it and toss away.

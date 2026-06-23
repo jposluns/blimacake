@@ -13,26 +13,26 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 cups  unbleached all-purpose flour"
-  - "1 teaspoon  baking soda"
-  - "1 teaspoon baking powder"
-  - "1/4 teaspoon salt"
-  - "1 cup prune purée"
-  - "1/2 cup  plain yogurt"
-  - "1/4 cup  unsalted butter, softened"
-  - "1/4 cup canola oil"
-  - "3/4 cup  brown sugar"
-  - "1 teaspoon  vanilla extract"
+  - "2 cups (480 ml)  unbleached all-purpose flour"
+  - "1 teaspoon (5 ml)  baking soda"
+  - "1 teaspoon (5 ml) baking powder"
+  - "1/4 teaspoon (1 ml) salt"
+  - "1 cup (240 ml) prune purée"
+  - "1/2 cup (120 ml)  plain yogurt"
+  - "1/4 cup (60 ml)  unsalted butter, softened"
+  - "1/4 cup (60 ml) canola oil"
+  - "3/4 cup (180 ml)  brown sugar"
+  - "1 teaspoon (5 ml)  vanilla extract"
   - "2 eggs"
-  - "1 cup  walnuts, chopped and toasted"
-  - "3/4 cup  dried prunes, pitted and diced"
-  - "1/4 cup  honey"
-  - "1/4 cup icing sugar"
-  - "2 tablespoons  butter"
-  - "1  cup lightly packed pitted prunes"
-  - "1 cup water"
+  - "1 cup (240 ml)  walnuts, chopped and toasted"
+  - "3/4 cup (180 ml)  dried prunes, pitted and diced"
+  - "1/4 cup (60 ml)  honey"
+  - "1/4 cup (60 ml) icing sugar"
+  - "2 tablespoons (30 ml)  butter"
+  - "1  cup (240 ml) lightly packed pitted prunes"
+  - "1 cup (240 ml) water"
 steps:
-  - "With the rack in the middle position, preheat the oven to350 °F. Line the bottom of a  (8-inch) springform pan or 9x5 loaf pan."
+  - "With the rack in the middle position, preheat the oven to350 °F (175°C). Line the bottom of a  (8-inch) springform pan or 9x5 loaf pan."
   - "In a bowl, combine the flour, baking soda, baking powder, salt, and cinnamon. Set aside."
   - "In another bowl, combine the prune purée and yogurt. Set aside."
   - "In another bowl, cream the butter with the oil, brown sugar, and vanilla with an electric mixer. Add the eggs, one at a time, beating until smooth. At low speed, add the dry ingredients alternately with the yogurt mixture. With a spatula, stir in the walnuts and prunes."
@@ -55,28 +55,28 @@ verification:
 
 ## Ingredients
 
-- 2 cups  unbleached all-purpose flour
-- 1 teaspoon  baking soda
-- 1 teaspoon baking powder
-- 1/4 teaspoon salt
-- 1 cup prune purée
-- 1/2 cup  plain yogurt
-- 1/4 cup  unsalted butter, softened
-- 1/4 cup canola oil
-- 3/4 cup  brown sugar
-- 1 teaspoon  vanilla extract
+- 2 cups (480 ml)  unbleached all-purpose flour
+- 1 teaspoon (5 ml)  baking soda
+- 1 teaspoon (5 ml) baking powder
+- 1/4 teaspoon (1 ml) salt
+- 1 cup (240 ml) prune purée
+- 1/2 cup (120 ml)  plain yogurt
+- 1/4 cup (60 ml)  unsalted butter, softened
+- 1/4 cup (60 ml) canola oil
+- 3/4 cup (180 ml)  brown sugar
+- 1 teaspoon (5 ml)  vanilla extract
 - 2 eggs
-- 1 cup  walnuts, chopped and toasted
-- 3/4 cup  dried prunes, pitted and diced
-- 1/4 cup  honey
-- 1/4 cup icing sugar
-- 2 tablespoons  butter
-- 1  cup lightly packed pitted prunes
-- 1 cup water
+- 1 cup (240 ml)  walnuts, chopped and toasted
+- 3/4 cup (180 ml)  dried prunes, pitted and diced
+- 1/4 cup (60 ml)  honey
+- 1/4 cup (60 ml) icing sugar
+- 2 tablespoons (30 ml)  butter
+- 1  cup (240 ml) lightly packed pitted prunes
+- 1 cup (240 ml) water
 
 ## Method
 
-1. With the rack in the middle position, preheat the oven to350 °F. Line the bottom of a  (8-inch) springform pan or 9x5 loaf pan.
+1. With the rack in the middle position, preheat the oven to350 °F (175°C). Line the bottom of a  (8-inch) springform pan or 9x5 loaf pan.
 2. In a bowl, combine the flour, baking soda, baking powder, salt, and cinnamon. Set aside.
 3. In another bowl, combine the prune purée and yogurt. Set aside.
 4. In another bowl, cream the butter with the oil, brown sugar, and vanilla with an electric mixer. Add the eggs, one at a time, beating until smooth. At low speed, add the dry ingredients alternately with the yogurt mixture. With a spatula, stir in the walnuts and prunes.

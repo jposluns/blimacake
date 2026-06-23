@@ -13,18 +13,18 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup orange marmalade"
-  - "2 tablespoons bottled white horseradish"
-  - "3 teaspoons minced garlic"
-  - "1/4 cup chopped parsley"
-  - "1/2 teaspoon Tabasco sauce"
-  - "2 tablespoons fresh lime or lemon juice"
-  - "1/2 cup pineapple juice"
-  - "2 tablespoons dark rum (optional)"
-  - "1/4 cup vegetable oil"
-  - "1/2 teaspoon salt"
+  - "1/2 cup (120 ml) orange marmalade"
+  - "2 tablespoons (30 ml) bottled white horseradish"
+  - "3 teaspoons (15 ml) minced garlic"
+  - "1/4 cup (60 ml) chopped parsley"
+  - "1/2 teaspoon (2.5 ml) Tabasco sauce"
+  - "2 tablespoons (30 ml) fresh lime or lemon juice"
+  - "1/2 cup (120 ml) pineapple juice"
+  - "2 tablespoons (30 ml) dark rum (optional)"
+  - "1/4 cup (60 ml) vegetable oil"
+  - "1/2 teaspoon (2.5 ml) salt"
   - "fresh ground black pepper"
-  - "Six 8 oz boneless, skinless, fillets of grouper or sea bass or salmon steaks."
+  - "Six 8 oz (225 g) boneless, skinless, fillets of grouper or sea bass or salmon steaks."
 steps:
   - "In a Non- corrosive saucepan combine the marmalade, horseradish, garlic, parsley, tabasco sauce, lime or lemon juice, pineapple juice, rum and oil, Season with salt and pepper, and marinate the fish in this mixture for 1 1/2 hours/"
   - "Preheat your grill or broiler. remove the fish from the marinade and transfer the remaining marinade to a small saucepan and bring to a simmer. Grill the fish for 3 - 5 minutes per side, depending upon the thickness. Baste the fish as it cooks with the marinade. Serve the fish with a tablespoon or so of marinade."
@@ -47,18 +47,18 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup orange marmalade
-- 2 tablespoons bottled white horseradish
-- 3 teaspoons minced garlic
-- 1/4 cup chopped parsley
-- 1/2 teaspoon Tabasco sauce
-- 2 tablespoons fresh lime or lemon juice
-- 1/2 cup pineapple juice
-- 2 tablespoons dark rum (optional)
-- 1/4 cup vegetable oil
-- 1/2 teaspoon salt
+- 1/2 cup (120 ml) orange marmalade
+- 2 tablespoons (30 ml) bottled white horseradish
+- 3 teaspoons (15 ml) minced garlic
+- 1/4 cup (60 ml) chopped parsley
+- 1/2 teaspoon (2.5 ml) Tabasco sauce
+- 2 tablespoons (30 ml) fresh lime or lemon juice
+- 1/2 cup (120 ml) pineapple juice
+- 2 tablespoons (30 ml) dark rum (optional)
+- 1/4 cup (60 ml) vegetable oil
+- 1/2 teaspoon (2.5 ml) salt
 - fresh ground black pepper
-- Six 8 oz boneless, skinless, fillets of grouper or sea bass or salmon steaks.
+- Six 8 oz (225 g) boneless, skinless, fillets of grouper or sea bass or salmon steaks.
 
 ## Method
 

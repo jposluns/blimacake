@@ -13,18 +13,18 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "10 ounces  bittersweet chocolate"
-  - "1/3 cup water"
+  - "10 ounces (280 g)  bittersweet chocolate"
+  - "1/3 cup (80 ml) water"
   - "5 large eggs"
   - "½ granulated sugar"
-  - "¼ teaspoon salt"
-  - "2/3 cup heavy cream"
-  - "3 ounces bittersweet chocolate, coarsely chopped"
-  - "1/3 cup heavy cream"
-  - "½ teaspoon vanilla extract"
-  - "2 ounces milk chocolate, chopped"
+  - "¼ teaspoon (1 ml) salt"
+  - "2/3 cup (160 ml) heavy cream"
+  - "3 ounces (85 g) bittersweet chocolate, coarsely chopped"
+  - "1/3 cup (80 ml) heavy cream"
+  - "½ teaspoon (2.5 ml) vanilla extract"
+  - "2 ounces (55 g) milk chocolate, chopped"
 steps:
-  - "Position a rack in the center of the oven and preheat the oven to 350°F.  Place a 9-inch cake pan on a piece of parchment paper and trace around it with a pencil. Cut out the round from the parchment paper. Grease the bottom and sides of the pan. Line the bottom of the pan with the parchment round, with the pencil lines against the pan. Grease the paper and set the pan aside."
+  - "Position a rack in the center of the oven and preheat the oven to 350°F (175°C).  Place a 9-inch (23 cm) cake pan on a piece of parchment paper and trace around it with a pencil. Cut out the round from the parchment paper. Grease the bottom and sides of the pan. Line the bottom of the pan with the parchment round, with the pencil lines against the pan. Grease the paper and set the pan aside."
   - "Put the chocolate and water in a medium-size stainless steel bowl and place the bowl over a pot of barely simmering water. Heat, stirring frequently, until the chocolate is completely melted and the mixture is smooth. Remove the bowl from over the pot and set the chocolate aside to cool until tepid."
   - "In the bowl of an electric mixer, whisk together the eggs, sugar, and salt by hand. Set the bowl over a saucepan of simmering water, making sure that the bottom of the bowl does not touch the water. Heat the egg mixture, whisking constantly, until the eggs are warm. Transfer the bowl to the electric mixer stand and, using the whisk attachment, beat on high speed until the mixture has tripled in volume, about 3 minutes."
   - "In the bowl of an electric mixer (or with a hand-held mixer or by hand), beat the heavy cream until firm peaks just begin to form."
@@ -63,20 +63,20 @@ verification:
 
 ## Ingredients
 
-- 10 ounces  bittersweet chocolate
-- 1/3 cup water
+- 10 ounces (280 g)  bittersweet chocolate
+- 1/3 cup (80 ml) water
 - 5 large eggs
 - ½ granulated sugar
-- ¼ teaspoon salt
-- 2/3 cup heavy cream
-- 3 ounces bittersweet chocolate, coarsely chopped
-- 1/3 cup heavy cream
-- ½ teaspoon vanilla extract
-- 2 ounces milk chocolate, chopped
+- ¼ teaspoon (1 ml) salt
+- 2/3 cup (160 ml) heavy cream
+- 3 ounces (85 g) bittersweet chocolate, coarsely chopped
+- 1/3 cup (80 ml) heavy cream
+- ½ teaspoon (2.5 ml) vanilla extract
+- 2 ounces (55 g) milk chocolate, chopped
 
 ## Method
 
-1. Position a rack in the center of the oven and preheat the oven to 350°F.  Place a 9-inch cake pan on a piece of parchment paper and trace around it with a pencil. Cut out the round from the parchment paper. Grease the bottom and sides of the pan. Line the bottom of the pan with the parchment round, with the pencil lines against the pan. Grease the paper and set the pan aside.
+1. Position a rack in the center of the oven and preheat the oven to 350°F (175°C).  Place a 9-inch (23 cm) cake pan on a piece of parchment paper and trace around it with a pencil. Cut out the round from the parchment paper. Grease the bottom and sides of the pan. Line the bottom of the pan with the parchment round, with the pencil lines against the pan. Grease the paper and set the pan aside.
 2. Put the chocolate and water in a medium-size stainless steel bowl and place the bowl over a pot of barely simmering water. Heat, stirring frequently, until the chocolate is completely melted and the mixture is smooth. Remove the bowl from over the pot and set the chocolate aside to cool until tepid.
 3. In the bowl of an electric mixer, whisk together the eggs, sugar, and salt by hand. Set the bowl over a saucepan of simmering water, making sure that the bottom of the bowl does not touch the water. Heat the egg mixture, whisking constantly, until the eggs are warm. Transfer the bowl to the electric mixer stand and, using the whisk attachment, beat on high speed until the mixture has tripled in volume, about 3 minutes.
 4. In the bowl of an electric mixer (or with a hand-held mixer or by hand), beat the heavy cream until firm peaks just begin to form.

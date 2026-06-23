@@ -13,11 +13,11 @@ prep_time: ""
 cook_time: "1 1/4 hours"
 total_time: ""
 ingredients:
-  - "6 cups Milk, 1 % or 2 %"
-  - "3/4 cup sugar"
-  - "3/4 cup arborio rice ( Italian short grain )"
-  - "1 Tablespoon vanilla ( please use Real Vanilla)"
-  - "1/4 teaspoon salt"
+  - "6 cups (1.44 L) Milk, 1 % or 2 %"
+  - "3/4 cup (180 ml) sugar"
+  - "3/4 cup (180 ml) arborio rice ( Italian short grain )"
+  - "1 Tablespoon (15 ml) vanilla ( please use Real Vanilla)"
+  - "1/4 teaspoon (1 ml) salt"
   - "cinnamon for sprinkling ontop if desired."
 steps:
   - "using a 4 litre saucepan add milk, vanilla and sugar, heat to boiling over medium heat stirring occasionally. Stir in rice, bring to boil, reduce heat to low, cover and simmer for 1 1/4 hours or until very creamy and slightly thickened, stirred occasionally."
@@ -43,11 +43,11 @@ verification:
 
 ## Ingredients
 
-- 6 cups Milk, 1 % or 2 %
-- 3/4 cup sugar
-- 3/4 cup arborio rice ( Italian short grain )
-- 1 Tablespoon vanilla ( please use Real Vanilla)
-- 1/4 teaspoon salt
+- 6 cups (1.44 L) Milk, 1 % or 2 %
+- 3/4 cup (180 ml) sugar
+- 3/4 cup (180 ml) arborio rice ( Italian short grain )
+- 1 Tablespoon (15 ml) vanilla ( please use Real Vanilla)
+- 1/4 teaspoon (1 ml) salt
 - cinnamon for sprinkling ontop if desired.
 
 ## Method

@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "16 ounces cream cheese, softened"
-  - "1 & 3/4 cup granulated sugar, divided into 1 cup and 3/4 cup"
+  - "16 ounces (450 g) cream cheese, softened"
+  - "1 & 3/4 cup (180 ml) granulated sugar, divided into 1 cup (240 ml) and 3/4 cup (180 ml)"
   - "2 large eggs"
-  - "1 tablespoon fresh lemon juice"
-  - "2 teaspoons vanilla extract"
+  - "1 tablespoon (15 ml) fresh lemon juice"
+  - "2 teaspoons (10 ml) vanilla extract"
 steps:
-  - "Beat cream cheese and 3/4 cup sugar at medium speed with an electric mixer. When mixture is creamy, add eggs, one at a time, beating well after each addition. Add lemon juice and vanilla extract. Beat until combined."
+  - "Beat cream cheese and 3/4 cup (180 ml) sugar at medium speed with an electric mixer. When mixture is creamy, add eggs, one at a time, beating well after each addition. Add lemon juice and vanilla extract. Beat until combined."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone cream-cheese filling extracted (a \"fork\") from Cream Cheese, Apple Butter  Oat Bars; the cream-cheese filling also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -39,12 +39,12 @@ verification:
 
 ## Ingredients
 
-- 16 ounces cream cheese, softened
-- 1 & 3/4 cup granulated sugar, divided into 1 cup and 3/4 cup
+- 16 ounces (450 g) cream cheese, softened
+- 1 & 3/4 cup (180 ml) granulated sugar, divided into 1 cup (240 ml) and 3/4 cup (180 ml)
 - 2 large eggs
-- 1 tablespoon fresh lemon juice
-- 2 teaspoons vanilla extract
+- 1 tablespoon (15 ml) fresh lemon juice
+- 2 teaspoons (10 ml) vanilla extract
 
 ## Method
 
-1. Beat cream cheese and 3/4 cup sugar at medium speed with an electric mixer. When mixture is creamy, add eggs, one at a time, beating well after each addition. Add lemon juice and vanilla extract. Beat until combined.
+1. Beat cream cheese and 3/4 cup (180 ml) sugar at medium speed with an electric mixer. When mixture is creamy, add eggs, one at a time, beating well after each addition. Add lemon juice and vanilla extract. Beat until combined.

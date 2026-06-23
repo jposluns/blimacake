@@ -13,12 +13,12 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 1/2 cups sugar"
-  - "4 teaspoons cornstarch"
+  - "1 1/2 cups (360 ml) sugar"
+  - "4 teaspoons (20 ml) cornstarch"
   - "2 eggs"
-  - "1 1/2 cups water"
-  - "3/4 cup lemon juice"
-  - "3 tablespoons unsalted butter, softened"
+  - "1 1/2 cups (360 ml) water"
+  - "3/4 cup (180 ml) lemon juice"
+  - "3 tablespoons (45 ml) unsalted butter, softened"
 steps:
   - "In a saucepan off the heat, combine the sugar and cornstarch. Add the eggs and whisk until smooth. Add the water, lemon juice and butter. Bring to a boil over medium-low heat, whisking constantly and scraping the bottom and corners of the saucepan. Pour the curd into a 2-litre (8-cup) soufflé dish. Set aside."
 images: []
@@ -40,12 +40,12 @@ verification:
 
 ## Ingredients
 
-- 1 1/2 cups sugar
-- 4 teaspoons cornstarch
+- 1 1/2 cups (360 ml) sugar
+- 4 teaspoons (20 ml) cornstarch
 - 2 eggs
-- 1 1/2 cups water
-- 3/4 cup lemon juice
-- 3 tablespoons unsalted butter, softened
+- 1 1/2 cups (360 ml) water
+- 3/4 cup (180 ml) lemon juice
+- 3 tablespoons (45 ml) unsalted butter, softened
 
 ## Method
 

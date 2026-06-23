@@ -13,8 +13,8 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup heavy cream"
-  - "1 Tbsp. sugar"
+  - "1 cup (240 ml) heavy cream"
+  - "1 Tbsp. (15 ml) sugar"
 steps:
   - "In chilled mixing bowl, whisk  heavy cream, and sugar until just thickened to spreading consistency. Do not overbeat."
 images: []
@@ -36,8 +36,8 @@ verification:
 
 ## Ingredients
 
-- 1 cup heavy cream
-- 1 Tbsp. sugar
+- 1 cup (240 ml) heavy cream
+- 1 Tbsp. (15 ml) sugar
 
 ## Method
 

@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup balsamic vinegar"
-  - "1 teaspoon Dijon mustard"
+  - "1/4 cup (60 ml) balsamic vinegar"
+  - "1 teaspoon (5 ml) Dijon mustard"
   - "1 cloves garlic, coarsely chopped"
-  - "1/2 cup olive oil"
+  - "1/2 cup (120 ml) olive oil"
   - "Salt and freshly ground pepper"
 steps:
   - "In a small bowl, whisk together the vinegar, mustard and garlic, slowly add the olive oil and whisk until combined. Season with salt and pepper."
@@ -39,10 +39,10 @@ verification:
 
 ## Ingredients
 
-- 1/4 cup balsamic vinegar
-- 1 teaspoon Dijon mustard
+- 1/4 cup (60 ml) balsamic vinegar
+- 1 teaspoon (5 ml) Dijon mustard
 - 1 cloves garlic, coarsely chopped
-- 1/2 cup olive oil
+- 1/2 cup (120 ml) olive oil
 - Salt and freshly ground pepper
 
 ## Method

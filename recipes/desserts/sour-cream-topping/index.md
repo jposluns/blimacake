@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 cups sour cream"
-  - "1/3 cup powdered sugar"
-  - "1 teaspoon vanilla"
+  - "2 cups (480 ml) sour cream"
+  - "1/3 cup (80 ml) powdered sugar"
+  - "1 teaspoon (5 ml) vanilla"
 steps:
   - "Place sour cream in a medium sized bowl, stir in the powdered sugar and vanilla, until smooth. Chill until you are ready to serve the cake. Note that this recipe produces enough sour cream topping for a thick topping and some extra to spoon over individual pieces of cheesecake, if desired. If you would like a thinner layer of topping and no extra, reduce the sour cream topping ingredients in half."
 images: []
@@ -37,9 +37,9 @@ verification:
 
 ## Ingredients
 
-- 2 cups sour cream
-- 1/3 cup powdered sugar
-- 1 teaspoon vanilla
+- 2 cups (480 ml) sour cream
+- 1/3 cup (80 ml) powdered sugar
+- 1 teaspoon (5 ml) vanilla
 
 ## Method
 

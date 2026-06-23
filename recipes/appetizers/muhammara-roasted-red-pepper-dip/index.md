@@ -14,20 +14,20 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "2 red bell peppers"
-  - "4 tbsp Extra Virgin Olive Oil divided"
-  - "1/4 cup shelled toasted walnuts"
+  - "4 tbsp (60 ml) Extra Virgin Olive Oil divided"
+  - "1/4 cup (60 ml) shelled toasted walnuts"
   - "1 garlic clove roughly chopped"
-  - "2 tbsp tomato paste"
-  - "3/4 cup bread crumbs"
-  - "2 tbsp pomegranate molasses"
-  - "1/2 tsp sugar"
-  - "1 tsp sumac"
-  - "1/2 tsp salt"
-  - "1/2 tsp cayenne pepper optional"
+  - "2 tbsp (30 ml) tomato paste"
+  - "3/4 cup (180 ml) bread crumbs"
+  - "2 tbsp (30 ml) pomegranate molasses"
+  - "1/2 tsp (2.5 ml) sugar"
+  - "1 tsp (5 ml) sumac"
+  - "1/2 tsp (2.5 ml) salt"
+  - "1/2 tsp (2.5 ml) cayenne pepper optional"
 steps:
-  - "Preheat the oven to 425 degrees F."
-  - "Brush the bell peppers with 1 tbsp of olive oil, and place in a lightly oiled oven-safe pan or cast-iron skillet. Roast the peppers in the 425 degrees F heated oven for 30 minutes or so, turning them over once or twice."
-  - "Remove from the oven and place the peppers in a bowl. Cover with plastic wrap for a few minutes. This traps the steam from the roasted peppers, making them easy to peel. When cool enough to handle, simply peel the peppers, remove the seeds and slice the peppers into small strips.now in the bowl of a large food processor, combine the roasted red pepper strips with 3 tbsp extra virgin olive oil, garlic, walnuts, tomato paste, bread crumbs, pomegranate molasses,  sugar, sumac, salt and cayenne. Blend into a smooth paste."
+  - "Preheat the oven to 425 degrees F (220°C)."
+  - "Brush the bell peppers with 1 tbsp (15 ml) of olive oil, and place in a lightly oiled oven-safe pan or cast-iron skillet. Roast the peppers in the 425 degrees F (220°C) heated oven for 30 minutes or so, turning them over once or twice."
+  - "Remove from the oven and place the peppers in a bowl. Cover with plastic wrap for a few minutes. This traps the steam from the roasted peppers, making them easy to peel. When cool enough to handle, simply peel the peppers, remove the seeds and slice the peppers into small strips.now in the bowl of a large food processor, combine the roasted red pepper strips with 3 tbsp (45 ml) extra virgin olive oil, garlic, walnuts, tomato paste, bread crumbs, pomegranate molasses,  sugar, sumac, salt and cayenne. Blend into a smooth paste."
   - "Transfer to a serving bowl. You may cover the muhammara and refrigerate, but be sure to bring the dip to room temperature before serving."
   - "When ready to serve, top the dip with a drizzle of extra virgin olive oil, and garnish with a little more walnuts and fresh parsley, if you like. Serve with pita bread or pita chips. Enjoy!"
 images:
@@ -54,21 +54,21 @@ verification:
 ## Ingredients
 
 - 2 red bell peppers
-- 4 tbsp Extra Virgin Olive Oil divided
-- 1/4 cup shelled toasted walnuts
+- 4 tbsp (60 ml) Extra Virgin Olive Oil divided
+- 1/4 cup (60 ml) shelled toasted walnuts
 - 1 garlic clove roughly chopped
-- 2 tbsp tomato paste
-- 3/4 cup bread crumbs
-- 2 tbsp pomegranate molasses
-- 1/2 tsp sugar
-- 1 tsp sumac
-- 1/2 tsp salt
-- 1/2 tsp cayenne pepper optional
+- 2 tbsp (30 ml) tomato paste
+- 3/4 cup (180 ml) bread crumbs
+- 2 tbsp (30 ml) pomegranate molasses
+- 1/2 tsp (2.5 ml) sugar
+- 1 tsp (5 ml) sumac
+- 1/2 tsp (2.5 ml) salt
+- 1/2 tsp (2.5 ml) cayenne pepper optional
 
 ## Method
 
-1. Preheat the oven to 425 degrees F.
-2. Brush the bell peppers with 1 tbsp of olive oil, and place in a lightly oiled oven-safe pan or cast-iron skillet. Roast the peppers in the 425 degrees F heated oven for 30 minutes or so, turning them over once or twice.
-3. Remove from the oven and place the peppers in a bowl. Cover with plastic wrap for a few minutes. This traps the steam from the roasted peppers, making them easy to peel. When cool enough to handle, simply peel the peppers, remove the seeds and slice the peppers into small strips.now in the bowl of a large food processor, combine the roasted red pepper strips with 3 tbsp extra virgin olive oil, garlic, walnuts, tomato paste, bread crumbs, pomegranate molasses,  sugar, sumac, salt and cayenne. Blend into a smooth paste.
+1. Preheat the oven to 425 degrees F (220°C).
+2. Brush the bell peppers with 1 tbsp (15 ml) of olive oil, and place in a lightly oiled oven-safe pan or cast-iron skillet. Roast the peppers in the 425 degrees F (220°C) heated oven for 30 minutes or so, turning them over once or twice.
+3. Remove from the oven and place the peppers in a bowl. Cover with plastic wrap for a few minutes. This traps the steam from the roasted peppers, making them easy to peel. When cool enough to handle, simply peel the peppers, remove the seeds and slice the peppers into small strips.now in the bowl of a large food processor, combine the roasted red pepper strips with 3 tbsp (45 ml) extra virgin olive oil, garlic, walnuts, tomato paste, bread crumbs, pomegranate molasses,  sugar, sumac, salt and cayenne. Blend into a smooth paste.
 4. Transfer to a serving bowl. You may cover the muhammara and refrigerate, but be sure to bring the dip to room temperature before serving.
 5. When ready to serve, top the dip with a drizzle of extra virgin olive oil, and garnish with a little more walnuts and fresh parsley, if you like. Serve with pita bread or pita chips. Enjoy!

@@ -13,16 +13,16 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 1/2 tbsp olive oil"
-  - "1 Tbsp fresh minced ginger"
-  - "2 Tbsp brown sugar"
-  - "1/2 tsp red pepper flakes"
-  - "1/2 tsp salt"
-  - "1/4tsp pepper"
+  - "1 1/2 tbsp (20 ml) olive oil"
+  - "1 Tbsp (15 ml) fresh minced ginger"
+  - "2 Tbsp (30 ml) brown sugar"
+  - "1/2 tsp (2.5 ml) red pepper flakes"
+  - "1/2 tsp (2.5 ml) salt"
+  - "1/4tsp (1 ml) pepper"
   - "3 skinless salmon fillets"
-  - "1/4 cup saki"
-  - "2 tsp sesame oil"
-  - "1/2 tsp sesame seed"
+  - "1/4 cup (60 ml) saki"
+  - "2 tsp (10 ml) sesame oil"
+  - "1/2 tsp (2.5 ml) sesame seed"
 steps:
   - "Mix brown sugar, red pepper, and salt & pepper to create rub. Generously rub salmon fillets. Set aside."
   - "Prepare to sauté. Heat oil in a preheated 12\" stainless steel sauté pan."
@@ -53,16 +53,16 @@ This recipe is extremely simple using minimal ingredients. The saki creates an a
 
 ## Ingredients
 
-- 1 1/2 tbsp olive oil
-- 1 Tbsp fresh minced ginger
-- 2 Tbsp brown sugar
-- 1/2 tsp red pepper flakes
-- 1/2 tsp salt
-- 1/4tsp pepper
+- 1 1/2 tbsp (20 ml) olive oil
+- 1 Tbsp (15 ml) fresh minced ginger
+- 2 Tbsp (30 ml) brown sugar
+- 1/2 tsp (2.5 ml) red pepper flakes
+- 1/2 tsp (2.5 ml) salt
+- 1/4tsp (1 ml) pepper
 - 3 skinless salmon fillets
-- 1/4 cup saki
-- 2 tsp sesame oil
-- 1/2 tsp sesame seed
+- 1/4 cup (60 ml) saki
+- 2 tsp (10 ml) sesame oil
+- 1/2 tsp (2.5 ml) sesame seed
 
 ## Method
 

@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 tablespoon extra virgin olive oil"
-  - "1 tablespoon slivered garlic"
-  - "1/2 cup dry white wine"
-  - "1 pound Manila or other small clams in shells, scrubbed"
+  - "1 tablespoon (15 ml) extra virgin olive oil"
+  - "1 tablespoon (15 ml) slivered garlic"
+  - "1/2 cup (120 ml) dry white wine"
+  - "1 pound (450 g) Manila or other small clams in shells, scrubbed"
   - "salt and freshly ground pepper"
-  - "2 tablespoons finely chopped fresh flat-leaf parsley"
-  - "1 cup packed coarsely chopped arugula or watercress"
+  - "2 tablespoons (30 ml) finely chopped fresh flat-leaf parsley"
+  - "1 cup (240 ml) packed coarsely chopped arugula or watercress"
 steps:
   - "At this point, make the warm clam salad: Heat the olive oil in a saute pan over medium-high heat until hot. Add the garlic and sauti briefly until light brown. Add the wine, clams, and salt and pepper to taste. Cook, uncovered, shaking the pan occasionally to redistribute and turn the clams, until open and cooked, about 3 minutes. If you use clams other than Manilas, you will need to cover the pan while they cook."
   - "Remove the opened clams to a plate with a slotted spoon. Give any clam that has not opened a firm crack with a pair of tongs or metal spoon, turn it in the liquid, and cook for another minute to see if it will open. Discard any that do not open. Return the pan to high heat and bring the liquids to a boil to reduce the cooking juices slightly. Add the parsley and arugula and stir just to wilt. Taste for seasoning, return the clams to the pan, and toss well to reheat."
@@ -42,13 +42,13 @@ verification:
 
 ## Ingredients
 
-- 1 tablespoon extra virgin olive oil
-- 1 tablespoon slivered garlic
-- 1/2 cup dry white wine
-- 1 pound Manila or other small clams in shells, scrubbed
+- 1 tablespoon (15 ml) extra virgin olive oil
+- 1 tablespoon (15 ml) slivered garlic
+- 1/2 cup (120 ml) dry white wine
+- 1 pound (450 g) Manila or other small clams in shells, scrubbed
 - salt and freshly ground pepper
-- 2 tablespoons finely chopped fresh flat-leaf parsley
-- 1 cup packed coarsely chopped arugula or watercress
+- 2 tablespoons (30 ml) finely chopped fresh flat-leaf parsley
+- 1 cup (240 ml) packed coarsely chopped arugula or watercress
 
 ## Method
 

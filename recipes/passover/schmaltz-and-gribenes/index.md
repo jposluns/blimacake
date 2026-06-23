@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "4 cups chicken fat and skin, cut into 1/2-inch pieces or smaller"
+  - "4 cups (960 ml) chicken fat and skin, cut into 1/2-inch (1 cm) pieces or smaller"
   - "Kosher salt"
   - "Pinch of pepper"
-  - "1 cup onion rings, about 1/8-inch thick"
+  - "1 cup (240 ml) onion rings, about 1/8-inch (0 cm) thick"
 steps:
   - "Wash fat and skin well in a colander, and pat dry. Place in a heavy skillet, and sprinkle lightly with salt and pepper."
   - "Cook, uncovered, over low heat (you can turn it up a bit once the fat has begun melting). When the fat starts to melt and get slightly brown, add onions (and garlic cloves if you like), and continue cooking until onions and cracklings are golden brown and crunchy."
@@ -40,10 +40,10 @@ This recipe uses the fat and skin from about 4 chickens. You can save it up in y
 
 ## Ingredients
 
-- 4 cups chicken fat and skin, cut into 1/2-inch pieces or smaller
+- 4 cups (960 ml) chicken fat and skin, cut into 1/2-inch (1 cm) pieces or smaller
 - Kosher salt
 - Pinch of pepper
-- 1 cup onion rings, about 1/8-inch thick
+- 1 cup (240 ml) onion rings, about 1/8-inch (0 cm) thick
 
 ## Method
 

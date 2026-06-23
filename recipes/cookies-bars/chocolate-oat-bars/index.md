@@ -13,12 +13,12 @@ prep_time: "15 min"
 cook_time: ""
 total_time: "2¼ hours"
 ingredients:
-  - "3/4 cup butter"
-  - "3 cups quick oats"
-  - "1 teaspoon vanilla"
-  - "1/2 cup brown sugar"
-  - "1 cup chocolate chips"
-  - "1/2 cup creamy peanut butter"
+  - "3/4 cup (180 ml) butter"
+  - "3 cups (720 ml) quick oats"
+  - "1 teaspoon (5 ml) vanilla"
+  - "1/2 cup (120 ml) brown sugar"
+  - "1 cup (240 ml) chocolate chips"
+  - "1/2 cup (120 ml) creamy peanut butter"
 steps:
   - "Grease 9\" square baking pan."
   - "Melt butter in large saucepan over medium heat."
@@ -51,12 +51,12 @@ I just made these..I wanted something quick I will tell you how they are...
 
 ## Ingredients
 
-- 3/4 cup butter
-- 3 cups quick oats
-- 1 teaspoon vanilla
-- 1/2 cup brown sugar
-- 1 cup chocolate chips
-- 1/2 cup creamy peanut butter
+- 3/4 cup (180 ml) butter
+- 3 cups (720 ml) quick oats
+- 1 teaspoon (5 ml) vanilla
+- 1/2 cup (120 ml) brown sugar
+- 1 cup (240 ml) chocolate chips
+- 1/2 cup (120 ml) creamy peanut butter
 
 ## Method
 

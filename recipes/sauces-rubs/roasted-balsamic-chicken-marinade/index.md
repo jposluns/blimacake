@@ -13,11 +13,11 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup balsamic vinegar"
-  - "1/4 cup extra-virgin olive oil"
-  - "2 teaspoons salt"
-  - "1 teaspoon freshly ground black pepper"
-  - "3 tablespoons herbes de Provence"
+  - "1/4 cup (60 ml) balsamic vinegar"
+  - "1/4 cup (60 ml) extra-virgin olive oil"
+  - "2 teaspoons (10 ml) salt"
+  - "1 teaspoon (5 ml) freshly ground black pepper"
+  - "3 tablespoons (45 ml) herbes de Provence"
   - "1 medium lemon, juiced and halves reserved"
   - "2 tespoons chopped garlic"
 steps:
@@ -42,11 +42,11 @@ verification:
 
 ## Ingredients
 
-- 1/4 cup balsamic vinegar
-- 1/4 cup extra-virgin olive oil
-- 2 teaspoons salt
-- 1 teaspoon freshly ground black pepper
-- 3 tablespoons herbes de Provence
+- 1/4 cup (60 ml) balsamic vinegar
+- 1/4 cup (60 ml) extra-virgin olive oil
+- 2 teaspoons (10 ml) salt
+- 1 teaspoon (5 ml) freshly ground black pepper
+- 3 tablespoons (45 ml) herbes de Provence
 - 1 medium lemon, juiced and halves reserved
 - 2 tespoons chopped garlic
 

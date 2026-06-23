@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 1/3 cups blanched slivered almonds"
-  - "8 tablespoons sugar"
+  - "1 1/3 cups (320 ml) blanched slivered almonds"
+  - "8 tablespoons (120 ml) sugar"
   - "4 large eggs, separated"
-  - "5 teaspoons packed grated lemon peel"
-  - "1/2 teaspoon ground cinnamon"
+  - "5 teaspoons (25 ml) packed grated lemon peel"
+  - "1/2 teaspoon (2.5 ml) ground cinnamon"
   - "Pinch of salt"
 steps:
-  - "Preheat oven to 375°F. Butter and flour 9-inch-diameter cake pan with 1 1/2-inch-high sides. Line bottom of pan with waxed paper. Finely grind almonds with 2 tablespoons sugar in processor. Combine yolks, 2 tablespoons sugar, lemon peel, cinnamon and salt in medium bowl. Using electric mixer, beat until thick and smooth, about 2 minutes. Stir in almond mixture. Using clean beaters, beat egg whites in large bowl until soft peaks form. Gradually add 4 tablespoons sugar, beating until stiff but not dry. Fold large spoonful of whites into almond mixture. Gently fold in remaining whites."
+  - "Preheat oven to 375°F (190°C). Butter and flour 9-inch (23 cm)-diameter cake pan with 1 1/2-inch (4 cm)-high sides. Line bottom of pan with waxed paper. Finely grind almonds with 2 tablespoons (30 ml) sugar in processor. Combine yolks, 2 tablespoons (30 ml) sugar, lemon peel, cinnamon and salt in medium bowl. Using electric mixer, beat until thick and smooth, about 2 minutes. Stir in almond mixture. Using clean beaters, beat egg whites in large bowl until soft peaks form. Gradually add 4 tablespoons (60 ml) sugar, beating until stiff but not dry. Fold large spoonful of whites into almond mixture. Gently fold in remaining whites."
   - "Transfer batter to pan. Bake until tester inserted into center comes out clean, about 35 minutes. Cool in pan on rack. Turn out onto platter. Remove waxed paper"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
@@ -39,14 +39,14 @@ verification:
 
 ## Ingredients
 
-- 1 1/3 cups blanched slivered almonds
-- 8 tablespoons sugar
+- 1 1/3 cups (320 ml) blanched slivered almonds
+- 8 tablespoons (120 ml) sugar
 - 4 large eggs, separated
-- 5 teaspoons packed grated lemon peel
-- 1/2 teaspoon ground cinnamon
+- 5 teaspoons (25 ml) packed grated lemon peel
+- 1/2 teaspoon (2.5 ml) ground cinnamon
 - Pinch of salt
 
 ## Method
 
-1. Preheat oven to 375°F. Butter and flour 9-inch-diameter cake pan with 1 1/2-inch-high sides. Line bottom of pan with waxed paper. Finely grind almonds with 2 tablespoons sugar in processor. Combine yolks, 2 tablespoons sugar, lemon peel, cinnamon and salt in medium bowl. Using electric mixer, beat until thick and smooth, about 2 minutes. Stir in almond mixture. Using clean beaters, beat egg whites in large bowl until soft peaks form. Gradually add 4 tablespoons sugar, beating until stiff but not dry. Fold large spoonful of whites into almond mixture. Gently fold in remaining whites.
+1. Preheat oven to 375°F (190°C). Butter and flour 9-inch (23 cm)-diameter cake pan with 1 1/2-inch (4 cm)-high sides. Line bottom of pan with waxed paper. Finely grind almonds with 2 tablespoons (30 ml) sugar in processor. Combine yolks, 2 tablespoons (30 ml) sugar, lemon peel, cinnamon and salt in medium bowl. Using electric mixer, beat until thick and smooth, about 2 minutes. Stir in almond mixture. Using clean beaters, beat egg whites in large bowl until soft peaks form. Gradually add 4 tablespoons (60 ml) sugar, beating until stiff but not dry. Fold large spoonful of whites into almond mixture. Gently fold in remaining whites.
 2. Transfer batter to pan. Bake until tester inserted into center comes out clean, about 35 minutes. Cool in pan on rack. Turn out onto platter. Remove waxed paper

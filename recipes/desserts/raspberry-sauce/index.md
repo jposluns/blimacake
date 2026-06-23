@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "12 ounces fresh raspberries"
-  - "1/2 cup granulated sugar"
-  - "1/2 cup water"
+  - "12 ounces (340 g) fresh raspberries"
+  - "1/2 cup (120 ml) granulated sugar"
+  - "1/2 cup (120 ml) water"
 steps:
   - "Place raspberries, sugar, and water in a small saucepan. Use a potato masher to mash the raspberries. Heat on medium, whisking, about 5 minutes, until the sauce begins to thicken. Remove from heat. Let cool."
 images: []
@@ -37,9 +37,9 @@ verification:
 
 ## Ingredients
 
-- 12 ounces fresh raspberries
-- 1/2 cup granulated sugar
-- 1/2 cup water
+- 12 ounces (340 g) fresh raspberries
+- 1/2 cup (120 ml) granulated sugar
+- 1/2 cup (120 ml) water
 
 ## Method
 

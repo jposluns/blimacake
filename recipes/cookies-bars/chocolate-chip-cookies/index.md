@@ -14,18 +14,18 @@ cook_time: "10-12 minutes"
 total_time: ""
 ingredients:
   - "1 cup (2 sticks) unsalted butter, super soft"
-  - "3/4 cup packed light brown sugar"
-  - "1/2 cup sugar"
+  - "3/4 cup (180 ml) packed light brown sugar"
+  - "1/2 cup (120 ml) sugar"
   - "1 egg"
-  - "2 teaspoons vanilla extract"
-  - "1 3/4 cups flour"
-  - "2 tablespoons nonfat milk powder"
-  - "1 1/4 teaspoons salt"
-  - "1/2 teaspoon baking powder"
-  - "1/4 teaspoon baking soda"
-  - "1 12-ounce bag chocolate chips"
+  - "2 teaspoons (10 ml) vanilla extract"
+  - "1 3/4 cups (420 ml) flour"
+  - "2 tablespoons (30 ml) nonfat milk powder"
+  - "1 1/4 teaspoons (6 ml) salt"
+  - "1/2 teaspoon (2.5 ml) baking powder"
+  - "1/4 teaspoon (1 ml) baking soda"
+  - "1 12-ounce (340 g) bag chocolate chips"
 steps:
-  - "Heat the oven to 350°F. Spray your baking sheets."
+  - "Heat the oven to 350°F (175°C). Spray your baking sheets."
   - "Mix the wet!"
   - "In a large bowl, and using a wooden spoon or sturdy spatula, mix together the butter and sugars, flexing your muscles for about 2 minutes, until they are fully combined. Add the egg and vanilla and stir until combined and fluffy, about 1 minute."
   - "Mix & combine!"
@@ -33,7 +33,7 @@ steps:
   - "(If your dough is exceptionally wet - if it looks really shiny or oily - your butter was likely too hot. Throw the dough in the fridge for a few minutes to firm up before continuing on.)"
   - "Stir in the chocolate chips."
   - "Scoop and bake!"
-  - "Scoop your dough into 2 tablespoons-sized balls and place 2 to 3 inches apart onto your sprayed sheets. Bake the cookies for 10 to 12 minutes, until the edges of the cookies are golden brown. With oven mitts, remove the baking sheets from the oven and cool the cookies completely on the baking sheets. Store in an airtight container for up to a week."
+  - "Scoop your dough into 2 tablespoons (30 ml)-sized balls and place 2 to 3 inches (8 cm) apart onto your sprayed sheets. Bake the cookies for 10 to 12 minutes, until the edges of the cookies are golden brown. With oven mitts, remove the baking sheets from the oven and cool the cookies completely on the baking sheets. Store in an airtight container for up to a week."
 images:
   - file: "images/chocolate-chip-cookies-01.jpg"
     alt: "Chocolate Chip Cookies"
@@ -60,20 +60,20 @@ Expert baker Christina Tosi, of Milk Bar
 ## Ingredients
 
 - 1 cup (2 sticks) unsalted butter, super soft
-- 3/4 cup packed light brown sugar
-- 1/2 cup sugar
+- 3/4 cup (180 ml) packed light brown sugar
+- 1/2 cup (120 ml) sugar
 - 1 egg
-- 2 teaspoons vanilla extract
-- 1 3/4 cups flour
-- 2 tablespoons nonfat milk powder
-- 1 1/4 teaspoons salt
-- 1/2 teaspoon baking powder
-- 1/4 teaspoon baking soda
-- 1 12-ounce bag chocolate chips
+- 2 teaspoons (10 ml) vanilla extract
+- 1 3/4 cups (420 ml) flour
+- 2 tablespoons (30 ml) nonfat milk powder
+- 1 1/4 teaspoons (6 ml) salt
+- 1/2 teaspoon (2.5 ml) baking powder
+- 1/4 teaspoon (1 ml) baking soda
+- 1 12-ounce (340 g) bag chocolate chips
 
 ## Method
 
-1. Heat the oven to 350°F. Spray your baking sheets.
+1. Heat the oven to 350°F (175°C). Spray your baking sheets.
 2. Mix the wet!
 3. In a large bowl, and using a wooden spoon or sturdy spatula, mix together the butter and sugars, flexing your muscles for about 2 minutes, until they are fully combined. Add the egg and vanilla and stir until combined and fluffy, about 1 minute.
 4. Mix & combine!
@@ -81,4 +81,4 @@ Expert baker Christina Tosi, of Milk Bar
 6. (If your dough is exceptionally wet - if it looks really shiny or oily - your butter was likely too hot. Throw the dough in the fridge for a few minutes to firm up before continuing on.)
 7. Stir in the chocolate chips.
 8. Scoop and bake!
-9. Scoop your dough into 2 tablespoons-sized balls and place 2 to 3 inches apart onto your sprayed sheets. Bake the cookies for 10 to 12 minutes, until the edges of the cookies are golden brown. With oven mitts, remove the baking sheets from the oven and cool the cookies completely on the baking sheets. Store in an airtight container for up to a week.
+9. Scoop your dough into 2 tablespoons (30 ml)-sized balls and place 2 to 3 inches (8 cm) apart onto your sprayed sheets. Bake the cookies for 10 to 12 minutes, until the edges of the cookies are golden brown. With oven mitts, remove the baking sheets from the oven and cool the cookies completely on the baking sheets. Store in an airtight container for up to a week.

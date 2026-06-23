@@ -14,9 +14,9 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "1/2 cup (Japanese sweet rice wine)"
-  - "2 tablespoons soy sauce"
-  - "1/4 cup rice vinegar (not seasoned)"
-  - "1 tablespoon finely grated peeled fresh ginger"
+  - "2 tablespoons (30 ml) soy sauce"
+  - "1/4 cup (60 ml) rice vinegar (not seasoned)"
+  - "1 tablespoon (15 ml) finely grated peeled fresh ginger"
 steps:
   - "Marinate salmon:, Stir together mirin, soy sauce, vinegar, and ginger in a shallow dish. Add fish, skin sides up, and marinate, covered, at room temperature 10 minutes."
 images: []
@@ -39,9 +39,9 @@ verification:
 ## Ingredients
 
 - 1/2 cup (Japanese sweet rice wine)
-- 2 tablespoons soy sauce
-- 1/4 cup rice vinegar (not seasoned)
-- 1 tablespoon finely grated peeled fresh ginger
+- 2 tablespoons (30 ml) soy sauce
+- 1/4 cup (60 ml) rice vinegar (not seasoned)
+- 1 tablespoon (15 ml) finely grated peeled fresh ginger
 
 ## Method
 

@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 c. honey"
-  - "1/4 c. thin sliced green onion"
-  - "2 tbsp. lime juice"
-  - "2 tbsp. soy sauce"
-  - "2 tbsp. hoisin sauce"
+  - "1/4 c. (60 ml) honey"
+  - "1/4 c. (60 ml) thin sliced green onion"
+  - "2 tbsp. (30 ml) lime juice"
+  - "2 tbsp. (30 ml) soy sauce"
+  - "2 tbsp. (30 ml) hoisin sauce"
   - "2 cloves garlic, minced"
-  - "1/2 - 1 teaspoon chili sauce"
-  - "1 tsp. minced fresh gingerroot"
-  - "4 4-oz swordfish steaks or other firm white fish ( I used salmon )"
+  - "1/2 - 1 teaspoon (2.5–5 ml) chili sauce"
+  - "1 tsp. (5 ml) minced fresh gingerroot"
+  - "4 4-oz (115 g) swordfish steaks or other firm white fish ( I used salmon )"
 steps:
   - "Combine all ingredients except fish in small bowl; mix well."
   - "Place fish in shallow baking dish; pour marinade over fish. Cover and refrigerate 1 hour."
@@ -45,15 +45,15 @@ verification:
 
 ## Ingredients
 
-- 1/4 c. honey
-- 1/4 c. thin sliced green onion
-- 2 tbsp. lime juice
-- 2 tbsp. soy sauce
-- 2 tbsp. hoisin sauce
+- 1/4 c. (60 ml) honey
+- 1/4 c. (60 ml) thin sliced green onion
+- 2 tbsp. (30 ml) lime juice
+- 2 tbsp. (30 ml) soy sauce
+- 2 tbsp. (30 ml) hoisin sauce
 - 2 cloves garlic, minced
-- 1/2 - 1 teaspoon chili sauce
-- 1 tsp. minced fresh gingerroot
-- 4 4-oz swordfish steaks or other firm white fish ( I used salmon )
+- 1/2 - 1 teaspoon (2.5–5 ml) chili sauce
+- 1 tsp. (5 ml) minced fresh gingerroot
+- 4 4-oz (115 g) swordfish steaks or other firm white fish ( I used salmon )
 
 ## Method
 

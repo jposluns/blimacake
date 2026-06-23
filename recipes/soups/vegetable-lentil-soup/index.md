@@ -13,25 +13,25 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 tablespoons olive oil"
-  - "1 cup sweet potato (peeled and cubed)"
-  - "2 cups carrots (peeled and sliced)"
-  - "1 cup potato (chopped)"
-  - "2 cups celery (chopped)"
-  - "1 cup green lentils"
-  - "¾ cup yellow or green split peas (or a mix or just use more lentils)"
+  - "2 tablespoons (30 ml) olive oil"
+  - "1 cup (240 ml) sweet potato (peeled and cubed)"
+  - "2 cups (480 ml) carrots (peeled and sliced)"
+  - "1 cup (240 ml) potato (chopped)"
+  - "2 cups (480 ml) celery (chopped)"
+  - "1 cup (240 ml) green lentils"
+  - "¾ cup (180 ml) yellow or green split peas (or a mix or just use more lentils)"
   - "1 onion (chopped)"
   - "4 cloves garlic (minced)"
-  - "8-10 cups vegetable or chicken broth"
-  - "1/2 teaspoon dried oregano"
-  - "1/2 teaspoon dried basil"
-  - "1 teaspoon salt (more to taste)"
-  - "1/2 teaspoon pepper"
-  - "2 cups kale or spinach (stems removed, chopped)"
-  - "1/2 cup parsley (chopped)"
+  - "8-10 cups (1.92–2.4 L) vegetable or chicken broth"
+  - "1/2 teaspoon (2.5 ml) dried oregano"
+  - "1/2 teaspoon (2.5 ml) dried basil"
+  - "1 teaspoon (5 ml) salt (more to taste)"
+  - "1/2 teaspoon (2.5 ml) pepper"
+  - "2 cups (480 ml) kale or spinach (stems removed, chopped)"
+  - "1/2 cup (120 ml) parsley (chopped)"
 steps:
   - "Heat oil olive in pot, add onions carrots and celery, cook for 5 minutes, add garlic, cook another minute, add rest of vegetables, cook another 5 minutes, add lentils and peas, add stock and spices, cook until peas and melted and lentils are tender about an hour."
-  - "Place about 2 cups of soup in a blender Pulse gently until semi-smooth and creamy-looking, Add back to the pot and stir to combine. Stir in the spinach and parsley. Turn the heat off and let all the flavours come together for a bit before serving. The taste gets better with time and so does the texture."
+  - "Place about 2 cups (480 ml) of soup in a blender Pulse gently until semi-smooth and creamy-looking, Add back to the pot and stir to combine. Stir in the spinach and parsley. Turn the heat off and let all the flavours come together for a bit before serving. The taste gets better with time and so does the texture."
   - "Season to taste and to really go next level, serve with crusty wheat bread and a little Parmesan cheese."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/WnVkbq) that is not an embedded image; not archived. Ingredient groupings: main; Add at the end."
@@ -50,25 +50,25 @@ verification:
 
 ## Ingredients
 
-- 2 tablespoons olive oil
-- 1 cup sweet potato (peeled and cubed)
-- 2 cups carrots (peeled and sliced)
-- 1 cup potato (chopped)
-- 2 cups celery (chopped)
-- 1 cup green lentils
-- ¾ cup yellow or green split peas (or a mix or just use more lentils)
+- 2 tablespoons (30 ml) olive oil
+- 1 cup (240 ml) sweet potato (peeled and cubed)
+- 2 cups (480 ml) carrots (peeled and sliced)
+- 1 cup (240 ml) potato (chopped)
+- 2 cups (480 ml) celery (chopped)
+- 1 cup (240 ml) green lentils
+- ¾ cup (180 ml) yellow or green split peas (or a mix or just use more lentils)
 - 1 onion (chopped)
 - 4 cloves garlic (minced)
-- 8-10 cups vegetable or chicken broth
-- 1/2 teaspoon dried oregano
-- 1/2 teaspoon dried basil
-- 1 teaspoon salt (more to taste)
-- 1/2 teaspoon pepper
-- 2 cups kale or spinach (stems removed, chopped)
-- 1/2 cup parsley (chopped)
+- 8-10 cups (1.92–2.4 L) vegetable or chicken broth
+- 1/2 teaspoon (2.5 ml) dried oregano
+- 1/2 teaspoon (2.5 ml) dried basil
+- 1 teaspoon (5 ml) salt (more to taste)
+- 1/2 teaspoon (2.5 ml) pepper
+- 2 cups (480 ml) kale or spinach (stems removed, chopped)
+- 1/2 cup (120 ml) parsley (chopped)
 
 ## Method
 
 1. Heat oil olive in pot, add onions carrots and celery, cook for 5 minutes, add garlic, cook another minute, add rest of vegetables, cook another 5 minutes, add lentils and peas, add stock and spices, cook until peas and melted and lentils are tender about an hour.
-2. Place about 2 cups of soup in a blender Pulse gently until semi-smooth and creamy-looking, Add back to the pot and stir to combine. Stir in the spinach and parsley. Turn the heat off and let all the flavours come together for a bit before serving. The taste gets better with time and so does the texture.
+2. Place about 2 cups (480 ml) of soup in a blender Pulse gently until semi-smooth and creamy-looking, Add back to the pot and stir to combine. Stir in the spinach and parsley. Turn the heat off and let all the flavours come together for a bit before serving. The taste gets better with time and so does the texture.
 3. Season to taste and to really go next level, serve with crusty wheat bread and a little Parmesan cheese.

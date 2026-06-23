@@ -14,13 +14,13 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "2 big cups fresh spinach leaves, well-washed and stemmed"
-  - "1/2 cup fresh parsley, preferably Italian flat leaf"
-  - "1/2 cup walnuts or 1/2 cup pine nuts, toasted"
-  - "1/4 cup parmesan cheese, freshly grated,"
+  - "1/2 cup (120 ml) fresh parsley, preferably Italian flat leaf"
+  - "1/2 cup (120 ml) walnuts or 1/2 cup (120 ml) pine nuts, toasted"
+  - "1/4 cup (60 ml) parmesan cheese, freshly grated,"
   - "3 garlic cloves"
-  - "1/2 cup extra virgin olive oil"
-  - "1/4 teaspoon  salt"
-  - "1/8 teaspoon fresh ground black pepper"
+  - "1/2 cup (120 ml) extra virgin olive oil"
+  - "1/4 teaspoon (1 ml)  salt"
+  - "1/8 teaspoon (0.5 ml) fresh ground black pepper"
 steps:
   - "Place all ingredients into food processor and process to a fine paste."
   - "Taste and adjust seasonings and transfer to a glass container and top with a thin coat of olive oil to prevent the top of the pesto from discolouring."
@@ -45,13 +45,13 @@ verification:
 ## Ingredients
 
 - 2 big cups fresh spinach leaves, well-washed and stemmed
-- 1/2 cup fresh parsley, preferably Italian flat leaf
-- 1/2 cup walnuts or 1/2 cup pine nuts, toasted
-- 1/4 cup parmesan cheese, freshly grated,
+- 1/2 cup (120 ml) fresh parsley, preferably Italian flat leaf
+- 1/2 cup (120 ml) walnuts or 1/2 cup (120 ml) pine nuts, toasted
+- 1/4 cup (60 ml) parmesan cheese, freshly grated,
 - 3 garlic cloves
-- 1/2 cup extra virgin olive oil
-- 1/4 teaspoon  salt
-- 1/8 teaspoon fresh ground black pepper
+- 1/2 cup (120 ml) extra virgin olive oil
+- 1/4 teaspoon (1 ml)  salt
+- 1/8 teaspoon (0.5 ml) fresh ground black pepper
 
 ## Method
 

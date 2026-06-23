@@ -13,16 +13,16 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup orange marmalade"
-  - "2 tablespoons bottled white horseradish"
-  - "3 teaspoons minced garlic"
-  - "1/4 cup chopped parsley"
-  - "1/2 teaspoon Tabasco sauce"
-  - "2 tablespoons fresh lime or lemon juice"
-  - "1/2 cup pineapple juice"
-  - "2 tablespoons dark rum (optional)"
-  - "1/4 cup vegetable oil"
-  - "1/2 teaspoon salt"
+  - "1/2 cup (120 ml) orange marmalade"
+  - "2 tablespoons (30 ml) bottled white horseradish"
+  - "3 teaspoons (15 ml) minced garlic"
+  - "1/4 cup (60 ml) chopped parsley"
+  - "1/2 teaspoon (2.5 ml) Tabasco sauce"
+  - "2 tablespoons (30 ml) fresh lime or lemon juice"
+  - "1/2 cup (120 ml) pineapple juice"
+  - "2 tablespoons (30 ml) dark rum (optional)"
+  - "1/4 cup (60 ml) vegetable oil"
+  - "1/2 teaspoon (2.5 ml) salt"
   - "fresh ground black pepper"
 steps:
   - "In a Non- corrosive saucepan combine the marmalade, horseradish, garlic, parsley, tabasco sauce, lime or lemon juice, pineapple juice, rum and oil, Season with salt and pepper, and marinate the fish in this mixture for 1 1/2 hours/"
@@ -45,16 +45,16 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup orange marmalade
-- 2 tablespoons bottled white horseradish
-- 3 teaspoons minced garlic
-- 1/4 cup chopped parsley
-- 1/2 teaspoon Tabasco sauce
-- 2 tablespoons fresh lime or lemon juice
-- 1/2 cup pineapple juice
-- 2 tablespoons dark rum (optional)
-- 1/4 cup vegetable oil
-- 1/2 teaspoon salt
+- 1/2 cup (120 ml) orange marmalade
+- 2 tablespoons (30 ml) bottled white horseradish
+- 3 teaspoons (15 ml) minced garlic
+- 1/4 cup (60 ml) chopped parsley
+- 1/2 teaspoon (2.5 ml) Tabasco sauce
+- 2 tablespoons (30 ml) fresh lime or lemon juice
+- 1/2 cup (120 ml) pineapple juice
+- 2 tablespoons (30 ml) dark rum (optional)
+- 1/4 cup (60 ml) vegetable oil
+- 1/2 teaspoon (2.5 ml) salt
 - fresh ground black pepper
 
 ## Method

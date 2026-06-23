@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "4 - 5 lbs salmon, filleted"
-  - "2 cups white vinegar"
-  - "3 cups water"
-  - "1 cup sugar"
-  - "20 oz jar chili sauce"
-  - "1/4 cup pickling spices"
+  - "4 - 5 lbs (1.81–2.27 kg) salmon, filleted"
+  - "2 cups (480 ml) white vinegar"
+  - "3 cups (720 ml) water"
+  - "1 cup (240 ml) sugar"
+  - "20 oz (570 g) jar chili sauce"
+  - "1/4 cup (60 ml) pickling spices"
   - "2 spanish onions"
 steps:
-  - "Into a pot add the 3 cups of water, slice in one onion, add the collar,  tail or skeleton of the fish simmer for 30 min , you will have your fish stock. once that is cooked strain, throw out onion and bones and put the broth back into the pot."
+  - "Into a pot add the 3 cups (720 ml) of water, slice in one onion, add the collar,  tail or skeleton of the fish simmer for 30 min , you will have your fish stock. once that is cooked strain, throw out onion and bones and put the broth back into the pot."
   - "add  fish fillets and cook for 7 - 10 min, (no More) you may have to do this in 2 batches, do not crowd the fish, let it cook gently so it will not fall apart."
   - "Slice remaining onions and line a glass 9x12 pyrex pan with the onions and cooked fish on top of onions,"
   - "Combine vinegar, sugar, chili sauce, strained cooked fish broth, add spices and pour over the fish."
@@ -52,17 +52,17 @@ Enjoy!
 
 ## Ingredients
 
-- 4 - 5 lbs salmon, filleted
-- 2 cups white vinegar
-- 3 cups water
-- 1 cup sugar
-- 20 oz jar chili sauce
-- 1/4 cup pickling spices
+- 4 - 5 lbs (1.81–2.27 kg) salmon, filleted
+- 2 cups (480 ml) white vinegar
+- 3 cups (720 ml) water
+- 1 cup (240 ml) sugar
+- 20 oz (570 g) jar chili sauce
+- 1/4 cup (60 ml) pickling spices
 - 2 spanish onions
 
 ## Method
 
-1. Into a pot add the 3 cups of water, slice in one onion, add the collar,  tail or skeleton of the fish simmer for 30 min , you will have your fish stock. once that is cooked strain, throw out onion and bones and put the broth back into the pot.
+1. Into a pot add the 3 cups (720 ml) of water, slice in one onion, add the collar,  tail or skeleton of the fish simmer for 30 min , you will have your fish stock. once that is cooked strain, throw out onion and bones and put the broth back into the pot.
 2. add  fish fillets and cook for 7 - 10 min, (no More) you may have to do this in 2 batches, do not crowd the fish, let it cook gently so it will not fall apart.
 3. Slice remaining onions and line a glass 9x12 pyrex pan with the onions and cooked fish on top of onions,
 4. Combine vinegar, sugar, chili sauce, strained cooked fish broth, add spices and pour over the fish.

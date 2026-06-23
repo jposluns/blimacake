@@ -13,11 +13,11 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup white sugar"
-  - "1/4 cup brown sugar"
-  - "1 cup all-purpose flour"
-  - "1 1/2 teaspoons cinnamon"
-  - "1/2 cup unsalted butter, chilled"
+  - "1/4 cup (60 ml) white sugar"
+  - "1/4 cup (60 ml) brown sugar"
+  - "1 cup (240 ml) all-purpose flour"
+  - "1 1/2 teaspoons (7.5 ml) cinnamon"
+  - "1/2 cup (120 ml) unsalted butter, chilled"
 steps:
   - "For Streusel: Combine sugars, flour and cinnamon in a bowl. Cut in chilled butter with a pastry blender until mixture resembles coarse crumbs. You can also use an electric mixer with a paddle attachment. *You will have some extra streusel--keep in freezer for quick fruit tart another day!*"
 images: []
@@ -39,11 +39,11 @@ verification:
 
 ## Ingredients
 
-- 1/4 cup white sugar
-- 1/4 cup brown sugar
-- 1 cup all-purpose flour
-- 1 1/2 teaspoons cinnamon
-- 1/2 cup unsalted butter, chilled
+- 1/4 cup (60 ml) white sugar
+- 1/4 cup (60 ml) brown sugar
+- 1 cup (240 ml) all-purpose flour
+- 1 1/2 teaspoons (7.5 ml) cinnamon
+- 1/2 cup (120 ml) unsalted butter, chilled
 
 ## Method
 

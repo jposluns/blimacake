@@ -19,13 +19,13 @@ ingredients:
   - "1 celery"
   - "2 garlic cloves"
   - "1/2 green pepper"
-  - "3/4 cup red wine"
+  - "3/4 cup (180 ml) red wine"
   - "1 (16 ounce) cans diced tomatoes"
   - "1 (16 ounce) cans tomato sauce"
-  - "1 teaspoon oregano"
-  - "1 teaspoon basil"
-  - "1 teaspoon parsley"
-  - "1/2 teaspoon dried chili flakes."
+  - "1 teaspoon (5 ml) oregano"
+  - "1 teaspoon (5 ml) basil"
+  - "1 teaspoon (5 ml) parsley"
+  - "1/2 teaspoon (2.5 ml) dried chili flakes."
 steps:
   - "Salt and pepper thighs and saute in 1T. olive oil."
   - "Chop onion, carrot, celery,green pepper and garlic into a fine mince."
@@ -60,13 +60,13 @@ verification:
 - 1 celery
 - 2 garlic cloves
 - 1/2 green pepper
-- 3/4 cup red wine
+- 3/4 cup (180 ml) red wine
 - 1 (16 ounce) cans diced tomatoes
 - 1 (16 ounce) cans tomato sauce
-- 1 teaspoon oregano
-- 1 teaspoon basil
-- 1 teaspoon parsley
-- 1/2 teaspoon dried chili flakes.
+- 1 teaspoon (5 ml) oregano
+- 1 teaspoon (5 ml) basil
+- 1 teaspoon (5 ml) parsley
+- 1/2 teaspoon (2.5 ml) dried chili flakes.
 
 ## Method
 

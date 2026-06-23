@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup saki"
-  - "2 tsp sesame oil"
-  - "1/2 tsp sesame seed"
+  - "1/4 cup (60 ml) saki"
+  - "2 tsp (10 ml) sesame oil"
+  - "1/2 tsp (2.5 ml) sesame seed"
 steps:
   - "Add saki, sesame oil and seeds, increase heat and reduce the sauce a bit while scraping the goodness from the bottom of the pan."
 images: []
@@ -37,9 +37,9 @@ verification:
 
 ## Ingredients
 
-- 1/4 cup saki
-- 2 tsp sesame oil
-- 1/2 tsp sesame seed
+- 1/4 cup (60 ml) saki
+- 2 tsp (10 ml) sesame oil
+- 1/2 tsp (2.5 ml) sesame seed
 
 ## Method
 

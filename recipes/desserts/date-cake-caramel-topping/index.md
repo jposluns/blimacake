@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "3/4 cup light brown sugar"
-  - "6 tablespoons unsalted butter"
-  - "5 tablespoons heavy cream"
+  - "3/4 cup (180 ml) light brown sugar"
+  - "6 tablespoons (90 ml) unsalted butter"
+  - "5 tablespoons (75 ml) heavy cream"
 steps:
   - "Combine the butter, brown sugar, and cream in a saucepan and cook over medium heat, stirring, until it bubbles slightly, about 3 minutes."
 images: []
@@ -37,9 +37,9 @@ verification:
 
 ## Ingredients
 
-- 3/4 cup light brown sugar
-- 6 tablespoons unsalted butter
-- 5 tablespoons heavy cream
+- 3/4 cup (180 ml) light brown sugar
+- 6 tablespoons (90 ml) unsalted butter
+- 5 tablespoons (75 ml) heavy cream
 
 ## Method
 

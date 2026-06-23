@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/3 cup honey"
-  - "1 Tbs ancho chili powder"
-  - "1 Tbs Dijon mustard"
+  - "1/3 cup (80 ml) honey"
+  - "1 Tbs (15 ml) ancho chili powder"
+  - "1 Tbs (15 ml) Dijon mustard"
   - "Salt & pepper"
 steps:
   - "Whisk together honey, ancho chili powder and mustard in a small bowl, and season with salt and pepper."
@@ -38,9 +38,9 @@ verification:
 
 ## Ingredients
 
-- 1/3 cup honey
-- 1 Tbs ancho chili powder
-- 1 Tbs Dijon mustard
+- 1/3 cup (80 ml) honey
+- 1 Tbs (15 ml) ancho chili powder
+- 1 Tbs (15 ml) Dijon mustard
 - Salt & pepper
 
 ## Method

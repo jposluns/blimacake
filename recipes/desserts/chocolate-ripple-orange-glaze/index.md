@@ -13,8 +13,8 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/3 cup concentrated orange juice"
-  - "1/3 cup sugar"
+  - "1/3 cup (80 ml) concentrated orange juice"
+  - "1/3 cup (80 ml) sugar"
 steps:
   - "brush on glaze while warm."
 images: []
@@ -36,8 +36,8 @@ verification:
 
 ## Ingredients
 
-- 1/3 cup concentrated orange juice
-- 1/3 cup sugar
+- 1/3 cup (80 ml) concentrated orange juice
+- 1/3 cup (80 ml) sugar
 
 ## Method
 

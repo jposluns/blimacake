@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup unbleached all-purpose flour"
-  - "1/2 cup light brown sugar"
+  - "1/2 cup (120 ml) unbleached all-purpose flour"
+  - "1/2 cup (120 ml) light brown sugar"
   - "1 pinch table salt"
-  - "4 tablespoons unsalted butter, cut into 8 pieces, softened but still cool (1/2 stick)"
+  - "4 tablespoons (60 ml) unsalted butter, cut into 8 pieces, softened but still cool (1/2 stick (225 g))"
 steps:
   - "In standing mixer fitted with flat beater, combine flour, sugars, and salt on low speed until well combined and no large brown sugar lumps remain, about 45 seconds."
   - "Add butter and mix on low until mixture resembles wet sand and no large butter pieces remain, about 2 1/2 minutes."
@@ -40,10 +40,10 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup unbleached all-purpose flour
-- 1/2 cup light brown sugar
+- 1/2 cup (120 ml) unbleached all-purpose flour
+- 1/2 cup (120 ml) light brown sugar
 - 1 pinch table salt
-- 4 tablespoons unsalted butter, cut into 8 pieces, softened but still cool (1/2 stick)
+- 4 tablespoons (60 ml) unsalted butter, cut into 8 pieces, softened but still cool (1/2 stick (225 g))
 
 ## Method
 

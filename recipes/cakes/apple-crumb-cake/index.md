@@ -13,27 +13,27 @@ prep_time: ""
 cook_time: "about 50 to 55 minutes"
 total_time: ""
 ingredients:
-  - "1 pound apples (3 medium or 2 large), peeled , cored, cut into 1/2-inch wedges"
+  - "1 pound (450 g) apples (3 medium or 2 large), peeled , cored, cut into 1/2-inch (1 cm) wedges"
   - "Juice of half a lemon"
-  - "1 teaspoon ground cinnamon"
-  - "1 tablespoon granulated sugar"
-  - "1/2 cup  unsalted butter, melted"
-  - "1/3 cup  light or dark brown sugar"
-  - "1/3 cup  granulated sugar"
-  - "1 teaspoon ground cinnamon"
-  - "1/4 teaspoon kosher salt"
-  - "1 1/3 cups all-purpose flour"
-  - "6 tablespoons unsalted butter, softened"
-  - "1/2 cup granulated sugar"
+  - "1 teaspoon (5 ml) ground cinnamon"
+  - "1 tablespoon (15 ml) granulated sugar"
+  - "1/2 cup (120 ml)  unsalted butter, melted"
+  - "1/3 cup (80 ml)  light or dark brown sugar"
+  - "1/3 cup (80 ml)  granulated sugar"
+  - "1 teaspoon (5 ml) ground cinnamon"
+  - "1/4 teaspoon (1 ml) kosher salt"
+  - "1 1/3 cups (320 ml) all-purpose flour"
+  - "6 tablespoons (90 ml) unsalted butter, softened"
+  - "1/2 cup (120 ml) granulated sugar"
   - "1 large egg"
-  - "1/3 cup  sour cream"
-  - "1 teaspoon  vanilla extract"
-  - "1 cup  all-purpose flour"
-  - "1 1/4 teaspoon baking powder"
-  - "3/4 teaspoon kosher salt"
+  - "1/3 cup (80 ml)  sour cream"
+  - "1 teaspoon (5 ml)  vanilla extract"
+  - "1 cup (240 ml)  all-purpose flour"
+  - "1 1/4 teaspoon (6 ml) baking powder"
+  - "3/4 teaspoon (4 ml) kosher salt"
   - "Powdered sugar, for dusting"
 steps:
-  - "Heat oven: To 325°F  Lightly coat an 8-inch square pan with butter or nonstick spray."
+  - "Heat oven: To 325°F (165°C)  Lightly coat an 8-inch (20 cm) square pan with butter or nonstick spray."
   - "Prepare apples: Toss apples with lemon juice, then cinnamon and sugar and set aside."
   - "Make crumbs: Whisk butter, sugars, cinnamon, and salt together until evenly mixed. Add flour and mix until it disappears. It’s going to be very thick; set it it aside."
   - "Make cake: Beat butter with sugar until lightened and fluffy. Add egg, sour cream, and vanilla and beat until combined. Sprinkle surface of batter with with baking powder and salt, and beat well to combine. Add flour and mix only until it disappears."
@@ -66,35 +66,35 @@ verification:
 
 ### PREPARE THE APPLES
 
-- 1 pound apples (3 medium or 2 large), peeled , cored, cut into 1/2-inch wedges
+- 1 pound (450 g) apples (3 medium or 2 large), peeled , cored, cut into 1/2-inch (1 cm) wedges
 - Juice of half a lemon
-- 1 teaspoon ground cinnamon
-- 1 tablespoon granulated sugar
+- 1 teaspoon (5 ml) ground cinnamon
+- 1 tablespoon (15 ml) granulated sugar
 
 ### CRUMB MIXTURE
 
-- 1/2 cup  unsalted butter, melted
-- 1/3 cup  light or dark brown sugar
-- 1/3 cup  granulated sugar
-- 1 teaspoon ground cinnamon
-- 1/4 teaspoon kosher salt
-- 1 1/3 cups all-purpose flour
+- 1/2 cup (120 ml)  unsalted butter, melted
+- 1/3 cup (80 ml)  light or dark brown sugar
+- 1/3 cup (80 ml)  granulated sugar
+- 1 teaspoon (5 ml) ground cinnamon
+- 1/4 teaspoon (1 ml) kosher salt
+- 1 1/3 cups (320 ml) all-purpose flour
 
 ### CAKE
 
-- 6 tablespoons unsalted butter, softened
-- 1/2 cup granulated sugar
+- 6 tablespoons (90 ml) unsalted butter, softened
+- 1/2 cup (120 ml) granulated sugar
 - 1 large egg
-- 1/3 cup  sour cream
-- 1 teaspoon  vanilla extract
-- 1 cup  all-purpose flour
-- 1 1/4 teaspoon baking powder
-- 3/4 teaspoon kosher salt
+- 1/3 cup (80 ml)  sour cream
+- 1 teaspoon (5 ml)  vanilla extract
+- 1 cup (240 ml)  all-purpose flour
+- 1 1/4 teaspoon (6 ml) baking powder
+- 3/4 teaspoon (4 ml) kosher salt
 - Powdered sugar, for dusting
 
 ## Method
 
-1. Heat oven: To 325°F  Lightly coat an 8-inch square pan with butter or nonstick spray.
+1. Heat oven: To 325°F (165°C)  Lightly coat an 8-inch (20 cm) square pan with butter or nonstick spray.
 2. Prepare apples: Toss apples with lemon juice, then cinnamon and sugar and set aside.
 3. Make crumbs: Whisk butter, sugars, cinnamon, and salt together until evenly mixed. Add flour and mix until it disappears. It’s going to be very thick; set it it aside.
 4. Make cake: Beat butter with sugar until lightened and fluffy. Add egg, sour cream, and vanilla and beat until combined. Sprinkle surface of batter with with baking powder and salt, and beat well to combine. Add flour and mix only until it disappears.

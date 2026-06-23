@@ -13,21 +13,21 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 1/4 cups ketchup"
-  - "2 tablespoons ancho chile powder"
-  - "2 tablespoons honey"
-  - "2 tablespoons molasses"
-  - "2 tablespoons dark brown sugar"
+  - "1 1/4 cups (300 ml) ketchup"
+  - "2 tablespoons (30 ml) ancho chile powder"
+  - "2 tablespoons (30 ml) honey"
+  - "2 tablespoons (30 ml) molasses"
+  - "2 tablespoons (30 ml) dark brown sugar"
   - "1 heaping tablespoon Dijon mustard"
-  - "1 tablespoon paprika"
-  - "1 tablespoon red wine vinegar"
-  - "1 tablespoon Worcestershire sauce"
-  - "1/4 teaspoon chile de arbol or cayenne powder"
+  - "1 tablespoon (15 ml) paprika"
+  - "1 tablespoon (15 ml) red wine vinegar"
+  - "1 tablespoon (15 ml) Worcestershire sauce"
+  - "1/4 teaspoon (1 ml) chile de arbol or cayenne powder"
   - "1 canned chipotle chile in adobo, chopped"
-  - "2 cups dry red wine, such as pinot noir, reduced to about 1 cup"
+  - "2 cups (480 ml) dry red wine, such as pinot noir, reduced to about 1 cup (240 ml)"
   - "Salt and freshly ground pepper"
 steps:
-  - "For the sauce: Combine the ketchup, 1 cup water, ancho chile powder, honey, molasses, sugar, mustard, paprika, vinegar, Worcestershire sauce and chile de arbol and simmer until thickened, about 30 minutes, stirring occasionally. Stir in the reduced wine. Season with salt and pepper. Pour into a bowl and allow to cool at room temperature. (The sauce will keep for 1 week in the refrigerator stored in a tightly sealed container.)"
+  - "For the sauce: Combine the ketchup, 1 cup (240 ml) water, ancho chile powder, honey, molasses, sugar, mustard, paprika, vinegar, Worcestershire sauce and chile de arbol and simmer until thickened, about 30 minutes, stirring occasionally. Stir in the reduced wine. Season with salt and pepper. Pour into a bowl and allow to cool at room temperature. (The sauce will keep for 1 week in the refrigerator stored in a tightly sealed container.)"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -49,20 +49,20 @@ Bobby Flay does it again.
 
 ## Ingredients
 
-- 1 1/4 cups ketchup
-- 2 tablespoons ancho chile powder
-- 2 tablespoons honey
-- 2 tablespoons molasses
-- 2 tablespoons dark brown sugar
+- 1 1/4 cups (300 ml) ketchup
+- 2 tablespoons (30 ml) ancho chile powder
+- 2 tablespoons (30 ml) honey
+- 2 tablespoons (30 ml) molasses
+- 2 tablespoons (30 ml) dark brown sugar
 - 1 heaping tablespoon Dijon mustard
-- 1 tablespoon paprika
-- 1 tablespoon red wine vinegar
-- 1 tablespoon Worcestershire sauce
-- 1/4 teaspoon chile de arbol or cayenne powder
+- 1 tablespoon (15 ml) paprika
+- 1 tablespoon (15 ml) red wine vinegar
+- 1 tablespoon (15 ml) Worcestershire sauce
+- 1/4 teaspoon (1 ml) chile de arbol or cayenne powder
 - 1 canned chipotle chile in adobo, chopped
-- 2 cups dry red wine, such as pinot noir, reduced to about 1 cup
+- 2 cups (480 ml) dry red wine, such as pinot noir, reduced to about 1 cup (240 ml)
 - Salt and freshly ground pepper
 
 ## Method
 
-1. For the sauce: Combine the ketchup, 1 cup water, ancho chile powder, honey, molasses, sugar, mustard, paprika, vinegar, Worcestershire sauce and chile de arbol and simmer until thickened, about 30 minutes, stirring occasionally. Stir in the reduced wine. Season with salt and pepper. Pour into a bowl and allow to cool at room temperature. (The sauce will keep for 1 week in the refrigerator stored in a tightly sealed container.)
+1. For the sauce: Combine the ketchup, 1 cup (240 ml) water, ancho chile powder, honey, molasses, sugar, mustard, paprika, vinegar, Worcestershire sauce and chile de arbol and simmer until thickened, about 30 minutes, stirring occasionally. Stir in the reduced wine. Season with salt and pepper. Pour into a bowl and allow to cool at room temperature. (The sauce will keep for 1 week in the refrigerator stored in a tightly sealed container.)

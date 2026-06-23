@@ -13,11 +13,11 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup all-purpose flour"
-  - "3/4 cup old-fashioned (not quick cooking) oatmeal"
-  - "1/2 cup plus 2 tablespoons packed brown sugar"
+  - "1 cup (240 ml) all-purpose flour"
+  - "3/4 cup (180 ml) old-fashioned (not quick cooking) oatmeal"
+  - "1/2 cup (120 ml) plus 2 tablespoons (30 ml) packed brown sugar"
   - "Pinch of kosher salt"
-  - "13 tablespoons unsalted butter, cut into small pieces and well chilled"
+  - "13 tablespoons (195 ml) unsalted butter, cut into small pieces and well chilled"
 steps:
   - "In a stand mixer using the paddle attachment, combine the flour, oatmeal, brown sugar, and salt. Add the cold butter and mix on low speed until the topping just begins to come together and resembles large bits of chunky dough. (Do not mix so long that it comes together completely.)"
 images: []
@@ -39,11 +39,11 @@ verification:
 
 ## Ingredients
 
-- 1 cup all-purpose flour
-- 3/4 cup old-fashioned (not quick cooking) oatmeal
-- 1/2 cup plus 2 tablespoons packed brown sugar
+- 1 cup (240 ml) all-purpose flour
+- 3/4 cup (180 ml) old-fashioned (not quick cooking) oatmeal
+- 1/2 cup (120 ml) plus 2 tablespoons (30 ml) packed brown sugar
 - Pinch of kosher salt
-- 13 tablespoons unsalted butter, cut into small pieces and well chilled
+- 13 tablespoons (195 ml) unsalted butter, cut into small pieces and well chilled
 
 ## Method
 

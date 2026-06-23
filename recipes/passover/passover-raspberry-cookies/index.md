@@ -13,17 +13,17 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup sugar"
-  - "1/4 tsp salt"
-  - "4 tbsp potato starch"
-  - "2 cups matzo cake meal"
-  - "2 tbsp orange juice"
+  - "1 cup (240 ml) sugar"
+  - "1/4 tsp (1 ml) salt"
+  - "4 tbsp (60 ml) potato starch"
+  - "2 cups (480 ml) matzo cake meal"
+  - "2 tbsp (30 ml) orange juice"
   - "grated orange zest"
   - "4 eggs"
-  - "2/3 cup vegetable oil"
+  - "2/3 cup (160 ml) vegetable oil"
   - "Passover raspberry preserves"
-  - "1 cup golden raisins"
-  - "1/2 cup chopped walnuts"
+  - "1 cup (240 ml) golden raisins"
+  - "1/2 cup (120 ml) chopped walnuts"
   - "1 egg white"
   - "cinnamon sugar"
 steps:
@@ -48,17 +48,17 @@ verification:
 
 ## Ingredients
 
-- 1 cup sugar
-- 1/4 tsp salt
-- 4 tbsp potato starch
-- 2 cups matzo cake meal
-- 2 tbsp orange juice
+- 1 cup (240 ml) sugar
+- 1/4 tsp (1 ml) salt
+- 4 tbsp (60 ml) potato starch
+- 2 cups (480 ml) matzo cake meal
+- 2 tbsp (30 ml) orange juice
 - grated orange zest
 - 4 eggs
-- 2/3 cup vegetable oil
+- 2/3 cup (160 ml) vegetable oil
 - Passover raspberry preserves
-- 1 cup golden raisins
-- 1/2 cup chopped walnuts
+- 1 cup (240 ml) golden raisins
+- 1/2 cup (120 ml) chopped walnuts
 - 1 egg white
 - cinnamon sugar
 
