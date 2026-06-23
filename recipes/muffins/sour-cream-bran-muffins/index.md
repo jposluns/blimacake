@@ -3,7 +3,7 @@ title: "SOUR CREAM BRAN MUFFINS"
 slug: "sour-cream-bran-muffins"
 author: "Blima Posluns"
 categories: ["Muffins"]
-tags: []
+tags: ["baked", "muffin"]
 source_url: "https://blimacake.com/sour-cream-bran-muffins/"
 wp_guid: "http://wordpress.blimacake.com/?p=341"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Passover Pecan Bars"
 slug: "passover-pecan-bars"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["baked", "chocolate", "cinnamon", "coconut", "dessert", "lemon", "maple", "passover", "pecan", "vanilla"]
 source_url: "https://blimacake.com/passover-pecan-bars/"
 wp_guid: "http://wordpress.blimacake.com/?p=1068"
 original_date: "2011-03-06"

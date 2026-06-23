@@ -3,7 +3,7 @@ title: "Spinach Pesto with Cherry Tomatoes and Feta Cheese"
 slug: "spinach-pesto-with-cherry-tomatoes-and-feta-cheese"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["cheese", "cherry", "salad", "tomato"]
 source_url: "https://blimacake.com/spinach-pesto-with-cherry-tomatoes-and-feta-cheese/"
 wp_guid: "https://blimacake.com/?p=2474"
 original_date: "2015-05-25"

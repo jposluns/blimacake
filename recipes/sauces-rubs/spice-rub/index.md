@@ -3,7 +3,7 @@ title: "Spice Rub"
 slug: "spice-rub"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "rub"]
 source_url: "https://blimacake.com/spice-rub/"
 wp_guid: "http://wordpress.blimacake.com/?p=966"
 original_date: "2011-03-06"

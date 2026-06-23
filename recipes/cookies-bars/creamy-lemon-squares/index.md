@@ -3,7 +3,7 @@ title: "Creamy Lemon Squares"
 slug: "creamy-lemon-squares"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "cheese", "cookie", "cream-cheese", "dessert", "lemon"]
 source_url: "https://blimacake.com/creamy-lemon-squares/"
 wp_guid: "https://blimacake.com/?p=1811"
 original_date: "2012-09-07"

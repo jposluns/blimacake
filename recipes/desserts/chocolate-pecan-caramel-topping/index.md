@@ -3,7 +3,7 @@ title: "Chocolate-Pecan Caramel Topping"
 slug: "chocolate-pecan-caramel-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["caramel", "chocolate", "dessert", "honey", "pecan"]
 source_url: "https://blimacake.com/chocolate-pecan-caramel-squares/"
 wp_guid: "https://blimacake.com/?p=1376"
 original_date: "2011-04-27"

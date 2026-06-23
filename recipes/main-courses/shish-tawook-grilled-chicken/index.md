@@ -3,7 +3,7 @@ title: "Shish Taouk Lebanese Grilled Chicken"
 slug: "shish-tawook-grilled-chicken"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "grilled", "lemon", "main-course"]
 source_url: "https://blimacake.com/shish-tawook-grilled-chicken/"
 wp_guid: "http://wordpress.blimacake.com/?p=532"
 original_date: "2011-03-06"

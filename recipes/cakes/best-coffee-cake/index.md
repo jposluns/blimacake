@@ -3,7 +3,7 @@ title: "Best Coffee Cake"
 slug: "best-coffee-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "cinnamon", "coffee", "dessert", "orange", "pecan", "vanilla"]
 source_url: "https://blimacake.com/best-coffee-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=329"
 original_date: "2011-03-06"

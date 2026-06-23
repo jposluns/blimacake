@@ -3,7 +3,7 @@ title: "Julia's Cranberry Sauce"
 slug: "julias-cranberry-sauce"
 author: "Julia"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["cinnamon", "cranberry", "orange", "sauce"]
 source_url: "https://blimacake.com/orange-cranberry-coffee-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=132"
 original_date: "2011-03-06"

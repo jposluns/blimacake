@@ -3,7 +3,7 @@ title: "Double-baked Crisps(Clone-of-Raincoast-Crisps)"
 slug: "double-baked-crispsclone-of-raincoast-crisps"
 author: "Blima Posluns"
 categories: ["Breads"]
-tags: []
+tags: ["baked", "bread", "frozen", "honey", "pumpkin"]
 source_url: "https://blimacake.com/double-baked-crispsclone-of-raincoast-crisps/"
 wp_guid: "http://wordpress.blimacake.com/?p=63"
 original_date: "2011-03-06"

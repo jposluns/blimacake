@@ -3,7 +3,7 @@ title: "Caramelized Almond Topping"
 slug: "caramelized-almond-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["almond", "caramel", "dessert", "vanilla"]
 source_url: "https://blimacake.com/caramelized-almond-cake/"
 wp_guid: "https://blimacake.com/?p=2689"
 original_date: "2017-01-04"

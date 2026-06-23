@@ -22,7 +22,19 @@ except ImportError as exc:  # pragma: no cover
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = REPO_ROOT / "_meta" / "recipe.schema.json"
+TAGS_PATH = REPO_ROOT / "_meta" / "tags.yml"
 SKIP_DIRS = {"_TEMPLATE"}
+
+
+def load_tag_vocab():
+    """Return the set of allowed tags from _meta/tags.yml (all facets flattened)."""
+    if not TAGS_PATH.exists():
+        return None
+    data = yaml.safe_load(TAGS_PATH.read_text(encoding="utf-8")) or {}
+    vocab = set()
+    for group in data.values():
+        vocab.update(group or [])
+    return vocab
 
 
 def split_frontmatter(text: str):
@@ -50,6 +62,7 @@ def main(argv: list[str]) -> int:
 
     schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
     validator = Draft7Validator(schema)
+    tag_vocab = load_tag_vocab()
 
     errors = 0
     checked = 0
@@ -77,6 +90,12 @@ def main(argv: list[str]) -> int:
         if slug and slug != folder:
             print(f"FAIL {md}: slug '{slug}' != folder name '{folder}'")
             errors += 1
+
+        if tag_vocab is not None:
+            for tag in data.get("tags") or []:
+                if tag not in tag_vocab:
+                    print(f"FAIL {md}: tag '{tag}' not in _meta/tags.yml vocabulary")
+                    errors += 1
 
     print(f"\nChecked {checked} recipe(s); {errors} error(s).")
     return 1 if errors else 0

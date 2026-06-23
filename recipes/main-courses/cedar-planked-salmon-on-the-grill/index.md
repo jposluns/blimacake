@@ -3,7 +3,7 @@ title: "Cedar-Planked Salmon on the Grill"
 slug: "cedar-planked-salmon-on-the-grill"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["grilled", "lemon", "main-course", "salmon"]
 source_url: "https://blimacake.com/cedar-planked-salmon-on-the-grill/"
 wp_guid: "http://wordpress.blimacake.com/?p=799"
 original_date: "2011-03-06"

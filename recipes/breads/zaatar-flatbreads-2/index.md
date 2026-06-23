@@ -3,7 +3,7 @@ title: "Za'atar Flatbreads"
 slug: "zaatar-flatbreads-2"
 author: "Blima Posluns"
 categories: ["Breads"]
-tags: []
+tags: ["baked", "bread", "honey"]
 source_url: "https://blimacake.com/zaatar-flatbreads-2/"
 wp_guid: "https://blimacake.com/?p=4720"
 original_date: "2024-08-31"

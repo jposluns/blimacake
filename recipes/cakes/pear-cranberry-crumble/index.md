@@ -3,7 +3,7 @@ title: "Pear-Cranberry Crumble"
 slug: "pear-cranberry-crumble"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "cinnamon", "cranberry", "dessert", "lemon", "oats", "vanilla"]
 source_url: "https://blimacake.com/pear-cranberry-crumble/"
 wp_guid: "http://wordpress.blimacake.com/?p=225"
 original_date: "2011-03-06"

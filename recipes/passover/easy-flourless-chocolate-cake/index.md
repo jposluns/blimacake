@@ -3,7 +3,7 @@ title: "EASY FLOURLESS CHOCOLATE CAKE"
 slug: "easy-flourless-chocolate-cake"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["baked", "chocolate", "dessert", "passover", "raspberry"]
 source_url: "https://blimacake.com/easy-flourless-chocolate-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=1106"
 original_date: "2011-03-06"

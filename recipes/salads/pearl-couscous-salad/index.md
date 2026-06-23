@@ -3,7 +3,7 @@ title: "Pearl Couscous Salad"
 slug: "pearl-couscous-salad"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["apple", "butternut-squash", "cranberry", "garlic", "honey", "lemon", "orange", "pecan", "salad"]
 source_url: "https://blimacake.com/pearl-couscous-salad/"
 wp_guid: "https://blimacake.com/?p=4632"
 original_date: "2023-11-02"

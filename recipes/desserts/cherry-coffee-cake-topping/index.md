@@ -3,7 +3,7 @@ title: "Pecan Crumb Topping (Cherry Coffee Cake)"
 slug: "cherry-coffee-cake-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["baked", "cherry", "cinnamon", "coffee", "dessert", "pecan"]
 source_url: "https://blimacake.com/cherry-coffee-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=252"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Perfect Pancakes"
 slug: "perfect-pancakes"
 author: "Blima Posluns"
 categories: ["Breakfast & Brunch"]
-tags: []
+tags: ["breakfast", "maple", "vanilla"]
 source_url: "https://blimacake.com/perfect-pancakes/"
 wp_guid: "http://wordpress.blimacake.com/?p=1015"
 original_date: "2011-03-06"

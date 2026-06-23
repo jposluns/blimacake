@@ -3,7 +3,7 @@ title: "Sticky Glaze (Orange-Worcestershire)"
 slug: "sticky-glaze"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["glaze", "orange"]
 source_url: "https://blimacake.com/sticky-glazed-chicken-thighs-in-butter-lettuce/"
 wp_guid: "https://blimacake.com/?p=4829"
 original_date: "2025-09-08"

@@ -3,7 +3,7 @@ title: "Almond-Coconut Topping (Cranberry-Amaretto Bars)"
 slug: "cranberry-amaretto-bars-almond-coconut-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["almond", "baked", "cinnamon", "coconut", "cranberry", "dessert"]
 source_url: "https://blimacake.com/cranberry-amaretto-almond-bars/"
 wp_guid: "http://wordpress.blimacake.com/?p=642"
 original_date: "2011-03-06"

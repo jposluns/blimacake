@@ -3,7 +3,7 @@ title: "Bubby Judy's Mandelbrot"
 slug: "bubby-judys-mandlebrot"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "cherry", "chocolate", "coconut", "cookie", "dessert", "vanilla"]
 source_url: "https://blimacake.com/bubby-judys-mandlebrot/"
 wp_guid: "https://blimacake.com/?p=2745"
 original_date: "2017-06-02"

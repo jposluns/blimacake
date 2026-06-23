@@ -3,7 +3,7 @@ title: "Sweet-and-Sour Tomato Sauce (Stuffed Cabbage)"
 slug: "stuffed-cabbage-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["lemon", "sauce", "tomato"]
 source_url: "https://blimacake.com/stuffed-cabbage/"
 wp_guid: "https://blimacake.com/?p=3953"
 original_date: "2021-09-29"

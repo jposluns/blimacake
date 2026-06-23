@@ -3,7 +3,7 @@ title: "Mashed Potatoes and Sheppard’s Pie"
 slug: "mashed-potatoes-and-sheppards-pie"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["baked", "chicken", "garlic", "main-course", "roasted", "tomato"]
 source_url: "https://blimacake.com/mashed-potatoes-and-sheppard%e2%80%99s-pie/"
 wp_guid: "http://wordpress.blimacake.com/?p=590"
 original_date: "2011-03-06"

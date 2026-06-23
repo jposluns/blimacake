@@ -3,7 +3,7 @@ title: "Chocolate-Walnut Streusel Topping"
 slug: "sour-cream-streusel-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["chocolate", "cinnamon", "dessert", "walnut"]
 source_url: "https://blimacake.com/sour-cream-streusel-coffee-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=239"
 original_date: "2011-03-06"

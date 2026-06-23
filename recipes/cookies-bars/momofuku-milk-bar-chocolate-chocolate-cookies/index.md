@@ -3,7 +3,7 @@ title: "Momofuku Milk Bar Chocolate-Chocolate Cookies"
 slug: "momofuku-milk-bar-chocolate-chocolate-cookies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cookie", "dessert", "vanilla"]
 source_url: "https://blimacake.com/momofuku-milk-bar-chocolate-chocolate-cookies/"
 wp_guid: "https://blimacake.com/?p=2674"
 original_date: "2016-12-06"

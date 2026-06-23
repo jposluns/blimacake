@@ -3,7 +3,7 @@ title: "Sweet and Sour Sauce (Meatballs)"
 slug: "sweet-and-sour-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["lemon", "sauce", "tomato"]
 source_url: "https://blimacake.com/sweet-and-sour-meatballs/"
 wp_guid: "https://blimacake.com/?p=3472"
 original_date: "2019-10-24"

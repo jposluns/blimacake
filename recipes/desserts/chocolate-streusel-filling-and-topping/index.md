@@ -3,7 +3,7 @@ title: "Chocolate Streusel Filling and Topping"
 slug: "chocolate-streusel-filling-and-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["chocolate", "cinnamon", "dessert", "pecan"]
 source_url: "https://blimacake.com/chocolate-swirl-coffee-cake/"
 wp_guid: "https://blimacake.com/?p=1852"
 original_date: "2012-10-13"

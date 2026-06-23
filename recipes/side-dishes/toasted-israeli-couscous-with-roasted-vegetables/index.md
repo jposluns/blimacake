@@ -3,7 +3,7 @@ title: "Toasted Israeli Couscous with Roasted Vegetables"
 slug: "toasted-israeli-couscous-with-roasted-vegetables"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["cherry", "chicken", "garlic", "roasted", "side-dish", "tomato"]
 source_url: "https://blimacake.com/toasted-israeli-couscous-with-roasted-vegetables/"
 wp_guid: "http://wordpress.blimacake.com/?p=419"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Double Chocolate Torte"
 slug: "double-chocolate-torte"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "dessert", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/double-chocolate-torte/"
 wp_guid: "https://blimacake.com/?p=2275"
 original_date: "2014-05-11"

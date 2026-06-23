@@ -3,7 +3,7 @@ title: "Tomato Sauce (Pecan Meatballs)"
 slug: "pecan-meatballs-tomato-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "pecan", "sauce", "tomato"]
 source_url: "https://blimacake.com/pecan-meatballs/"
 wp_guid: "https://blimacake.com/?p=2656"
 original_date: "2016-08-30"

@@ -3,7 +3,7 @@ title: "Saki Pan Sauce"
 slug: "saki-pan-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["sauce"]
 source_url: "https://blimacake.com/sesame-salmon/"
 wp_guid: "http://wordpress.blimacake.com/?p=492"
 original_date: "2011-03-06"

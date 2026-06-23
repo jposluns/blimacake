@@ -3,7 +3,7 @@ title: "Chewy Cherry Almond Bars"
 slug: "chewy-cherry-almond-bars"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "cherry", "cookie", "dessert", "frozen", "oats"]
 source_url: "https://blimacake.com/chewy-cherry-almond-bars/"
 wp_guid: "https://blimacake.com/?p=1399"
 original_date: "2011-05-13"

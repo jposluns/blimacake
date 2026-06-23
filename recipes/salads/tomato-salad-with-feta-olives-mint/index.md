@@ -3,7 +3,7 @@ title: "Tomato Salad with Feta, Olives & Mint"
 slug: "tomato-salad-with-feta-olives-mint"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["cheese", "cherry", "lemon", "salad", "tomato"]
 source_url: "https://blimacake.com/tomato-salad-with-feta-olives-mint/"
 wp_guid: "https://blimacake.com/?p=2741"
 original_date: "2017-05-26"

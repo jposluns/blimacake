@@ -3,7 +3,7 @@ title: "RASPBERRY CAKE WITH MARSALA, CREME FRAICHE, AND RASPBERRIES"
 slug: "raspberry-cake-with-marsala-creme-fraiche-and-raspberries"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "dessert", "lemon", "orange", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/raspberry-cake-with-marsala-creme-fraiche-and-raspberries/"
 wp_guid: "http://wordpress.blimacake.com/?p=208"
 original_date: "2011-03-06"

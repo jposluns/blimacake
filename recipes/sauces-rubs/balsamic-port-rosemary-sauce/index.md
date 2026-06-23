@@ -3,7 +3,7 @@ title: "Balsamic Port-Rosemary Sauce"
 slug: "balsamic-port-rosemary-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["beef", "sauce"]
 source_url: "https://blimacake.com/beef-tenderloin-steaks-with-balsamicport-rosemary-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=716"
 original_date: "2011-03-06"

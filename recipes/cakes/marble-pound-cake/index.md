@@ -3,7 +3,7 @@ title: "Marble Pound Cake"
 slug: "marble-pound-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "dessert", "vanilla"]
 source_url: "https://blimacake.com/marble-pound-cake/"
 wp_guid: "https://blimacake.com/?p=2137"
 original_date: "2013-11-12"

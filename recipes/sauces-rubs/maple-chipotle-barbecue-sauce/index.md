@@ -3,7 +3,7 @@ title: "Maple-Chipotle Barbecue Sauce"
 slug: "maple-chipotle-barbecue-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "maple", "sauce"]
 source_url: "https://blimacake.com/maple-and-chipotle-broiler-barbecued-chicken-thighs/"
 wp_guid: "https://blimacake.com/?p=1963"
 original_date: "2013-02-09"

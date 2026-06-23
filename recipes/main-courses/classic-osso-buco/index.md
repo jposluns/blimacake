@@ -3,7 +3,7 @@ title: "CLASSIC OSSO BUCO"
 slug: "classic-osso-buco"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["beef", "chicken", "garlic", "lemon", "main-course", "tomato"]
 source_url: "https://blimacake.com/classic-osso-buco/"
 wp_guid: "http://wordpress.blimacake.com/?p=775"
 original_date: "2011-03-06"

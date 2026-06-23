@@ -3,7 +3,7 @@ title: "Berry Buttermilk Cake"
 slug: "berry-buttermilk-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "blueberry", "cake", "dessert", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/berry-buttermilk-cake/"
 wp_guid: "https://blimacake.com/?p=1727"
 original_date: "2012-05-30"

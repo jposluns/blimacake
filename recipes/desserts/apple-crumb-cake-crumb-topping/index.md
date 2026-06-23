@@ -3,7 +3,7 @@ title: "Apple Crumb Cake Crumb Topping"
 slug: "apple-crumb-cake-crumb-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["apple", "cinnamon", "dessert"]
 source_url: "https://blimacake.com/apple-crumb-cake/"
 wp_guid: "https://blimacake.com/?p=4851"
 original_date: "2025-11-11"

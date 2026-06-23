@@ -3,7 +3,7 @@ title: "Blueberry Muffins"
 slug: "blueberry-muffins"
 author: "Blima Posluns"
 categories: ["Muffins"]
-tags: []
+tags: ["baked", "blueberry", "lemon", "muffin", "vanilla"]
 source_url: "https://blimacake.com/blueberry-muffins/"
 wp_guid: "https://blimacake.com/?p=4202"
 original_date: "2022-10-28"

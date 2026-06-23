@@ -3,7 +3,7 @@ title: "ORANGE POPPY-SEED CAKE WITH BERRIES AND CREME FRAICHE"
 slug: "orange-poppy-seed-cake-with-berries-and-creme-fraiche"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "dessert", "orange", "vanilla"]
 source_url: "https://blimacake.com/orange-poppy-seed-cake-with-berries-and-creme-fraiche/"
 wp_guid: "http://wordpress.blimacake.com/?p=373"
 original_date: "2011-03-06"

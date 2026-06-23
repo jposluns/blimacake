@@ -3,7 +3,7 @@ title: "Four Layer Chocolate Log"
 slug: "four-layer-chocolate-log"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "dessert", "vanilla"]
 source_url: "https://blimacake.com/four-layer-chocolate-log/"
 wp_guid: "https://blimacake.com/?p=3747"
 original_date: "2020-02-16"

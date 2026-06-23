@@ -3,7 +3,7 @@ title: "ROASTED BUTTERNUT SQUASH, RED GRAPES, AND SAGE"
 slug: "roasted-butternut-squash-red-grapes-and-sage"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["butternut-squash", "roasted", "side-dish"]
 source_url: "https://blimacake.com/roasted-butternut-squash-red-grapes-and-sage/"
 wp_guid: "http://wordpress.blimacake.com/?p=437"
 original_date: "2011-03-06"

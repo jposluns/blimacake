@@ -3,7 +3,7 @@ title: "schmaltz and gribenes"
 slug: "schmaltz-and-gribenes"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["chicken", "passover"]
 source_url: "https://blimacake.com/schmaltz-and-gribenes/"
 wp_guid: "https://blimacake.com/?p=1828"
 original_date: "2012-09-16"

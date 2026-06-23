@@ -3,7 +3,7 @@ title: "Valentine Chocolate Chip Cookie"
 slug: "valentine-chocolate-chip-cookie"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cookie", "dessert", "vanilla"]
 source_url: "https://blimacake.com/valentine-chocolate-chip-cookie/"
 wp_guid: "https://blimacake.com/?p=1652"
 original_date: "2012-02-13"

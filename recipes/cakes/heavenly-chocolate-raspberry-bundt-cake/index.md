@@ -3,7 +3,7 @@ title: "Heavenly Chocolate Raspberry Bundt Cake"
 slug: "heavenly-chocolate-raspberry-bundt-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "cheese", "chocolate", "cream-cheese", "dessert", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/heavenly-chocolate-raspberry-bundt-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=201"
 original_date: "2011-03-06"

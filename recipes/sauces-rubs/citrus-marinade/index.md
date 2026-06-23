@@ -3,7 +3,7 @@ title: "Citrus Marinade (for Fish)"
 slug: "citrus-marinade"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "lemon", "lime", "marinade", "orange"]
 source_url: "https://blimacake.com/fish-with-citrus-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=750"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "CRANBERRY AMARETTO ALMOND BARS"
 slug: "cranberry-amaretto-almond-bars"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "cinnamon", "coconut", "cookie", "cranberry", "dessert", "lemon", "orange"]
 source_url: "https://blimacake.com/cranberry-amaretto-almond-bars/"
 wp_guid: "http://wordpress.blimacake.com/?p=642"
 original_date: "2011-03-06"

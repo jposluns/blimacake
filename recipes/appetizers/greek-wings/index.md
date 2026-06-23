@@ -3,7 +3,7 @@ title: "Greek Wings"
 slug: "greek-wings"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "baked", "chicken", "garlic", "lemon"]
 source_url: "https://blimacake.com/greek-wings/"
 wp_guid: "https://blimacake.com/?p=3885"
 original_date: "2021-02-23"

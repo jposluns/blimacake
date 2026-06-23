@@ -3,7 +3,7 @@ title: "Fish with Citrus Sauce"
 slug: "fish-with-citrus-sauce"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["garlic", "grilled", "lemon", "lime", "main-course", "orange", "salmon"]
 source_url: "https://blimacake.com/fish-with-citrus-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=750"
 original_date: "2011-03-06"

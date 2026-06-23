@@ -3,7 +3,7 @@ title: "Chicken Schnitzel"
 slug: "chicken-schnitzel"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "lemon", "main-course"]
 source_url: "https://blimacake.com/chicken-schnitzel/"
 wp_guid: "https://blimacake.com/?p=4727"
 original_date: "2024-09-16"

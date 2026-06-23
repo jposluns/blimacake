@@ -3,7 +3,7 @@ title: "Fresh Raspberry Bar Lemon Cheesecake Custard"
 slug: "fresh-raspberry-bars-lemon-cheesecake-custard"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cheese", "cream-cheese", "dessert", "lemon", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/fresh-raspberry-bars/"
 wp_guid: "https://blimacake.com/?p=1461"
 original_date: "2011-06-29"

@@ -3,7 +3,7 @@ title: "Almond Cookies"
 slug: "almond-cookies-2"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "cookie", "dessert", "vanilla"]
 source_url: "https://blimacake.com/almond-cookies-2/"
 wp_guid: "http://wordpress.blimacake.com/?p=686"
 original_date: "2011-03-06"

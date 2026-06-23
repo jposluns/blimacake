@@ -3,7 +3,7 @@ title: "Lemon Ice Box Pie"
 slug: "lemon-ice-box-pie"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "dessert", "frozen", "lemon"]
 source_url: "https://blimacake.com/lemon-ice-box-pie/"
 wp_guid: "https://blimacake.com/?p=2291"
 original_date: "2014-06-16"

@@ -3,7 +3,7 @@ title: "BBQ Chicken Marinade"
 slug: "bbq-chicken-marinade"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "grilled", "main-course"]
 source_url: "https://blimacake.com/bbq-chicken-marinade/"
 wp_guid: "https://blimacake.com/?p=4782"
 original_date: "2025-05-26"

@@ -3,7 +3,7 @@ title: "Potatoes & Peppers"
 slug: "potatoes-peppers"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["garlic", "side-dish"]
 source_url: "https://blimacake.com/potatoes-peppers/"
 wp_guid: "https://blimacake.com/?p=4641"
 original_date: "2023-11-14"

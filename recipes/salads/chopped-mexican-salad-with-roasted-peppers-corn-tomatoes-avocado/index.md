@@ -3,7 +3,7 @@ title: "Chopped Mexican Salad with Roasted Peppers, Corn, Tomatoes & Avocado"
 slug: "chopped-mexican-salad-with-roasted-peppers-corn-tomatoes-avocado"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["avocado", "bean", "garlic", "honey", "lime", "orange", "roasted", "salad", "tomato"]
 source_url: "https://blimacake.com/chopped-mexican-salad-with-roasted-peppers-corn-tomatoes-avocado/"
 wp_guid: "https://blimacake.com/?p=2727"
 original_date: "2017-04-01"

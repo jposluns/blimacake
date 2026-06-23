@@ -3,7 +3,7 @@ title: "Hot Pepper Jelly"
 slug: "hot-pepper-jelly"
 author: "Blima Posluns"
 categories: ["Breakfast & Brunch"]
-tags: []
+tags: ["breakfast", "grilled"]
 source_url: "https://blimacake.com/hot-pepper-jelly/"
 wp_guid: "http://wordpress.blimacake.com/?p=348"
 original_date: "2011-03-06"

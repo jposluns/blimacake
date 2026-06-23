@@ -3,7 +3,7 @@ title: "Jeff's BBQ sauce."
 slug: "jeffs-bbq-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["honey", "sauce"]
 source_url: "https://blimacake.com/jeffs-bbq-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=955"
 original_date: "2011-03-06"

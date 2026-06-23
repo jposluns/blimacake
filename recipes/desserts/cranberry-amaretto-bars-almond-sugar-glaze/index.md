@@ -3,7 +3,7 @@ title: "Almond Sugar Glaze (Cranberry-Amaretto Bars)"
 slug: "cranberry-amaretto-bars-almond-sugar-glaze"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["almond", "cranberry", "dessert", "lemon"]
 source_url: "https://blimacake.com/cranberry-amaretto-almond-bars/"
 wp_guid: "http://wordpress.blimacake.com/?p=642"
 original_date: "2011-03-06"

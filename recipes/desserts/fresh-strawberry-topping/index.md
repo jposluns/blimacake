@@ -3,7 +3,7 @@ title: "Fresh Strawberry Topping"
 slug: "fresh-strawberry-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "lemon", "strawberry"]
 source_url: "https://blimacake.com/light-cheesecake/"
 wp_guid: "https://blimacake.com/?p=2481"
 original_date: "2015-05-28"

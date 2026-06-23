@@ -3,7 +3,7 @@ title: "Brisket"
 slug: "brisket"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["baked", "beef", "chicken", "garlic", "main-course"]
 source_url: "https://blimacake.com/brisket/"
 wp_guid: "http://wordpress.blimacake.com/?p=787"
 original_date: "2011-03-06"

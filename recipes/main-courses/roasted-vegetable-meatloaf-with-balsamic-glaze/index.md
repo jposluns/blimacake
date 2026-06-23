@@ -3,7 +3,7 @@ title: "Roasted Vegetable Meatloaf"
 slug: "roasted-vegetable-meatloaf-with-balsamic-glaze"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["baked", "beef", "main-course", "roasted"]
 source_url: "https://blimacake.com/roasted-vegetable-meatloaf-with-balsamic-glaze/"
 wp_guid: "http://wordpress.blimacake.com/?p=682"
 original_date: "2011-03-06"

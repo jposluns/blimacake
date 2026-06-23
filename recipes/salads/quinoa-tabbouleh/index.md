@@ -3,7 +3,7 @@ title: "Quinoa Tabbouleh"
 slug: "quinoa-tabbouleh"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["lemon", "quinoa", "salad", "tomato"]
 source_url: "https://blimacake.com/quinoa-tabbouleh/"
 wp_guid: "http://wordpress.blimacake.com/?p=110"
 original_date: "2011-03-06"

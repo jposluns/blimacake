@@ -3,7 +3,7 @@ title: "BEEF TENDERLOIN STEAKS WITH BALSAMIC,PORT-ROSEMARY SAUCE"
 slug: "beef-tenderloin-steaks-with-balsamicport-rosemary-sauce"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["beef", "main-course"]
 source_url: "https://blimacake.com/beef-tenderloin-steaks-with-balsamicport-rosemary-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=716"
 original_date: "2011-03-06"

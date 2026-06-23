@@ -3,7 +3,7 @@ title: "Rodelle Gooey Fudge Brownies"
 slug: "rodelle-gooey-fudge-brownies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cookie", "dessert"]
 source_url: "https://blimacake.com/rodelle-gooey-fudge-brownies/"
 wp_guid: "https://blimacake.com/?p=4691"
 original_date: "2024-05-13"

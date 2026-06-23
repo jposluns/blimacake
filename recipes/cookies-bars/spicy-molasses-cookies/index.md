@@ -3,7 +3,7 @@ title: "Spicy Molasses Cookies"
 slug: "spicy-molasses-cookies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "cinnamon", "cookie", "dessert", "ginger"]
 source_url: "https://blimacake.com/spicy-molasses-cookies/"
 wp_guid: "https://blimacake.com/?p=3847"
 original_date: "2020-12-15"

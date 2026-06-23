@@ -3,7 +3,7 @@ title: "Chocolate Cake"
 slug: "chocolate-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "coffee", "dessert", "vanilla"]
 source_url: "https://blimacake.com/chocolate-cake/"
 wp_guid: "https://blimacake.com/?p=4024"
 original_date: "2022-05-09"

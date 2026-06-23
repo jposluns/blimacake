@@ -3,7 +3,7 @@ title: "Vegetable Soup. A bowl of warmth for the winter table."
 slug: "vegetable-soup-a-bowl-of-warmth-for-the-winter-table"
 author: "Blima Posluns"
 categories: ["Soups"]
-tags: []
+tags: ["barley", "chicken", "mushroom", "soup"]
 source_url: "https://blimacake.com/vegetable-soup-a-bowl-of-warmth-for-the-winter-table/"
 wp_guid: "https://blimacake.com/?p=1875"
 original_date: "2012-11-08"

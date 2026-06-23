@@ -3,7 +3,7 @@ title: "Rice Noodle Salad with Avocado, Mango & Chile"
 slug: "rice-noodle-salad-with-avocado-mango-chile"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["avocado", "lime", "mango", "peanut", "rice", "salad"]
 source_url: "https://blimacake.com/rice-noodle-salad-with-avocado-mango-chile/"
 wp_guid: "https://blimacake.com/?p=2738"
 original_date: "2017-05-21"

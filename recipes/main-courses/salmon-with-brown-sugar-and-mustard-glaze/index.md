@@ -3,7 +3,7 @@ title: "Salmon with Brown Sugar and Mustard Glaze"
 slug: "salmon-with-brown-sugar-and-mustard-glaze"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["ginger", "grilled", "honey", "main-course", "salmon"]
 source_url: "https://blimacake.com/salmon-with-brown-sugar-and-mustard-glaze/"
 wp_guid: "https://blimacake.com/?p=3996"
 original_date: "2022-02-28"

@@ -3,7 +3,7 @@ title: "Double Chocolate Cookies"
 slug: "double-chocolate-cookies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cookie", "dessert", "walnut"]
 source_url: "https://blimacake.com/double-chocolate-cookies/"
 wp_guid: "http://wordpress.blimacake.com/?p=621"
 original_date: "2011-03-06"

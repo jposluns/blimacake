@@ -3,7 +3,7 @@ title: "Salsa Verde"
 slug: "italian-salsa-verde"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "garlic", "lemon"]
 source_url: "https://blimacake.com/salsa-verde/"
 wp_guid: "http://wordpress.blimacake.com/?p=32"
 original_date: "2011-03-06"

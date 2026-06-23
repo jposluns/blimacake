@@ -3,7 +3,7 @@ title: "Roasted Balsamic-Glazed Chicken Marinade"
 slug: "roasted-balsamic-chicken-marinade"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["chicken", "garlic", "lemon", "marinade"]
 source_url: "https://blimacake.com/roasted-balsamic-glazed-chicken/"
 wp_guid: "http://wordpress.blimacake.com/?p=685"
 original_date: "2011-03-06"

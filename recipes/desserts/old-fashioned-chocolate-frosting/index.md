@@ -3,7 +3,7 @@ title: "Old-Fashioned Chocolate Frosting"
 slug: "old-fashioned-chocolate-frosting"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["chocolate", "dessert", "vanilla"]
 source_url: "https://blimacake.com/old-fashioned-chocolate-layer-cake/"
 wp_guid: "https://blimacake.com/?p=2618"
 original_date: "2016-06-08"

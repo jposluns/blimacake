@@ -3,7 +3,7 @@ title: "Vanilla Rice Pudding"
 slug: "vanilla-rice-pudding"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cinnamon", "dessert", "rice", "vanilla"]
 source_url: "https://blimacake.com/vanilla-rice-pudding/"
 wp_guid: "https://blimacake.com/?p=2198"
 original_date: "2014-01-28"

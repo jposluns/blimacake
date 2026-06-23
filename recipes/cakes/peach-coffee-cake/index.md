@@ -3,7 +3,7 @@ title: "Peach Coffee Cake"
 slug: "peach-coffee-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["almond", "baked", "blueberry", "cake", "coffee", "dessert", "peach", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/peach-coffee-cake/"
 wp_guid: "https://blimacake.com/?p=1795"
 original_date: "2012-08-02"

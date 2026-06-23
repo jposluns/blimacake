@@ -3,7 +3,7 @@ title: "Chocolate Glaze (Flourless Chocolate Cake)"
 slug: "flourless-chocolate-cake-glaze"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["chocolate", "dessert", "vanilla"]
 source_url: "https://blimacake.com/flourless-chocolate-cake/"
 wp_guid: "https://blimacake.com/?p=1986"
 original_date: "2013-03-04"

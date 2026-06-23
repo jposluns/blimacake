@@ -3,7 +3,7 @@ title: "Honey-Almond Topping"
 slug: "honey-almond-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["almond", "dessert", "honey"]
 source_url: "https://blimacake.com/honey-almond-coffee-cake/"
 wp_guid: "https://blimacake.com/?p=4767"
 original_date: "2025-02-21"

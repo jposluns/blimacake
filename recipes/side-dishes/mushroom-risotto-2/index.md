@@ -3,7 +3,7 @@ title: "MUSHROOM RISOTTO"
 slug: "mushroom-risotto-2"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["cheese", "chicken", "garlic", "mushroom", "rice", "side-dish"]
 source_url: "https://blimacake.com/mushroom-risotto-2/"
 wp_guid: "http://wordpress.blimacake.com/?p=466"
 original_date: "2011-03-06"

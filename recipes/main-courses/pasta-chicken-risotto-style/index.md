@@ -3,7 +3,7 @@ title: "Pasta & Chicken risotto style"
 slug: "pasta-chicken-risotto-style"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["cheese", "chicken", "garlic", "main-course", "mushroom"]
 source_url: "https://blimacake.com/pasta-chicken-risotto-style/"
 wp_guid: "http://wordpress.blimacake.com/?p=520"
 original_date: "2011-03-06"

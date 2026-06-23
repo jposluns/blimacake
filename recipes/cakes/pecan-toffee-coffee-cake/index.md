@@ -3,7 +3,7 @@ title: "Pecan Toffee Coffee Cake"
 slug: "pecan-toffee-coffee-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "cinnamon", "coffee", "dessert", "pecan", "vanilla"]
 source_url: "https://blimacake.com/pecan-toffee-coffee-cake/"
 wp_guid: "https://blimacake.com/?p=1570"
 original_date: "2011-10-17"

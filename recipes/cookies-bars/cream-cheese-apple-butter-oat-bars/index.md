@@ -3,7 +3,7 @@ title: "Cream Cheese, Apple Butter  Oat Bars"
 slug: "cream-cheese-apple-butter-oat-bars"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["apple", "baked", "bar", "cheese", "cookie", "cream-cheese", "dessert", "lemon", "oats", "vanilla"]
 source_url: "https://blimacake.com/cream-cheese-apple-butter-oat-bars/"
 wp_guid: "https://blimacake.com/?p=1339"
 original_date: "2011-04-01"

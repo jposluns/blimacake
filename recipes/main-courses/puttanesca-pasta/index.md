@@ -3,7 +3,7 @@ title: "Puttanesca Pasta"
 slug: "puttanesca-pasta"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["garlic", "main-course", "tomato"]
 source_url: "https://blimacake.com/puttanesca-pasta/"
 wp_guid: "https://blimacake.com/?p=4815"
 original_date: "2025-08-12"

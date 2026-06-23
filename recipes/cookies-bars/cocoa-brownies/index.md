@@ -3,7 +3,7 @@ title: "Cocoa Brownies bumped up"
 slug: "cocoa-brownies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "caramel", "chocolate", "cookie", "dessert", "pecan", "vanilla", "walnut"]
 source_url: "https://blimacake.com/cocoa-brownies/"
 wp_guid: "https://blimacake.com/?p=1595"
 original_date: "2011-12-03"

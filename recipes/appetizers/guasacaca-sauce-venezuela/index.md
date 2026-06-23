@@ -3,7 +3,7 @@ title: "Best-Ever Guacamole"
 slug: "guasacaca-sauce-venezuela"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "avocado", "lemon", "tomato"]
 source_url: "https://blimacake.com/guasacaca-sauce-venezuela/"
 wp_guid: "https://blimacake.com/?p=1631"
 original_date: "2012-01-07"

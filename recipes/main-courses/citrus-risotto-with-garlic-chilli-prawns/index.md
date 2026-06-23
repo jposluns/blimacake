@@ -3,7 +3,7 @@ title: "Citrus Risotto with Garlic Chilli Prawns"
 slug: "citrus-risotto-with-garlic-chilli-prawns"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "lemon", "main-course", "rice"]
 source_url: "https://blimacake.com/citrus-risotto-with-garlic-chilli-prawns/"
 wp_guid: "http://wordpress.blimacake.com/?p=779"
 original_date: "2011-03-06"

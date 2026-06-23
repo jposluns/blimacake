@@ -3,7 +3,7 @@ title: "Veggie Balls"
 slug: "veggie-balls"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["cheese", "garlic", "lentil", "main-course", "mushroom", "roasted", "tomato", "walnut"]
 source_url: "https://blimacake.com/veggie-balls/"
 wp_guid: "https://blimacake.com/?p=2176"
 original_date: "2013-12-31"

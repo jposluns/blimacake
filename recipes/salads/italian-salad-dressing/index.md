@@ -3,7 +3,7 @@ title: "Italian Salad Dressing"
 slug: "italian-salad-dressing"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["garlic", "lemon", "salad"]
 source_url: "https://blimacake.com/italian-salad-dressing/"
 wp_guid: "http://wordpress.blimacake.com/?p=149"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Chocolate Pecan Walnut Globs"
 slug: "chocolate-pecan-walnut-globs"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "coffee", "cookie", "dessert", "pecan", "vanilla", "walnut"]
 source_url: "https://blimacake.com/chocolate-pecan-walnut-globs/"
 wp_guid: "https://blimacake.com/?p=2349"
 original_date: "2014-10-01"

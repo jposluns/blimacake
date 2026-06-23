@@ -3,7 +3,7 @@ title: "Lemon Curd (Lemon Pudding Cake)"
 slug: "lemon-pudding-cake-lemon-curd"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "lemon"]
 source_url: "https://blimacake.com/lemon-pudding-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=706"
 original_date: "2011-03-06"

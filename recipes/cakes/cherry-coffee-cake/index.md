@@ -3,7 +3,7 @@ title: "CHERRY COFFEE CAKE"
 slug: "cherry-coffee-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "cherry", "cinnamon", "coffee", "dessert", "pecan", "vanilla"]
 source_url: "https://blimacake.com/cherry-coffee-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=252"
 original_date: "2011-03-06"

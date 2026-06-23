@@ -3,7 +3,7 @@ title: "Maple and Chipotle Broiler-Barbecued Chicken Thighs"
 slug: "maple-and-chipotle-broiler-barbecued-chicken-thighs"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "main-course", "maple"]
 source_url: "https://blimacake.com/maple-and-chipotle-broiler-barbecued-chicken-thighs/"
 wp_guid: "https://blimacake.com/?p=1963"
 original_date: "2013-02-09"

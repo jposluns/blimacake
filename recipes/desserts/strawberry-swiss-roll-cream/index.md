@@ -3,7 +3,7 @@ title: "Vanilla Whipped Cream (Swiss Roll)"
 slug: "strawberry-swiss-roll-cream"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "vanilla"]
 source_url: "https://blimacake.com/strawberry-swiss-roll/"
 wp_guid: "https://blimacake.com/?p=4575"
 original_date: "2023-06-04"

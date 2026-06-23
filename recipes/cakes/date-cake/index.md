@@ -3,7 +3,7 @@ title: "Date Cake"
 slug: "date-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "dessert", "vanilla"]
 source_url: "https://blimacake.com/date-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=242"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Creamy Creamless Butternut Squash Soup"
 slug: "creamy-creamless-butternut-squash-soup"
 author: "Blima Posluns"
 categories: ["Soups"]
-tags: []
+tags: ["butternut-squash", "chicken", "soup"]
 source_url: "https://blimacake.com/creamy-creamless-butternut-squash-soup/"
 wp_guid: "http://wordpress.blimacake.com/?p=274"
 original_date: "2011-03-06"

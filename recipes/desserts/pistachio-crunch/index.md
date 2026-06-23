@@ -3,7 +3,7 @@ title: "Pistachio Crunch"
 slug: "pistachio-crunch"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert"]
 source_url: "https://blimacake.com/four-layer-chocolate-log/"
 wp_guid: "https://blimacake.com/?p=3747"
 original_date: "2020-02-16"

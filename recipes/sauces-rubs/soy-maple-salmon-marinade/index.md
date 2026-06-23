@@ -3,7 +3,7 @@ title: "Soy-Maple Salmon Marinade"
 slug: "soy-maple-salmon-marinade"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["ginger", "maple", "marinade", "rice", "salmon"]
 source_url: "https://blimacake.com/salmon-with-soy-maple-and-wasabi/"
 wp_guid: "http://wordpress.blimacake.com/?p=561"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Chocolate Ganache Frosting"
 slug: "chocolate-ganache-frosting"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["chocolate", "dessert"]
 source_url: "https://blimacake.com/double-chocolate-layer-cake/"
 wp_guid: "https://blimacake.com/?p=2034"
 original_date: "2013-06-02"

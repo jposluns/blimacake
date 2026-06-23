@@ -3,7 +3,7 @@ title: "Baba Ganoush"
 slug: "baba-ganoush"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "garlic", "grilled", "lemon", "roasted"]
 source_url: "https://blimacake.com/baba-ganoush/"
 wp_guid: "https://blimacake.com/?p=4544"
 original_date: "2023-03-28"

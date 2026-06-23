@@ -3,7 +3,7 @@ title: "Raspberry Buttermilk  Bundt Cake"
 slug: "raspberry-buttermilk-bundt-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "dessert", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/raspberry-buttermilk-bundt-cake/"
 wp_guid: "https://blimacake.com/?p=1465"
 original_date: "2011-07-08"

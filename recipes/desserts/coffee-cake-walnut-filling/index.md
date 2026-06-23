@@ -3,7 +3,7 @@ title: "Walnut-Raisin Filling (Coffee Cake)"
 slug: "coffee-cake-walnut-filling"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["chocolate", "cinnamon", "coffee", "dessert", "walnut"]
 source_url: "https://blimacake.com/coffee-cake/"
 wp_guid: "https://blimacake.com/?p=2377"
 original_date: "2014-11-20"

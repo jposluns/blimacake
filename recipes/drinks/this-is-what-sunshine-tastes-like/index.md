@@ -3,7 +3,7 @@ title: "Snapple-type iced tea"
 slug: "this-is-what-sunshine-tastes-like"
 author: "Blima Posluns"
 categories: ["Drinks"]
-tags: []
+tags: ["drink", "lemon"]
 source_url: "https://blimacake.com/this-is-what-sunshine-tastes-like/"
 wp_guid: "http://wordpress.blimacake.com/?p=899"
 original_date: "2011-03-06"

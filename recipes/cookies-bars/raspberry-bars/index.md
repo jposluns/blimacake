@@ -3,7 +3,7 @@ title: "Raspberry Bars"
 slug: "raspberry-bars"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "coconut", "cookie", "dessert", "oats", "raspberry"]
 source_url: "https://blimacake.com/raspberry-bars/"
 wp_guid: "http://wordpress.blimacake.com/?p=610"
 original_date: "2011-03-06"

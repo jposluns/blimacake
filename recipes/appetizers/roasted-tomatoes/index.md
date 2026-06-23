@@ -3,7 +3,7 @@ title: "Roasted Tomatoes"
 slug: "roasted-tomatoes"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "garlic", "roasted", "tomato"]
 source_url: "https://blimacake.com/roasted-tomatoes/"
 wp_guid: "https://blimacake.com/?p=2646"
 original_date: "2016-08-13"

@@ -3,7 +3,7 @@ title: "Ancho Chile-Honey Glazed Salmon"
 slug: "ancho-chile-honey-glazed-salmon"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["honey", "main-course", "salmon"]
 source_url: "https://blimacake.com/ancho-chile-honey-glazed-salmon/"
 wp_guid: "https://blimacake.com/?p=1552"
 original_date: "2011-09-26"

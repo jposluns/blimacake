@@ -3,7 +3,7 @@ title: "Lemon Angel Food Cake"
 slug: "lemon-angel-food-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "dessert", "lemon", "vanilla"]
 source_url: "https://blimacake.com/lemon-angel-food-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=234"
 original_date: "2011-03-06"

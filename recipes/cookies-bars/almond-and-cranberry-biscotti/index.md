@@ -3,7 +3,7 @@ title: "Almond and Cranberry Biscotti"
 slug: "almond-and-cranberry-biscotti"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "cookie", "cranberry", "dessert", "lemon"]
 source_url: "https://blimacake.com/almond-and-cranberry-biscotti/"
 wp_guid: "https://blimacake.com/?p=2281"
 original_date: "2014-05-23"

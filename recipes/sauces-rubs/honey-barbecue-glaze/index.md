@@ -3,7 +3,7 @@ title: "Honey Barbecue Glaze"
 slug: "honey-barbecue-glaze"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["glaze", "honey"]
 source_url: "https://blimacake.com/honey-barbecued-chicken/"
 wp_guid: "https://blimacake.com/?p=1756"
 original_date: "2012-07-01"

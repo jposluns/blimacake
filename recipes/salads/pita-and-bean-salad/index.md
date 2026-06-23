@@ -3,7 +3,7 @@ title: "PITA AND BEAN SALAD"
 slug: "pita-and-bean-salad"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["baked", "bean", "cheese", "garlic", "lemon", "salad", "tomato"]
 source_url: "https://blimacake.com/pita-and-bean-salad/"
 wp_guid: "https://blimacake.com/?p=1458"
 original_date: "2011-06-29"

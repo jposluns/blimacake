@@ -3,7 +3,7 @@ title: "Outrageous Oreo Crunch Brownies"
 slug: "outrageous-oreo-crunch-brownies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "coffee", "cookie", "dessert", "vanilla"]
 source_url: "https://blimacake.com/outrageous-oreo-crunch-brownies/"
 wp_guid: "http://wordpress.blimacake.com/?p=586"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Orange Glaze (Chiffon Cake)"
 slug: "orange-glaze-chiffon"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "orange"]
 source_url: "https://blimacake.com/orange-and-almond-chiffon-cake/"
 wp_guid: "https://blimacake.com/?p=4684"
 original_date: "2024-04-22"

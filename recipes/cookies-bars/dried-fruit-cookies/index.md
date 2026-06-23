@@ -3,7 +3,7 @@ title: "Dried Fruit Cookies"
 slug: "dried-fruit-cookies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "cherry", "cookie", "cranberry", "dessert", "honey", "lemon", "pecan"]
 source_url: "https://blimacake.com/dried-fruit-cookies/"
 wp_guid: "http://wordpress.blimacake.com/?p=528"
 original_date: "2011-03-06"

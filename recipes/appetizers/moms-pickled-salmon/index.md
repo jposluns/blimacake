@@ -3,7 +3,7 @@ title: "Mom's Pickled Salmon"
 slug: "moms-pickled-salmon"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "salmon"]
 source_url: "https://blimacake.com/moms-pickled-salmon/"
 wp_guid: "https://blimacake.com/?p=2212"
 original_date: "2014-02-09"

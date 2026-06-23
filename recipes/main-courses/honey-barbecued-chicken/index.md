@@ -3,7 +3,7 @@ title: "Honey Barbecued Chicken"
 slug: "honey-barbecued-chicken"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "honey", "main-course"]
 source_url: "https://blimacake.com/honey-barbecued-chicken/"
 wp_guid: "https://blimacake.com/?p=1756"
 original_date: "2012-07-01"

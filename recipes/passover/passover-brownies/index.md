@@ -3,7 +3,7 @@ title: "Passover Brownies"
 slug: "passover-brownies"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["baked", "chocolate", "dessert", "passover", "vanilla"]
 source_url: "https://blimacake.com/passover-brownies/"
 wp_guid: "https://blimacake.com/?p=4901"
 original_date: "2026-03-26"

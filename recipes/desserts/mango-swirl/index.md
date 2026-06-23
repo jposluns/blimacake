@@ -3,7 +3,7 @@ title: "Mango Swirl"
 slug: "mango-swirl"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "mango"]
 source_url: "https://blimacake.com/mango-swirl-cheesecake/"
 wp_guid: "http://wordpress.blimacake.com/?p=245"
 original_date: "2011-03-06"

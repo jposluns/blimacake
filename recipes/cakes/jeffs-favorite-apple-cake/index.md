@@ -3,7 +3,7 @@ title: "Jeff's Favorite Apple Cake"
 slug: "jeffs-favorite-apple-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["apple", "baked", "cake", "cinnamon", "dessert", "orange", "vanilla"]
 source_url: "https://blimacake.com/jeffs-favorite-apple-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=338"
 original_date: "2011-03-06"

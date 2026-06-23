@@ -3,7 +3,7 @@ title: "Crumb Topping (Berry Buttermilk Cake)"
 slug: "berry-buttermilk-crumb-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert"]
 source_url: "https://blimacake.com/berry-buttermilk-cake/"
 wp_guid: "https://blimacake.com/?p=1727"
 original_date: "2012-05-30"

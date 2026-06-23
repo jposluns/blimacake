@@ -3,7 +3,7 @@ title: "Apple Butter"
 slug: "apple-butter"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["apple", "cinnamon", "condiment", "lemon"]
 source_url: "https://blimacake.com/apple-butter/"
 wp_guid: "http://wordpress.blimacake.com/?p=901"
 original_date: "2011-03-06"

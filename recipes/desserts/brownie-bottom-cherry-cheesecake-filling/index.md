@@ -3,7 +3,7 @@ title: "Cherry Cheesecake Filling"
 slug: "brownie-bottom-cherry-cheesecake-filling"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["almond", "cheese", "cherry", "cream-cheese", "dessert"]
 source_url: "https://blimacake.com/brownie-bottom-cherry-cheesecake-squares/"
 wp_guid: "https://blimacake.com/?p=2124"
 original_date: "2013-10-30"

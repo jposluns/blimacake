@@ -3,7 +3,7 @@ title: "BELL PEPPER AND RICE PILAF"
 slug: "bell-pepper-and-rice-pilaf"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["chicken", "pecan", "rice", "side-dish"]
 source_url: "https://blimacake.com/bell-pepper-and-rice-pilaf/"
 wp_guid: "http://wordpress.blimacake.com/?p=393"
 original_date: "2011-03-06"

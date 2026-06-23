@@ -3,7 +3,7 @@ title: "Chocolate Espresso Bars"
 slug: "chocolate-espresso-bars"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "bean", "chocolate", "coffee", "cookie", "dessert", "vanilla"]
 source_url: "https://blimacake.com/chocolate-espresso-bars/"
 wp_guid: "http://wordpress.blimacake.com/?p=617"
 original_date: "2011-03-06"

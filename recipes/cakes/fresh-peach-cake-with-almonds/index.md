@@ -3,7 +3,7 @@ title: "Fresh Peach Cake with Almonds"
 slug: "fresh-peach-cake-with-almonds"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["almond", "baked", "cake", "cinnamon", "dessert", "peach", "vanilla"]
 source_url: "https://blimacake.com/fresh-peach-cake-with-almonds/"
 wp_guid: "https://blimacake.com/?p=1500"
 original_date: "2011-08-06"

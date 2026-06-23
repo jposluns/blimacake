@@ -3,7 +3,7 @@ title: "Best Hash Brown Potatoes"
 slug: "best-hash-brown-potatoes"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["baked", "garlic", "side-dish"]
 source_url: "https://blimacake.com/best-hash-brown-potatoes/"
 wp_guid: "https://blimacake.com/?p=2375"
 original_date: "2014-11-17"

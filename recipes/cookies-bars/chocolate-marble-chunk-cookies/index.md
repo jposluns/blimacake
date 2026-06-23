@@ -3,7 +3,7 @@ title: "Chocolate Marble Chunk Cookies"
 slug: "chocolate-marble-chunk-cookies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cookie", "dessert", "pecan", "vanilla"]
 source_url: "https://blimacake.com/chocolate-marble-chunk-cookies/"
 wp_guid: "http://wordpress.blimacake.com/?p=533"
 original_date: "2011-03-06"

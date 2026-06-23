@@ -3,7 +3,7 @@ title: "Almond Cookie Thins"
 slug: "almond-cookie-thins"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "cookie", "dessert"]
 source_url: "https://blimacake.com/almond-cookie-thins/"
 wp_guid: "https://blimacake.com/?p=1734"
 original_date: "2012-06-06"

@@ -3,7 +3,7 @@ title: "Lemon Curd (Pavlova)"
 slug: "pavlova-lemon-curd"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "lemon"]
 source_url: "https://blimacake.com/lemon-meringue-pavlova/"
 wp_guid: "https://blimacake.com/?p=4016"
 original_date: "2022-04-15"

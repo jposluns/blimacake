@@ -3,7 +3,7 @@ title: "STRAWBERRY TIRAMISU"
 slug: "strawberry-tiramisu"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cheese", "dessert", "orange", "strawberry", "vanilla"]
 source_url: "https://blimacake.com/strawberry-tiramisu/"
 wp_guid: "http://wordpress.blimacake.com/?p=848"
 original_date: "2011-03-06"

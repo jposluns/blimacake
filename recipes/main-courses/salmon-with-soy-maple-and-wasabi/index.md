@@ -3,7 +3,7 @@ title: "salmon with soy-maple and wasabi"
 slug: "salmon-with-soy-maple-and-wasabi"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["ginger", "honey", "lime", "main-course", "maple", "rice", "salmon"]
 source_url: "https://blimacake.com/salmon-with-soy-maple-and-wasabi/"
 wp_guid: "http://wordpress.blimacake.com/?p=561"
 original_date: "2011-03-06"

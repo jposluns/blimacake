@@ -3,7 +3,7 @@ title: "Best Blueberry Buckle"
 slug: "best-blueberry-buckle"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "blueberry", "cake", "dessert", "lemon", "vanilla"]
 source_url: "https://blimacake.com/best-blueberry-buckle/"
 wp_guid: "http://wordpress.blimacake.com/?p=160"
 original_date: "2011-03-06"

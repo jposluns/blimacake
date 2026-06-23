@@ -3,7 +3,7 @@ title: "Peach Blueberry Pie"
 slug: "peach-blueberry-pie"
 author: "Blima Posluns"
 categories: ["Pies"]
-tags: []
+tags: ["baked", "blueberry", "cinnamon", "dessert", "lemon", "peach", "pie"]
 source_url: "https://blimacake.com/peach-blueberry-pie/"
 wp_guid: "https://blimacake.com/?p=2057"
 original_date: "2013-07-26"

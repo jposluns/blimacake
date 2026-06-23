@@ -3,7 +3,7 @@ title: "Quinoa & Spinach Salad"
 slug: "quinoa-spinach-salad"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["cranberry", "maple", "orange", "pecan", "quinoa", "salad"]
 source_url: "https://blimacake.com/quinoa-spinach-salad/"
 wp_guid: "https://blimacake.com/?p=1685"
 original_date: "2012-03-16"

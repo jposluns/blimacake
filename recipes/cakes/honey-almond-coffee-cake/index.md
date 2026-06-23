@@ -3,7 +3,7 @@ title: "Honey Almond Coffee Cake"
 slug: "honey-almond-coffee-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["almond", "baked", "cake", "cinnamon", "coffee", "dessert", "honey", "lemon", "vanilla"]
 source_url: "https://blimacake.com/honey-almond-coffee-cake/"
 wp_guid: "https://blimacake.com/?p=4767"
 original_date: "2025-02-21"

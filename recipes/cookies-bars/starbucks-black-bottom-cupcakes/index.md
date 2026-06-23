@@ -3,7 +3,7 @@ title: "Starbucks Black Bottom Cupcakes"
 slug: "starbucks-black-bottom-cupcakes"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "cheese", "chocolate", "cookie", "cream-cheese", "dessert", "vanilla"]
 source_url: "https://blimacake.com/starbucks-black-bottom-cupcakes/"
 wp_guid: "http://wordpress.blimacake.com/?p=597"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Chocolate Ganache (Peanut Butter Brownies)"
 slug: "peanut-butter-brownie-ganache"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["chocolate", "dessert", "peanut"]
 source_url: "https://blimacake.com/peanutbutter-brownies/"
 wp_guid: "http://wordpress.blimacake.com/?p=599"
 original_date: "2011-03-06"

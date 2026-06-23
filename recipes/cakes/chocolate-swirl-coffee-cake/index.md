@@ -3,7 +3,7 @@ title: "Chocolate Swirl Coffee Cake"
 slug: "chocolate-swirl-coffee-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "cinnamon", "coffee", "dessert", "pecan", "vanilla"]
 source_url: "https://blimacake.com/chocolate-swirl-coffee-cake/"
 wp_guid: "https://blimacake.com/?p=1852"
 original_date: "2012-10-13"

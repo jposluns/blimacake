@@ -3,7 +3,7 @@ title: "Maple-Pecan-Coconut Filling (Passover Pecan Bars)"
 slug: "passover-pecan-bars-filling"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["baked", "chocolate", "coconut", "dessert", "lemon", "maple", "pecan", "vanilla"]
 source_url: "https://blimacake.com/passover-pecan-bars/"
 wp_guid: "http://wordpress.blimacake.com/?p=1068"
 original_date: "2011-03-06"

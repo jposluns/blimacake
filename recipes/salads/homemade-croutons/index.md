@@ -3,7 +3,7 @@ title: "Homemade croutons"
 slug: "homemade-croutons"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["baked", "cheese", "garlic", "salad"]
 source_url: "https://blimacake.com/homemade-croutons/"
 wp_guid: "https://blimacake.com/?p=4702"
 original_date: "2024-06-03"

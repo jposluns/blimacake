@@ -3,7 +3,7 @@ title: "Sour Cream Topping (Cheesecake)"
 slug: "sour-cream-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cheese", "dessert", "vanilla"]
 source_url: "https://blimacake.com/perfect-cheesecake/"
 wp_guid: "https://blimacake.com/?p=2521"
 original_date: "2015-10-18"

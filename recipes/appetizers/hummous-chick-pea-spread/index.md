@@ -3,7 +3,7 @@ title: "Hummus with Spicy Chickpeas"
 slug: "hummous-chick-pea-spread"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "chickpea", "garlic", "lemon"]
 source_url: "https://blimacake.com/hummous-chick-pea-spread/"
 wp_guid: "http://wordpress.blimacake.com/?p=58"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Berry Yogurt Pie"
 slug: "berry-yogurt-pie"
 author: "Blima Posluns"
 categories: ["Pies"]
-tags: []
+tags: ["baked", "blueberry", "cheese", "cream-cheese", "dessert", "honey", "pie", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/berry-yogurt-pie/"
 wp_guid: "https://blimacake.com/?p=2064"
 original_date: "2013-08-04"

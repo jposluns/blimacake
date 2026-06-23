@@ -3,7 +3,7 @@ title: "Hash Brown Potatoes"
 slug: "hash-brown-potatoes"
 author: "Blima Posluns"
 categories: ["Breakfast & Brunch"]
-tags: []
+tags: ["breakfast"]
 source_url: "https://blimacake.com/hash-brown-potatoes/"
 wp_guid: "https://blimacake.com/?p=2613"
 original_date: "2016-05-22"

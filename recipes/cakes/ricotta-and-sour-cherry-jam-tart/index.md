@@ -3,7 +3,7 @@ title: "Ricotta and Sour Cherry Jam Tart"
 slug: "ricotta-and-sour-cherry-jam-tart"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["almond", "baked", "cake", "cherry", "dessert", "lemon", "vanilla"]
 source_url: "https://blimacake.com/ricotta-and-sour-cherry-jam-tart/"
 wp_guid: "https://blimacake.com/?p=4866"
 original_date: "2025-12-16"

@@ -3,7 +3,7 @@ title: "Turkish Pide Breads"
 slug: "turkish-pide-breads"
 author: "Blima Posluns"
 categories: ["Breads"]
-tags: []
+tags: ["baked", "bread", "honey"]
 source_url: "https://blimacake.com/turkish-pide-breads/"
 wp_guid: "https://blimacake.com/?p=4869"
 original_date: "2025-12-16"

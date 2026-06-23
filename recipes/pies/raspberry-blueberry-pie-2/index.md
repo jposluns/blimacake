@@ -3,7 +3,7 @@ title: "Raspberry Blueberry Pie"
 slug: "raspberry-blueberry-pie-2"
 author: "Blima Posluns"
 categories: ["Pies"]
-tags: []
+tags: ["baked", "blueberry", "dessert", "lemon", "pie", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/raspberry-blueberry-pie-2/"
 wp_guid: "https://blimacake.com/?p=2309"
 original_date: "2014-07-21"

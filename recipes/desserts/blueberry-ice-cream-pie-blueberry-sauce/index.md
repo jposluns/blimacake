@@ -3,7 +3,7 @@ title: "Blueberry Sauce (Blueberry Ice Cream Pie)"
 slug: "blueberry-ice-cream-pie-blueberry-sauce"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["blueberry", "dessert", "lemon"]
 source_url: "https://blimacake.com/blueberry-ice-cream-pie/"
 wp_guid: "https://blimacake.com/?p=1439"
 original_date: "2011-06-19"

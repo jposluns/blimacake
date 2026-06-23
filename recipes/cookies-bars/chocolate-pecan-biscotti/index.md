@@ -3,7 +3,7 @@ title: "Chocolate Pecan Biscotti"
 slug: "chocolate-pecan-biscotti"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cookie", "dessert", "pecan", "vanilla"]
 source_url: "https://blimacake.com/chocolate-pecan-biscotti/"
 wp_guid: "http://wordpress.blimacake.com/?p=545"
 original_date: "2011-03-06"

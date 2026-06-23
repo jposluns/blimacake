@@ -3,7 +3,7 @@ title: "Basic New York-Style Pizza Dough"
 slug: "basic-new-york-style-pizza-dough"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "frozen"]
 source_url: "https://blimacake.com/basic-new-york-style-pizza-dough/"
 wp_guid: "https://blimacake.com/?p=4695"
 original_date: "2024-05-13"

@@ -3,7 +3,7 @@ title: "Roasted Garlic Bulbs"
 slug: "roasted-garlic-bulbs"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["baked", "garlic", "side-dish"]
 source_url: "https://blimacake.com/roasted-garlic-bulbs/"
 wp_guid: "http://wordpress.blimacake.com/?p=388"
 original_date: "2011-03-06"

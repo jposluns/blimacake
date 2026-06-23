@@ -3,7 +3,7 @@ title: "Pecan-Chocolate Streusel"
 slug: "best-coffee-cake-streusel"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["chocolate", "cinnamon", "dessert", "pecan"]
 source_url: "https://blimacake.com/best-coffee-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=329"
 original_date: "2011-03-06"

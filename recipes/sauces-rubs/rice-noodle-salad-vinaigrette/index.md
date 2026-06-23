@@ -3,7 +3,7 @@ title: "Mirin-Sesame-Lime Vinaigrette"
 slug: "rice-noodle-salad-vinaigrette"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["dressing", "lime"]
 source_url: "https://blimacake.com/rice-noodle-salad-with-avocado-mango-chile/"
 wp_guid: "https://blimacake.com/?p=2738"
 original_date: "2017-05-21"

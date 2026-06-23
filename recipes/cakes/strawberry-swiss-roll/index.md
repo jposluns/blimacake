@@ -3,7 +3,7 @@ title: "Strawberry Swiss Roll"
 slug: "strawberry-swiss-roll"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "dessert", "strawberry", "vanilla"]
 source_url: "https://blimacake.com/strawberry-swiss-roll/"
 wp_guid: "https://blimacake.com/?p=4575"
 original_date: "2023-06-04"

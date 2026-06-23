@@ -3,7 +3,7 @@ title: "Black-Bottom Cupcake Cream-Cheese Filling"
 slug: "starbucks-black-bottom-cupcakes-cream-cheese-filling"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cheese", "chocolate", "cream-cheese", "dessert"]
 source_url: "https://blimacake.com/starbucks-black-bottom-cupcakes/"
 wp_guid: "http://wordpress.blimacake.com/?p=597"
 original_date: "2011-03-06"

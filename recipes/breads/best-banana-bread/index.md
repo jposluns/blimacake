@@ -3,7 +3,7 @@ title: "Best Banana Bread"
 slug: "best-banana-bread"
 author: "Blima Posluns"
 categories: ["Breads"]
-tags: []
+tags: ["baked", "banana", "bread", "lemon"]
 source_url: "https://blimacake.com/best-banana-bread/"
 wp_guid: "http://wordpress.blimacake.com/?p=65"
 original_date: "2011-03-06"

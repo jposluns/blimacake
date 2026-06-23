@@ -3,7 +3,7 @@ title: "Honey-Lime-Cumin Vinaigrette"
 slug: "chopped-mexican-salad-vinaigrette"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["dressing", "garlic", "honey", "lime", "orange"]
 source_url: "https://blimacake.com/chopped-mexican-salad-with-roasted-peppers-corn-tomatoes-avocado/"
 wp_guid: "https://blimacake.com/?p=2727"
 original_date: "2017-04-01"

@@ -3,7 +3,7 @@ title: "Beef Barley & Mushroom Soup"
 slug: "beef-barley-mushroom-soup"
 author: "Blima Posluns"
 categories: ["Soups"]
-tags: []
+tags: ["barley", "beef", "chicken", "garlic", "mushroom", "soup"]
 source_url: "https://blimacake.com/beef-barley-mushroom-soup/"
 wp_guid: "https://blimacake.com/?p=2667"
 original_date: "2016-11-26"

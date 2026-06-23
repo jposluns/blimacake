@@ -3,7 +3,7 @@ title: "Oatmeal Cake with Broiled Icing"
 slug: "oatmeal-cake-with-broiled-icing"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "cinnamon", "coconut", "dessert", "oats", "pecan", "vanilla"]
 source_url: "https://blimacake.com/oatmeal-cake-with-broiled-icing/"
 wp_guid: "http://wordpress.blimacake.com/?p=153"
 original_date: "2011-03-06"

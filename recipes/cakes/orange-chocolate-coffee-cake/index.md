@@ -3,7 +3,7 @@ title: "Orange- Chocolate Coffee Cake"
 slug: "orange-chocolate-coffee-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["almond", "baked", "cake", "chocolate", "coffee", "dessert", "orange", "vanilla"]
 source_url: "https://blimacake.com/orange-chocolate-coffee-cake/"
 wp_guid: "https://blimacake.com/?p=2812"
 original_date: "2018-03-09"

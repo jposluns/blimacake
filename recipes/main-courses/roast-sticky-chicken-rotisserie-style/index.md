@@ -3,7 +3,7 @@ title: "Roast Sticky Chicken-Rotisserie Style"
 slug: "roast-sticky-chicken-rotisserie-style"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["baked", "chicken", "garlic", "main-course", "roasted"]
 source_url: "https://blimacake.com/roast-sticky-chicken-rotisserie-style/"
 wp_guid: "http://wordpress.blimacake.com/?p=558"
 original_date: "2011-03-06"

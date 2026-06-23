@@ -3,7 +3,7 @@ title: "Big Oatmeal Raisin Cookies"
 slug: "big-oatmeal-raison-cookies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "cookie", "dessert", "oats", "vanilla"]
 source_url: "https://blimacake.com/big-oatmeal-raison-cookies/"
 wp_guid: "https://blimacake.com/?p=2440"
 original_date: "2015-02-06"

@@ -3,7 +3,7 @@ title: "Challah Bread"
 slug: "chalah-bread"
 author: "Blima Posluns"
 categories: ["Breads"]
-tags: []
+tags: ["baked", "bread", "honey"]
 source_url: "https://blimacake.com/chalah-bread/"
 wp_guid: "https://blimacake.com/?p=1544"
 original_date: "2011-09-20"

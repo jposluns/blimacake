@@ -3,7 +3,7 @@ title: "Strawberry Cream Cake"
 slug: "strawberry-cream-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "dessert", "strawberry", "vanilla"]
 source_url: "https://blimacake.com/strawberry-cream-cake/"
 wp_guid: "https://blimacake.com/?p=3919"
 original_date: "2021-06-26"

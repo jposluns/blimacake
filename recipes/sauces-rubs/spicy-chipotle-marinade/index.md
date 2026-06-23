@@ -3,7 +3,7 @@ title: "Spicy Chipotle Marinade"
 slug: "spicy-chipotle-marinade"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "marinade"]
 source_url: "https://blimacake.com/spicy-chipotle-grilled-chicken/"
 wp_guid: "http://wordpress.blimacake.com/?p=647"
 original_date: "2011-03-06"

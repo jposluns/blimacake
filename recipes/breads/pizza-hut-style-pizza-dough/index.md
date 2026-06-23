@@ -3,7 +3,7 @@ title: "Pizza Hut Style Pizza Dough"
 slug: "pizza-hut-style-pizza-dough"
 author: "Blima Posluns"
 categories: ["Breads"]
-tags: []
+tags: ["baked", "bread", "garlic"]
 source_url: "https://blimacake.com/pizza-hut-style-pizza-dough/"
 wp_guid: "http://wordpress.blimacake.com/?p=92"
 original_date: "2011-03-06"

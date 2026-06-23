@@ -3,7 +3,7 @@ title: "Chicken with Forty Cloves of Garlic"
 slug: "chicken-with-forty-cloves-of-garlic"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "main-course"]
 source_url: "https://blimacake.com/chicken-with-forty-cloves-of-garlic/"
 wp_guid: "http://wordpress.blimacake.com/?p=496"
 original_date: "2011-03-06"

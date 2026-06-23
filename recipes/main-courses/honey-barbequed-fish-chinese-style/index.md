@@ -3,7 +3,7 @@ title: "Honey-Barbequed Fish - Chinese style"
 slug: "honey-barbequed-fish-chinese-style"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["garlic", "ginger", "grilled", "honey", "lime", "main-course", "salmon"]
 source_url: "https://blimacake.com/honey-barbequed-fish-chinese-style/"
 wp_guid: "http://wordpress.blimacake.com/?p=501"
 original_date: "2011-03-06"

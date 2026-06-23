@@ -3,7 +3,7 @@ title: "ROAST CHICKEN WITH VEGETABLES"
 slug: "roast-chicken-with-vegetables"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["chicken", "garlic", "passover", "roasted", "tomato"]
 source_url: "https://blimacake.com/roast-chicken-with-vegetables/"
 wp_guid: "http://wordpress.blimacake.com/?p=1036"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Passover Mushroom Schnitzel"
 slug: "passover-mushroom-schnitzel"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["garlic", "mushroom", "passover"]
 source_url: "https://blimacake.com/passover-mushroom-schnitzel/"
 wp_guid: "http://wordpress.blimacake.com/?p=1088"
 original_date: "2011-03-06"

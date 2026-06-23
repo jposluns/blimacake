@@ -3,7 +3,7 @@ title: "vegetable kugel"
 slug: "vegetable-kugel"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["baked", "passover"]
 source_url: "https://blimacake.com/vegetable-kugel/"
 wp_guid: "http://wordpress.blimacake.com/?p=1071"
 original_date: "2011-03-06"

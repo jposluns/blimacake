@@ -3,7 +3,7 @@ title: "Ginger &amp; Lemon Jam"
 slug: "ginger-lemon-jam"
 author: "Blima Posluns"
 categories: ["Breakfast & Brunch"]
-tags: []
+tags: ["breakfast", "ginger", "lemon"]
 source_url: "https://blimacake.com/ginger-lemon-jam/"
 wp_guid: "https://blimacake.com/?p=4761"
 original_date: "2025-02-08"

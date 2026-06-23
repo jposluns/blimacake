@@ -3,7 +3,7 @@ title: "Peppers and Portobella Mushroom Pizza"
 slug: "peppers-and-portobella-mushroom-pizza"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["baked", "cheese", "garlic", "main-course", "mushroom", "orange"]
 source_url: "https://blimacake.com/peppers-and-portobella-mushroom-pizza/"
 wp_guid: "https://blimacake.com/?p=2433"
 original_date: "2015-01-27"

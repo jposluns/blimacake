@@ -3,7 +3,7 @@ title: "Graham Wafer Crust"
 slug: "graham-wafer-crust"
 author: "Blima Posluns"
 categories: ["Pies"]
-tags: []
+tags: ["baked", "dessert", "pie"]
 source_url: "https://blimacake.com/graham-wafer-crust/"
 wp_guid: "http://wordpress.blimacake.com/?p=468"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Streusel Topping (Blueberry Lemon Crumble Cake)"
 slug: "blueberry-lemon-crumble-streusel"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["blueberry", "cinnamon", "dessert", "frozen", "lemon"]
 source_url: "https://blimacake.com/blueberry-lemon-crumble-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=304"
 original_date: "2011-03-06"

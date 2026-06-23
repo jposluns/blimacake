@@ -3,7 +3,7 @@ title: "Cinnamon-Pecan Sticky Bun Filling"
 slug: "sticky-bun-cinnamon-filling"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cinnamon", "dessert", "pecan", "walnut"]
 source_url: "https://blimacake.com/sticky-cinnamon-buns/"
 wp_guid: "https://blimacake.com/?p=2219"
 original_date: "2014-02-16"

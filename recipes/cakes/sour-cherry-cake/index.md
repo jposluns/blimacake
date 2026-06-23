@@ -3,7 +3,7 @@ title: "Sour Cherry Cake"
 slug: "sour-cherry-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "cherry", "dessert", "vanilla"]
 source_url: "https://blimacake.com/sour-cherry-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=137"
 original_date: "2011-03-06"

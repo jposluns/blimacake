@@ -3,7 +3,7 @@ title: "Lemon Dressing (Barley, Roasted Butternut & Grape Salad)"
 slug: "barley-grape-salad-lemon-dressing"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["barley", "butternut-squash", "dressing", "garlic", "lemon"]
 source_url: "https://blimacake.com/2413/"
 wp_guid: "https://blimacake.com/?p=2413"
 original_date: "2015-01-15"

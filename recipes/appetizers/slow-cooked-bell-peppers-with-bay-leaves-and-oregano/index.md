@@ -3,7 +3,7 @@ title: "Slow-Cooked Bell Peppers"
 slug: "slow-cooked-bell-peppers-with-bay-leaves-and-oregano"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "garlic", "roasted"]
 source_url: "https://blimacake.com/slow-cooked-bell-peppers-with-bay-leaves-and-oregano/"
 wp_guid: "https://blimacake.com/?p=3442"
 original_date: "2019-08-02"

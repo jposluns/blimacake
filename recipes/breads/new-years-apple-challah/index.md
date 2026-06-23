@@ -3,7 +3,7 @@ title: "New Year's Apple Challah"
 slug: "new-years-apple-challah"
 author: "Blima Posluns"
 categories: ["Breads"]
-tags: []
+tags: ["apple", "baked", "bread", "cinnamon", "lemon", "vanilla"]
 source_url: "https://blimacake.com/new-years-apple-challah/"
 wp_guid: "http://wordpress.blimacake.com/?p=84"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Easy Fried Rice"
 slug: "easy-fried-rice"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["garlic", "rice", "side-dish"]
 source_url: "https://blimacake.com/easy-fried-rice/"
 wp_guid: "https://blimacake.com/?p=4677"
 original_date: "2024-04-10"

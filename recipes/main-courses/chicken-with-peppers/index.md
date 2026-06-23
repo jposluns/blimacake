@@ -3,7 +3,7 @@ title: "Chicken With Peppers"
 slug: "chicken-with-peppers"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "main-course", "orange", "roasted", "tomato"]
 source_url: "https://blimacake.com/chicken-with-peppers/"
 wp_guid: "https://blimacake.com/?p=4917"
 original_date: "2026-04-02"

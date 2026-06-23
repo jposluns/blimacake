@@ -3,7 +3,7 @@ title: "Vanilla Rice Pudding with Dried Cranberries"
 slug: "vanilla-rice-pudding-with-dried-cranberries"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cranberry", "dessert", "rice", "vanilla"]
 source_url: "https://blimacake.com/vanilla-rice-pudding-with-dried-cranberries/"
 wp_guid: "http://wordpress.blimacake.com/?p=789"
 original_date: "2011-03-06"

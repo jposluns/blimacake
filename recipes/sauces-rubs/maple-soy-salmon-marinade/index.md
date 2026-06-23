@@ -3,7 +3,7 @@ title: "Maple-Soy Salmon Marinade"
 slug: "maple-soy-salmon-marinade"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["maple", "marinade", "salmon"]
 source_url: "https://blimacake.com/pepper-crusted-maple-glazed-salmon/"
 wp_guid: "http://wordpress.blimacake.com/?p=844"
 original_date: "2011-03-06"

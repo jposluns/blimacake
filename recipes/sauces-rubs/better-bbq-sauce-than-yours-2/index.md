@@ -3,7 +3,7 @@ title: "Better BBQ Sauce Than Yours # 2"
 slug: "better-bbq-sauce-than-yours-2"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["honey", "sauce"]
 source_url: "https://blimacake.com/better-bbq-sauce-than-yours-2/"
 wp_guid: "https://blimacake.com/?p=1712"
 original_date: "2012-04-24"

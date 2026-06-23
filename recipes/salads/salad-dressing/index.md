@@ -3,7 +3,7 @@ title: "Salad Dressing"
 slug: "salad-dressing"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["garlic", "honey", "maple", "salad"]
 source_url: "https://blimacake.com/salad-dressing/"
 wp_guid: "https://blimacake.com/?p=4834"
 original_date: "2025-09-11"

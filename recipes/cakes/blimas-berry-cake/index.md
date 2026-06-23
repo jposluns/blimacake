@@ -3,7 +3,7 @@ title: "Blima's Berry Cake"
 slug: "blimas-berry-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "blueberry", "cake", "dessert", "lemon", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/blimas-berry-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=294"
 original_date: "2011-03-06"

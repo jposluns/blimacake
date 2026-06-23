@@ -3,7 +3,7 @@ title: "Prune Cake"
 slug: "prune-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "dessert", "honey", "vanilla", "walnut"]
 source_url: "https://blimacake.com/prune-cake/"
 wp_guid: "https://blimacake.com/?p=2715"
 original_date: "2017-03-01"

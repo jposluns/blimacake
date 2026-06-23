@@ -3,7 +3,7 @@ title: "Black Bean Stir-Fry Sauce"
 slug: "black-bean-stir-fry-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["bean", "chicken", "sauce"]
 source_url: "https://blimacake.com/beef-with-peppers-and-black-bean-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=574"
 original_date: "2011-03-06"

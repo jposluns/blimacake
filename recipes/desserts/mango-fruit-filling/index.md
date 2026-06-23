@@ -3,7 +3,7 @@ title: "Mango Fruit Filling"
 slug: "mango-fruit-filling"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["baked", "dessert", "ginger", "lime", "mango"]
 source_url: "https://blimacake.com/mango-swirl-cheesecake/"
 wp_guid: "http://wordpress.blimacake.com/?p=245"
 original_date: "2011-03-06"

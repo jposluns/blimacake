@@ -3,7 +3,7 @@ title: "Chocolate Biscotti"
 slug: "chocolate-biscotti"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "chocolate", "coffee", "cookie", "dessert", "vanilla"]
 source_url: "https://blimacake.com/chocolate-biscotti/"
 wp_guid: "https://blimacake.com/?p=2602"
 original_date: "2016-05-05"

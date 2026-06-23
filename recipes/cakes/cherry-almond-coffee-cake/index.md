@@ -3,7 +3,7 @@ title: "Cherry-Almond Coffee Cake"
 slug: "cherry-almond-coffee-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["almond", "baked", "cake", "cherry", "coffee", "dessert", "vanilla"]
 source_url: "https://blimacake.com/cherry-almond-coffee-cake/"
 wp_guid: "https://blimacake.com/?p=1909"
 original_date: "2012-12-08"

@@ -3,7 +3,7 @@ title: "Cream Cheese Filling (Blueberry Cake)"
 slug: "blueberry-cake-cream-cheese-filling"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["blueberry", "cheese", "cream-cheese", "dessert", "vanilla"]
 source_url: "https://blimacake.com/blueberry-cream-cheese-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=177"
 original_date: "2011-03-06"

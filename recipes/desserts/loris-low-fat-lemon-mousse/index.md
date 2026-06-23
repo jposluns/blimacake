@@ -3,7 +3,7 @@ title: "Low Fat Lemon Mousse"
 slug: "loris-low-fat-lemon-mousse"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["baked", "dessert", "lemon", "orange"]
 source_url: "https://blimacake.com/loris-low-fat-lemon-mousse/"
 wp_guid: "http://wordpress.blimacake.com/?p=807"
 original_date: "2011-03-06"

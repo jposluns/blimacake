@@ -3,7 +3,7 @@ title: "Barley and Vegetable"
 slug: "barley-and-vegetable"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["barley", "chicken", "garlic", "side-dish"]
 source_url: "https://blimacake.com/barley-and-vegetable/"
 wp_guid: "https://blimacake.com/?p=1323"
 original_date: "2011-03-22"

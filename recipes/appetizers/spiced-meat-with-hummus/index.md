@@ -3,7 +3,7 @@ title: "SPICED MEAT With HUMMUS"
 slug: "spiced-meat-with-hummus"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "beef", "chicken", "garlic", "lemon", "tomato"]
 source_url: "https://blimacake.com/spiced-meat-with-hummus/"
 wp_guid: "https://blimacake.com/?p=3751"
 original_date: "2020-02-28"

@@ -3,7 +3,7 @@ title: "Spinach Pesto"
 slug: "spinach-pesto"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["cheese", "garlic", "sauce", "walnut"]
 source_url: "https://blimacake.com/spinach-pesto-with-cherry-tomatoes-and-feta-cheese/"
 wp_guid: "https://blimacake.com/?p=2474"
 original_date: "2015-05-25"

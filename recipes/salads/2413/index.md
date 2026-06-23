@@ -3,7 +3,7 @@ title: "Barley, Roasted Butternut & Grape Salad."
 slug: "2413"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["barley", "butternut-squash", "garlic", "lemon", "pecan", "roasted", "salad"]
 source_url: "https://blimacake.com/2413/"
 wp_guid: "https://blimacake.com/?p=2413"
 original_date: "2015-01-15"

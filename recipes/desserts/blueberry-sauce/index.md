@@ -3,7 +3,7 @@ title: "Blueberry Sauce"
 slug: "blueberry-sauce"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["bean", "blueberry", "dessert", "lemon", "vanilla"]
 source_url: "https://blimacake.com/blueberry-lemon-crumble-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=304"
 original_date: "2011-03-06"

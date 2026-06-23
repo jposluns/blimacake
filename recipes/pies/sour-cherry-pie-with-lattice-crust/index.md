@@ -3,7 +3,7 @@ title: "Sour Cherry Pie with Lattice Crust"
 slug: "sour-cherry-pie-with-lattice-crust"
 author: "Blima Posluns"
 categories: ["Pies"]
-tags: []
+tags: ["baked", "cherry", "dessert", "lemon", "pie", "vanilla"]
 source_url: "https://blimacake.com/sour-cherry-pie-with-lattice-crust/"
 wp_guid: "https://blimacake.com/?p=2046"
 original_date: "2013-07-06"

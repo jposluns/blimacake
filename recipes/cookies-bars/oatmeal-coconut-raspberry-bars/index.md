@@ -3,7 +3,7 @@ title: "OATMEAL COCONUT RASPBERRY BARS"
 slug: "oatmeal-coconut-raspberry-bars"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "coconut", "cookie", "dessert", "oats", "raspberry"]
 source_url: "https://blimacake.com/oatmeal-coconut-raspberry-bars/"
 wp_guid: "http://wordpress.blimacake.com/?p=697"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Salmon with Capers and Dill"
 slug: "salmon-with-capers-and-dill"
 author: "Blima Posluns"
 categories: ["Seafood"]
-tags: []
+tags: ["garlic", "lemon", "main-course", "salmon", "seafood"]
 source_url: "https://blimacake.com/salmon-with-capers-and-dill/"
 wp_guid: "https://blimacake.com/?p=2749"
 original_date: "2017-06-18"

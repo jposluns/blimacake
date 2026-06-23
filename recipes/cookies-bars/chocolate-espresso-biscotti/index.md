@@ -3,7 +3,7 @@ title: "Chocolate Espresso Biscotti"
 slug: "chocolate-espresso-biscotti"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "coffee", "cookie", "dessert", "pecan", "walnut"]
 source_url: "https://blimacake.com/chocolate-espresso-biscotti/"
 wp_guid: "https://blimacake.com/?p=2794"
 original_date: "2018-01-23"

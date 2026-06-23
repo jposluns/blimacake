@@ -3,7 +3,7 @@ title: "Kit Kat Cake"
 slug: "kit-kat-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["cake", "chocolate", "dessert"]
 source_url: "https://blimacake.com/kit-kat-cake/"
 wp_guid: "https://blimacake.com/?p=3339"
 original_date: "2019-02-19"

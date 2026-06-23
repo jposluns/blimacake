@@ -3,7 +3,7 @@ title: "Espresso Pecan Chocolate Chip Cookies"
 slug: "espresso-pecan-chocolate-chip-cookies-adults-onlywink"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "coffee", "cookie", "dessert", "pecan", "vanilla"]
 source_url: "https://blimacake.com/espresso-pecan-chocolate-chip-cookies-adults-onlywink/"
 wp_guid: "http://wordpress.blimacake.com/?p=569"
 original_date: "2011-03-06"

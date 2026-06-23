@@ -3,7 +3,7 @@ title: "Rice Pilaf With Raisins and Almonds"
 slug: "rice-pilaf-with-raisins-and-almonds"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["almond", "chicken", "rice", "side-dish"]
 source_url: "https://blimacake.com/rice-pilaf-with-raisins-and-almonds/"
 wp_guid: "https://blimacake.com/?p=2532"
 original_date: "2015-11-07"

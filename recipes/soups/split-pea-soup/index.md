@@ -3,7 +3,7 @@ title: "Split Pea Soup"
 slug: "split-pea-soup"
 author: "Blima Posluns"
 categories: ["Soups"]
-tags: []
+tags: ["chicken", "garlic", "soup"]
 source_url: "https://blimacake.com/split-pea-soup/"
 wp_guid: "http://wordpress.blimacake.com/?p=265"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Caramelized Almond Cake"
 slug: "caramelized-almond-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["almond", "baked", "cake", "caramel", "dessert", "lemon", "vanilla"]
 source_url: "https://blimacake.com/caramelized-almond-cake/"
 wp_guid: "https://blimacake.com/?p=2689"
 original_date: "2017-01-04"

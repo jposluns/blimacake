@@ -3,7 +3,7 @@ title: "Couscous and Lentil Salad"
 slug: "couscous-and-lentil-salad"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["cherry", "garlic", "lemon", "lentil", "salad", "tomato"]
 source_url: "https://blimacake.com/couscous-and-lentil-salad/"
 wp_guid: "https://blimacake.com/?p=2405"
 original_date: "2015-01-09"

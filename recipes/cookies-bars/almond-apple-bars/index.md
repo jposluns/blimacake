@@ -3,7 +3,7 @@ title: "Almond Apple Bars"
 slug: "almond-apple-bars"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "apple", "baked", "bar", "cheese", "cookie", "cream-cheese", "dessert", "lemon", "vanilla"]
 source_url: "https://blimacake.com/almond-apple-bars/"
 wp_guid: "http://wordpress.blimacake.com/?p=537"
 original_date: "2011-03-06"

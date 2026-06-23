@@ -3,7 +3,7 @@ title: "Super Coleslaw Hot Marinade"
 slug: "super-coleslaw-marinade"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["marinade"]
 source_url: "https://blimacake.com/super-coleslaw/"
 wp_guid: "https://blimacake.com/?p=4717"
 original_date: "2024-08-30"

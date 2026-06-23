@@ -3,7 +3,7 @@ title: "MUSHROOM BARLEY RISOTTO"
 slug: "mushroom-barley-risotto"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["barley", "chicken", "garlic", "mushroom", "side-dish"]
 source_url: "https://blimacake.com/mushroom-barley-risotto/"
 wp_guid: "http://wordpress.blimacake.com/?p=410"
 original_date: "2011-03-06"

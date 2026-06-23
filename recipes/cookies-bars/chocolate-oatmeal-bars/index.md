@@ -3,7 +3,7 @@ title: "Chocolate Oatmeal  Bars"
 slug: "chocolate-oatmeal-bars"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cinnamon", "cookie", "dessert", "oats", "peanut", "vanilla"]
 source_url: "https://blimacake.com/chocolate-oatmeal-bars/"
 wp_guid: "https://blimacake.com/?p=2356"
 original_date: "2014-10-09"

@@ -3,7 +3,7 @@ title: "Quinoa Tabouleh"
 slug: "quinoa-tabouleh"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "lemon", "quinoa", "tomato"]
 source_url: "https://blimacake.com/quinoa-tabouleh/"
 wp_guid: "https://blimacake.com/?p=4011"
 original_date: "2022-04-15"

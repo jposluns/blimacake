@@ -3,7 +3,7 @@ title: "Sweet and Tangy BBQ Sauce"
 slug: "sweet-and-tangy-bbq-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["baked", "maple", "sauce"]
 source_url: "https://blimacake.com/sweet-and-tangy-bbq-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=869"
 original_date: "2011-03-06"

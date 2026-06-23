@@ -3,7 +3,7 @@ title: "SOUR CHERRY CRISP"
 slug: "sour-cherry-crisp"
 author: "Blima Posluns"
 categories: ["Pies"]
-tags: []
+tags: ["baked", "cherry", "cinnamon", "dessert", "ginger", "oats", "pecan", "pie", "walnut"]
 source_url: "https://blimacake.com/sour-cherry-crisp/"
 wp_guid: "http://wordpress.blimacake.com/?p=408"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Apple Spice Cake"
 slug: "apple-spice-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["apple", "baked", "cake", "cinnamon", "dessert", "ginger", "pecan"]
 source_url: "https://blimacake.com/apple-spice-cake/"
 wp_guid: "https://blimacake.com/?p=2767"
 original_date: "2017-08-26"

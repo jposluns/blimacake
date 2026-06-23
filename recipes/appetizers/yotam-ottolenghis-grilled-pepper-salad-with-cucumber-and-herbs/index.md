@@ -3,7 +3,7 @@ title: "Yotam Ottolenghi’s grilled pepper salad with cucumber and herbs."
 slug: "yotam-ottolenghis-grilled-pepper-salad-with-cucumber-and-herbs"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "garlic", "lemon", "roasted", "tomato"]
 source_url: "https://blimacake.com/yotam-ottolenghis-grilled-pepper-salad-with-cucumber-and-herbs/"
 wp_guid: "https://blimacake.com/?p=3356"
 original_date: "2019-03-02"

@@ -3,7 +3,7 @@ title: "Chocolate Chunk Cookies ( Everyones Favorite)"
 slug: "chocolate-chunk-cookies-everyones-favorite"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["bar", "chocolate", "cookie", "dessert", "oats", "pecan", "vanilla"]
 source_url: "https://blimacake.com/chocolate-chunk-cookies-everyones-favorite/"
 wp_guid: "http://wordpress.blimacake.com/?p=562"
 original_date: "2011-03-06"

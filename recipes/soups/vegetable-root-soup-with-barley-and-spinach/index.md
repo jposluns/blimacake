@@ -3,7 +3,7 @@ title: "Vegetable Root Soup with Barley and Spinach"
 slug: "vegetable-root-soup-with-barley-and-spinach"
 author: "Blima Posluns"
 categories: ["Soups"]
-tags: []
+tags: ["barley", "garlic", "soup"]
 source_url: "https://blimacake.com/vegetable-root-soup-with-barley-and-spinach/"
 wp_guid: "https://blimacake.com/?p=2235"
 original_date: "2014-03-18"

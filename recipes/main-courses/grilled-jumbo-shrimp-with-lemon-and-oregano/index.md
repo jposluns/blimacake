@@ -3,7 +3,7 @@ title: "GRILLED JUMBO SHRIMP WITH LEMON AND OREGANO"
 slug: "grilled-jumbo-shrimp-with-lemon-and-oregano"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["garlic", "grilled", "lemon", "main-course"]
 source_url: "https://blimacake.com/grilled-jumbo-shrimp-with-lemon-and-oregano/"
 wp_guid: "http://wordpress.blimacake.com/?p=740"
 original_date: "2011-03-06"

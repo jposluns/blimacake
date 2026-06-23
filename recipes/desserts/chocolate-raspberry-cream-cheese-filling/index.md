@@ -3,7 +3,7 @@ title: "Chocolate Chip Cream Cheese Filling"
 slug: "chocolate-raspberry-cream-cheese-filling"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cheese", "chocolate", "cream-cheese", "dessert", "vanilla"]
 source_url: "https://blimacake.com/heavenly-chocolate-raspberry-bundt-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=201"
 original_date: "2011-03-06"

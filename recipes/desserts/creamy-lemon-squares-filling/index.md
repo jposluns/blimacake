@@ -3,7 +3,7 @@ title: "Creamy Lemon Squares Filling"
 slug: "creamy-lemon-squares-filling"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cheese", "cream-cheese", "dessert", "lemon"]
 source_url: "https://blimacake.com/creamy-lemon-squares/"
 wp_guid: "https://blimacake.com/?p=1811"
 original_date: "2012-09-07"

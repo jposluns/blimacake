@@ -3,7 +3,7 @@ title: "Sesame Salmon Spice Rub"
 slug: "sesame-salmon-spice-rub"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["rub", "salmon"]
 source_url: "https://blimacake.com/sesame-salmon/"
 wp_guid: "http://wordpress.blimacake.com/?p=492"
 original_date: "2011-03-06"

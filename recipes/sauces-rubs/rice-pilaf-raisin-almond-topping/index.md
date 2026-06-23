@@ -3,7 +3,7 @@ title: "Buttered Raisin & Almond Topping (Rice Pilaf)"
 slug: "rice-pilaf-raisin-almond-topping"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["almond", "rice", "topping"]
 source_url: "https://blimacake.com/rice-pilaf-with-raisins-and-almonds/"
 wp_guid: "https://blimacake.com/?p=2532"
 original_date: "2015-11-07"

@@ -3,7 +3,7 @@ title: "Vegetable & Mushroom  Barley Soup"
 slug: "vegetable-mushroom-barley-soup"
 author: "Blima Posluns"
 categories: ["Soups"]
-tags: []
+tags: ["barley", "bean", "mushroom", "soup", "tomato"]
 source_url: "https://blimacake.com/vegetable-mushroom-barley-soup/"
 wp_guid: "https://blimacake.com/?p=1580"
 original_date: "2011-10-25"
