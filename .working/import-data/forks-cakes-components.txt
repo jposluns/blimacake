@@ -1,0 +1,796 @@
+@@chocolate-fudge-frosting
+.dir: desserts
+.catname: Desserts
+.title: Chocolate Fudge Frosting
+.source_of: 1476
+.kind: frosting
+.rights: adapted|Rose Levy Beranbaum, The Cake Bible|
+.ings
+3 ounces unsweetened chocolate, coarsely chopped
+1/2 cup unsalted butter, room temperature
+1 cup confectioners (powdered or icing) sugar, sifted
+1 teaspoon pure vanilla extract
+.steps
+Chocolate Fudge Frosting: Melt the chocolate in a heatproof bowl placed over a saucepan of simmering water (or in the microwave). Remove from heat and let cool to room temperature.
+In the bowl of your electric mixer, or with a hand mixer, beat the butter until smooth and creamy (about 1 minute). Add the sugar and beat until it is light and fluffy (about 2 minutes). Beat in the vanilla extract. Add the melted chocolate and beat on low speed until incorporated. Increase the speed to medium-high and beat until frosting is smooth and creamy and of spreading consistency (about 2 -3 minutes). Frost the top and sides of the cake.  Can be stored at room temperature or in the refrigerator for several days.
+
+@@honey-sauce
+.dir: desserts
+.catname: Desserts
+.title: Honey Sauce (for Apple Cake)
+.source_of: apple-cake-with-honey-sauce
+.kind: sauce
+.rights: original||
+.ings
+1 cup honey
+1 cup apple juice or cider
+.steps
+For the honey sauce: In a medium saucepan over medium-high heat, combine the honey and apple juice or cider and bring to a boil. Stirring constantly, continue boiling until the mixture thickens, 1 to 2 minutes. For a thicker sauce, reduce the heat to low and cook, stirring, a few minutes more, until it reaches the desired consistency.
+
+@@apple-crumb-cake-crumb-topping
+.dir: desserts
+.catname: Desserts
+.title: Apple Crumb Cake Crumb Topping
+.source_of: apple-crumb-cake
+.kind: crumb topping
+.rights: original||
+.ings
+1/2 cup  unsalted butter, melted
+1/3 cup  light or dark brown sugar
+1/3 cup  granulated sugar
+1 teaspoon ground cinnamon
+1/4 teaspoon kosher salt
+1 1/3 cups all-purpose flour
+.steps
+Make crumbs: Whisk butter, sugars, cinnamon, and salt together until evenly mixed. Add flour and mix until it disappears. It’s going to be very thick; set it it aside.
+
+@@brown-sugar-glaze
+.dir: desserts
+.catname: Desserts
+.title: Brown Sugar Glaze
+.source_of: apple-spice-cake-with-brown-sugar-glaze
+.kind: glaze
+.rights: original||
+.ings
+1/2 cup (packed) golden brown sugar
+1/4 cup (1/2 stick) unsalted butter
+1/4 cup whipping cream
+1/2 teaspoon vanilla extract
+1/2 teaspoon fresh lemon juice
+1/4 teaspoon salt
+.steps
+Meanwhile, prepare glaze: Stir all ingredients in small nonstick skillet over medium-high heat until sugar dissolves and mixture comes to boil. Reduce heat to medium; whisk until glaze is smooth, about 1 minute. Remove from heat. Invert cake onto rack set over baking sheet. Using small skewer, pierce holes all over top of warm cake. Pour glaze over top, allowing it to be absorbed before adding more. Cool cake 30 minutes. Serve warm or at room temperature
+
+@@berry-buttermilk-crumb-topping
+.dir: desserts
+.catname: Desserts
+.title: Crumb Topping (Berry Buttermilk Cake)
+.source_of: berry-buttermilk-cake
+.kind: crumb topping
+.rights: original||
+.ings
+1/2 cup  all-purpose flour
+1/3 cup firmly packed light brown sugar
+1/4 tsp. kosher salt
+1/4 cup unsalted butter, chilled
+.steps
+Mix the flour, brown sugar, and salt in a medium bowl. Cut the butter into chunks and add to the dry mixture. Rub the flour and butter between your fingers until the mixture just comes together and has a nice crumbly texture.
+
+@@blueberry-buckle-streusel
+.dir: desserts
+.catname: Desserts
+.title: Streusel Topping (Blueberry Buckle)
+.source_of: best-blueberry-buckle
+.kind: streusel
+.rights: original||
+.ings
+1/2 cup unbleached all-purpose flour
+1/2 cup light brown sugar
+1 pinch table salt
+4 tablespoons unsalted butter, cut into 8 pieces, softened but still cool (1/2 stick)
+.steps
+In standing mixer fitted with flat beater, combine flour, sugars, and salt on low speed until well combined and no large brown sugar lumps remain, about 45 seconds.
+Add butter and mix on low until mixture resembles wet sand and no large butter pieces remain, about 2 1/2 minutes.
+Transfer streusel to small bowl and set aside.
+
+@@best-coffee-cake-streusel
+.dir: desserts
+.catname: Desserts
+.title: Pecan-Chocolate Streusel
+.source_of: best-coffee-cake
+.kind: streusel
+.rights: original||
+.ings
+1 cup (packed) golden brown sugar
+1 tablespoon ground cinnamon
+6 tablespoons (3/4 stick) chilled salted butter, diced
+1  cups coarsely chopped pecans
+1 cup  semisweet chocolate chips
+.steps
+For streusel: Whisk brown sugar and cinnamon in medium bowl to blend. Add butter and rub in with fingertips until mixture holds together in small, moist clumps. Mix in pecans and chocolate chips. (Can be made up to 3 days ahead. Cover and refrigerate.)
+
+@@blimas-berry-cake-lemon-glaze
+.dir: desserts
+.catname: Desserts
+.title: Lemon Glaze (Blima's Berry Cake)
+.source_of: blimas-berry-cake
+.kind: glaze
+.rights: original||
+.ings
+1/3 cup fresh lemon juice
+1/2 cup sugar
+.steps
+For syrup, stir lemon juice and sugar in a small saucepot over medium heat until sugar is dissolved. As soon as cake comes out of the oven, pierce holes in it with a skewer and brush with half of the syrup. Allow cake to cool for 20 minutes, then turn it out onto a plate. Poke top of cake with more holes and brush with remaining syrup. Allow to cool before slicing
+
+@@blueberry-cake-cream-cheese-filling
+.dir: desserts
+.catname: Desserts
+.title: Cream Cheese Filling (Blueberry Cake)
+.source_of: blueberry-cream-cheese-cake
+.kind: filling
+.rights: original||
+.ings
+8 oz cream cheese, room temperature
+1/4 cup sugar
+1 tsp vanilla extract
+1 egg
+.steps
+Beat cream cheese until very smooth. Gradually add sugar, scraping the sides of the mixing bowl well. Add vanilla and blend. Add egg and mix well.
+
+@@blueberry-cream-cheese-cake-streusel
+.dir: desserts
+.catname: Desserts
+.title: Streusel (Blueberry Cream Cheese Cake)
+.source_of: blueberry-cream-cheese-cake
+.kind: streusel
+.rights: original||
+.ings
+1/3 cup sugar
+1/3 cup flour
+1/2 tsp cinnamon
+3 tbsp unsalted butter
+.steps
+In small bowl blend sugar, flour and cinnamon. Cut in butter with your fingers until crumbly and no large bits of butter are visible.
+
+@@blueberry-lemon-crumble-streusel
+.dir: desserts
+.catname: Desserts
+.title: Streusel Topping (Blueberry Lemon Crumble Cake)
+.source_of: blueberry-lemon-crumble-cake
+.kind: streusel
+.rights: original||
+.ings
+1/4 cup white sugar
+1/4 cup brown sugar
+1 cup all-purpose flour
+1 1/2 teaspoons cinnamon
+1/2 cup unsalted butter, chilled
+.steps
+For Streusel: Combine sugars, flour and cinnamon in a bowl. Cut in chilled butter with a pastry blender until mixture resembles coarse crumbs. You can also use an electric mixer with a paddle attachment. *You will have some extra streusel--keep in freezer for quick fruit tart another day!*
+
+@@blueberry-sauce
+.dir: desserts
+.catname: Desserts
+.title: Blueberry Sauce
+.source_of: blueberry-lemon-crumble-cake
+.kind: sauce
+.rights: original||
+.ings
+2 cups blueberries
+1/2 cup granulated sugar
+1 tablespoon cornstarch
+1/2 vanilla bean, seeded
+2 teaspoons lemon juice
+.steps
+Sauce: In a saucepan over medium low heat add blueberries, sugar mixed with cornstarch, vanilla bean seeds and lemon juice. Heat to a boil, stirring occasionally. Cool completely. Serve with cake, over ice cream
+
+@@caramelized-almond-topping
+.dir: desserts
+.catname: Desserts
+.title: Caramelized Almond Topping
+.source_of: caramelized-almond-cake
+.kind: topping
+.rights: adapted|David Lebovitz|
+.ings
+1 1/2 cups  sliced almonds, lightly toasted
+8 tablespoons (4 ounces), unsalted butter, cubed, at room temperature
+2/3 cup, packed light brown sugar
+1/4 cup  whole milk
+1/2 teaspoon vanilla extract
+1/2 teaspoon salt
+.steps
+While the cake is baking, make the caramel-almond topping by melting the butter in the saucepan along with the brown sugar, milk, vanilla, and salt. Bring the mixture to a boil and cook for 2 minutes, or sooner, until it starts to thicken. Remove from heat and stir in the toasted almonds.
+
+@@cherry-coffee-cake-topping
+.dir: desserts
+.catname: Desserts
+.title: Pecan Crumb Topping (Cherry Coffee Cake)
+.source_of: cherry-coffee-cake
+.kind: topping
+.rights: original||
+.ings
+1/4 cup all-purpose flour
+1/4 cup sugar
+1/4 cup chopped pecans
+1 teaspoon ground cinnamon
+3 tablespoons Butter
+.steps
+Stir together 1/4 cup flour, 1/4 cup sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown.
+
+@@chocolate-cream-filling
+.dir: desserts
+.catname: Desserts
+.title: Chocolate Cream Filling
+.source_of: chocolate-cream-squares
+.kind: filling
+.rights: original||
+.ings
+6 ounces bittersweet chocolate, cut into 1/2-inch pieces
+2 tablespoons unsalted butter
+2 tablespoons water
+1 1/2 cups heavy cream
+3 tablespoons confectioners' sugar
+1 teaspoon pure vanilla extract
+.steps
+In a small saucepan, combine the chocolate with the butter and water. Cook over very low heat, stirring constantly, until melted and shiny. Scrape into a bowl and let cool. Using an electric mixer, beat the cream with the confectioners' sugar and vanilla until firm. Using a rubber spatula, fold in the cooled chocolate.
+
+@@chocolate-cream-squares-glaze
+.dir: desserts
+.catname: Desserts
+.title: Chocolate Glaze (Chocolate Cream Squares)
+.source_of: chocolate-cream-squares
+.kind: glaze
+.rights: original||
+.notes: The method refers to "the shortening" while the ingredient list specifies "1 tablespoon butter"; preserved verbatim from the source.
+.ings
+1 tablespoon butter
+1/4 cup granulated sugar
+1/3 cup water
+4 ounces bittersweet chocolate, cut into 1/2-inch pieces
+1 ounce unsweetened chocolate, finely chopped
+1 teaspoon pure vanilla extract
+.steps
+In a small saucepan, combine the shortening with the granulated sugar and water and bring to a simmer. Off the heat, add the bittersweet and unsweetened chocolate and let stand until melted, 2 minutes. Whisk in the vanilla. Let the glaze cool until slightly thickened, about 30 minutes.
+
+@@caramel-nut-topping
+.dir: desserts
+.catname: Desserts
+.title: Caramel Nut Topping (Upside-Down Cake)
+.source_of: chocolate-nut-upside-down-cake
+.kind: topping
+.rights: original||
+.ings
+3/4 cup packed dark brown sugar
+2-1/2 oz. (5 Tbs.) unsalted butter
+3 Tbs. water
+1-1/4 cups toasted assorted unsalted nuts (see note above)
+.steps
+In a small saucepan, combine the brown sugar, butter, and water. Cook over medium heat, stirring often, until the butter is melted and the mixture is smooth. Bring to a boil and pour into the prepared pan, swirling to coat the bottom evenly. Scatter in the nuts evenly and gently press them in.
+
+@@chocolate-ripple-filling
+.dir: desserts
+.catname: Desserts
+.title: Cinnamon-Cocoa Ripple Filling
+.source_of: chocolate-ripple-orange-cake
+.kind: filling
+.rights: original||
+.ings
+1/3 cup sugar
+2 tablespoons baking cocoa
+2-3 teaspoons cinnamon
+.steps
+Spoon 1/3 of the batter in a  bundt pan that is sprayed with Pam, alternated with the cinnamon mixture, marble gently with a knife.
+
+@@chocolate-ripple-orange-glaze
+.dir: desserts
+.catname: Desserts
+.title: Orange Glaze (Chocolate Ripple Cake)
+.source_of: chocolate-ripple-orange-cake
+.kind: glaze
+.rights: original||
+.ings
+1/3 cup concentrated orange juice
+1/3 cup sugar
+.steps
+brush on glaze while warm.
+
+@@chocolate-streusel-filling-and-topping
+.dir: desserts
+.catname: Desserts
+.title: Chocolate Streusel Filling and Topping
+.source_of: chocolate-swirl-coffee-cake
+.kind: streusel
+.rights: original||
+.ings
+1/2 cup firmly packed light brown sugar
+1 cup pecans
+1 teaspoon ground cinnamon
+2 oz bitter sweet chocolate chopped or 1/4 cup chocolate chips
+1/4 cup  flour
+1/4 cup unsweetened cocoa powder
+4 tablespoons unsalted butter
+.steps
+Place sugar, pecans and cinnamon in food processor. Cover and pulse until nuts are coarsely chopped. Transfer 3/4 cup of mixture to small bowl and stir in chocolate for filling. To remaining mixture in food processor add flour, cocoa powder and butter and pulse until mixture is crumbly for topping.
+
+@@cloud-cake-whipped-cream
+.dir: desserts
+.catname: Desserts
+.title: Whipped Cream (Cloud Cake)
+.source_of: cloud-cake
+.kind: whipped cream
+.rights: adapted|Richard Sax|
+.ings
+1 1/2 cups  heavy cream, very cold
+3 tablespoons confectioners’ sugar
+1 teaspoon pure vanilla extract
+Unsweetened cocoa powder and/or bittersweet chocolate shavings, for topping
+.steps
+To make the whipped cream, whip the cream, confectioners’ sugar, and vanilla in a large bowl with a handheld mixer until billowy, soft—not stiff—peaks form.
+
+@@lemon-sugar-almond-topping
+.dir: desserts
+.catname: Desserts
+.title: Lemon-Sugar Almond Topping
+.source_of: coffee-cake-with-lemon-cream-cheese-filling
+.kind: topping
+.rights: original||
+.ings
+1/3 cup ( granulated sugar
+1 1/2 teaspoons finely grated zest from 1 lemon
+2/3 cup sliced almonds
+.steps
+For the Topping: Adjust oven rack to lower-middle position and heat oven to 350 degrees. Stir together sugar and lemon zest in small bowl until combined. Stir in almonds; set aside.
+
+@@lemon-cream-cheese-filling
+.dir: desserts
+.catname: Desserts
+.title: Lemon-Cream Cheese Filling
+.source_of: coffee-cake-with-lemon-cream-cheese-filling
+.kind: filling
+.rights: original||
+.ings
+6 ounces cream cheese, softened
+4 tablespoons confectioners’ sugar
+1 tablespoon juice from one lemon
+.steps
+For the Filling: In medium bowl, stir softened cream cheese, confectioners’ sugar, and lemon juice until smooth; set aside.
+
+@@coffee-cake-walnut-filling
+.dir: desserts
+.catname: Desserts
+.title: Walnut-Raisin Filling (Coffee Cake)
+.source_of: coffee-cake
+.kind: filling
+.rights: original||
+.ings
+3/4 cup dark brown sugar
+1 Tablespoon cinnamon
+1 Tablespoon cocoa
+3 Tablespoons raisons processed fine
+1 cup toasted walnuts, processed to a fine flour
+.steps
+To make the filling: Combine the brown sugar, cinnamon, and cocoa in a small bowl. Mix thoroughly. Stir in ground nuts and raisons. Set aside.
+
+@@cranberry-orange-glaze
+.dir: desserts
+.catname: Desserts
+.title: Orange Glaze (Cranberry-Orange Coffee Cake)
+.source_of: cranberry-orange-coffee-cake
+.kind: glaze
+.rights: original||
+.ings
+1 cup confectioners' sugar
+1-1/2 Tablespoons orange juice
+.steps
+When cake is cool, whisk together confectioners' sugar and juice until glaze is smooth and has desired consistency (add more juice or sugar if too thick or thin). Drizzle glaze over cake. Let stand until glaze sets, about 10 minutes.
+
+@@date-cake-caramel-topping
+.dir: desserts
+.catname: Desserts
+.title: Caramel Topping (Date Cake)
+.source_of: date-cake
+.kind: topping
+.rights: original||
+.ings
+3/4 cup light brown sugar
+6 tablespoons unsalted butter
+5 tablespoons heavy cream
+.steps
+Combine the butter, brown sugar, and cream in a saucepan and cook over medium heat, stirring, until it bubbles slightly, about 3 minutes.
+
+@@chocolate-ganache-frosting
+.dir: desserts
+.catname: Desserts
+.title: Chocolate Ganache Frosting
+.source_of: double-chocolate-layer-cake
+.kind: frosting
+.rights: adapted|Epicurious|
+.ings
+1 pound fine-quality semisweet chocolate such as Callebaut
+1 cup heavy cream
+2 tablespoons sugar
+2 tablespoons light corn syrup
+1/2 stick (1/4 cup) unsalted butter
+.steps
+Make frosting: Finely chop chocolate. In a 1 1/2- to 2-quart saucepan bring cream, sugar, and corn syrup to a boil over moderately low heat, whisking until sugar is dissolved. Remove pan from heat and add chocolate, whisking until chocolate is melted. Cut butter into pieces and add to frosting, whisking until smooth.
+
+@@chocolate-log-ganache
+.dir: desserts
+.catname: Desserts
+.title: Chocolate Ganache (Four-Layer Chocolate Log)
+.source_of: four-layer-chocolate-log
+.kind: ganache
+.rights: original||
+.ings
+10 oz (300 g) dark chocolate, chopped
+1 cup (250 ml) 35% cream
+1/4 cup (55 g) unsalted butter, softened
+.steps
+In a small pot, bring the cream to a boil. Pour over the chocolate and let melt for 2 minutes without stirring. With a whisk, mix until the ganache is smooth. Whisk in the butter. Cover and refrigerate for 1 hour or just until the ganache is spreadable.
+
+@@pistachio-crunch
+.dir: desserts
+.catname: Desserts
+.title: Pistachio Crunch
+.source_of: four-layer-chocolate-log
+.kind: crunch
+.rights: original||
+.ings
+2 tbsp unsalted butter
+1/4 cup (55 g) brown sugar, lightly packed
+1/4 cup (35 g) unsalted pistachios, roasted and chopped
+2 tbsp unbleached all-purpose flour
+.steps
+In another small pot over medium-high heat, melt the butter with the brown sugar. Let simmer for 30 seconds, until the brown sugar has dissolved. Remove from the heat. Add the pistachios and flour. Mix until just moistened. Press the mixture together with your hands, then roughly crumble it up and let it fall onto the prepared baking sheet.
+
+@@chocolate-raspberry-cream-cheese-filling
+.dir: desserts
+.catname: Desserts
+.title: Chocolate Chip Cream Cheese Filling
+.source_of: heavenly-chocolate-raspberry-bundt-cake
+.kind: filling
+.rights: original||
+.ings
+12 ounces cream cheese
+1/3 cup sugar
+1 cup chocolate chips
+1 teaspoon vanilla
+.steps
+Make filling by creaming together, cream cheese with sugar and vanilla.
+Mix in chocolate chips and set aside.
+
+@@honey-almond-topping
+.dir: desserts
+.catname: Desserts
+.title: Honey-Almond Topping
+.source_of: honey-almond-coffee-cake
+.kind: topping
+.rights: original||
+.notes: The honey, butter and salt are the "remaining" portions of divided quantities in the parent recipe (1/4 cup honey, 4 tablespoons butter, 1/4 teaspoon salt); the method below specifies them.
+.ings
+2/3 cup almonds sliced
+.steps
+Bring the remaining 1/4 teaspoon salt, remaining 1/4 cup honey and remaining 4 tablespoons of butter to a simmer in a small saucepan over medium heat and whisk to combine.
+Once simmering, stir in almonds to coat. Spread almond mixture evenly over the top of batter.
+
+@@lemon-layer-cake-lemon-curd
+.dir: desserts
+.catname: Desserts
+.title: Lemon Curd (Lemon Layer Cake)
+.source_of: lemon-layer-cake
+.kind: curd
+.rights: original||
+.ings
+1 cup sugar
+3/4 cup fresh lemon juice
+3 large eggs
+3 large egg yolks
+1/4 cup (1/2 stick) chilled unsalted butter, cut into 1/2-inch cubes
+.steps
+For lemon curd: Whisk first 4 ingredients in medium metal bowl. Set bowl over saucepan of simmering water (do not allow bottom of bowl to touch water). Whisk constantly until thickened and instant-read thermometer inserted into mixture registers 160°F, about 10 minutes. Remove bowl from over water. Add butter; whisk until melted. Transfer 1 cup curd to small bowl for spreading on cake layers. Reserve remaining curd for filling. Press plastic wrap directly onto surface of both curds. Chill overnight. (Can be made 3 days ahead. Keep chilled.)
+
+@@lemon-layer-cake-syrup
+.dir: desserts
+.catname: Desserts
+.title: Lemon Syrup (Lemon Layer Cake)
+.source_of: lemon-layer-cake
+.kind: syrup
+.rights: original||
+.ings
+1/2 cup sugar
+1/2 cup boiling water
+1/4 cup fresh lemon juice
+.steps
+For syrup: Place sugar in small metal bowl. Add 1/2 cup boiling water; stir to dissolve sugar. Stir in lemon juice.
+
+@@lemon-mascarpone-filling
+.dir: desserts
+.catname: Desserts
+.title: Lemon-Mascarpone Filling and Frosting
+.source_of: lemon-layer-cake
+.kind: filling and frosting
+.rights: original||
+.notes: This filling is folded together with the cake's Lemon Curd (its own recipe).
+.ings
+2 cups chilled heavy whipping cream
+3/4 cup sugar
+3 8-ounce containers chilled mascarpone cheese*
+.steps
+For filling and frosting: Beat whipping cream and sugar in large bowl until peaks form. Add mascarpone to lemon curd in medium bowl; whisk until blended. Fold whipped cream into lemon-mascarpone mixture.
+
+@@pavlova-lemon-curd
+.dir: desserts
+.catname: Desserts
+.title: Lemon Curd (Pavlova)
+.source_of: lemon-meringue-pavlova
+.kind: curd
+.rights: adapted|A Pretty Life in the Suburbs|
+.ings
+3 egg yolks
+1/2 cup sugar
+zest from 1 lemon
+1/4 cup lemon juice
+1/4 cup butter
+.steps
+In a saucepan whisk together the egg yolks, sugar, lemon juice and lemon zest.
+Then on low-medium heat, cook the lemon mixture until it lightly boils then thickens. And make sure to stir it constantly. This step should only take about 5 – 8 minutes.
+Remove the lemon mixture from the heat and whisk in the butter until it is melted and thoroughly mixed in.
+
+@@fresh-strawberry-topping
+.dir: desserts
+.catname: Desserts
+.title: Fresh Strawberry Topping
+.source_of: light-cheesecake
+.kind: topping
+.rights: adapted|America's Test Kitchen|
+.ings
+1 lb fresh strawberries, hulled and cut lengthwise into 1/4- to 3/8-inch wedges
+1/4 cup granulated sugar
+1 pinch table salt
+1/2 cup strawberry jam
+1 tablespoon of lemon juice
+.steps
+For the Topping: Toss the berries, sugar, and salt in a medium bowl and let stand until the berries have released some juice and the sugar has dissolved, about 30 minutes, tossing occasionally to combine.
+Process the jam in a food processor until smooth, about 8 seconds. Transfer the jam to a small saucepan and bring to a simmer over medium-high heat. Simmer, stirring frequently, until dark and no longer frothy, about 3 minutes. Stir in 1 tablespoon of lemon juice, then gently stir the warm jam into the strawberries. Cover with plastic wrap and refrigerate until cold, at least 2 hours or up to 12. To serve, spoon a portion of sauce over individual slices of cheesecake.
+
+@@mango-fruit-filling
+.dir: desserts
+.catname: Desserts
+.title: Mango Fruit Filling
+.source_of: mango-swirl-cheesecake
+.kind: filling
+.rights: original||
+.ings
+2 tbsp unsalted butter
+2 fresh mangoes, peeled and sliced
+1/4 cup sugar
+1 tsp lime zest
+1 tbsp lime juice
+1 tsp fresh ginger, grated
+1/2 tsp ground nutmeg
+.steps
+To prepare fruit filling, melt butter in a sauté pan over medium heat. Add mangoes, sugar, lime zest, lime juice, ginger and nutmeg. Sauté for 5 to 6 minutes, until fruit is tender and juices have evaporated. Allow to cool for 10 minutes and spread into bottom of baked crust.
+
+@@mango-swirl
+.dir: desserts
+.catname: Desserts
+.title: Mango Swirl
+.source_of: mango-swirl-cheesecake
+.kind: swirl
+.rights: original||
+.ings
+1/2 cup mango puree (fresh or tinned)
+3 tbsp sugar
+1 egg yolk
+.steps
+For mango swirl, whisk together mango purée, sugar and egg yolk. Drizzle or spoon over cheesecake, and with a skewer or paring knife swirl the puree through.
+
+@@broiled-icing
+.dir: desserts
+.catname: Desserts
+.title: Broiled Coconut-Pecan Icing
+.source_of: oatmeal-cake-with-broiled-icing
+.kind: icing
+.rights: original||
+.ings
+1/4 cup packed light brown sugar
+3 tablespoons unsalted butter, melted and cooled
+3 tablespoons milk
+3/4 cup sweetened, shredded coconut
+3/4 cup chopped pecans
+.steps
+In a medium bowl, whisk brown sugar, melted butter, and milk together; stir in coconut and pecans. Spread mixture evenly over warm cake. Broil until topping is bubbling and golden, 2 to 5 minutes.
+
+@@old-fashioned-chocolate-frosting
+.dir: desserts
+.catname: Desserts
+.title: Old-Fashioned Chocolate Frosting
+.source_of: old-fashioned-chocolate-layer-cake
+.kind: frosting
+.rights: adapted|Cook's Illustrated Cookbook|
+.ings
+1 pound semisweet chocolate, chopped fine
+8 tablespoons unsalted butter
+1/3 cup (2 1/3 ounces) sugar
+2 tablespoons corn syrup
+2 teaspoons vanilla extract
+¼ teaspoon salt
+1¼ cups heavy cream
+.steps
+For the frosting:  Melt chocolate in heatproof bowl set over saucepan containing 1 inch of barely simmering water, stirring occasionally until smooth.  Remove from heat and set aside.  Meanwhile, melt butter in small saucepan over medium-low heat.  Increase heat to medium, add sugar, corn syrup, vanilla, and salt and stir with heatproof rubber spatula until sugar is dissolved, 4 to 5 minutes.  In bowl of sand mixer, combine melted chocolate, butter mixture, and cream and stir until thoroughly combined.
+Place mixer bowl over ice bath and stir mixture constantly with rubber spatula until frosting is thick and just beginning to harden against bowl, 1 to 2 minutes (frosting should be 70 degrees).  Fit stand mixer with paddle and beat frosting on medium-high speed until frosting is light and fluffy, 1 to 2 minutes.  Using rubber spatula, stir until completely smooth.
+
+@@orange-glaze-chiffon
+.dir: desserts
+.catname: Desserts
+.title: Orange Glaze (Chiffon Cake)
+.source_of: orange-and-almond-chiffon-cake
+.kind: glaze
+.rights: original||
+.ings
+3 ounces powdered sugar, sifted
+2 Tablespoons orange juice
+2 teaspoons grated orange zest
+.steps
+Stir the glaze ingredients together in a small bowl and drizzle over the top of the cooled cake.
+
+@@orange-syrup-macrina
+.dir: desserts
+.catname: Desserts
+.title: Orange Syrup (Macrina Coffee Cake)
+.source_of: orange-chocolate-coffee-cake
+.kind: syrup
+.rights: adapted|Macrina Bakery & Café|
+.ings
+½ cup sugar
+¹/³ cup fresh orange juice
+.steps
+To make the orange syrup, heat the sugar and orange juice in a medium saucepan. Cook for 3 to 5 minutes over medium heat, stirring constantly, until the mixture becomes a clear syrup. Brush the hot syrup on the top of loaves. Do this several times, using all the syrup. Cool the cakes for 30 minutes while you make the chocolate glaze.
+
+@@chocolate-glaze-macrina
+.dir: desserts
+.catname: Desserts
+.title: Chocolate Glaze (Macrina Coffee Cake)
+.source_of: orange-chocolate-coffee-cake
+.kind: glaze
+.rights: adapted|Macrina Bakery & Café|
+.ings
+¾ cup heavy cream
+¾ cup semisweet chocolate chips
+.steps
+To make the chocolate glaze, in a small saucepan over medium heat, bring the cream to a froth just before it boils, monitoring it carefully so it doesn’t boil over. Remove the pan from the heat and add the chocolate chips. Using a whisk, combine the cream and chocolate; they will melt into a smooth glaze. Dip a spoon into the glaze and streak the top of each cake in a tight zigzag pattern. While the chocolate is still warm, sprinkle the remaining 1⁄4 cup almonds down the center of each loaf.
+
+@@orange-syrup-poppy-seed
+.dir: desserts
+.catname: Desserts
+.title: Orange-Grand Marnier Syrup
+.source_of: orange-poppy-seed-cake-with-berries-and-creme-fraiche
+.kind: syrup
+.rights: original||
+.ings
+1 cup fresh orange juice
+1/4 cup plus 2 tablespoons Grand Marnier or other orange-flavored liqueur
+3 tablespoons sugar
+1/4 cup julienne strips of orange zest (preferably removed with a zester)
+.steps
+Make the syrup while the cake is baking: In a small saucepan combine the juice, the liqueur, the sugar, and the zest, heat the mixture over moderately high heat, stirring, until the sugar is dissolved, and remove the pan from the heat.
+
+@@orange-syrup-glaze-bundt
+.dir: desserts
+.catname: Desserts
+.title: Orange Syrup & Glaze (Bundt Cake)
+.source_of: orange-soaked-bundt-cake
+.kind: syrup & glaze
+.rights: original||
+.ings
+1/2 cup frozen orange juice concentrate, thawed
+1 Tbs. unsalted butter, melted
+2 Tbs. dark rum
+1 cup confectioners' sugar, divided
+.steps
+To make the syrup and glaze -- While the cake bakes, whisk together in a small bowl the orange juice concentrate, butter, rum, and 1/2 cup of the confectioners' sugar. When the cake is done, set the pan on a rack to cool for 5 min. With a thin skewer, poke the cake all the way through to the bottom of the pan in about 100 places. Pour 1/3 cup of the syrup over the cake and let stand for 1 hour before removing the cake from the pan. (At this point you can wrap the cake in plastic and hold for up to 3 days at room temperature; in fact, the flavor only improves.) Cover the remaining syrup with plastic and store at room temperature.
+
+@@pear-cranberry-crumble-topping
+.dir: desserts
+.catname: Desserts
+.title: Oat Crumble Topping (Pear-Cranberry)
+.source_of: pear-cranberry-crumble
+.kind: crumble topping
+.rights: original||
+.ings
+1 cup all-purpose flour
+3/4 cup old-fashioned (not quick cooking) oatmeal
+1/2 cup plus 2 tablespoons packed brown sugar
+Pinch of kosher salt
+13 tablespoons unsalted butter, cut into small pieces and well chilled
+.steps
+In a stand mixer using the paddle attachment, combine the flour, oatmeal, brown sugar, and salt. Add the cold butter and mix on low speed until the topping just begins to come together and resembles large bits of chunky dough. (Do not mix so long that it comes together completely.)
+
+@@sour-cream-topping
+.dir: desserts
+.catname: Desserts
+.title: Sour Cream Topping (Cheesecake)
+.source_of: perfect-cheesecake
+.kind: topping
+.rights: adapted|Dorie Greenspan|
+.ings
+2 cups sour cream
+1/3 cup powdered sugar
+1 teaspoon vanilla
+.steps
+Place sour cream in a medium sized bowl, stir in the powdered sugar and vanilla, until smooth. Chill until you are ready to serve the cake. Note that this recipe produces enough sour cream topping for a thick topping and some extra to spoon over individual pieces of cheesecake, if desired. If you would like a thinner layer of topping and no extra, reduce the sour cream topping ingredients in half.
+
+@@raspberry-sauce
+.dir: desserts
+.catname: Desserts
+.title: Raspberry Sauce
+.source_of: perfect-cheesecake
+.kind: sauce
+.rights: adapted|Dorie Greenspan|
+.ings
+12 ounces fresh raspberries
+1/2 cup granulated sugar
+1/2 cup water
+.steps
+Place raspberries, sugar, and water in a small saucepan. Use a potato masher to mash the raspberries. Heat on medium, whisking, about 5 minutes, until the sauce begins to thicken. Remove from heat. Let cool.
+
+@@sour-cream-streusel-topping
+.dir: desserts
+.catname: Desserts
+.title: Chocolate-Walnut Streusel Topping
+.source_of: sour-cream-streusel-coffee-cake
+.kind: streusel
+.rights: original||
+.ings
+2 ounces 62% Cacao Semisweet Chocolate
+½ cup brown sugar
+¼ cup granulated sugar
+1 teaspoon cinnamon
+1 cup toasted walnuts
+.steps
+Prepare the streusel mixture. Melt the 2 ounces of chocolate in the top of a double boiler or in a bowl placed over a pan of simmering water. Stir until melted. Mix in the chopped, toasted walnuts until coated. Add in the sugars and the cinnamon.
+
+@@strawberry-cream-cake-filling
+.dir: desserts
+.catname: Desserts
+.title: Macerated Strawberry Filling
+.source_of: strawberry-cream-cake
+.kind: filling
+.rights: adapted|America's Test Kitchen|
+.ings
+2 pounds fresh strawberries medium or large, about 2 quarts, washed, dried, and stemmed
+4 to 6 tablespoons sugar
+2 tablespoons Kirsch ( optional)
+Pinch table salt
+.steps
+Halve 24 of best-looking berries and reserve. Quarter remaining berries; toss with 4 to 6 tablespoons sugar (depending on sweetness of berries) in medium bowl and let sit 1 hour, stirring occasionally. Strain juices from berries and reserve (you should have about 1/2 cup).
+In small saucepan over medium-high heat, simmer reserved juices and Kirsch until syrupy and reduced to about 3 tablespoons, 3 to 5 minutes.
+
+@@whipped-cream-frosting
+.dir: desserts
+.catname: Desserts
+.title: Whipped Cream Frosting
+.source_of: strawberry-cream-cake
+.kind: frosting
+.rights: adapted|America's Test Kitchen|
+.ings
+2 cups heavy cream
+3 tablespoons sugar
+1 teaspoon vanilla extract
+1/8 teaspoon table salt
+.steps
+WHIPPED CREAM FROSTING: When cake has cooled, place whipping cream, 35 %, sugar, vanilla, and salt in bowl of standing mixer fitted with whisk attachment. Whisk at medium-high speed until light and fluffy, scraping down bowl with rubber spatula as needed.
+
+@@strawberry-swiss-roll-cream
+.dir: desserts
+.catname: Desserts
+.title: Vanilla Whipped Cream (Swiss Roll)
+.source_of: strawberry-swiss-roll
+.kind: whipped cream
+.rights: original||
+.ings
+1 ½ cups heavy cream cold
+½ cup powdered sugar
+1 teaspoon vanilla extract
+.steps
+Using a hand or stand mixer with a whisk attachment, beat cold heavy cream, powdered sugar, and vanilla extract until stiff peaks.
