@@ -1,0 +1,54 @@
+---
+title: "Quinoa & Spinach Salad Dressing"
+slug: "quinoa-spinach-salad-dressing"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/quinoa-spinach-salad/"
+wp_guid: "https://blimacake.com/?p=1685"
+original_date: "2012-03-16"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "3 tablespoons olive oil"
+  - "2 tablespoons orange juice"
+  - "1 tablespoon red wine vinegar"
+  - "1 tablespoon maple syrup"
+  - "1/2 teaspoon salt"
+  - "1/8 teaspoon pepper"
+  - "1 green onion, finely chopped"
+steps:
+  - "For dressing, in a small bowl, whisk the oil, orange juice, vinegar, maple syrup,  salt and pepper. Stir in onion."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone dressing extracted (a \"fork\") from Quinoa & Spinach Salad; the dressing also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Quinoa & Spinach Salad Dressing
+
+*A dressing forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Quinoa & Spinach Salad](../../salads/quinoa-spinach-salad/index.md), where it is originally used.*
+
+## Ingredients
+
+- 3 tablespoons olive oil
+- 2 tablespoons orange juice
+- 1 tablespoon red wine vinegar
+- 1 tablespoon maple syrup
+- 1/2 teaspoon salt
+- 1/8 teaspoon pepper
+- 1 green onion, finely chopped
+
+## Method
+
+1. For dressing, in a small bowl, whisk the oil, orange juice, vinegar, maple syrup,  salt and pepper. Stir in onion.

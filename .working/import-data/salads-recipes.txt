@@ -1,0 +1,528 @@
+@@quinoa-tabbouleh
+.dir: salads
+.catname: Salads
+.headnote
+"Quinoa, once a staple grain of ancient Incas, is tossed with lemon juice, tomatoes, cucumber, carrots, green onions and parsley.
+.ings
+2 cups water
+1 cup quinoa rinced
+1 pinch salt
+1/4 cup olive oil
+1/2 teaspoon sea salt
+1/4 cup lemon juice
+3 tomatoes, diced
+1 cucumber, diced
+2 bunches green onions, diced
+2 carrots, grated
+1 cup fresh parsley, chopped
+.steps
+Rinse Quinoa in cold water and drain.
+In a saucepan bring water to a boil. Add quinoa and a pinch of salt. Reduce heat to low, cover and simmer for 15 minutes. Allow to cool to room temperature; fluff with a fork.
+Meanwhile, in a large bowl, combine olive oil, sea salt, lemon juice, tomatoes, cucumber, green onions, carrots and parsley. Stir in cooled quinoa
+
+@@italian-salad-dressing
+.dir: salads
+.catname: Salads
+.yield: 1 cup
+.ings
+1/4 cup white vinegar
+3 Tbls. water
+2 tsp. granulated sugar
+1 tsp. lemon juice
+1 tsp. garlic salt
+1 tsp. onion salt
+1 tsp. coarsely ground black pepper
+2 tsp. minced fresh parsley OR 1 tsp. dried parsley flakes
+1/2 tsp. minced fresh basil OR 1/4 tsp. dried basil
+1/2 tsp. minced fresh oregano OR 1/4 tsp. dried oregano
+1/2 tsp. minced fresh thyme OR 1/4 tsp. dried thyme
+1/2 cup olive oil
+.steps
+-In a bottle or cruet, shake together all ingredients, except oil until well blended and salts have dissolved.
+-Add oil and shake to mix.
+-Store covered in the refrigerator
+
+@@black-bean-salad
+.dir: salads
+.catname: Salads
+.yield: Serves 4
+.ings
+1 15 oz can black beans, drained and rinsed
+1 cup frozen corn, thawed
+8 cherry tomatoes, quartered (gently squeeze out seeds)
+½ cup minced onion
+2 medium cloves garlic, pressed
+½ cup diced red bell pepper
+2 TBS pumpkin seeds coarsely chopped
+1/4 cup chopped fresh cilantro
+2 TBS extra virgin olive oil
+3 TBS fresh lemon juice
+salt and black pepper to taste
+.steps
+Mix all ingredients together and serve. This salad will keep for a couple of days and gets more flavorful if you let it marinate in the refrigerator for awhile.
+
+@@pita-and-bean-salad
+.dir: salads
+.catname: Salads
+.headnote
+Toast the pita ahead but mix up the salad at the last minute or you'll end up with a soggy disappointment This salad was inspired by the Middle Eastern salad fattoush.
+.ings
+1 whole wheat pita breads,  in bite-size pieces
+2 cloves garlic, peeled
+1/8 teaspoon salt
+2 tablespoons lemon juice
+3 tablespoons extra virgin olive oil and  Freshly ground pepper
+1/2 can pinto or navy beans drained, and rinsed,
+1 cup ( 2 large) diced plum tomatoes
+1 cucumber, peeled, diced
+1 cup sliced romaine lettuce
+1/2 cup crumbled feta cheese
+3 tablespoons chopped fresh flat-leaf parsley
+3 tablespoons chopped fresh mint
+.steps
+Spread pita pieces on a cookie sheet and bake at 400 degrees F until crisp and beginning to brown, five to seven minutes, then cool. Mash garlic and salt in a salad bowl with the back of a knife or a spoon until it becomes a paste. Add lemon juice and whisk to blend. Add oil in a slow, steady stream, whisking constantly. Season with pepper. Combine beans, tomatoes and cucumber in the bowl. Add pita, lettuce, feta, parsley and mint, tossing to mix. Season with pepper to taste. Serve at once
+.tail
+I took a shortcut and used our favorite Italian Dressing.
+
+@@quinoa-spinach-salad
+.dir: salads
+.catname: Salads
+.groups: Salad; Dressing
+.ings
+2 cups water
+1 cup quinoa, rinsed
+1 package (6 ounces) fresh baby spinach, torn
+1/2 cup dried cranberries
+3 tablespoons olive oil
+2 tablespoons orange juice
+1 tablespoon red wine vinegar
+1 tablespoon maple syrup
+1/2 teaspoon salt
+1/8 teaspoon pepper
+1 green onion, finely chopped
+1/2 cup chopped pecans, toasted
+.steps
+In a small saucepan, bring water to a boil. Add rinsed quinoa. Reduce heat; cover and simmer for 12-15 minutes or until water is absorbed. Remove from the heat; fluff with a fork.
+In a large bowl, combine the  quinoa, spinach and cranberries. For dressing, in a small bowl, whisk the oil, orange juice, vinegar, maple syrup,  salt and pepper. Stir in onion. Pour over quinoa mixture; toss to coat. Sprinkle with pecans.
+
+@@roasted-tomato-salad
+.dir: salads
+.catname: Salads
+.yield: Serves 4 - 6 as a side.
+.ings
+2 pounds ( a mix of small & cherry tomatoes), halved
+I used 1 yellow and 1 orange tomato fresh for colour.
+1/4 cup / extra virgin olive oil
+1 tablespoon sugar
+1 teaspoon Kosher salt
+1/3 cup toasted almond slices
+6 oz good mozzarella, torn into chunks or goat cheese
+a handful of torn lettuce leaves
+generous drizzle of olive oil
+1/3 cup toasted almond slices
+juice of 1/2 lemon, salt and pepper to taste ( I used Italian dressing )
+.steps
+roast about 1/2 of the tomatoes. Preheat the oven to 350°F (175°C), and adjust the oven rack to the top third of the oven. Toss the tomatoes you will be roasting gently in a bowl with the olive oil, sugar, and salt. Arrange them in a single layer, cut side up, on a rimmed baking sheet. Bake, without stirring, until the tomatoes shrink a bit and start to caramelize around the edges, 45 to 60 minutes. Set aside to cool.
+When ready to serve, gently toss the roasted and raw tomatoes, the almonds, the mozzarella, or goat cheese and the lettuce. Taste and season with a bit more salt if needed. Serve topped with the almonds
+
+@@avocado-mango-salad
+.dir: salads
+.catname: Salads
+.ings
+3 medium-size ripe Hass avocados, halved, pitted and cut into medium size chunks
+2 ripe Mango,  peeled and cut into medium size pieces
+1 apple, unpeeled,  peeled if desired, cored and cut in small dice
+1/2 cup or more to taste freshly squeezed lime juice or lemon juice
+1/2 cup chopped fresh flat leaf parsley
+2 tablespoons chopped fresh mint
+2 green onion, diced small
+Salt to taste
+.steps
+Combine  avocados and mango in a medium bowl. Add remaining ingredients and toss together. Season to taste with salt. Serve as a salad or a salsa.
+
+@@bulgur-and-lentil-salad-with-fresh-herbs
+.dir: salads
+.catname: Salads
+.headnote
+This salad is even better the longer it sits in the fridge.
+.ings
+1 c dry lentils, preferably green or yellow
+2 c water
+1 c dry bulgur
+1 c boiling water
+1/4 c olive oil
+1/4 c lemon juice
+2 cloves garlic, crushed
+1 t salt
+2 T mint, chopped
+2-3T dill, chopped
+fresh black pepper to taste
+1/4 c parsley, chopped
+3 green onions finely chopped
+1 bell pepper, diced
+1/2 english cucumber scrape out the seeds (makes the salad watery)  finely chopped
+1/2 c crumbled feta cheese ( add just before serving )
+1/2 c  black olives
+1 tomato, diced
+.steps
+Wash lentils. Place in a medium-sized saucepan, cover with water, and bring just to the boiling point. Turn the heat down, partially cover, and allow to simmer without stirring for 20 minutes or until tender but not mushy. Drain well, and then transfer to a large bowl.
+While the lentils are cooking, place the bulgur in a small bowl. Add boiling water, cover with a plate, and let stand 10 to 15 minutes.
+Add everything to the lentils,  Mix gently but thoroughly. Cover tightly and refrigerate.
+Just before serving,top with feta, if desired.
+
+@@couscous-and-lentil-salad
+.dir: salads
+.catname: Salads
+.ings
+1 cup brown lentils
+3 tablespoons  lemon juice
+1 1/4 cups water
+1 cup couscous I used israeli couscous,
+1/2 teaspoons salt
+1/4 cup olive oil
+1 large garlic clove, minced and mashed to a paste with 1/4 teaspoon salt
+1/2 cup finely chopped fresh parsley
+2 cups vine-ripened cherry tomatoes, halved
+1 cup cucumber small dice
+1 green onion small dice
+1/2 cup sliced olives
+.steps
+In a small saucepan simmer lentils in water to cover by 2 inches until tender but not falling apart, 15 to 20 minutes, and drain well. Transfer hot lentils to a bowl and stir in 1 tablespoon lemon juice and salt and pepper to taste. Cool lentils completely, stirring occasionally.
+In a saucepan bring water to a boil and add couscous and salt. Remove pan from heat and let couscous stand, covered, 5 minutes. Fluff couscous with a fork and transfer to a large bowl. Stir in 1 tablespoon oil and cool completely, stirring occasionally.
+If using Israeli couscous, follow instructions on package.
+In a small bowl whisk together garlic paste, remaining 2 tablespoons lemon juice, remaining 3 tablespoons oil, and salt and pepper to taste. Stir lentils and dressing into couscous. Chill salad, covered, at least 3 hours and up to 24.
+Just before serving, stir in remaining ingredients and season with salt and pepper
+
+@@2413
+.dir: salads
+.catname: Salads
+.ings
+1 container of seedless red grapes, rinsed and dried completely
+1 small or medium butternut squash, peeled, cut and diced small
+1 cup of cooked barley,  then cool.
+a good handful of fresh spinach
+a good handful of whole pecans or any nuts of your choice toasted, 350 deg for 8 minutes.
+fresh lemon juice
+extra virgin olive oil
+1 finely grated garlic clove
+salt and pepper to taste
+.steps
+Heat oven to 425, for the grapes spread them on a baking sheet drizzled with olive oil, roasted them for about 15 minutes, occasionally shaking the pan until they start to slightly burst. Set aside to cool.
+Roast the diced butternut squash, on a separate baking sheet, same temp until golden. Let cool.
+Cook barley according to package and cool down.
+Assemble your salad on a platter with all the with all the ingredients.
+Spoon the lemon and olive oil dressing all around, just a few tablespoons did the trick.
+.tail
+LEMON DRESSING
+1 part fresh squeezed lemon juice to 2 parts olive oil
+add 1 grated garlic clove, salt and pepper and whisk
+
+@@spinach-pesto-with-cherry-tomatoes-and-feta-cheese
+.dir: salads
+.catname: Salads
+.headnote
+The pesto coats the warm pasta to make a creamy, rich sauce, which is accented by the crumbled feta and contrasted by the sweet  cherry tomatoes.
+.ings
+1 pound bow tie pasta
+1 recipe pesto (following)
+1 pint cherry tomatoes, halved
+¾ cup crumbled feta cheese or more to taste
+Freshly ground black pepper to taste
+.steps
+To make the pasta: Heat a large pot of salted water to a boil. Stir in the pasta and cook, stirring occasionally, until al dente, about 10 minutes. Drain,  Shake the pasta around to get rid of as much water as you can.
+Dump the pasta into a large serving bowl. Stir in the pesto until the pasta is coated. Toss in the cherry tomatoes and crumbled feta. Taste the salad and season it as you like with salt and pepper. You can make the salad up to about an hour before you serve it. Check out the salt and pepper just before you serve the salad. If it’s looking a little dry, add some olive oil and stir it around.
+
+@@chopped-mexican-salad-with-roasted-peppers-corn-tomatoes-avocado
+.dir: salads
+.catname: Salads
+.groups: For the peppers and corn; For the honey-lime-cumin vinaigrette; To assemble
+.flickr: https://flic.kr/p/Tpwj6j
+.headnote
+Chopped salads are a beautiful way to show of summer's terrific produce. Each ingredient is interesting to eat and taste, and together they combine to give you something even better.
+.ings
+2 large orange or red bell peppers
+2 ears fresh corn
+1 Tbs. extra-virgin olive oil
+Kosher salt and freshly ground black pepper
+1 small clove garlic
+Kosher salt
+3 Tbs. fresh lime juice
+3 Tbs. fresh orange juice
+2 tsp. finely chopped shallot
+1 Tbs. honey; more to taste
+3/4 tsp. cumin seeds, toasted and finely ground
+1/4 cup extra-virgin olive oil
+Freshly ground black pepper
+2 large firm-ripe tomatoes, cored, seeded, and cut into 1/4-inch dice (about 1-3/4 cup)
+1 small jícama, peeled and cut into 1/4-inch dice (2 cups)
+2 large firm-ripe avocados, peeled, pitted, and cut into 1/4-inch dice (about 2-1/2 cups)
+1 15-oz. can black beans, drained and rinsed (or 1-1/2 cups home-cooked black beans)
+1/4 cup coarsely chopped fresh cilantro
+.steps
+Position a rack in the center of the oven and heat the oven to 425ºF. Line a heavy-duty rimmed baking sheet with foil. Cut the peppers in half lengthwise and remove the stem, seed core, and ribs. Put the pepper halves on the baking sheet cut side down. Husk the corn and put the ears on the baking sheet. Drizzle the oil over the peppers and corn and rub it around to coat the pepper skins and corn kernels evenly. Sprinkle the corn with salt and pepper. Roast in the oven until the peppers are soft and slightly shriveled and browned and the corn kernels are lightly browned in a few spots, about 20 minutes (rotate the corn occasionally as it roasts).
+When the vegetables are done, let them rest until cool enough to handle. Scrape away the pepper skin and cut the flesh into 1/2-inch dice. Cut the corn kernels from the cob. You should have about 1-1/2 cups kernels.
+Mince and mash the garlic to a paste with 1/4 tsp. kosher salt. In a medium bowl, whisk the garlic paste with the lime and orange juices, shallot, honey, and toasted ground cumin. Slowly add the oil in a thin stream, whisking until well blended. Season to taste with black pepper and more salt and honey, if you like.
+Artfully arrange the corn, tomatoes, peppers, jícama, avocado, and black beans in stripes or piles on a small platter or other wide, shallow serving dish. Sprinkle with the chopped cilantro. Serve the vinaigrette in a pitcher. Encourage guests to spoon elements of the salad onto their plates and drizzle on some of the vinaigrette. Or drizzle the vinaigrette over the salad platter just before serving.
+.tail
+Make Ahead Tips
+You can chop all the salad ingredients up to four hours ahead and store them, covered, in the fridge.
+
+@@rice-noodle-salad-with-avocado-mango-chile
+.dir: salads
+.catname: Salads
+.flickr: https://flic.kr/p/UMC2H3
+.ings
+1/2 cup extra-virgin olive oil
+1/4 cup fresh lime juice (from about 2 limes)
+1/4 cup mirin
+4 tsp. Asian (toasted) sesame oil
+1 tsp. minced fresh Thai bird chile or similar; more to taste
+1 teaspoon salt
+8 oz. rice noodles (not vermicelli)
+2 firm-ripe Hass avocados (about 6 oz. each), diced
+1 ripe mango, peeled, pitted, and diced
+2 Tbs. chopped fresh basil, preferably Thai basil; more for garnish
+1/3 cup salted dry-roasted peanuts, chopped
+1 lime, cut into wedges, for serving
+.steps
+In a small bowl, whisk the olive oil, lime juice, mirin, sesame oil, chile, and 1 tsp. salt.
+Prepare the noodles according to package directions, drain, and rinse with cold water.
+In a medium bowl, gently toss the avocados, mango, and basil with enough of the vinaigrette to coat lightly. In a large bowl, toss the noodles with enough of the remaining vinaigrette to moisten well. Serve the noodles topped with the avocado mixture, peanuts, and basil. Pass the lime wedges and any remaining vinaigrette at the table.
+
+@@tomato-salad-with-feta-olives-mint
+.dir: salads
+.catname: Salads
+.flickr: https://flic.kr/p/TWKvdK
+.ings
+6 oz. feta cheese
+1/4 cup chopped fresh mint, plus sprigs for garnish
+4 large ripe tomatoes, cut into 1/4-inch slices
+Kosher salt
+1/2 lb. cucumber, peeled, seeded, and cut into small dice
+1/2 lb. bite-size tomatoes (cherry, pear, or grape) in assorted colors, halved
+1/2 cup niçoise or kalamata olives (about 15), pitted and halved
+1/4 cup extra-virgin olive oil
+1/2 tsp. grated lemon zest
+4 tsp. fresh lemon juice
+Freshly ground black pepper
+.steps
+Crumble the feta into a small bowl. Add the chopped mint and toss; set aside.
+Season the tomato slices with salt and then arrange them, overlapping slightly, on a serving platter. Sprinkle the cucumber over the tomato slices. Season the bite-size tomatoes with salt and scatter them over the cucumber. Sprinkle the olives on top.
+In a small bowl, whisk together the olive oil, lemon zest, and lemon juice. Season to taste with salt and pepper. Drizzle the vinaigrette over the salad.
+To serve, scatter the feta over the salad, garnish with the mint sprigs, and serve immediately.
+
+@@avocado-pesto-pasta-salad-with-fresh-corn
+.dir: salads
+.catname: Salads
+.flickr: https://flic.kr/p/VCUonU
+.ings
+kosher salt
+1 lb. orecchiette pasta
+2 ears fresh corn, husks removed
+7 oz. basil or spinach pesto
+2 avocados, pitted and diced
+Freshly ground black pepper
+1 c. chopped fresh parsley, plus more for garnish
+.steps
+Bring an 8-quart stock pot of water to a boil and generously season with salt. Cook pasta according to package directions until al dente. Drain pasta and rinse with cold water until cool.
+Meanwhile, cook corn in pasta water for 2 to 3 minutes. Drain and rinse under cold water; cut kernels off the cob. In a large mixing bowl mix pesto and avocado; mash lightly using a fork and season with pepper. Toss together with pasta and parsley.
+Serve on large platter. Top with corn and garnish with more parsley.
+
+@@caesar-salad-with-portobello-mushrooms
+.dir: salads
+.catname: Salads
+.flickr: https://flic.kr/p/VCUoyA
+.ings
+9 drained canned anchovy fillets, minced
+3 tablespoons fresh lemon juice
+1 1/2 tablespoons Dijon mustard
+2 garlic cloves, minced
+1/2 cup plus 3 tablespoons olive oil
+1 medium head romaine lettuce, cut into bit-size pieces
+1 large head radicchio, cut into bite-size pieces
+4 garlic cloves, flattened, peeled
+3 large portobello mushrooms stems discarded, caps sliced crosswise into 3/8-inch-thick strips
+1/4 cup chopped fresh parsley
+1 1/3 cups coarsely grated Asiago or Parmesan cheese (about 4 ounces)
+.steps
+Combine minced anchovy fillets, fresh lemon juice, Dijon mustard and minced garlic in small bowl. Gradually whisk in 1/2 cup olive oil. Combine romaine lettuce and radicchio in large bowl.
+Heat remaining 3 tablespoons oil in heavy large skillet over medium heat. Add flattened garlic to skillet and cook until brown, about 4 minutes. Discard garlic. Increase heat to medium-high. Add mushrooms and sauté until brown, about 4 minutes per side. Remove from heat. Season mushrooms with salt and pepper. Sprinkle with parsley.
+Add dressing to salad and toss to coat. Mix in cheese. Season salad to taste with salt and pepper. Divide salad among plates. Top with mushrooms and serve immediately.
+
+@@grilled-italian-vegetables
+.dir: salads
+.catname: Salads
+.yield: SERVES 6
+.flickr: https://flic.kr/p/XWjzsn
+.headnote
+These vegetables are fine warm or at room temperature, so grill them before the main course.
+.ings
+½ cup olive oil
+3 medium cloves garlic, minced
+1/2 teaspoon dried oregano
+1/2 teaspoon dried basil
+Salt and ground black pepper
+2 large red onions, peeled and cut into 1/2-inch thick slices
+3 medium zucchini, ends removed, sliced lengthwise into 1/2-inch thick strips,
+3 small eggplants, ends removed, sliced lengthwise into 1/2-inch-thick strips,
+1 large red bell pepper, cored, seeded and cut into large wedges
+.steps
+Light grill fire. Combine oil, garlic, thyme, and salt and pepper to taste in small bowl. Place vegetables on platter; brush both sides with flavored oil.
+Place vegetable grid over medium-hot fire and heat several minutes. Place sliced onions on grid. Arrange as many vegetables as possible on open parts of grill. (Grill remaining vegetables in batches as openings are available.)
+Grill uncovered, turning onions frequently but other vegetables just once, until everything is marked with dark stripes, 5 to 6 minutes for onions and 8 to 10 minutes for zucchini, eggplant, and pepper.
+As each vegetable looks done, transfer to large platter.  Serve hot, warm, or at room temperature. (Vegetables can be covered and kept at room temperature for several hours.)
+
+@@arugulaand-caramelized-mushroom-salad
+.dir: salads
+.catname: Salads
+.noimage: The original post displayed a third-party image (from seriouseats.com); not archived due to third-party copyright, referenced for attribution only.
+.ings
+1/2 cup  extra-virgin olive oil, divided
+1 pound assorted cultivated and/or wild mushrooms (cremini, shiitake, oyster, chanterelle, porcini, etc.), trimmed of woody stems and thinly sliced
+1 tablespoon unsalted butter
+Kosher salt and freshly ground black pepper
+2 medium shallots, thinly sliced (about 1/2 cup)
+4 cups baby arugula
+2 tablespoons fresh lemon juice
+2 teaspoons Dijon mustard
+2 teaspoons honey
+3 ounces  fresh goat cheese, crumbled (optional)
+.steps
+Heat 2 tablespoons olive oil in a large skillet over high heat until shimmering. Add mushrooms and cook, stirring occasionally, until they've released all their liquid and are browned, about 10 minutes total, reducing heat if oil starts to smoke excessively. Lower heat to medium, and stir in butter and shallots. Cook, stirring often, until butter is melted and shallots soften and turn translucent, about 4 minutes. Season with salt and pepper.
+In a small bowl, whisk together the remaining 1/4 cup plus 2 tablespoons olive oil with the lemon juice, mustard, and honey. Season with salt and pepper. Alternatively, add dressing ingredients to a jar, cover, and shake until emulsified.
+In a large bowl, toss the arugula with just enough dressing to lightly coat. Add warm mushrooms and toss again. Add more dressing, as needed, to lightly coat all ingredients. Top with goat cheese, if using, and serve. Extra dressing can be kept in the refrigerator for another use.
+
+@@mediterranean-chickpea-salad
+.dir: salads
+.catname: Salads
+.notes: Source post gives quantities inline within the steps rather than as a separate ingredient list; the ingredient list here is reconstructed verbatim from those step quantities.
+.ings
+½ c. extra-virgin olive oil
+¼ c. white-wine vinegar
+1 tbsp. fresh lemon juice
+1 tbsp. chopped fresh parsley
+¼ tsp. crushed red pepper flakes
+1/2 teasp kosher salt
+1/4 teasp freshly ground black pepper
+2 (15-oz.) cans drained, rinsed chickpeas
+1 chopped medium cucumber
+1 chopped red bell pepper
+½ thinly sliced red onion
+½ c. chopped Kalamata olives
+½ c. crumbled feta
+.steps
+In a jar, combine ½ c. extra-virgin olive oil, ¼ c. white-wine vinegar, 1 tbsp. fresh lemon juice, 1 tbsp. chopped fresh parsley, and ¼ tsp. crushed red pepper flakes. Seal jar and shake to combine; season with 1/2 teasp kosher salt and 1/4 teasp freshly ground black pepper.
+In a large bowl, toss 2 (15-oz.) cans drained, rinsed chickpeas, 1 chopped medium cucumber, 1 chopped red bell pepper, ½ thinly sliced red onion, ½ c. chopped Kalamata olives, and ½ c. crumbled feta; season with salt and black pepper.
+Pour vinaigrette over salad and toss to combine.
+
+@@pearl-couscous-salad
+.dir: salads
+.catname: Salads
+.groups: Dressing; Couscous Salad
+.headnote
+This is the perfect Fall salad to go with your meals! Think cranberries, squash, and pecans with pearl couscous. It is absolutely delicious.
+.ings
+1/4 cup Olive Oil
+1 tbsp Spicy Brown Mustard
+1 tbsp Dijon mustard
+2 tbsp Lemon's Juice
+2 tbsp Fresh orange juice
+2 tbsp Honey
+2 tbsp Apple Cider Vinegar
+1 tsp Garlic crushed
+Salt & Pepper to taste
+1 1/2 cups Pearl Couscous cooked
+1/3 cup Dried Cranberries
+1/3 cup Pecans toasted
+1/4 Red onion thinly sliced
+2 cups baby spinach chopped
+1 small Butternut Squash Pan  roasted ( 425 for 30 minutes)
+.steps
+Combine all the ingredients of the dressing. Shake or stir well. Save extras in an airtight container or jar in the fridge if there are any, Taste and adjust if needed.
+Toss the spinach first in a spoon of dressing. Then, add the rest of the salad ingredients with about a 1/3 cup of dressing. How much dressing is up to you! Enjoy this salad cold. It is a great make-ahead meal prep salad to keep in the fridge.
+.tail
+To make this gluten-free, substitute the couscous with quinoa.
+
+@@homemade-caesar-salad-dressing
+.dir: salads
+.catname: Salads
+.ings
+2 small garlic cloves, minced
+1 teaspoon anchovy paste = 2 anchovies minced.
+2 tablespoons freshly squeezed lemon juice, from one lemon
+1 teaspoon Dijon mustard
+1 teaspoon Worcestershire sauce
+1 cup mayonnaise, best quality
+½ cup freshly grated Parmigiano-Reggiano
+¼ teaspoon salt
+¼ teaspoon freshly ground black pepper
+.steps
+In a medium bowl, whisk together the garlic, anchovy paste, lemon juice, Dijon mustard and Worcestershire sauce. Add the mayonnaise, Parmigiano-Reggiano, salt and pepper and whisk until well combined. Taste and adjust to your liking. The dressing will keep well in the fridge for about a week.
+
+@@homemade-croutons
+.dir: salads
+.catname: Salads
+.ings
+5 tablespoons olive oil
+2 cloves garlic, minced
+tsp. salt 1/4 teaspoon
+1/4 teaspoon  black pepper, crushed red pepper, and/or Italian seasoning
+1 Tbsp. grated Parmesan cheese (optional)
+5 cups cubed day-old bread (such as sourdough, baguette, or multigrain)
+.steps
+Preheat oven to 250°F. In a large bowl combine oil, garlic, salt, pepper, and (if using) cheese. Add bread cubes. Toss until coated. Spread cubes in a single layer in a 15x10-inch baking pan.
+Bake until lightly golden and nearly crisp, 40 minutes, stirring every 15 minutes. Cool completely (croutons will continue to crisp as they cool). If you like, store in an airtight container at room temperature up to 24 hours.
+
+@@super-coleslaw
+.dir: salads
+.catname: Salads
+.groups: Coleslaw Mixture; Marinade
+.headnote
+I’ve made this family favorite for years – it’s a winner! The hot marinade keeps the coleslaw mixture crisp. For a colorful slaw, use a mixture of red and green cabbage.
+.ings
+1 head cabbage (about 3 lbs.)
+1 green pepper, cut in chunks
+3 carrots (or 12 mini carrots)
+2 cloves garlic
+3 green onions, cut in chunks
+1 cup white vinegar
+1/2 cup sugar
+3/4 cup oil
+1 tsp. salt
+1/4 tsp. pepper
+.steps
+Slicer: Discard soft, outer leaves. Cut cabbage into wedges to fit feed tube. Discard core. Slice, using very light pressure. If too thick, chop in batches on the Steel Blade, using quick on/off pulses. Slice green pepper, using medium pressure. Empty into a large bowl.
+Grater: Use the mini tube if your machine has one. Grate carrots, using firm pressure. Add to cabbage.
+Steel Blade: Drop garlic and green onions through feed tube while machine is running; process until minced. Add to cabbage.
+Combine ingredients for marinade in a saucepan or microsafe bowl. Heat until almost boiling (2 to 3 minutes on HIGH in the microwave), stirring occasionally. Pour hot marinade over coleslaw mixture and mix well. Refrigerate.
+.tail
+Broccoli Cole Slaw: Replace cabbage with packaged broccoli slaw, or shred peeled broccoli stems on the Grater, using firm pressure. Add a handful of raisins or dried cranberries, if desired.
+
+@@salad-dressing
+.dir: salads
+.catname: Salads
+.ings
+½ cup extra-virgin olive oil
+2 tablespoons  white vinegar or your choice (1 tbsp.balsamic vinegar, red wine vinegar, white wine vinegar)
+1 tablespoon Dijon mustard
+1 tablespoon maple syrup or honey
+2 medium cloves garlic, pressed or minced
+¼ teaspoon fine sea salt, to taste
+Freshly ground black pepper, to taste
+.steps
+In a liquid measuring cup or bowl, combine all of the ingredients. Stir well with a small whisk or a fork until the ingredients are completely mixed together.
+Taste, and adjust as necessary. If the mixture is too acidic, thin it out with a bit more olive oil or balance the flavors with a little more maple syrup or honey. If the mixture is a little blah, add another pinch or two of salt. If it doesn’t have enough zing, add vinegar by the teaspoon.
+
+@@hot-honey-vinaigrette-youll-want-to-put-on-everything
+.dir: salads
+.catname: Salads
+.ings
+1/4 cup red wine vinegar
+2 to 3 tablespoons hot honey
+1 finely chopped red onion or shallot
+1 teaspoon minced garlic ( 2 med cloves)
+1 teaspoon dijon mustard
+pinch red pepper flakes.
+1/2 cup olive oil
+.steps
+vinaigrette, in a screw-top jar combine 1/2 cup olive oil, the vinegar, hot honey, onion, garlic, mustard, crushed red pepper (if using), 1/2 tsp. salt, and 1/4 tsp. ground black pepper. Cover; shake well. (Dressing can be made ahead and chilled up to 3 days.)

@@ -1,0 +1,88 @@
+---
+title: "Bulgur and Lentil Salad with fresh Herbs"
+slug: "bulgur-and-lentil-salad-with-fresh-herbs"
+author: "Blima Posluns"
+categories: ["Salads"]
+tags: []
+source_url: "https://blimacake.com/bulgur-and-lentil-salad-with-fresh-herbs/"
+wp_guid: "https://blimacake.com/?p=2353"
+original_date: "2014-10-08"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 c dry lentils, preferably green or yellow"
+  - "2 c water"
+  - "1 c dry bulgur"
+  - "1 c boiling water"
+  - "1/4 c olive oil"
+  - "1/4 c lemon juice"
+  - "2 cloves garlic, crushed"
+  - "1 t salt"
+  - "2 T mint, chopped"
+  - "2-3T dill, chopped"
+  - "fresh black pepper to taste"
+  - "1/4 c parsley, chopped"
+  - "3 green onions finely chopped"
+  - "1 bell pepper, diced"
+  - "1/2 english cucumber scrape out the seeds (makes the salad watery)  finely chopped"
+  - "1/2 c crumbled feta cheese ( add just before serving )"
+  - "1/2 c  black olives"
+  - "1 tomato, diced"
+steps:
+  - "Wash lentils. Place in a medium-sized saucepan, cover with water, and bring just to the boiling point. Turn the heat down, partially cover, and allow to simmer without stirring for 20 minutes or until tender but not mushy. Drain well, and then transfer to a large bowl."
+  - "While the lentils are cooking, place the bulgur in a small bowl. Add boiling water, cover with a plate, and let stand 10 to 15 minutes."
+  - "Add everything to the lentils,  Mix gently but thoroughly. Cover tightly and refrigerate."
+  - "Just before serving,top with feta, if desired."
+images:
+  - file: "images/bulgur-and-lentil-salad-with-fresh-herbs-01.jpg"
+    alt: "IMG_4277"
+    caption: ""
+    source_url: "https://www.flickr.com/photos/8542000@N02/15292734968"
+notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Bulgur and Lentil Salad with fresh Herbs
+
+This salad is even better the longer it sits in the fridge.
+
+![IMG_4277](images/bulgur-and-lentil-salad-with-fresh-herbs-01.jpg)
+
+## Ingredients
+
+- 1 c dry lentils, preferably green or yellow
+- 2 c water
+- 1 c dry bulgur
+- 1 c boiling water
+- 1/4 c olive oil
+- 1/4 c lemon juice
+- 2 cloves garlic, crushed
+- 1 t salt
+- 2 T mint, chopped
+- 2-3T dill, chopped
+- fresh black pepper to taste
+- 1/4 c parsley, chopped
+- 3 green onions finely chopped
+- 1 bell pepper, diced
+- 1/2 english cucumber scrape out the seeds (makes the salad watery)  finely chopped
+- 1/2 c crumbled feta cheese ( add just before serving )
+- 1/2 c  black olives
+- 1 tomato, diced
+
+## Method
+
+1. Wash lentils. Place in a medium-sized saucepan, cover with water, and bring just to the boiling point. Turn the heat down, partially cover, and allow to simmer without stirring for 20 minutes or until tender but not mushy. Drain well, and then transfer to a large bowl.
+2. While the lentils are cooking, place the bulgur in a small bowl. Add boiling water, cover with a plate, and let stand 10 to 15 minutes.
+3. Add everything to the lentils,  Mix gently but thoroughly. Cover tightly and refrigerate.
+4. Just before serving,top with feta, if desired.

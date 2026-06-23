@@ -1,0 +1,58 @@
+---
+title: "Pearl Couscous Salad Dressing"
+slug: "pearl-couscous-salad-dressing"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/pearl-couscous-salad/"
+wp_guid: "https://blimacake.com/?p=4632"
+original_date: "2023-11-02"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/4 cup Olive Oil"
+  - "1 tbsp Spicy Brown Mustard"
+  - "1 tbsp Dijon mustard"
+  - "2 tbsp Lemon's Juice"
+  - "2 tbsp Fresh orange juice"
+  - "2 tbsp Honey"
+  - "2 tbsp Apple Cider Vinegar"
+  - "1 tsp Garlic crushed"
+  - "Salt & Pepper to taste"
+steps:
+  - "Combine all the ingredients of the dressing. Shake or stir well. Save extras in an airtight container or jar in the fridge if there are any, Taste and adjust if needed."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone dressing extracted (a \"fork\") from Pearl Couscous Salad; the dressing also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Pearl Couscous Salad Dressing
+
+*A dressing forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Pearl Couscous Salad](../../salads/pearl-couscous-salad/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1/4 cup Olive Oil
+- 1 tbsp Spicy Brown Mustard
+- 1 tbsp Dijon mustard
+- 2 tbsp Lemon's Juice
+- 2 tbsp Fresh orange juice
+- 2 tbsp Honey
+- 2 tbsp Apple Cider Vinegar
+- 1 tsp Garlic crushed
+- Salt & Pepper to taste
+
+## Method
+
+1. Combine all the ingredients of the dressing. Shake or stir well. Save extras in an airtight container or jar in the fridge if there are any, Taste and adjust if needed.

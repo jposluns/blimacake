@@ -1,0 +1,68 @@
+---
+title: "Rice Noodle Salad with Avocado, Mango & Chile"
+slug: "rice-noodle-salad-with-avocado-mango-chile"
+author: "Blima Posluns"
+categories: ["Salads"]
+tags: []
+source_url: "https://blimacake.com/rice-noodle-salad-with-avocado-mango-chile/"
+wp_guid: "https://blimacake.com/?p=2738"
+original_date: "2017-05-21"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/2 cup extra-virgin olive oil"
+  - "1/4 cup fresh lime juice (from about 2 limes)"
+  - "1/4 cup mirin"
+  - "4 tsp. Asian (toasted) sesame oil"
+  - "1 tsp. minced fresh Thai bird chile or similar; more to taste"
+  - "1 teaspoon salt"
+  - "8 oz. rice noodles (not vermicelli)"
+  - "2 firm-ripe Hass avocados (about 6 oz. each), diced"
+  - "1 ripe mango, peeled, pitted, and diced"
+  - "2 Tbs. chopped fresh basil, preferably Thai basil; more for garnish"
+  - "1/3 cup salted dry-roasted peanuts, chopped"
+  - "1 lime, cut into wedges, for serving"
+steps:
+  - "In a small bowl, whisk the olive oil, lime juice, mirin, sesame oil, chile, and 1 tsp. salt."
+  - "Prepare the noodles according to package directions, drain, and rinse with cold water."
+  - "In a medium bowl, gently toss the avocados, mango, and basil with enough of the vinaigrette to coat lightly. In a large bowl, toss the noodles with enough of the remaining vinaigrette to moisten well. Serve the noodles topped with the avocado mixture, peanuts, and basil. Pass the lime wedges and any remaining vinaigrette at the table."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/UMC2H3) that is not an embedded image; not archived."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Rice Noodle Salad with Avocado, Mango & Chile
+
+*The vinaigrette used here is also available as a standalone recipe: [Mirin-Sesame-Lime Vinaigrette](../../sauces-rubs/rice-noodle-salad-vinaigrette/index.md).*
+
+## Ingredients
+
+- 1/2 cup extra-virgin olive oil
+- 1/4 cup fresh lime juice (from about 2 limes)
+- 1/4 cup mirin
+- 4 tsp. Asian (toasted) sesame oil
+- 1 tsp. minced fresh Thai bird chile or similar; more to taste
+- 1 teaspoon salt
+- 8 oz. rice noodles (not vermicelli)
+- 2 firm-ripe Hass avocados (about 6 oz. each), diced
+- 1 ripe mango, peeled, pitted, and diced
+- 2 Tbs. chopped fresh basil, preferably Thai basil; more for garnish
+- 1/3 cup salted dry-roasted peanuts, chopped
+- 1 lime, cut into wedges, for serving
+
+## Method
+
+1. In a small bowl, whisk the olive oil, lime juice, mirin, sesame oil, chile, and 1 tsp. salt.
+2. Prepare the noodles according to package directions, drain, and rinse with cold water.
+3. In a medium bowl, gently toss the avocados, mango, and basil with enough of the vinaigrette to coat lightly. In a large bowl, toss the noodles with enough of the remaining vinaigrette to moisten well. Serve the noodles topped with the avocado mixture, peanuts, and basil. Pass the lime wedges and any remaining vinaigrette at the table.

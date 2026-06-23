@@ -1,0 +1,66 @@
+---
+title: "Quinoa & Spinach Salad"
+slug: "quinoa-spinach-salad"
+author: "Blima Posluns"
+categories: ["Salads"]
+tags: []
+source_url: "https://blimacake.com/quinoa-spinach-salad/"
+wp_guid: "https://blimacake.com/?p=1685"
+original_date: "2012-03-16"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2 cups water"
+  - "1 cup quinoa, rinsed"
+  - "1 package (6 ounces) fresh baby spinach, torn"
+  - "1/2 cup dried cranberries"
+  - "3 tablespoons olive oil"
+  - "2 tablespoons orange juice"
+  - "1 tablespoon red wine vinegar"
+  - "1 tablespoon maple syrup"
+  - "1/2 teaspoon salt"
+  - "1/8 teaspoon pepper"
+  - "1 green onion, finely chopped"
+  - "1/2 cup chopped pecans, toasted"
+steps:
+  - "In a small saucepan, bring water to a boil. Add rinsed quinoa. Reduce heat; cover and simmer for 12-15 minutes or until water is absorbed. Remove from the heat; fluff with a fork."
+  - "In a large bowl, combine the  quinoa, spinach and cranberries. For dressing, in a small bowl, whisk the oil, orange juice, vinegar, maple syrup,  salt and pepper. Stir in onion. Pour over quinoa mixture; toss to coat. Sprinkle with pecans."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: Salad; Dressing."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Quinoa & Spinach Salad
+
+*The dressing used here is also available as a standalone recipe: [Quinoa & Spinach Salad Dressing](../../sauces-rubs/quinoa-spinach-salad-dressing/index.md).*
+
+## Ingredients
+
+- 2 cups water
+- 1 cup quinoa, rinsed
+- 1 package (6 ounces) fresh baby spinach, torn
+- 1/2 cup dried cranberries
+- 3 tablespoons olive oil
+- 2 tablespoons orange juice
+- 1 tablespoon red wine vinegar
+- 1 tablespoon maple syrup
+- 1/2 teaspoon salt
+- 1/8 teaspoon pepper
+- 1 green onion, finely chopped
+- 1/2 cup chopped pecans, toasted
+
+## Method
+
+1. In a small saucepan, bring water to a boil. Add rinsed quinoa. Reduce heat; cover and simmer for 12-15 minutes or until water is absorbed. Remove from the heat; fluff with a fork.
+2. In a large bowl, combine the  quinoa, spinach and cranberries. For dressing, in a small bowl, whisk the oil, orange juice, vinegar, maple syrup,  salt and pepper. Stir in onion. Pour over quinoa mixture; toss to coat. Sprinkle with pecans.

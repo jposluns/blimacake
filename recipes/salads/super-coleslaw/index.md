@@ -1,0 +1,76 @@
+---
+title: "Super Coleslaw"
+slug: "super-coleslaw"
+author: "Blima Posluns"
+categories: ["Salads"]
+tags: []
+source_url: "https://blimacake.com/super-coleslaw/"
+wp_guid: "https://blimacake.com/?p=4717"
+original_date: "2024-08-30"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 head cabbage (about 3 lbs.)"
+  - "1 green pepper, cut in chunks"
+  - "3 carrots (or 12 mini carrots)"
+  - "2 cloves garlic"
+  - "3 green onions, cut in chunks"
+  - "1 cup white vinegar"
+  - "1/2 cup sugar"
+  - "3/4 cup oil"
+  - "1 tsp. salt"
+  - "1/4 tsp. pepper"
+steps:
+  - "Slicer: Discard soft, outer leaves. Cut cabbage into wedges to fit feed tube. Discard core. Slice, using very light pressure. If too thick, chop in batches on the Steel Blade, using quick on/off pulses. Slice green pepper, using medium pressure. Empty into a large bowl."
+  - "Grater: Use the mini tube if your machine has one. Grate carrots, using firm pressure. Add to cabbage."
+  - "Steel Blade: Drop garlic and green onions through feed tube while machine is running; process until minced. Add to cabbage."
+  - "Combine ingredients for marinade in a saucepan or microsafe bowl. Heat until almost boiling (2 to 3 minutes on HIGH in the microwave), stirring occasionally. Pour hot marinade over coleslaw mixture and mix well. Refrigerate."
+images:
+  - file: "images/super-coleslaw-01.jpg"
+    alt: "Super Coleslaw"
+    caption: ""
+    source_url: "https://blimacake.com/wp-content/uploads/2024/08/Coleslaw-recipe.jpg"
+notes: "Imported from the WXR export and quote-verified against source. Image is a WordPress upload (descriptive alt supplied for accessibility; source had none). Ingredient groupings: Coleslaw Mixture; Marinade."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Super Coleslaw
+
+I’ve made this family favorite for years – it’s a winner! The hot marinade keeps the coleslaw mixture crisp. For a colorful slaw, use a mixture of red and green cabbage.
+
+![Super Coleslaw](images/super-coleslaw-01.jpg)
+
+*The marinade used here is also available as a standalone recipe: [Super Coleslaw Hot Marinade](../../sauces-rubs/super-coleslaw-marinade/index.md).*
+
+## Ingredients
+
+- 1 head cabbage (about 3 lbs.)
+- 1 green pepper, cut in chunks
+- 3 carrots (or 12 mini carrots)
+- 2 cloves garlic
+- 3 green onions, cut in chunks
+- 1 cup white vinegar
+- 1/2 cup sugar
+- 3/4 cup oil
+- 1 tsp. salt
+- 1/4 tsp. pepper
+
+## Method
+
+1. Slicer: Discard soft, outer leaves. Cut cabbage into wedges to fit feed tube. Discard core. Slice, using very light pressure. If too thick, chop in batches on the Steel Blade, using quick on/off pulses. Slice green pepper, using medium pressure. Empty into a large bowl.
+2. Grater: Use the mini tube if your machine has one. Grate carrots, using firm pressure. Add to cabbage.
+3. Steel Blade: Drop garlic and green onions through feed tube while machine is running; process until minced. Add to cabbage.
+4. Combine ingredients for marinade in a saucepan or microsafe bowl. Heat until almost boiling (2 to 3 minutes on HIGH in the microwave), stirring occasionally. Pour hot marinade over coleslaw mixture and mix well. Refrigerate.
+
+Broccoli Cole Slaw: Replace cabbage with packaged broccoli slaw, or shred peeled broccoli stems on the Grater, using firm pressure. Add a handful of raisins or dried cranberries, if desired.
