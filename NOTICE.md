@@ -1,3 +1,4 @@
+<!-- meta: title="Rights notice & third-party content" | type="notice" | archive="blimacake" -->
 # Rights notice & third-party content
 
 ## What this archive claims

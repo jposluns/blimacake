@@ -1,3 +1,4 @@
+<!-- meta: title="Desserts" | type="recipe-category-index" | archive="blimacake" -->
 # Desserts
 
 90 recipes in the **Desserts** category of the [Blima Cake recipe archive](../README.md).

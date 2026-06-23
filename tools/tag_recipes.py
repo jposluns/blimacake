@@ -131,7 +131,8 @@ def main():
     # build recipes/tags.md
     if not check:
         data = yaml.safe_load(TAGS_YML.read_text())
-        out = ["# Recipes by tag", "",
+        out = ['<!-- meta: title="Recipes by tag" | type="recipe-tag-index" | archive="blimacake" -->',
+               "# Recipes by tag", "",
                "Search the archive by tag. Generated from recipe metadata by "
                "[`tools/tag_recipes.py`](../tools/tag_recipes.py); see "
                "[all categories](README.md).", ""]

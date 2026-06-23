@@ -1,3 +1,4 @@
+<!-- meta: title="Artefact & branch discipline" | type="rule-module" | archive="blimacake" -->
 # Artefact & branch discipline
 
 ## Branches

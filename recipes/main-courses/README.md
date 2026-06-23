@@ -1,3 +1,4 @@
+<!-- meta: title="Main Courses" | type="recipe-category-index" | archive="blimacake" -->
 # Main Courses
 
 54 recipes in the **Main Courses** category of the [Blima Cake recipe archive](../README.md).

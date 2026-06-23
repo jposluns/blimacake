@@ -1,3 +1,4 @@
+<!-- meta: title="Phase 1 import — runbook / session handoff" | type="doc" | archive="blimacake" -->
 # Phase 1 import — runbook / session handoff
 
 This file is the memory for the recipe + image import. A fresh Claude Code

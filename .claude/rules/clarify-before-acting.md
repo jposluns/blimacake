@@ -1,3 +1,4 @@
+<!-- meta: title="Clarify before acting" | type="rule-module" | archive="blimacake" -->
 # Clarify before acting
 
 Surface material ambiguity to the owner instead of guessing.

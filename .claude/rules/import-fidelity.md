@@ -1,3 +1,4 @@
+<!-- meta: title="Import fidelity (prime directive)" | type="rule-module" | archive="blimacake" -->
 # Import fidelity (prime directive)
 
 Recipes are reference material people cook from. A wrong quantity, temperature,

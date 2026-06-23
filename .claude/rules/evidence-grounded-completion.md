@@ -1,3 +1,4 @@
+<!-- meta: title="Evidence-grounded completion" | type="rule-module" | archive="blimacake" -->
 # Evidence-grounded completion
 
 No completion claim, and no assertion about what a file or the repo state

@@ -1,3 +1,4 @@
+<!-- meta: title="Drinks" | type="recipe-category-index" | archive="blimacake" -->
 # Drinks
 
 3 recipes in the **Drinks** category of the [Blima Cake recipe archive](../README.md).

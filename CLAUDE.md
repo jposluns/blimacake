@@ -1,3 +1,4 @@
+<!-- meta: title="CLAUDE.md — Blima Cake Recipe Archive" | type="ai-operating-rules" | archive="blimacake" -->
 # CLAUDE.md — Blima Cake Recipe Archive
 
 Operating rules for Claude Code (and any AI assistant) in this repository.

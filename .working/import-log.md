@@ -1,3 +1,4 @@
+<!-- meta: title="Import log" | type="working-log" | archive="blimacake" -->
 # Import log
 
 Per-recipe record of how each recipe entered the archive. One section per

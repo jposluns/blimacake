@@ -1,3 +1,4 @@
+<!-- meta: title="Muffins" | type="recipe-category-index" | archive="blimacake" -->
 # Muffins
 
 4 recipes in the **Muffins** category of the [Blima Cake recipe archive](../README.md).

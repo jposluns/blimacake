@@ -1,3 +1,4 @@
+<!-- meta: title="Hallucination metrics" | type="working-log" | archive="blimacake" -->
 # Hallucination metrics
 
 Tracks AI-assistant reliability on this archive. The goal is zero **escapes**

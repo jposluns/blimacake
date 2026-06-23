@@ -1,3 +1,4 @@
+<!-- meta: title="Blima Cake — Recipe Archive" | type="readme" | archive="blimacake" -->
 # Blima Cake — Recipe Archive
 
 A durable, public-domain-bound document library of the recipes (and their
