@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup paprika"
-  - "1/4 cup kosher salt, finely ground"
-  - "1/4 cup sugar"
-  - "2 tablespoons mustard powder"
-  - "1/4 cup chili powder"
-  - "1/4 cup ground cumin"
-  - "2 tablespoons ground black pepper"
-  - "1/4 cup granulated garlic"
-  - "2 tablespoons cayenne"
+  - "1/2 cup (120 ml) paprika"
+  - "1/4 cup (60 ml) kosher salt, finely ground"
+  - "1/4 cup (60 ml) sugar"
+  - "2 tablespoons (30 ml) mustard powder"
+  - "1/4 cup (60 ml) chili powder"
+  - "1/4 cup (60 ml) ground cumin"
+  - "2 tablespoons (30 ml) ground black pepper"
+  - "1/4 cup (60 ml) granulated garlic"
+  - "2 tablespoons (30 ml) cayenne"
 steps:
   - "Mix all ingredients and store in a tightly covered container."
   - "You'll want to keep some in a shaker next to the grill or stove. Keeps indefinitely but won't last long"
@@ -44,15 +44,15 @@ There's a big shaker of Magic Dust next to the salt and pepper in my kitchen.
 
 ## Ingredients
 
-- 1/2 cup paprika
-- 1/4 cup kosher salt, finely ground
-- 1/4 cup sugar
-- 2 tablespoons mustard powder
-- 1/4 cup chili powder
-- 1/4 cup ground cumin
-- 2 tablespoons ground black pepper
-- 1/4 cup granulated garlic
-- 2 tablespoons cayenne
+- 1/2 cup (120 ml) paprika
+- 1/4 cup (60 ml) kosher salt, finely ground
+- 1/4 cup (60 ml) sugar
+- 2 tablespoons (30 ml) mustard powder
+- 1/4 cup (60 ml) chili powder
+- 1/4 cup (60 ml) ground cumin
+- 2 tablespoons (30 ml) ground black pepper
+- 1/4 cup (60 ml) granulated garlic
+- 2 tablespoons (30 ml) cayenne
 
 ## Method
 

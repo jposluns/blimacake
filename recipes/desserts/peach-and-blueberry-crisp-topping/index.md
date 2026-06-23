@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2/3 cup all-purpose flour"
-  - "3/4 cup firmly packed light brown sugar"
-  - "1/2 cup old-fashioned rolled oats"
-  - "1/2 teaspoon salt"
-  - "1 teaspoon cinnamon"
-  - "6 tablespoons cold unsalted butter, cut into bits"
-  - "3/4 cup coarsely chopped lightly toasted pecans"
+  - "2/3 cup (160 ml) all-purpose flour"
+  - "3/4 cup (180 ml) firmly packed light brown sugar"
+  - "1/2 cup (120 ml) old-fashioned rolled oats"
+  - "1/2 teaspoon (2.5 ml) salt"
+  - "1 teaspoon (5 ml) cinnamon"
+  - "6 tablespoons (90 ml) cold unsalted butter, cut into bits"
+  - "3/4 cup (180 ml) coarsely chopped lightly toasted pecans"
 steps:
   - "In a small bowl stir together the flour, the brown sugar, the oats, the salt,and the cinnamon,add the butter, blending the mixture until it resembles coarse meal, and stir in the pecans."
 images: []
@@ -41,13 +41,13 @@ verification:
 
 ## Ingredients
 
-- 2/3 cup all-purpose flour
-- 3/4 cup firmly packed light brown sugar
-- 1/2 cup old-fashioned rolled oats
-- 1/2 teaspoon salt
-- 1 teaspoon cinnamon
-- 6 tablespoons cold unsalted butter, cut into bits
-- 3/4 cup coarsely chopped lightly toasted pecans
+- 2/3 cup (160 ml) all-purpose flour
+- 3/4 cup (180 ml) firmly packed light brown sugar
+- 1/2 cup (120 ml) old-fashioned rolled oats
+- 1/2 teaspoon (2.5 ml) salt
+- 1 teaspoon (5 ml) cinnamon
+- 6 tablespoons (90 ml) cold unsalted butter, cut into bits
+- 3/4 cup (180 ml) coarsely chopped lightly toasted pecans
 
 ## Method
 

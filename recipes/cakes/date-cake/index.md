@@ -13,20 +13,20 @@ prep_time: ""
 cook_time: "about 30 minutes"
 total_time: ""
 ingredients:
-  - "1/2 pound Medjool dates, pitted and coarsely chopped"
-  - "7 tablespoons unsalted butter, softened, plus extra for the baking dish"
-  - "1 cup sugar"
-  - "1 3/4 cups all-purpose flour"
-  - "1 teaspoon baking powder"
-  - "1 teaspoon baking soda"
-  - "1 teaspoon vanilla extract"
+  - "1/2 pound (225 g) Medjool dates, pitted and coarsely chopped"
+  - "7 tablespoons (105 ml) unsalted butter, softened, plus extra for the baking dish"
+  - "1 cup (240 ml) sugar"
+  - "1 3/4 cups (420 ml) all-purpose flour"
+  - "1 teaspoon (5 ml) baking powder"
+  - "1 teaspoon (5 ml) baking soda"
+  - "1 teaspoon (5 ml) vanilla extract"
   - "1 egg, lightly beaten"
-  - "3/4 cup light brown sugar"
-  - "6 tablespoons unsalted butter"
-  - "5 tablespoons heavy cream"
+  - "3/4 cup (180 ml) light brown sugar"
+  - "6 tablespoons (90 ml) unsalted butter"
+  - "5 tablespoons (75 ml) heavy cream"
 steps:
-  - "Place the dates in a heatproof bowl. Bring 1 cup water to a boil in a small saucepan, pour it over the dates, and let them soak until plumped, 10 minutes. Do not drain."
-  - "Preheat the oven to 375°F (190°C). Coat a 7-by-11-inch baking dish with butter."
+  - "Place the dates in a heatproof bowl. Bring 1 cup (240 ml) water to a boil in a small saucepan, pour it over the dates, and let them soak until plumped, 10 minutes. Do not drain."
+  - "Preheat the oven to 375°F (190°C). Coat a 7-by-11-inch (28 cm) baking dish with butter."
   - "Cream the butter and sugar together in a standing mixer fitted with the whisk attachment (or with a handheld electric mixer). Sift the flour and baking powder together in a bowl and set aside. Combine the dates and their soaking liquid, the baking soda, and the vanilla in a small bowl."
   - "With the mixer on medium speed, add the egg and one third of the flour mixture to the creamed butter and beat until incorporated, about 2 minutes. Gradually add the remaining flour and beat until it is mixed into the batter. Add the date mixture and beat until well blended."
   - "Pour the batter into the prepared baking dish and bake until the cake springs back when tapped with a finger, or when a cake tester inserted in the middle comes out clean, about 30 minutes. Using a fork, poke holes all over the surface of the cake."
@@ -58,27 +58,27 @@ Note: When you are chopping the dates, dust them with a bit of flour to prevent 
 
 ### For the cake
 
-- 1/2 pound Medjool dates, pitted and coarsely chopped
-- 7 tablespoons unsalted butter, softened, plus extra for the baking dish
-- 1 cup sugar
-- 1 3/4 cups all-purpose flour
-- 1 teaspoon baking powder
-- 1 teaspoon baking soda
-- 1 teaspoon vanilla extract
+- 1/2 pound (225 g) Medjool dates, pitted and coarsely chopped
+- 7 tablespoons (105 ml) unsalted butter, softened, plus extra for the baking dish
+- 1 cup (240 ml) sugar
+- 1 3/4 cups (420 ml) all-purpose flour
+- 1 teaspoon (5 ml) baking powder
+- 1 teaspoon (5 ml) baking soda
+- 1 teaspoon (5 ml) vanilla extract
 - 1 egg, lightly beaten
 
 ### For the topping
 
-- 3/4 cup light brown sugar
-- 6 tablespoons unsalted butter
-- 5 tablespoons heavy cream
+- 3/4 cup (180 ml) light brown sugar
+- 6 tablespoons (90 ml) unsalted butter
+- 5 tablespoons (75 ml) heavy cream
 
 ## Method
 
 ### Make the cake
 
-1. Place the dates in a heatproof bowl. Bring 1 cup water to a boil in a small saucepan, pour it over the dates, and let them soak until plumped, 10 minutes. Do not drain.
-2. Preheat the oven to 375°F (190°C). Coat a 7-by-11-inch baking dish with butter.
+1. Place the dates in a heatproof bowl. Bring 1 cup (240 ml) water to a boil in a small saucepan, pour it over the dates, and let them soak until plumped, 10 minutes. Do not drain.
+2. Preheat the oven to 375°F (190°C). Coat a 7-by-11-inch (28 cm) baking dish with butter.
 3. Cream the butter and sugar together in a standing mixer fitted with the whisk attachment (or with a handheld electric mixer). Sift the flour and baking powder together in a bowl and set aside. Combine the dates and their soaking liquid, the baking soda, and the vanilla in a small bowl.
 4. With the mixer on medium speed, add the egg and one third of the flour mixture to the creamed butter and beat until incorporated, about 2 minutes. Gradually add the remaining flour and beat until it is mixed into the batter. Add the date mixture and beat until well blended.
 5. Pour the batter into the prepared baking dish and bake until the cake springs back when tapped with a finger, or when a cake tester inserted in the middle comes out clean, about 30 minutes. Using a fork, poke holes all over the surface of the cake.

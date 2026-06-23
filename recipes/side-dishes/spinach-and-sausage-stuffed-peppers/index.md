@@ -13,19 +13,19 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "One 5-ounce bag baby spinach"
+  - "One 5-ounce (140 g) bag baby spinach"
   - "2 slices of white sandwich bread, finely chopped ( I used whole wheat)"
-  - "1/4 cup milk"
+  - "1/4 cup (60 ml) milk"
   - "1 large egg"
-  - "2 tablespoons freshly grated Parmigiano-Reggiano cheese"
-  - "2 tablespoons pine nuts"
-  - "2 tablespoons chopped red onion"
-  - "1 pound sweet or hot Italian sausage, casings removed"
+  - "2 tablespoons (30 ml) freshly grated Parmigiano-Reggiano cheese"
+  - "2 tablespoons (30 ml) pine nuts"
+  - "2 tablespoons (30 ml) chopped red onion"
+  - "1 pound (450 g) sweet or hot Italian sausage, casings removed"
   - "Salt and freshly ground black pepper"
   - "8 small or 4 large Italian frying peppers—halved lengthwise and cored, stems left intact"
-  - "1/4 cup extra-virgin olive oil"
-  - "1 cup canned tomato sauce"
-  - "1 cup low-sodium chicken broth"
+  - "1/4 cup (60 ml) extra-virgin olive oil"
+  - "1 cup (240 ml) canned tomato sauce"
+  - "1 cup (240 ml) low-sodium chicken broth"
 steps:
   - "In a very large skillet, cook the spinach over high heat just until wilted, about 1 minute. Drain and press out all of the water. Coarsely chop the spinach. Rinse out and dry the pan."
   - "In a large bowl, knead the chopped bread with the milk, egg and cheese to form a paste. Knead in the pine nuts, onion, sausage and spinach and season lightly with salt and pepper. Using lightly moistened hands, divide the mixture among the pepper halves and lightly pack it in."
@@ -55,19 +55,19 @@ verification:
 
 ## Ingredients
 
-- One 5-ounce bag baby spinach
+- One 5-ounce (140 g) bag baby spinach
 - 2 slices of white sandwich bread, finely chopped ( I used whole wheat)
-- 1/4 cup milk
+- 1/4 cup (60 ml) milk
 - 1 large egg
-- 2 tablespoons freshly grated Parmigiano-Reggiano cheese
-- 2 tablespoons pine nuts
-- 2 tablespoons chopped red onion
-- 1 pound sweet or hot Italian sausage, casings removed
+- 2 tablespoons (30 ml) freshly grated Parmigiano-Reggiano cheese
+- 2 tablespoons (30 ml) pine nuts
+- 2 tablespoons (30 ml) chopped red onion
+- 1 pound (450 g) sweet or hot Italian sausage, casings removed
 - Salt and freshly ground black pepper
 - 8 small or 4 large Italian frying peppers—halved lengthwise and cored, stems left intact
-- 1/4 cup extra-virgin olive oil
-- 1 cup canned tomato sauce
-- 1 cup low-sodium chicken broth
+- 1/4 cup (60 ml) extra-virgin olive oil
+- 1 cup (240 ml) canned tomato sauce
+- 1 cup (240 ml) low-sodium chicken broth
 
 ## Method
 

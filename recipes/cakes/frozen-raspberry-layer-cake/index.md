@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 10 3/4-ounce frozen pound cakes, crusts removed, sliced into 1/4-inch-thick slices"
-  - "3 cups vanilla ice cream, slightly softened"
-  - "4 cups raspberry sorbet, slightly softened"
-  - "1 pint fresh raspberries, rinsed and picked over"
-  - "3 tablespoons Chambord or other raspberry-flavored liqueur"
+  - "2 10 3/4-ounce (300 g) frozen pound cakes, crusts removed, sliced into 1/4-inch (1 cm)-thick slices"
+  - "3 cups (720 ml) vanilla ice cream, slightly softened"
+  - "4 cups (960 ml) raspberry sorbet, slightly softened"
+  - "1 pint (470 ml) fresh raspberries, rinsed and picked over"
+  - "3 tablespoons (45 ml) Chambord or other raspberry-flavored liqueur"
 steps:
-  - "Prepare the pan: Trace and cut out a 9-inch circle from parchment paper and fit it into the bottom of a 9-inch springform pan. Cut out a 3- by 27-inch strip of parchment and fit around the inside of the pan. Tape to secure parchment paper and set aside."
-  - "Assemble the cake: Cover the bottom of the pan with a single layer of pound cake slices and spread the ice cream evenly over the cake. Freeze until ice cream hardens -- about 25 minutes. Spread 2 cups sorbet over the ice cream followed by another layer of pound cake slices. Return cake to the freezer for 10 minutes. Combine the raspberries and the Chambord together in a small bowl. Remove the cake pan from freezer and place the berries evenly over the cake. Top with a final layer of pound cake and the remaining sorbet. Wrap tightly with plastic wrap and freeze until firm -- at least 4 hours"
+  - "Prepare the pan: Trace and cut out a 9-inch (23 cm) circle from parchment paper and fit it into the bottom of a 9-inch (23 cm) springform pan. Cut out a 3- by 27-inch (69 cm) strip of parchment and fit around the inside of the pan. Tape to secure parchment paper and set aside."
+  - "Assemble the cake: Cover the bottom of the pan with a single layer of pound cake slices and spread the ice cream evenly over the cake. Freeze until ice cream hardens -- about 25 minutes. Spread 2 cups (480 ml) sorbet over the ice cream followed by another layer of pound cake slices. Return cake to the freezer for 10 minutes. Combine the raspberries and the Chambord together in a small bowl. Remove the cake pan from freezer and place the berries evenly over the cake. Top with a final layer of pound cake and the remaining sorbet. Wrap tightly with plastic wrap and freeze until firm -- at least 4 hours"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. No image in source."
 license: "CC-BY-4.0"
@@ -38,13 +38,13 @@ verification:
 
 ## Ingredients
 
-- 2 10 3/4-ounce frozen pound cakes, crusts removed, sliced into 1/4-inch-thick slices
-- 3 cups vanilla ice cream, slightly softened
-- 4 cups raspberry sorbet, slightly softened
-- 1 pint fresh raspberries, rinsed and picked over
-- 3 tablespoons Chambord or other raspberry-flavored liqueur
+- 2 10 3/4-ounce (300 g) frozen pound cakes, crusts removed, sliced into 1/4-inch (1 cm)-thick slices
+- 3 cups (720 ml) vanilla ice cream, slightly softened
+- 4 cups (960 ml) raspberry sorbet, slightly softened
+- 1 pint (470 ml) fresh raspberries, rinsed and picked over
+- 3 tablespoons (45 ml) Chambord or other raspberry-flavored liqueur
 
 ## Directions
 
-1. Prepare the pan: Trace and cut out a 9-inch circle from parchment paper and fit it into the bottom of a 9-inch springform pan. Cut out a 3- by 27-inch strip of parchment and fit around the inside of the pan. Tape to secure parchment paper and set aside.
-2. Assemble the cake: Cover the bottom of the pan with a single layer of pound cake slices and spread the ice cream evenly over the cake. Freeze until ice cream hardens -- about 25 minutes. Spread 2 cups sorbet over the ice cream followed by another layer of pound cake slices. Return cake to the freezer for 10 minutes. Combine the raspberries and the Chambord together in a small bowl. Remove the cake pan from freezer and place the berries evenly over the cake. Top with a final layer of pound cake and the remaining sorbet. Wrap tightly with plastic wrap and freeze until firm -- at least 4 hours
+1. Prepare the pan: Trace and cut out a 9-inch (23 cm) circle from parchment paper and fit it into the bottom of a 9-inch (23 cm) springform pan. Cut out a 3- by 27-inch (69 cm) strip of parchment and fit around the inside of the pan. Tape to secure parchment paper and set aside.
+2. Assemble the cake: Cover the bottom of the pan with a single layer of pound cake slices and spread the ice cream evenly over the cake. Freeze until ice cream hardens -- about 25 minutes. Spread 2 cups (480 ml) sorbet over the ice cream followed by another layer of pound cake slices. Return cake to the freezer for 10 minutes. Combine the raspberries and the Chambord together in a small bowl. Remove the cake pan from freezer and place the berries evenly over the cake. Top with a final layer of pound cake and the remaining sorbet. Wrap tightly with plastic wrap and freeze until firm -- at least 4 hours

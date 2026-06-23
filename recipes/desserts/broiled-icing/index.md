@@ -13,11 +13,11 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup packed light brown sugar"
-  - "3 tablespoons unsalted butter, melted and cooled"
-  - "3 tablespoons milk"
-  - "3/4 cup sweetened, shredded coconut"
-  - "3/4 cup chopped pecans"
+  - "1/4 cup (60 ml) packed light brown sugar"
+  - "3 tablespoons (45 ml) unsalted butter, melted and cooled"
+  - "3 tablespoons (45 ml) milk"
+  - "3/4 cup (180 ml) sweetened, shredded coconut"
+  - "3/4 cup (180 ml) chopped pecans"
 steps:
   - "In a medium bowl, whisk brown sugar, melted butter, and milk together; stir in coconut and pecans. Spread mixture evenly over warm cake. Broil until topping is bubbling and golden, 2 to 5 minutes."
 images: []
@@ -39,11 +39,11 @@ verification:
 
 ## Ingredients
 
-- 1/4 cup packed light brown sugar
-- 3 tablespoons unsalted butter, melted and cooled
-- 3 tablespoons milk
-- 3/4 cup sweetened, shredded coconut
-- 3/4 cup chopped pecans
+- 1/4 cup (60 ml) packed light brown sugar
+- 3 tablespoons (45 ml) unsalted butter, melted and cooled
+- 3 tablespoons (45 ml) milk
+- 3/4 cup (180 ml) sweetened, shredded coconut
+- 3/4 cup (180 ml) chopped pecans
 
 ## Method
 

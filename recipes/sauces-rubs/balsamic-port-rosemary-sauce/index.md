@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 tablespoon butter"
-  - "1/2 cup minced shallots (about 4 ounces)"
-  - "1 cup dry red wine"
-  - "3/4 cup ruby Port"
-  - "1 cup canned beef broth"
-  - "1 sprig fresh rosemary or 1/2 teaspoon dried"
-  - "3 Tablespoons balsamic Vinegar"
+  - "1 tablespoon (15 ml) butter"
+  - "1/2 cup (120 ml) minced shallots (about 4 ounces (115 g))"
+  - "1 cup (240 ml) dry red wine"
+  - "3/4 cup (180 ml) ruby Port"
+  - "1 cup (240 ml) canned beef broth"
+  - "1 sprig fresh rosemary or 1/2 teaspoon (2.5 ml) dried"
+  - "3 Tablespoons (45 ml) balsamic Vinegar"
 steps:
-  - "FOR SAUCE: Melt butter in heavy large saucepan over medium-high heat. Add shallots and sauté until tender, about 3 minutes. Stir in wine and Port. Boil 5 minutes. Add broth, balsamic vinegar and rosemary sprig and boil until liquid is reduced to 1/3 cup, about 12-15 minutes. Strain sauce and set aside. (Can be prepared 1 day ahead. Cover and refrigerate.)"
+  - "FOR SAUCE: Melt butter in heavy large saucepan over medium-high heat. Add shallots and sauté until tender, about 3 minutes. Stir in wine and Port. Boil 5 minutes. Add broth, balsamic vinegar and rosemary sprig and boil until liquid is reduced to 1/3 cup (80 ml), about 12-15 minutes. Strain sauce and set aside. (Can be prepared 1 day ahead. Cover and refrigerate.)"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from BEEF TENDERLOIN STEAKS WITH BALSAMIC,PORT-ROSEMARY SAUCE; the sauce also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -41,14 +41,14 @@ verification:
 
 ## Ingredients
 
-- 1 tablespoon butter
-- 1/2 cup minced shallots (about 4 ounces)
-- 1 cup dry red wine
-- 3/4 cup ruby Port
-- 1 cup canned beef broth
-- 1 sprig fresh rosemary or 1/2 teaspoon dried
-- 3 Tablespoons balsamic Vinegar
+- 1 tablespoon (15 ml) butter
+- 1/2 cup (120 ml) minced shallots (about 4 ounces (115 g))
+- 1 cup (240 ml) dry red wine
+- 3/4 cup (180 ml) ruby Port
+- 1 cup (240 ml) canned beef broth
+- 1 sprig fresh rosemary or 1/2 teaspoon (2.5 ml) dried
+- 3 Tablespoons (45 ml) balsamic Vinegar
 
 ## Method
 
-1. FOR SAUCE: Melt butter in heavy large saucepan over medium-high heat. Add shallots and sauté until tender, about 3 minutes. Stir in wine and Port. Boil 5 minutes. Add broth, balsamic vinegar and rosemary sprig and boil until liquid is reduced to 1/3 cup, about 12-15 minutes. Strain sauce and set aside. (Can be prepared 1 day ahead. Cover and refrigerate.)
+1. FOR SAUCE: Melt butter in heavy large saucepan over medium-high heat. Add shallots and sauté until tender, about 3 minutes. Stir in wine and Port. Boil 5 minutes. Add broth, balsamic vinegar and rosemary sprig and boil until liquid is reduced to 1/3 cup (80 ml), about 12-15 minutes. Strain sauce and set aside. (Can be prepared 1 day ahead. Cover and refrigerate.)

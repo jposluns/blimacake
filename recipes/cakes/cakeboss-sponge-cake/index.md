@@ -14,17 +14,17 @@ cook_time: "about 30 min"
 total_time: ""
 ingredients:
   - "4 eggs"
-  - "2 cups sugar"
-  - "1 tsp vanilla"
-  - "1 cup whole milk"
-  - "1/4 cup butter (lightly salted)"
-  - "2 cups all-purpose flour"
-  - "2 tsp baking powder"
-  - "1/4 tsp salt"
-  - "8 ounces cream cheese, softened"
-  - "8 tablespoons unsalted butter, softened"
-  - "4 cups confectioners' sugar, sift before measuring"
-  - "zest of 1 lemon plus 1 tablespoon of lemon juice and 1 tablespoon of vanilla"
+  - "2 cups (480 ml) sugar"
+  - "1 tsp (5 ml) vanilla"
+  - "1 cup (240 ml) whole milk"
+  - "1/4 cup (60 ml) butter (lightly salted)"
+  - "2 cups (480 ml) all-purpose flour"
+  - "2 tsp (10 ml) baking powder"
+  - "1/4 tsp (1 ml) salt"
+  - "8 ounces (225 g) cream cheese, softened"
+  - "8 tablespoons (120 ml) unsalted butter, softened"
+  - "4 cups (960 ml) confectioners' sugar, sift before measuring"
+  - "zest of 1 lemon plus 1 tablespoon (15 ml) of lemon juice and 1 tablespoon (15 ml) of vanilla"
 steps:
   - "Beat eggs in large mixing bowl with paddle attachment for 4 minutes.  Do not skip this step!"
   - "Add sugar, and continue beating for another 4-5 minutes until light and fluffy.  Add vanilla and stir on low until just combined."
@@ -53,20 +53,20 @@ By popular demand, it's the official CakeBoss Sponge Cake recipe! It is a scratc
 ## Ingredients
 
 - 4 eggs
-- 2 cups sugar
-- 1 tsp vanilla
-- 1 cup whole milk
-- 1/4 cup butter (lightly salted)
-- 2 cups all-purpose flour
-- 2 tsp baking powder
-- 1/4 tsp salt
+- 2 cups (480 ml) sugar
+- 1 tsp (5 ml) vanilla
+- 1 cup (240 ml) whole milk
+- 1/4 cup (60 ml) butter (lightly salted)
+- 2 cups (480 ml) all-purpose flour
+- 2 tsp (10 ml) baking powder
+- 1/4 tsp (1 ml) salt
 
 ### Frosting
 
-- 8 ounces cream cheese, softened
-- 8 tablespoons unsalted butter, softened
-- 4 cups confectioners' sugar, sift before measuring
-- zest of 1 lemon plus 1 tablespoon of lemon juice and 1 tablespoon of vanilla
+- 8 ounces (225 g) cream cheese, softened
+- 8 tablespoons (120 ml) unsalted butter, softened
+- 4 cups (960 ml) confectioners' sugar, sift before measuring
+- zest of 1 lemon plus 1 tablespoon (15 ml) of lemon juice and 1 tablespoon (15 ml) of vanilla
 
 ## Method
 

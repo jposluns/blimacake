@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup rolled oats"
-  - "3/4 cup all-purpose flour"
-  - "1/2 cup light brown sugar, firmly packed"
-  - "1 teaspoon ground cinnamon"
-  - "1/2 teaspoon ground ginger"
-  - "1/2 teaspoon salt"
+  - "1 cup (240 ml) rolled oats"
+  - "3/4 cup (180 ml) all-purpose flour"
+  - "1/2 cup (120 ml) light brown sugar, firmly packed"
+  - "1 teaspoon (5 ml) ground cinnamon"
+  - "1/2 teaspoon (2.5 ml) ground ginger"
+  - "1/2 teaspoon (2.5 ml) salt"
   - "1 stick (4 oz) unsalted butter, cold, cut into small pieces"
-  - "1/2 cup pecans or walnuts, chopped (optional)"
+  - "1/2 cup (120 ml) pecans or walnuts, chopped (optional)"
 steps:
   - "In a medium bowl, whisk together all the crumble topping, Work the butter in with your fingertips until the mixture is crumbly."
 images: []
@@ -42,14 +42,14 @@ verification:
 
 ## Ingredients
 
-- 1 cup rolled oats
-- 3/4 cup all-purpose flour
-- 1/2 cup light brown sugar, firmly packed
-- 1 teaspoon ground cinnamon
-- 1/2 teaspoon ground ginger
-- 1/2 teaspoon salt
+- 1 cup (240 ml) rolled oats
+- 3/4 cup (180 ml) all-purpose flour
+- 1/2 cup (120 ml) light brown sugar, firmly packed
+- 1 teaspoon (5 ml) ground cinnamon
+- 1/2 teaspoon (2.5 ml) ground ginger
+- 1/2 teaspoon (2.5 ml) salt
 - 1 stick (4 oz) unsalted butter, cold, cut into small pieces
-- 1/2 cup pecans or walnuts, chopped (optional)
+- 1/2 cup (120 ml) pecans or walnuts, chopped (optional)
 
 ## Method
 

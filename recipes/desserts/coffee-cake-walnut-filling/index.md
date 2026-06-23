@@ -13,11 +13,11 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "3/4 cup dark brown sugar"
-  - "1 Tablespoon cinnamon"
-  - "1 Tablespoon cocoa"
-  - "3 Tablespoons raisons processed fine"
-  - "1 cup toasted walnuts, processed to a fine flour"
+  - "3/4 cup (180 ml) dark brown sugar"
+  - "1 Tablespoon (15 ml) cinnamon"
+  - "1 Tablespoon (15 ml) cocoa"
+  - "3 Tablespoons (45 ml) raisons processed fine"
+  - "1 cup (240 ml) toasted walnuts, processed to a fine flour"
 steps:
   - "To make the filling: Combine the brown sugar, cinnamon, and cocoa in a small bowl. Mix thoroughly. Stir in ground nuts and raisons. Set aside."
 images: []
@@ -39,11 +39,11 @@ verification:
 
 ## Ingredients
 
-- 3/4 cup dark brown sugar
-- 1 Tablespoon cinnamon
-- 1 Tablespoon cocoa
-- 3 Tablespoons raisons processed fine
-- 1 cup toasted walnuts, processed to a fine flour
+- 3/4 cup (180 ml) dark brown sugar
+- 1 Tablespoon (15 ml) cinnamon
+- 1 Tablespoon (15 ml) cocoa
+- 3 Tablespoons (45 ml) raisons processed fine
+- 1 cup (240 ml) toasted walnuts, processed to a fine flour
 
 ## Method
 

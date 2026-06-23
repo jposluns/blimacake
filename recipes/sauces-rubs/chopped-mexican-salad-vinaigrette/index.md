@@ -15,15 +15,15 @@ total_time: ""
 ingredients:
   - "1 small clove garlic"
   - "Kosher salt"
-  - "3 Tbs. fresh lime juice"
-  - "3 Tbs. fresh orange juice"
-  - "2 tsp. finely chopped shallot"
-  - "1 Tbs. honey; more to taste"
-  - "3/4 tsp. cumin seeds, toasted and finely ground"
-  - "1/4 cup extra-virgin olive oil"
+  - "3 Tbs. (45 ml) fresh lime juice"
+  - "3 Tbs. (45 ml) fresh orange juice"
+  - "2 tsp. (10 ml) finely chopped shallot"
+  - "1 Tbs. (15 ml) honey; more to taste"
+  - "3/4 tsp. (4 ml) cumin seeds, toasted and finely ground"
+  - "1/4 cup (60 ml) extra-virgin olive oil"
   - "Freshly ground black pepper"
 steps:
-  - "Mince and mash the garlic to a paste with 1/4 tsp. kosher salt. In a medium bowl, whisk the garlic paste with the lime and orange juices, shallot, honey, and toasted ground cumin. Slowly add the oil in a thin stream, whisking until well blended. Season to taste with black pepper and more salt and honey, if you like."
+  - "Mince and mash the garlic to a paste with 1/4 tsp. (1 ml) kosher salt. In a medium bowl, whisk the garlic paste with the lime and orange juices, shallot, honey, and toasted ground cumin. Slowly add the oil in a thin stream, whisking until well blended. Season to taste with black pepper and more salt and honey, if you like."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone vinaigrette extracted (a \"fork\") from Chopped Mexican Salad with Roasted Peppers, Corn, Tomatoes & Avocado; the vinaigrette also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -45,14 +45,14 @@ verification:
 
 - 1 small clove garlic
 - Kosher salt
-- 3 Tbs. fresh lime juice
-- 3 Tbs. fresh orange juice
-- 2 tsp. finely chopped shallot
-- 1 Tbs. honey; more to taste
-- 3/4 tsp. cumin seeds, toasted and finely ground
-- 1/4 cup extra-virgin olive oil
+- 3 Tbs. (45 ml) fresh lime juice
+- 3 Tbs. (45 ml) fresh orange juice
+- 2 tsp. (10 ml) finely chopped shallot
+- 1 Tbs. (15 ml) honey; more to taste
+- 3/4 tsp. (4 ml) cumin seeds, toasted and finely ground
+- 1/4 cup (60 ml) extra-virgin olive oil
 - Freshly ground black pepper
 
 ## Method
 
-1. Mince and mash the garlic to a paste with 1/4 tsp. kosher salt. In a medium bowl, whisk the garlic paste with the lime and orange juices, shallot, honey, and toasted ground cumin. Slowly add the oil in a thin stream, whisking until well blended. Season to taste with black pepper and more salt and honey, if you like.
+1. Mince and mash the garlic to a paste with 1/4 tsp. (1 ml) kosher salt. In a medium bowl, whisk the garlic paste with the lime and orange juices, shallot, honey, and toasted ground cumin. Slowly add the oil in a thin stream, whisking until well blended. Season to taste with black pepper and more salt and honey, if you like.

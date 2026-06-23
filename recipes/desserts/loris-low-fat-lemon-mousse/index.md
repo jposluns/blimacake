@@ -14,16 +14,16 @@ cook_time: "5 to 7 min"
 total_time: ""
 ingredients:
   - "1 1/2 graham cracker crumbs"
-  - "3 tbsp. margarine, melted"
-  - "3 tbsp orange juice"
-  - "2 tbsp sugar"
-  - "12 oz can 2% evaporated milk, chilled for 24 hours"
-  - "3 oz pkg. lemon jello"
-  - "1 1/4 c. boiling water"
-  - "1/2 cup sugar"
+  - "3 tbsp. (45 ml) margarine, melted"
+  - "3 tbsp (45 ml) orange juice"
+  - "2 tbsp (30 ml) sugar"
+  - "12 oz (340 g) can 2% evaporated milk, chilled for 24 hours"
+  - "3 oz (85 g) pkg. lemon jello"
+  - "1 1/4 c. (300 ml) boiling water"
+  - "1/2 cup (120 ml) sugar"
   - "Juice of 2 lemons"
 steps:
-  - "preheat oven to 350 deg. spray a 9x12 pyrex casserole with Pam. combine ingred. for crust and mix well. reserve 1/3 cup of mixture for topping. press remainder into the bottom of pan and bake for 5 to 7 min. Let cool."
+  - "preheat oven to 350 deg (175°C). spray a 9x12 pyrex casserole with Pam. combine ingred. for crust and mix well. reserve 1/3 cup (80 ml) of mixture for topping. press remainder into the bottom of pan and bake for 5 to 7 min. Let cool."
   - "Place can of milk in the refrigerator 24 hours in advance. Mix jello, boiling water and sugar with the juice of one lemon. refrigerate until thick but not set, about 45 min."
   - "In a mixmaster beat chilled milk with the juice of a lemon untill soft peaks form, about 5 min."
   - "In another bowl using mixmaster beat up jello mixture until light and blended. Pour jello mixture into bowl of whipped milk mixture and fold together well using mixmaster at low speed untill all blended, pour over crumb base. Sprinkle with reserved crumbs. refrigerate for 6 to 8 hours before serving."
@@ -47,21 +47,21 @@ verification:
 ### Graham Wafer Crust
 
 - 1 1/2 graham cracker crumbs
-- 3 tbsp. margarine, melted
-- 3 tbsp orange juice
-- 2 tbsp sugar
+- 3 tbsp. (45 ml) margarine, melted
+- 3 tbsp (45 ml) orange juice
+- 2 tbsp (30 ml) sugar
 
 ### Mousse Mixture
 
-- 12 oz can 2% evaporated milk, chilled for 24 hours
-- 3 oz pkg. lemon jello
-- 1 1/4 c. boiling water
-- 1/2 cup sugar
+- 12 oz (340 g) can 2% evaporated milk, chilled for 24 hours
+- 3 oz (85 g) pkg. lemon jello
+- 1 1/4 c. (300 ml) boiling water
+- 1/2 cup (120 ml) sugar
 - Juice of 2 lemons
 
 ## Method
 
-1. preheat oven to 350 deg. spray a 9x12 pyrex casserole with Pam. combine ingred. for crust and mix well. reserve 1/3 cup of mixture for topping. press remainder into the bottom of pan and bake for 5 to 7 min. Let cool.
+1. preheat oven to 350 deg (175°C). spray a 9x12 pyrex casserole with Pam. combine ingred. for crust and mix well. reserve 1/3 cup (80 ml) of mixture for topping. press remainder into the bottom of pan and bake for 5 to 7 min. Let cool.
 2. Place can of milk in the refrigerator 24 hours in advance. Mix jello, boiling water and sugar with the juice of one lemon. refrigerate until thick but not set, about 45 min.
 3. In a mixmaster beat chilled milk with the juice of a lemon untill soft peaks form, about 5 min.
 4. In another bowl using mixmaster beat up jello mixture until light and blended. Pour jello mixture into bowl of whipped milk mixture and fold together well using mixmaster at low speed untill all blended, pour over crumb base. Sprinkle with reserved crumbs. refrigerate for 6 to 8 hours before serving.

@@ -13,17 +13,17 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 cups water"
-  - "1 cup quinoa rinced"
+  - "2 cups (480 ml) water"
+  - "1 cup (240 ml) quinoa rinced"
   - "1 pinch salt"
-  - "1/4 cup olive oil"
-  - "1/2 teaspoon sea salt"
-  - "1/4 cup lemon juice"
+  - "1/4 cup (60 ml) olive oil"
+  - "1/2 teaspoon (2.5 ml) sea salt"
+  - "1/4 cup (60 ml) lemon juice"
   - "3 tomatoes, diced"
   - "1 cucumber, diced"
   - "2 bunches green onions, diced"
   - "2 carrots, grated"
-  - "1 cup fresh parsley, chopped"
+  - "1 cup (240 ml) fresh parsley, chopped"
 steps:
   - "Rinse Quinoa in cold water and drain."
   - "In a saucepan bring water to a boil. Add quinoa and a pinch of salt. Reduce heat to low, cover and simmer for 15 minutes. Allow to cool to room temperature; fluff with a fork."
@@ -47,17 +47,17 @@ verification:
 
 ## Ingredients
 
-- 2 cups water
-- 1 cup quinoa rinced
+- 2 cups (480 ml) water
+- 1 cup (240 ml) quinoa rinced
 - 1 pinch salt
-- 1/4 cup olive oil
-- 1/2 teaspoon sea salt
-- 1/4 cup lemon juice
+- 1/4 cup (60 ml) olive oil
+- 1/2 teaspoon (2.5 ml) sea salt
+- 1/4 cup (60 ml) lemon juice
 - 3 tomatoes, diced
 - 1 cucumber, diced
 - 2 bunches green onions, diced
 - 2 carrots, grated
-- 1 cup fresh parsley, chopped
+- 1 cup (240 ml) fresh parsley, chopped
 
 ## Method
 

@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "½ cup extra-virgin olive oil"
-  - "3Tbsp. fresh lemon juice"
+  - "½ cup (120 ml) extra-virgin olive oil"
+  - "3Tbsp. (45 ml) fresh lemon juice"
   - "1small garlic clove, finely grated"
-  - "½tsp. cayenne pepper"
-  - "½tsp. cracked black pepperKosher salt"
-  - "¼cup chopped parsley"
-  - "3oz. feta, crumbled"
+  - "½tsp. (2.5 ml) cayenne pepper"
+  - "½tsp. (2.5 ml) cracked black pepperKosher salt"
+  - "¼cup (60 ml) chopped parsley"
+  - "3oz. (85 g) feta, crumbled"
 steps:
   - "Whisk oil, lemon juice, garlic, cayenne, and black pepper in a small bowl; season dressing with salt."
   - "To serve, stir parsley into dressing. Arrange wings on a platter, drizzle dressing over, and scatter feta on top. Garnish with Lemon if desired."
@@ -42,13 +42,13 @@ verification:
 
 ## Ingredients
 
-- ½ cup extra-virgin olive oil
-- 3Tbsp. fresh lemon juice
+- ½ cup (120 ml) extra-virgin olive oil
+- 3Tbsp. (45 ml) fresh lemon juice
 - 1small garlic clove, finely grated
-- ½tsp. cayenne pepper
-- ½tsp. cracked black pepperKosher salt
-- ¼cup chopped parsley
-- 3oz. feta, crumbled
+- ½tsp. (2.5 ml) cayenne pepper
+- ½tsp. (2.5 ml) cracked black pepperKosher salt
+- ¼cup (60 ml) chopped parsley
+- 3oz. (85 g) feta, crumbled
 
 ## Method
 

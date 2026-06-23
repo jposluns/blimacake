@@ -13,24 +13,24 @@ prep_time: ""
 cook_time: "35 to 40 minutes"
 total_time: ""
 ingredients:
-  - "2 1/4 cups all-purpose flour"
-  - "1 teaspoon baking soda"
-  - "1/2 teaspoon salt"
-  - "1 stick unsalted butter, softened, plus 2 tablespoons, melted and cooled"
-  - "1 cup sugar, divided"
+  - "2 1/4 cups (540 ml) all-purpose flour"
+  - "1 teaspoon (5 ml) baking soda"
+  - "1/2 teaspoon (2.5 ml) salt"
+  - "1 stick (115 g) unsalted butter, softened, plus 2 tablespoons (30 ml), melted and cooled"
+  - "1 cup (240 ml) sugar, divided"
   - "2 large eggs"
-  - "1 1/4 cups mashed very ripe bananas (about 3 medium)"
-  - "2/3 cup plain whole-milk yogurt"
-  - "1 teaspoon pure vanilla extract"
-  - "1 (3 1/2- to 4-ounce) bar 70%-cacao bittersweet chocolate, coarsely chopped"
-  - "1 cup walnuts (3 ounces), toasted , cooled, and coarsely chopped"
-  - "1/2 teaspoon cinnamon"
+  - "1 1/4 cups (300 ml) mashed very ripe bananas (about 3 medium)"
+  - "2/3 cup (160 ml) plain whole-milk yogurt"
+  - "1 teaspoon (5 ml) pure vanilla extract"
+  - "1 (3 1/2- to 4-ounce (115 g)) bar 70%-cacao bittersweet chocolate, coarsely chopped"
+  - "1 cup (240 ml) walnuts (3 ounces), toasted , cooled, and coarsely chopped"
+  - "1/2 teaspoon (2.5 ml) cinnamon"
 steps:
-  - "Preheat oven to 375°F with rack in middle. Butter a 9-inch square cake pan."
+  - "Preheat oven to 375°F (190°C) with rack in middle. Butter a 9-inch (23 cm) square cake pan."
   - "Stir together flour, baking soda, and salt."
-  - "Beat together softened butter (1 stick) and 3/4 cup sugar in a medium bowl with an electric mixer at medium speed until pale and fluffy, then beat in eggs 1 at a time until blended. Beat in bananas, yogurt, and vanilla (mixture will look curdled)."
+  - "Beat together softened butter (1 stick) and 3/4 cup (180 ml) sugar in a medium bowl with an electric mixer at medium speed until pale and fluffy, then beat in eggs 1 at a time until blended. Beat in bananas, yogurt, and vanilla (mixture will look curdled)."
   - "With mixer at low speed, add flour mixture and mix until just incorporated."
-  - "Toss together chocolate, nuts, cinnamon, melted butter, and remaining 1/4 cup sugar in a small bowl. Spread half of banana batter in cake pan and sprinkle with half of chocolate mixture. Spread remaining batter evenly over filling and sprinkle remaining chocolate mixture on top."
+  - "Toss together chocolate, nuts, cinnamon, melted butter, and remaining 1/4 cup (60 ml) sugar in a small bowl. Spread half of banana batter in cake pan and sprinkle with half of chocolate mixture. Spread remaining batter evenly over filling and sprinkle remaining chocolate mixture on top."
   - "Bake until cake is golden and a wooden pick inserted in center of cake comes out clean, 35 to 40 minutes. Cool cake in pan on a rack 30 minutes, then turn out onto rack and cool completely, right side up."
 images:
   - file: "images/banana-chocolate-walnut-cake-01.jpg"
@@ -53,26 +53,26 @@ verification:
 
 ## INGREDIENTS
 
-- 2 1/4 cups all-purpose flour
-- 1 teaspoon baking soda
-- 1/2 teaspoon salt
-- 1 stick unsalted butter, softened, plus 2 tablespoons, melted and cooled
-- 1 cup sugar, divided
+- 2 1/4 cups (540 ml) all-purpose flour
+- 1 teaspoon (5 ml) baking soda
+- 1/2 teaspoon (2.5 ml) salt
+- 1 stick (115 g) unsalted butter, softened, plus 2 tablespoons (30 ml), melted and cooled
+- 1 cup (240 ml) sugar, divided
 - 2 large eggs
-- 1 1/4 cups mashed very ripe bananas (about 3 medium)
-- 2/3 cup plain whole-milk yogurt
-- 1 teaspoon pure vanilla extract
-- 1 (3 1/2- to 4-ounce) bar 70%-cacao bittersweet chocolate, coarsely chopped
-- 1 cup walnuts (3 ounces), toasted , cooled, and coarsely chopped
-- 1/2 teaspoon cinnamon
+- 1 1/4 cups (300 ml) mashed very ripe bananas (about 3 medium)
+- 2/3 cup (160 ml) plain whole-milk yogurt
+- 1 teaspoon (5 ml) pure vanilla extract
+- 1 (3 1/2- to 4-ounce (115 g)) bar 70%-cacao bittersweet chocolate, coarsely chopped
+- 1 cup (240 ml) walnuts (3 ounces), toasted , cooled, and coarsely chopped
+- 1/2 teaspoon (2.5 ml) cinnamon
 
 ## PREPARATION
 
-1. Preheat oven to 375°F with rack in middle. Butter a 9-inch square cake pan.
+1. Preheat oven to 375°F (190°C) with rack in middle. Butter a 9-inch (23 cm) square cake pan.
 2. Stir together flour, baking soda, and salt.
-3. Beat together softened butter (1 stick) and 3/4 cup sugar in a medium bowl with an electric mixer at medium speed until pale and fluffy, then beat in eggs 1 at a time until blended. Beat in bananas, yogurt, and vanilla (mixture will look curdled).
+3. Beat together softened butter (1 stick) and 3/4 cup (180 ml) sugar in a medium bowl with an electric mixer at medium speed until pale and fluffy, then beat in eggs 1 at a time until blended. Beat in bananas, yogurt, and vanilla (mixture will look curdled).
 4. With mixer at low speed, add flour mixture and mix until just incorporated.
-5. Toss together chocolate, nuts, cinnamon, melted butter, and remaining 1/4 cup sugar in a small bowl. Spread half of banana batter in cake pan and sprinkle with half of chocolate mixture. Spread remaining batter evenly over filling and sprinkle remaining chocolate mixture on top.
+5. Toss together chocolate, nuts, cinnamon, melted butter, and remaining 1/4 cup (60 ml) sugar in a small bowl. Spread half of banana batter in cake pan and sprinkle with half of chocolate mixture. Spread remaining batter evenly over filling and sprinkle remaining chocolate mixture on top.
 6. Bake until cake is golden and a wooden pick inserted in center of cake comes out clean, 35 to 40 minutes. Cool cake in pan on a rack 30 minutes, then turn out onto rack and cool completely, right side up.
 
 Cooks' note:Cake can be made 2 days ahead and kept in an airtight container at room temperature.

@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/3 cup olive oil"
-  - "2 tablespoons balsamic vinegar"
-  - "1 tablespoon honey"
-  - "2 tablespoons finely chopped  red onion or 1 green onion"
+  - "1/3 cup (80 ml) olive oil"
+  - "2 tablespoons (30 ml) balsamic vinegar"
+  - "1 tablespoon (15 ml) honey"
+  - "2 tablespoons (30 ml) finely chopped  red onion or 1 green onion"
   - "1 large clove  garlic finely minced or crushed"
-  - "1 tablespoon minced fresh parsley plus additional for garnish"
-  - "1 tablespoon minced fresh basil  or 1/2 teaspoon dried plus additional for garnish"
-  - "1/2 teaspoon salt, 1/4 ground pepper or to taste"
+  - "1 tablespoon (15 ml) minced fresh parsley plus additional for garnish"
+  - "1 tablespoon (15 ml) minced fresh basil  or 1/2 teaspoon (2.5 ml) dried plus additional for garnish"
+  - "1/2 teaspoon (2.5 ml) salt, 1/4 ground pepper or to taste"
 steps:
   - "In a jar, combine oil, balsamic, honey, onion, garlic, parsley, basil, salt, and pepper. Close the lid and shake vigorously to emulsify and pour over the tomatoes in the dish."
 images: []
@@ -42,14 +42,14 @@ verification:
 
 ## Ingredients
 
-- 1/3 cup olive oil
-- 2 tablespoons balsamic vinegar
-- 1 tablespoon honey
-- 2 tablespoons finely chopped  red onion or 1 green onion
+- 1/3 cup (80 ml) olive oil
+- 2 tablespoons (30 ml) balsamic vinegar
+- 1 tablespoon (15 ml) honey
+- 2 tablespoons (30 ml) finely chopped  red onion or 1 green onion
 - 1 large clove  garlic finely minced or crushed
-- 1 tablespoon minced fresh parsley plus additional for garnish
-- 1 tablespoon minced fresh basil  or 1/2 teaspoon dried plus additional for garnish
-- 1/2 teaspoon salt, 1/4 ground pepper or to taste
+- 1 tablespoon (15 ml) minced fresh parsley plus additional for garnish
+- 1 tablespoon (15 ml) minced fresh basil  or 1/2 teaspoon (2.5 ml) dried plus additional for garnish
+- 1/2 teaspoon (2.5 ml) salt, 1/4 ground pepper or to taste
 
 ## Method
 

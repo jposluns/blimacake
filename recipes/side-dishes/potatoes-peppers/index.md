@@ -13,18 +13,18 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 pound small  potatoes, peeled or not, as you prefer (the skin is usually very thin)"
+  - "1 pound (450 g) small  potatoes, peeled or not, as you prefer (the skin is usually very thin)"
   - "5 peppers, a mixture of yellow and red"
-  - "5 tbsp extra-virgin olive oil"
+  - "5 tbsp (75 ml) extra-virgin olive oil"
   - "1 onion, sliced"
   - "3 garlic cloves, grated to a purée"
-  - "1 tsp chilli flakes (use less if you prefer the dish less hot)"
-  - "2 tsp dried  oregano"
+  - "1 tsp (5 ml) chilli flakes (use less if you prefer the dish less hot)"
+  - "2 tsp (10 ml) dried  oregano"
   - "Fresh chopped parsley"
   - "Handful of small good-quality black olives, pitted (optional)"
 steps:
   - "Halve the potatoes lengthwise and steam or microwave them until slightly tender on the outside but not soft all the way through – don’t overcook them or they’ll collapse when you fry them. Dry the potatoes in a clean  towel"
-  - "Halve and deseed the peppers and cut the flesh into strips. Heat 3 tbsp of the oil in a large frying or sauté pan and add the peppers and onion."
+  - "Halve and deseed the peppers and cut the flesh into strips. Heat 3 tbsp (45 ml) of the oil in a large frying or sauté pan and add the peppers and onion."
   - "Cook over a medium heat for about 12 minutes, stirring from time to time, then add the garlic and cook for another 3 minutes."
   - "Add the potatoes to the pan along with the rest of the oil, the chilli flakes and some seasoning. If you’re using dried oregano add it now."
   - "Continue to cook, stirring from time to time, until the potatoes are coloured and the peppers are a little scorched at the edges, another 8 minutes, but you may need longer."
@@ -55,20 +55,20 @@ For this recipe, change the herbs you add depending on the time of year. Basil i
 
 ## Ingredients
 
-- 1 pound small  potatoes, peeled or not, as you prefer (the skin is usually very thin)
+- 1 pound (450 g) small  potatoes, peeled or not, as you prefer (the skin is usually very thin)
 - 5 peppers, a mixture of yellow and red
-- 5 tbsp extra-virgin olive oil
+- 5 tbsp (75 ml) extra-virgin olive oil
 - 1 onion, sliced
 - 3 garlic cloves, grated to a purée
-- 1 tsp chilli flakes (use less if you prefer the dish less hot)
-- 2 tsp dried  oregano
+- 1 tsp (5 ml) chilli flakes (use less if you prefer the dish less hot)
+- 2 tsp (10 ml) dried  oregano
 - Fresh chopped parsley
 - Handful of small good-quality black olives, pitted (optional)
 
 ## Method
 
 1. Halve the potatoes lengthwise and steam or microwave them until slightly tender on the outside but not soft all the way through – don’t overcook them or they’ll collapse when you fry them. Dry the potatoes in a clean  towel
-2. Halve and deseed the peppers and cut the flesh into strips. Heat 3 tbsp of the oil in a large frying or sauté pan and add the peppers and onion.
+2. Halve and deseed the peppers and cut the flesh into strips. Heat 3 tbsp (45 ml) of the oil in a large frying or sauté pan and add the peppers and onion.
 3. Cook over a medium heat for about 12 minutes, stirring from time to time, then add the garlic and cook for another 3 minutes.
 4. Add the potatoes to the pan along with the rest of the oil, the chilli flakes and some seasoning. If you’re using dried oregano add it now.
 5. Continue to cook, stirring from time to time, until the potatoes are coloured and the peppers are a little scorched at the edges, another 8 minutes, but you may need longer.

@@ -13,19 +13,19 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 cups ketchup"
-  - "1/2 cup molasses"
-  - "1/2 cup vinegar"
-  - "1/8 cup yellow mustard"
-  - "1 tbsp white horse radish"
-  - "1 tbsp worcestershire sauce"
-  - "1 tsp salt"
-  - "1 tsp ground white pepper"
-  - "1 tsp onion powder"
-  - "1 tsp onion salt"
-  - "1 tsp ground chipotle pepper"
-  - "2 tbsp brown sugar"
-  - "2 tbsp dried onion flakes"
+  - "2 cups (480 ml) ketchup"
+  - "1/2 cup (120 ml) molasses"
+  - "1/2 cup (120 ml) vinegar"
+  - "1/8 cup (30 ml) yellow mustard"
+  - "1 tbsp (15 ml) white horse radish"
+  - "1 tbsp (15 ml) worcestershire sauce"
+  - "1 tsp (5 ml) salt"
+  - "1 tsp (5 ml) ground white pepper"
+  - "1 tsp (5 ml) onion powder"
+  - "1 tsp (5 ml) onion salt"
+  - "1 tsp (5 ml) ground chipotle pepper"
+  - "2 tbsp (30 ml) brown sugar"
+  - "2 tbsp (30 ml) dried onion flakes"
 steps:
   - "Simmer together for about 20 minutes."
 images: []
@@ -45,19 +45,19 @@ verification:
 
 ## Ingredients
 
-- 2 cups ketchup
-- 1/2 cup molasses
-- 1/2 cup vinegar
-- 1/8 cup yellow mustard
-- 1 tbsp white horse radish
-- 1 tbsp worcestershire sauce
-- 1 tsp salt
-- 1 tsp ground white pepper
-- 1 tsp onion powder
-- 1 tsp onion salt
-- 1 tsp ground chipotle pepper
-- 2 tbsp brown sugar
-- 2 tbsp dried onion flakes
+- 2 cups (480 ml) ketchup
+- 1/2 cup (120 ml) molasses
+- 1/2 cup (120 ml) vinegar
+- 1/8 cup (30 ml) yellow mustard
+- 1 tbsp (15 ml) white horse radish
+- 1 tbsp (15 ml) worcestershire sauce
+- 1 tsp (5 ml) salt
+- 1 tsp (5 ml) ground white pepper
+- 1 tsp (5 ml) onion powder
+- 1 tsp (5 ml) onion salt
+- 1 tsp (5 ml) ground chipotle pepper
+- 2 tbsp (30 ml) brown sugar
+- 2 tbsp (30 ml) dried onion flakes
 
 ## Method
 

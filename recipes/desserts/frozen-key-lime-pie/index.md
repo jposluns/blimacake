@@ -13,21 +13,21 @@ prep_time: ""
 cook_time: "10 minutes"
 total_time: ""
 ingredients:
-  - "1-1/2 cups graham cracker crumbs"
-  - "1/4 cup sugar"
-  - "6 tablespoons (3/4 stick) unsalted butter, melted"
+  - "1-1/2 cups (240–120 ml) graham cracker crumbs"
+  - "1/4 cup (60 ml) sugar"
+  - "6 tablespoons (3/4 stick (450 g)) unsalted butter, melted"
   - "6 extra-large egg yolks, at room temperature"
-  - "1/4 cup sugar"
+  - "1/4 cup (60 ml) sugar"
   - "1 (14-ounce) can sweetened condensed milk"
-  - "2 tablespoons grated lime zest"
-  - "3/4 cup freshly squeezed lime juice (4 to 5 limes)"
-  - "1 cup (1/2 pint) cold heavy cream"
-  - "1/4 cup sugar"
-  - "1/4 teaspoon pure vanilla extract"
+  - "2 tablespoons (30 ml) grated lime zest"
+  - "3/4 cup (180 ml) freshly squeezed lime juice (4 to 5 limes)"
+  - "1 cup (1/2 pint (950 ml)) cold heavy cream"
+  - "1/4 cup (60 ml) sugar"
+  - "1/4 teaspoon (1 ml) pure vanilla extract"
   - "Thin lime wedges"
 steps:
-  - "Preheat the oven to 350 degrees."
-  - "For the crust, combine the graham cracker crumbs, sugar, and butter in a bowl. Press into a 9-inch pie pan, making sure the sides and the bottom are an even thickness. Bake for 10 minutes. Allow to cool completely."
+  - "Preheat the oven to 350 degrees (175°C)."
+  - "For the crust, combine the graham cracker crumbs, sugar, and butter in a bowl. Press into a 9-inch (23 cm) pie pan, making sure the sides and the bottom are an even thickness. Bake for 10 minutes. Allow to cool completely."
   - "For the filling, beat the egg yolks and sugar on high speed in the bowl of an electric mixer fitted with a paddle attachment for 5 minutes, until thick. With the mixer on medium speed, add the condensed milk, lime zest, and lime juice. Pour into the baked pie shell and freeze."
   - "For the decoration, beat the heavy cream on high speed in the bowl of an electric mixer fitted with the whisk attachment until soft peaks form. Add the sugar and vanilla and beat until firm. Spoon or pipe decoratively onto the pie and decorate with lime. Freeze for several hours or overnight."
   - "Note: Remove the pie from the freezer fifteen minutes before serving."
@@ -52,29 +52,29 @@ verification:
 
 ### For the Crust
 
-- 1-1/2 cups graham cracker crumbs
-- 1/4 cup sugar
-- 6 tablespoons (3/4 stick) unsalted butter, melted
+- 1-1/2 cups (240–120 ml) graham cracker crumbs
+- 1/4 cup (60 ml) sugar
+- 6 tablespoons (3/4 stick (450 g)) unsalted butter, melted
 
 ### For the Filling
 
 - 6 extra-large egg yolks, at room temperature
-- 1/4 cup sugar
+- 1/4 cup (60 ml) sugar
 - 1 (14-ounce) can sweetened condensed milk
-- 2 tablespoons grated lime zest
-- 3/4 cup freshly squeezed lime juice (4 to 5 limes)
+- 2 tablespoons (30 ml) grated lime zest
+- 3/4 cup (180 ml) freshly squeezed lime juice (4 to 5 limes)
 
 ### For the Decoration
 
-- 1 cup (1/2 pint) cold heavy cream
-- 1/4 cup sugar
-- 1/4 teaspoon pure vanilla extract
+- 1 cup (1/2 pint (950 ml)) cold heavy cream
+- 1/4 cup (60 ml) sugar
+- 1/4 teaspoon (1 ml) pure vanilla extract
 - Thin lime wedges
 
 ## Method
 
-1. Preheat the oven to 350 degrees.
-2. For the crust, combine the graham cracker crumbs, sugar, and butter in a bowl. Press into a 9-inch pie pan, making sure the sides and the bottom are an even thickness. Bake for 10 minutes. Allow to cool completely.
+1. Preheat the oven to 350 degrees (175°C).
+2. For the crust, combine the graham cracker crumbs, sugar, and butter in a bowl. Press into a 9-inch (23 cm) pie pan, making sure the sides and the bottom are an even thickness. Bake for 10 minutes. Allow to cool completely.
 3. For the filling, beat the egg yolks and sugar on high speed in the bowl of an electric mixer fitted with a paddle attachment for 5 minutes, until thick. With the mixer on medium speed, add the condensed milk, lime zest, and lime juice. Pour into the baked pie shell and freeze.
 4. For the decoration, beat the heavy cream on high speed in the bowl of an electric mixer fitted with the whisk attachment until soft peaks form. Add the sugar and vanilla and beat until firm. Spoon or pipe decoratively onto the pie and decorate with lime. Freeze for several hours or overnight.
 5. Note: Remove the pie from the freezer fifteen minutes before serving.

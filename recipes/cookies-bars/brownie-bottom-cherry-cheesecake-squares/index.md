@@ -13,29 +13,29 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup 60% Cacao Bittersweet Chocolate Baking Chips (divided) 3/4 cup and 1/4 cup for drizzle after cooled."
-  - "1⁄2 cup unsalted butter"
+  - "1 cup (240 ml) 60% Cacao Bittersweet Chocolate Baking Chips (divided) 3/4 cup (180 ml) and 1/4 cup (60 ml) for drizzle after cooled."
+  - "1⁄2 cup (120 ml) unsalted butter"
   - "Nonstick cooking spray"
-  - "1-1⁄2 cups granulated sugar"
+  - "1-1⁄2 cups (240–120 ml) granulated sugar"
   - "2 large eggs"
-  - "1 teaspoon vanilla extract"
-  - "1 cup all-purpose flour"
-  - "1⁄4 teaspoon baking soda"
-  - "1⁄4 teaspoon salt"
-  - "2 8-ounce packages cream cheese, softened"
-  - "1 cup cherry preserves"
-  - "1⁄2 teaspoon almond extract"
+  - "1 teaspoon (5 ml) vanilla extract"
+  - "1 cup (240 ml) all-purpose flour"
+  - "1⁄4 teaspoon (1 ml) baking soda"
+  - "1⁄4 teaspoon (1 ml) salt"
+  - "2 8-ounce (225 g) packages cream cheese, softened"
+  - "1 cup (240 ml) cherry preserves"
+  - "1⁄2 teaspoon (2.5 ml) almond extract"
   - "2 large eggs, lightly beaten"
-  - "1 teaspoon butter"
+  - "1 teaspoon (5 ml) butter"
 steps:
-  - "In a medium saucepan, heat and stir the 3/4 cup Bittersweet Chocolate Baking Chips and the butter over very low heat until melted and smooth. Remove from heat; cool."
-  - "Preheat oven to 350°F. Line a 9x9x2-inch baking pan with foil, extending the foil over the edges of the pan. Coat with nonstick cooking spray; set aside."
+  - "In a medium saucepan, heat and stir the 3/4 cup (180 ml) Bittersweet Chocolate Baking Chips and the butter over very low heat until melted and smooth. Remove from heat; cool."
+  - "Preheat oven to 350°F (175°C). Line a 9x9x2-inch (23x23x5 cm) baking pan with foil, extending the foil over the edges of the pan. Coat with nonstick cooking spray; set aside."
   - "Stir sugar into the cooled chocolate mixture in saucepan. Add the two eggs, one at a time, beating with a wooden spoon just until combined. Stir in vanilla."
   - "In a small bowl, stir together flour, baking soda, and salt. Add flour mixture to chocolate mixture, stirring just until combined. Spread batter evenly in the prepared pan."
   - "In a large bowl, beat cream cheese with an electric mixer on medium speed just until smooth. Add cherry preserves, almond extract, Beat on medium speed just until combined. Using a spatula or wooden spoon, stir in the remaining two lightly beaten eggs (do not overmix)."
   - "Carefully spoon cherry mixture over the brownie layer; spread evenly to cover the brownie layer."
   - "Bake about 50 minutes or until edges are puffed and set (center will still jiggle when pan is slightly shaken). Cool in pan on a wire rack for 1 hour. Chill at least 2 hours before cutting. Using edges of the foil, lift the uncut brownies out of the pan. Cut into bars.*"
-  - "In a small microwave-safe bowl, combine the 1/4 cup Ghirardelli 60% Cacao Bittersweet Chocolate Baking Chips and the shortening. Microwave on medium power (50 percent) for 1 minute. Remove and stir. If chocolate is not melted, return to microwave and repeat heating step, stirring every 30 seconds to avoid scorching. Drizzle bars with melted chocolate mixture."
+  - "In a small microwave-safe bowl, combine the 1/4 cup (60 ml) Ghirardelli 60% Cacao Bittersweet Chocolate Baking Chips and the shortening. Microwave on medium power (50 percent) for 1 minute. Remove and stir. If chocolate is not melted, return to microwave and repeat heating step, stirring every 30 seconds to avoid scorching. Drizzle bars with melted chocolate mixture."
   - "Enjoy immediately, refrigerate in an airtight container for up to 3 days, or freeze for up to 3 months."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source inconsistency (flagged, not corrected): the final drizzle step calls for \"shortening\", which is not in the ingredient list (the list has \"1 teaspoon butter\"); preserved verbatim."
@@ -56,31 +56,31 @@ verification:
 
 ## Ingredients
 
-- 1 cup 60% Cacao Bittersweet Chocolate Baking Chips (divided) 3/4 cup and 1/4 cup for drizzle after cooled.
-- 1⁄2 cup unsalted butter
+- 1 cup (240 ml) 60% Cacao Bittersweet Chocolate Baking Chips (divided) 3/4 cup (180 ml) and 1/4 cup (60 ml) for drizzle after cooled.
+- 1⁄2 cup (120 ml) unsalted butter
 - Nonstick cooking spray
-- 1-1⁄2 cups granulated sugar
+- 1-1⁄2 cups (240–120 ml) granulated sugar
 - 2 large eggs
-- 1 teaspoon vanilla extract
-- 1 cup all-purpose flour
-- 1⁄4 teaspoon baking soda
-- 1⁄4 teaspoon salt
-- 2 8-ounce packages cream cheese, softened
-- 1 cup cherry preserves
-- 1⁄2 teaspoon almond extract
+- 1 teaspoon (5 ml) vanilla extract
+- 1 cup (240 ml) all-purpose flour
+- 1⁄4 teaspoon (1 ml) baking soda
+- 1⁄4 teaspoon (1 ml) salt
+- 2 8-ounce (225 g) packages cream cheese, softened
+- 1 cup (240 ml) cherry preserves
+- 1⁄2 teaspoon (2.5 ml) almond extract
 - 2 large eggs, lightly beaten
-- 1 teaspoon butter
+- 1 teaspoon (5 ml) butter
 
 ## Method
 
-1. In a medium saucepan, heat and stir the 3/4 cup Bittersweet Chocolate Baking Chips and the butter over very low heat until melted and smooth. Remove from heat; cool.
-2. Preheat oven to 350°F. Line a 9x9x2-inch baking pan with foil, extending the foil over the edges of the pan. Coat with nonstick cooking spray; set aside.
+1. In a medium saucepan, heat and stir the 3/4 cup (180 ml) Bittersweet Chocolate Baking Chips and the butter over very low heat until melted and smooth. Remove from heat; cool.
+2. Preheat oven to 350°F (175°C). Line a 9x9x2-inch (23x23x5 cm) baking pan with foil, extending the foil over the edges of the pan. Coat with nonstick cooking spray; set aside.
 3. Stir sugar into the cooled chocolate mixture in saucepan. Add the two eggs, one at a time, beating with a wooden spoon just until combined. Stir in vanilla.
 4. In a small bowl, stir together flour, baking soda, and salt. Add flour mixture to chocolate mixture, stirring just until combined. Spread batter evenly in the prepared pan.
 5. In a large bowl, beat cream cheese with an electric mixer on medium speed just until smooth. Add cherry preserves, almond extract, Beat on medium speed just until combined. Using a spatula or wooden spoon, stir in the remaining two lightly beaten eggs (do not overmix).
 6. Carefully spoon cherry mixture over the brownie layer; spread evenly to cover the brownie layer.
 7. Bake about 50 minutes or until edges are puffed and set (center will still jiggle when pan is slightly shaken). Cool in pan on a wire rack for 1 hour. Chill at least 2 hours before cutting. Using edges of the foil, lift the uncut brownies out of the pan. Cut into bars.*
-8. In a small microwave-safe bowl, combine the 1/4 cup Ghirardelli 60% Cacao Bittersweet Chocolate Baking Chips and the shortening. Microwave on medium power (50 percent) for 1 minute. Remove and stir. If chocolate is not melted, return to microwave and repeat heating step, stirring every 30 seconds to avoid scorching. Drizzle bars with melted chocolate mixture.
+8. In a small microwave-safe bowl, combine the 1/4 cup (60 ml) Ghirardelli 60% Cacao Bittersweet Chocolate Baking Chips and the shortening. Microwave on medium power (50 percent) for 1 minute. Remove and stir. If chocolate is not melted, return to microwave and repeat heating step, stirring every 30 seconds to avoid scorching. Drizzle bars with melted chocolate mixture.
 9. Enjoy immediately, refrigerate in an airtight container for up to 3 days, or freeze for up to 3 months.
 
 *Using sharp knife, cut into bars. Wipe blade clean after each cut.

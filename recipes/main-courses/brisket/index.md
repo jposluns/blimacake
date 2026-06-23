@@ -13,22 +13,22 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "8 to 10 pound brisket"
+  - "8 to 10 pound (3.63–4.54 kg) brisket"
   - "Garlic cloves"
-  - "4 cups beef stock (unsalted or low salt) I used chicken stock ."
+  - "4 cups (960 ml) beef stock (unsalted or low salt) I used chicken stock ."
   - "3 large onions, sliced"
-  - "3 tablespoons vegetable oil"
-  - "2 teaspoons salt"
-  - "2 teaspoons Emeril's Original Essence, recipe follows"
-  - "1 teaspoon freshly ground black pepper, to taste"
-  - "1 teaspoon onion powder"
-  - "1 teaspoon garlic powder"
-  - "1 cup ketchup"
-  - "1 cup chili sauce"
-  - "1 cup brown sugar"
+  - "3 tablespoons (45 ml) vegetable oil"
+  - "2 teaspoons (10 ml) salt"
+  - "2 teaspoons (10 ml) Emeril's Original Essence, recipe follows"
+  - "1 teaspoon (5 ml) freshly ground black pepper, to taste"
+  - "1 teaspoon (5 ml) onion powder"
+  - "1 teaspoon (5 ml) garlic powder"
+  - "1 cup (240 ml) ketchup"
+  - "1 cup (240 ml) chili sauce"
+  - "1 cup (240 ml) brown sugar"
 steps:
-  - "Preheat oven to 500 degrees F."
-  - "Using a paring knife and your finger, stuff brisket all over with garlic. Place brisket in a baking dish or casserole and bake until browned on top, remove from oven, turn brisket and return to oven until browned on both sides. Reduce oven temperature to 350 degrees F. Add enough beef stock to casserole to come up 1 inch on sides, cover with foil and bake one hour."
+  - "Preheat oven to 500 degrees F (260°C)."
+  - "Using a paring knife and your finger, stuff brisket all over with garlic. Place brisket in a baking dish or casserole and bake until browned on top, remove from oven, turn brisket and return to oven until browned on both sides. Reduce oven temperature to 350 degrees F (175°C). Add enough beef stock to casserole to come up 1 inch (3 cm) on sides, cover with foil and bake one hour."
   - "While brisket is cooking, heat a large skillet over medium high heat and saute onions in vegetable oil, stirring occasionally, until caramelized and most liquid has evaporated, about 20 minutes. Set aside."
   - "Remove brisket from oven after one hour and add caramelized onions and all remaining ingredients, moving meat around to combine ingredients. Cover and continue to bake until very tender but not falling apart, another 2 to 3 hours. Remove brisket to a carving board and slice. Strain reserved cooking liquids and pour over sliced brisket. Brisket may be returned to casserole dish and allowed to cool, then served the next day. (Reheated in oven.)"
 images:
@@ -60,24 +60,24 @@ This recipe is excellent, leftovers make great sandwiches
 
 ## Ingredients
 
-- 8 to 10 pound brisket
+- 8 to 10 pound (3.63–4.54 kg) brisket
 - Garlic cloves
-- 4 cups beef stock (unsalted or low salt) I used chicken stock .
+- 4 cups (960 ml) beef stock (unsalted or low salt) I used chicken stock .
 - 3 large onions, sliced
-- 3 tablespoons vegetable oil
-- 2 teaspoons salt
-- 2 teaspoons Emeril's Original Essence, recipe follows
-- 1 teaspoon freshly ground black pepper, to taste
-- 1 teaspoon onion powder
-- 1 teaspoon garlic powder
-- 1 cup ketchup
-- 1 cup chili sauce
-- 1 cup brown sugar
+- 3 tablespoons (45 ml) vegetable oil
+- 2 teaspoons (10 ml) salt
+- 2 teaspoons (10 ml) Emeril's Original Essence, recipe follows
+- 1 teaspoon (5 ml) freshly ground black pepper, to taste
+- 1 teaspoon (5 ml) onion powder
+- 1 teaspoon (5 ml) garlic powder
+- 1 cup (240 ml) ketchup
+- 1 cup (240 ml) chili sauce
+- 1 cup (240 ml) brown sugar
 
 ## Method
 
-1. Preheat oven to 500 degrees F.
-2. Using a paring knife and your finger, stuff brisket all over with garlic. Place brisket in a baking dish or casserole and bake until browned on top, remove from oven, turn brisket and return to oven until browned on both sides. Reduce oven temperature to 350 degrees F. Add enough beef stock to casserole to come up 1 inch on sides, cover with foil and bake one hour.
+1. Preheat oven to 500 degrees F (260°C).
+2. Using a paring knife and your finger, stuff brisket all over with garlic. Place brisket in a baking dish or casserole and bake until browned on top, remove from oven, turn brisket and return to oven until browned on both sides. Reduce oven temperature to 350 degrees F (175°C). Add enough beef stock to casserole to come up 1 inch (3 cm) on sides, cover with foil and bake one hour.
 3. While brisket is cooking, heat a large skillet over medium high heat and saute onions in vegetable oil, stirring occasionally, until caramelized and most liquid has evaporated, about 20 minutes. Set aside.
 4. Remove brisket from oven after one hour and add caramelized onions and all remaining ingredients, moving meat around to combine ingredients. Cover and continue to bake until very tender but not falling apart, another 2 to 3 hours. Remove brisket to a carving board and slice. Strain reserved cooking liquids and pour over sliced brisket. Brisket may be returned to casserole dish and allowed to cool, then served the next day. (Reheated in oven.)
 

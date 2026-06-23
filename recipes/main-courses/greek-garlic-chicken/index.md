@@ -13,16 +13,16 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "8 chicken legs (thighs and drumsticks attached; about 5 lb. total)"
-  - "2/3 cup minced garlic (about 3 heads)"
-  - "1/2 cup lemon juice"
-  - "1/4 cup olive oil"
-  - "2 1/2 tablespoons dried oregano"
-  - "2 tablespoons coarse-ground pepper"
-  - "1 tablespoon salt"
-  - "1/4 cup chopped parsley"
+  - "8 chicken legs (thighs and drumsticks attached; about 5 lb. (2.27 kg) total)"
+  - "2/3 cup (160 ml) minced garlic (about 3 heads)"
+  - "1/2 cup (120 ml) lemon juice"
+  - "1/4 cup (60 ml) olive oil"
+  - "2 1/2 tablespoons (40 ml) dried oregano"
+  - "2 tablespoons (30 ml) coarse-ground pepper"
+  - "1 tablespoon (15 ml) salt"
+  - "1/4 cup (60 ml) chopped parsley"
 steps:
-  - "Rinse chicken, pat dry, and pull off and discard lumps of fat. Put legs in a rimmed 12- by 17-inch pan."
+  - "Rinse chicken, pat dry, and pull off and discard lumps of fat. Put legs in a rimmed 12- by 17-inch (43 cm) pan."
   - "In a bowl, mix minced garlic, lemon juice, olive oil, oregano, pepper, and salt. Smear garlic mixture evenly over chicken, then arrange legs, cut side down, in a single layer."
   - "BBQ till done."
 images: []
@@ -44,18 +44,18 @@ verification:
 
 ## Ingredients
 
-- 8 chicken legs (thighs and drumsticks attached; about 5 lb. total)
-- 2/3 cup minced garlic (about 3 heads)
-- 1/2 cup lemon juice
-- 1/4 cup olive oil
-- 2 1/2 tablespoons dried oregano
-- 2 tablespoons coarse-ground pepper
-- 1 tablespoon salt
-- 1/4 cup chopped parsley
+- 8 chicken legs (thighs and drumsticks attached; about 5 lb. (2.27 kg) total)
+- 2/3 cup (160 ml) minced garlic (about 3 heads)
+- 1/2 cup (120 ml) lemon juice
+- 1/4 cup (60 ml) olive oil
+- 2 1/2 tablespoons (40 ml) dried oregano
+- 2 tablespoons (30 ml) coarse-ground pepper
+- 1 tablespoon (15 ml) salt
+- 1/4 cup (60 ml) chopped parsley
 
 ## Method
 
-1. Rinse chicken, pat dry, and pull off and discard lumps of fat. Put legs in a rimmed 12- by 17-inch pan.
+1. Rinse chicken, pat dry, and pull off and discard lumps of fat. Put legs in a rimmed 12- by 17-inch (43 cm) pan.
 2. In a bowl, mix minced garlic, lemon juice, olive oil, oregano, pepper, and salt. Smear garlic mixture evenly over chicken, then arrange legs, cut side down, in a single layer.
 3. BBQ till done.
 

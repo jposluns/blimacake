@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 Pkgs of, 3 oz strawberry jello"
-  - "1 1/2 cups boiling water"
-  - "15 oz pkg frozen strawberries"
-  - "1 pint whipping cream"
+  - "2 Pkgs of, 3 oz (85 g) strawberry jello"
+  - "1 1/2 cups (360 ml) boiling water"
+  - "15 oz (430 g) pkg frozen strawberries"
+  - "1 pint (470 ml) whipping cream"
   - "1 large angel food cake ( store bought)"
 steps:
   - "Dissolve jello in water. Add partially-thawed berries, and dissolve completely."
   - "In a small mixing bowl, beat whipping cream. Add to jello mixture. Break up cakes into pieces."
-  - "Place a layer of cake in the bottom of a 10 inch spring form pan. Cover with 1/3 of the jello mixture, repeat twice more, ending with jello mixture."
+  - "Place a layer of cake in the bottom of a 10 inch (25 cm) spring form pan. Cover with 1/3 of the jello mixture, repeat twice more, ending with jello mixture."
   - "Important- Refridgerate Overnight"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The author's closing remarks are preserved in the body. No image in source."
@@ -40,17 +40,17 @@ verification:
 
 ## Ingredients
 
-- 2 Pkgs of, 3 oz strawberry jello
-- 1 1/2 cups boiling water
-- 15 oz pkg frozen strawberries
-- 1 pint whipping cream
+- 2 Pkgs of, 3 oz (85 g) strawberry jello
+- 1 1/2 cups (360 ml) boiling water
+- 15 oz (430 g) pkg frozen strawberries
+- 1 pint (470 ml) whipping cream
 - 1 large angel food cake ( store bought)
 
 ## Method
 
 1. Dissolve jello in water. Add partially-thawed berries, and dissolve completely.
 2. In a small mixing bowl, beat whipping cream. Add to jello mixture. Break up cakes into pieces.
-3. Place a layer of cake in the bottom of a 10 inch spring form pan. Cover with 1/3 of the jello mixture, repeat twice more, ending with jello mixture.
+3. Place a layer of cake in the bottom of a 10 inch (25 cm) spring form pan. Cover with 1/3 of the jello mixture, repeat twice more, ending with jello mixture.
 4. Important- Refridgerate Overnight
 
 Easy and Delicious.

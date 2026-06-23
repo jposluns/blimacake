@@ -14,20 +14,20 @@ cook_time: "60 min"
 total_time: ""
 ingredients:
   - "4 eggs"
-  - "2 cups sugar"
-  - "2 tsp vanilla"
-  - "1 cup oil"
-  - "6 tbsp water or orange juice"
-  - "3 cups flour"
-  - "4 tsp baking powder"
-  - "1/4 tsp salt"
+  - "2 cups (480 ml) sugar"
+  - "2 tsp (10 ml) vanilla"
+  - "1 cup (240 ml) oil"
+  - "6 tbsp (90 ml) water or orange juice"
+  - "3 cups (720 ml) flour"
+  - "4 tsp (20 ml) baking powder"
+  - "1/4 tsp (1 ml) salt"
   - "8-10 apples pared and sliced thin"
-  - "1/2 cup brown sugar"
-  - "2 tsp cinnamon"
-  - "1/4 cup icing sugar, if desired. (I dont)"
+  - "1/2 cup (120 ml) brown sugar"
+  - "2 tsp (10 ml) cinnamon"
+  - "1/4 cup (60 ml) icing sugar, if desired. (I dont)"
 steps:
   - "Beat eggs, sugar, and vanilla until fluffy. Beat in Oil, Add Liquid alternately with dry ingredients and beat just until smooth. Spoon Half of the batter into a lightly greased 9x12 baking pan. spread evenly with a rubber spatula. Add apples which have been sprinkled with brown sugar and cinnamon. Cover with remaining batter, (dont worry if it is not all covered, it spreads when baking)"
-  - "Bake at 350 deg for 60 min, or until nicely brown."
+  - "Bake at 350 deg (175°C) for 60 min, or until nicely brown."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The author's notes (cherry-filling variation; the remark about Jeff) are preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -46,22 +46,22 @@ verification:
 ## Ingredients
 
 - 4 eggs
-- 2 cups sugar
-- 2 tsp vanilla
-- 1 cup oil
-- 6 tbsp water or orange juice
-- 3 cups flour
-- 4 tsp baking powder
-- 1/4 tsp salt
+- 2 cups (480 ml) sugar
+- 2 tsp (10 ml) vanilla
+- 1 cup (240 ml) oil
+- 6 tbsp (90 ml) water or orange juice
+- 3 cups (720 ml) flour
+- 4 tsp (20 ml) baking powder
+- 1/4 tsp (1 ml) salt
 - 8-10 apples pared and sliced thin
-- 1/2 cup brown sugar
-- 2 tsp cinnamon
-- 1/4 cup icing sugar, if desired. (I dont)
+- 1/2 cup (120 ml) brown sugar
+- 2 tsp (10 ml) cinnamon
+- 1/4 cup (60 ml) icing sugar, if desired. (I dont)
 
 ## Method
 
 1. Beat eggs, sugar, and vanilla until fluffy. Beat in Oil, Add Liquid alternately with dry ingredients and beat just until smooth. Spoon Half of the batter into a lightly greased 9x12 baking pan. spread evenly with a rubber spatula. Add apples which have been sprinkled with brown sugar and cinnamon. Cover with remaining batter, (dont worry if it is not all covered, it spreads when baking)
-2. Bake at 350 deg for 60 min, or until nicely brown.
+2. Bake at 350 deg (175°C) for 60 min, or until nicely brown.
 
 I have made this recipe with cherry pie filling in place of apples.
 

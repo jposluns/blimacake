@@ -14,14 +14,14 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "6 chicken legs"
-  - "2 tsp paprika"
-  - "1 1/2 tsp kosher salt"
-  - "1 tsp onion powder"
-  - "1 tsp garlic powder"
-  - "1 tsp oregano dried"
-  - "1 tsp parsley flakes"
-  - "½ tsp ground black pepper"
-  - "½ tsp dried ground mustard"
+  - "2 tsp (10 ml) paprika"
+  - "1 1/2 tsp (7.5 ml) kosher salt"
+  - "1 tsp (5 ml) onion powder"
+  - "1 tsp (5 ml) garlic powder"
+  - "1 tsp (5 ml) oregano dried"
+  - "1 tsp (5 ml) parsley flakes"
+  - "½ tsp (2.5 ml) ground black pepper"
+  - "½ tsp (2.5 ml) dried ground mustard"
 steps:
   - "Preheat oven to 350 °(F)"
   - "Pat chicken legs dry with a paper towel and trim any excess skin"
@@ -56,14 +56,14 @@ verification:
 ## Ingredients
 
 - 6 chicken legs
-- 2 tsp paprika
-- 1 1/2 tsp kosher salt
-- 1 tsp onion powder
-- 1 tsp garlic powder
-- 1 tsp oregano dried
-- 1 tsp parsley flakes
-- ½ tsp ground black pepper
-- ½ tsp dried ground mustard
+- 2 tsp (10 ml) paprika
+- 1 1/2 tsp (7.5 ml) kosher salt
+- 1 tsp (5 ml) onion powder
+- 1 tsp (5 ml) garlic powder
+- 1 tsp (5 ml) oregano dried
+- 1 tsp (5 ml) parsley flakes
+- ½ tsp (2.5 ml) ground black pepper
+- ½ tsp (2.5 ml) dried ground mustard
 
 ## Method
 

@@ -13,20 +13,20 @@ prep_time: ""
 cook_time: "40 to 50 minutes"
 total_time: ""
 ingredients:
-  - "4 cups pitted sour cherries"
-  - "1 1/2 cups white sugar"
-  - "4 tablespoons all-purpose flour"
-  - "1 cup rolled oats"
-  - "3/4 cup all-purpose flour"
-  - "1/2 cup light brown sugar, firmly packed"
-  - "1 teaspoon ground cinnamon"
-  - "1/2 teaspoon ground ginger"
-  - "1/2 teaspoon salt"
+  - "4 cups (960 ml) pitted sour cherries"
+  - "1 1/2 cups (360 ml) white sugar"
+  - "4 tablespoons (60 ml) all-purpose flour"
+  - "1 cup (240 ml) rolled oats"
+  - "3/4 cup (180 ml) all-purpose flour"
+  - "1/2 cup (120 ml) light brown sugar, firmly packed"
+  - "1 teaspoon (5 ml) ground cinnamon"
+  - "1/2 teaspoon (2.5 ml) ground ginger"
+  - "1/2 teaspoon (2.5 ml) salt"
   - "1 stick (4 oz) unsalted butter, cold, cut into small pieces"
-  - "1/2 cup pecans or walnuts, chopped (optional)"
+  - "1/2 cup (120 ml) pecans or walnuts, chopped (optional)"
 steps:
-  - "Preheat oven to 375 degrees F"
-  - "In a large bowl, combine cherries, 1 1/2 cups white sugar, and 4 tablespoons flour. Pour into 9x13 inch baking dish."
+  - "Preheat oven to 375 degrees F (190°C)"
+  - "In a large bowl, combine cherries, 1 1/2 cups (360 ml) white sugar, and 4 tablespoons (60 ml) flour. Pour into 9x13 inch (23x33 cm) baking dish."
   - "In a medium bowl, whisk together all the crumble topping, Work the butter in with your fingertips until the mixture is crumbly."
   - "Evenly sprinkle the topping over the filling"
   - "Bake the crumble until the topping is golden brown and the juices bubble around the edges, 40 to 50 minutes."
@@ -52,25 +52,25 @@ verification:
 
 ## Ingredients
 
-- 4 cups pitted sour cherries
-- 1 1/2 cups white sugar
-- 4 tablespoons all-purpose flour
+- 4 cups (960 ml) pitted sour cherries
+- 1 1/2 cups (360 ml) white sugar
+- 4 tablespoons (60 ml) all-purpose flour
 
 ### For the crumble topping
 
-- 1 cup rolled oats
-- 3/4 cup all-purpose flour
-- 1/2 cup light brown sugar, firmly packed
-- 1 teaspoon ground cinnamon
-- 1/2 teaspoon ground ginger
-- 1/2 teaspoon salt
+- 1 cup (240 ml) rolled oats
+- 3/4 cup (180 ml) all-purpose flour
+- 1/2 cup (120 ml) light brown sugar, firmly packed
+- 1 teaspoon (5 ml) ground cinnamon
+- 1/2 teaspoon (2.5 ml) ground ginger
+- 1/2 teaspoon (2.5 ml) salt
 - 1 stick (4 oz) unsalted butter, cold, cut into small pieces
-- 1/2 cup pecans or walnuts, chopped (optional)
+- 1/2 cup (120 ml) pecans or walnuts, chopped (optional)
 
 ## Directions
 
-1. Preheat oven to 375 degrees F
-2. In a large bowl, combine cherries, 1 1/2 cups white sugar, and 4 tablespoons flour. Pour into 9x13 inch baking dish.
+1. Preheat oven to 375 degrees F (190°C)
+2. In a large bowl, combine cherries, 1 1/2 cups (360 ml) white sugar, and 4 tablespoons (60 ml) flour. Pour into 9x13 inch (23x33 cm) baking dish.
 3. In a medium bowl, whisk together all the crumble topping, Work the butter in with your fingertips until the mixture is crumbly.
 4. Evenly sprinkle the topping over the filling
 5. Bake the crumble until the topping is golden brown and the juices bubble around the edges, 40 to 50 minutes.

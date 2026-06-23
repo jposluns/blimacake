@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup extra-virgin olive oil"
-  - "1/4 cup minced  onion"
+  - "1/4 cup (60 ml) extra-virgin olive oil"
+  - "1/4 cup (60 ml) minced  onion"
   - "4 garlic cloves, minced"
   - "1 jalapeño—halved lengthwise, seeded and thinly sliced crosswise( optional)"
-  - "One 14-ounce can chickpeas, rinsed and drained"
+  - "One 14-ounce (400 g) can chickpeas, rinsed and drained"
   - "Chili peppers, as little or as much as you like"
-  - "1 teaspoon ground cumin"
+  - "1 teaspoon (5 ml) ground cumin"
   - "Kosher salt"
 steps:
   - "In a medium skillet, heat the olive oil until shimmering. Add the onion, garlic and jalapeño and cook over moderate heat, stirring occasionally, until the vegetables are softened and golden, about 8 minutes. Add the chickpeas, chili pepper, cumin,  and cook, stirring occasionally, until the spices are fragrant and the chickpeas are golden , about 10 minutes. Season with salt and fresh parsley."
@@ -42,13 +42,13 @@ verification:
 
 ## Ingredients
 
-- 1/4 cup extra-virgin olive oil
-- 1/4 cup minced  onion
+- 1/4 cup (60 ml) extra-virgin olive oil
+- 1/4 cup (60 ml) minced  onion
 - 4 garlic cloves, minced
 - 1 jalapeño—halved lengthwise, seeded and thinly sliced crosswise( optional)
-- One 14-ounce can chickpeas, rinsed and drained
+- One 14-ounce (400 g) can chickpeas, rinsed and drained
 - Chili peppers, as little or as much as you like
-- 1 teaspoon ground cumin
+- 1 teaspoon (5 ml) ground cumin
 - Kosher salt
 
 ## Method

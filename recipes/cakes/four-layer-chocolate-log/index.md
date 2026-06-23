@@ -15,8 +15,8 @@ total_time: ""
 ingredients:
   - "1 cups (225 g) unbleached all-purpose flour"
   - "1/2 cup (50 g) cocoa powder"
-  - "1/2 tsp baking soda"
-  - "1/2 tsp salt"
+  - "1/2 tsp (2.5 ml) baking soda"
+  - "1/2 tsp (2.5 ml) salt"
   - "4 eggs, separated"
   - "2 cups (420 g) sugar"
   - "1/2 cup (115 g) unsalted butter, softened"
@@ -25,14 +25,14 @@ ingredients:
   - "10 oz (300 g) dark chocolate, chopped"
   - "1 cup (250 ml) 35% cream"
   - "1/4 cup (55 g) unsalted butter, softened"
-  - "2 tbsp unsalted butter"
+  - "2 tbsp (30 ml) unsalted butter"
   - "1/4 cup (55 g) brown sugar, lightly packed"
   - "1/4 cup (35 g) unsalted pistachios, roasted and chopped"
-  - "2 tbsp unbleached all-purpose flour"
+  - "2 tbsp (30 ml) unbleached all-purpose flour"
 steps:
-  - "With the rack in the middle position, preheat the oven to 350°F  Line a 17 x 12-inch  baking sheet with parchment paper, letting it hang over both sides. Generously butter and flour the parchment paper and the uncovered sides of the baking sheet."
+  - "With the rack in the middle position, preheat the oven to 350°F (175°C)  Line a 17 x 12-inch (43x30 cm)  baking sheet with parchment paper, letting it hang over both sides. Generously butter and flour the parchment paper and the uncovered sides of the baking sheet."
   - "In a bowl, combine the flour, cocoa powder, baking soda and salt. Set aside."
-  - "In another bowl, beat the egg whites with an electric mixer until soft peaks form. Gradually whisk in 1 cup  of the sugar until stiff peaks form. Set the meringue aside."
+  - "In another bowl, beat the egg whites with an electric mixer until soft peaks form. Gradually whisk in 1 cup (240 ml)  of the sugar until stiff peaks form. Set the meringue aside."
   - "In a third bowl, cream the butter and the remaining sugar with an electric mixer. Add the egg yolks and vanilla. Mixing at low speed, sift the flour mixture into the batter, alternating with the milk. With a spatula, gently fold the meringue into the batter. Spread the batter evenly on the prepared baking sheet."
   - "Bake for 25 minutes or until a toothpick inserted into the centre of the cake comes out clean. Let cool completely on a wire rack."
   - "Meanwhile, place the chocolate in a bowl."
@@ -71,8 +71,8 @@ verification:
 
 - 1 cups (225 g) unbleached all-purpose flour
 - 1/2 cup (50 g) cocoa powder
-- 1/2 tsp baking soda
-- 1/2 tsp salt
+- 1/2 tsp (2.5 ml) baking soda
+- 1/2 tsp (2.5 ml) salt
 - 4 eggs, separated
 - 2 cups (420 g) sugar
 - 1/2 cup (115 g) unsalted butter, softened
@@ -87,18 +87,18 @@ verification:
 
 ### Pistachio Crunch
 
-- 2 tbsp unsalted butter
+- 2 tbsp (30 ml) unsalted butter
 - 1/4 cup (55 g) brown sugar, lightly packed
 - 1/4 cup (35 g) unsalted pistachios, roasted and chopped
-- 2 tbsp unbleached all-purpose flour
+- 2 tbsp (30 ml) unbleached all-purpose flour
 
 ## PREPARATION
 
 ### Cake
 
-1. With the rack in the middle position, preheat the oven to 350°F  Line a 17 x 12-inch  baking sheet with parchment paper, letting it hang over both sides. Generously butter and flour the parchment paper and the uncovered sides of the baking sheet.
+1. With the rack in the middle position, preheat the oven to 350°F (175°C)  Line a 17 x 12-inch (43x30 cm)  baking sheet with parchment paper, letting it hang over both sides. Generously butter and flour the parchment paper and the uncovered sides of the baking sheet.
 2. In a bowl, combine the flour, cocoa powder, baking soda and salt. Set aside.
-3. In another bowl, beat the egg whites with an electric mixer until soft peaks form. Gradually whisk in 1 cup  of the sugar until stiff peaks form. Set the meringue aside.
+3. In another bowl, beat the egg whites with an electric mixer until soft peaks form. Gradually whisk in 1 cup (240 ml)  of the sugar until stiff peaks form. Set the meringue aside.
 4. In a third bowl, cream the butter and the remaining sugar with an electric mixer. Add the egg yolks and vanilla. Mixing at low speed, sift the flour mixture into the batter, alternating with the milk. With a spatula, gently fold the meringue into the batter. Spread the batter evenly on the prepared baking sheet.
 5. Bake for 25 minutes or until a toothpick inserted into the centre of the cake comes out clean. Let cool completely on a wire rack.
 

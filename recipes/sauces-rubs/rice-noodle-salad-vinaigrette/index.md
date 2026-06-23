@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup extra-virgin olive oil"
-  - "1/4 cup fresh lime juice (from about 2 limes)"
-  - "1/4 cup mirin"
-  - "4 tsp. Asian (toasted) sesame oil"
-  - "1 tsp. minced fresh Thai bird chile or similar; more to taste"
-  - "1 teaspoon salt"
+  - "1/2 cup (120 ml) extra-virgin olive oil"
+  - "1/4 cup (60 ml) fresh lime juice (from about 2 limes)"
+  - "1/4 cup (60 ml) mirin"
+  - "4 tsp. (20 ml) Asian (toasted) sesame oil"
+  - "1 tsp. (5 ml) minced fresh Thai bird chile or similar; more to taste"
+  - "1 teaspoon (5 ml) salt"
 steps:
-  - "In a small bowl, whisk the olive oil, lime juice, mirin, sesame oil, chile, and 1 tsp. salt."
+  - "In a small bowl, whisk the olive oil, lime juice, mirin, sesame oil, chile, and 1 tsp. (5 ml) salt."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone vinaigrette extracted (a \"fork\") from Rice Noodle Salad with Avocado, Mango & Chile; the vinaigrette also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -40,13 +40,13 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup extra-virgin olive oil
-- 1/4 cup fresh lime juice (from about 2 limes)
-- 1/4 cup mirin
-- 4 tsp. Asian (toasted) sesame oil
-- 1 tsp. minced fresh Thai bird chile or similar; more to taste
-- 1 teaspoon salt
+- 1/2 cup (120 ml) extra-virgin olive oil
+- 1/4 cup (60 ml) fresh lime juice (from about 2 limes)
+- 1/4 cup (60 ml) mirin
+- 4 tsp. (20 ml) Asian (toasted) sesame oil
+- 1 tsp. (5 ml) minced fresh Thai bird chile or similar; more to taste
+- 1 teaspoon (5 ml) salt
 
 ## Method
 
-1. In a small bowl, whisk the olive oil, lime juice, mirin, sesame oil, chile, and 1 tsp. salt.
+1. In a small bowl, whisk the olive oil, lime juice, mirin, sesame oil, chile, and 1 tsp. (5 ml) salt.

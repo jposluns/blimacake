@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 1/2 cups  heavy cream, very cold"
-  - "3 tablespoons confectioners’ sugar"
-  - "1 teaspoon pure vanilla extract"
+  - "1 1/2 cups (360 ml)  heavy cream, very cold"
+  - "3 tablespoons (45 ml) confectioners’ sugar"
+  - "1 teaspoon (5 ml) pure vanilla extract"
   - "Unsweetened cocoa powder and/or bittersweet chocolate shavings, for topping"
 steps:
   - "To make the whipped cream, whip the cream, confectioners’ sugar, and vanilla in a large bowl with a handheld mixer until billowy, soft—not stiff—peaks form."
@@ -38,9 +38,9 @@ verification:
 
 ## Ingredients
 
-- 1 1/2 cups  heavy cream, very cold
-- 3 tablespoons confectioners’ sugar
-- 1 teaspoon pure vanilla extract
+- 1 1/2 cups (360 ml)  heavy cream, very cold
+- 3 tablespoons (45 ml) confectioners’ sugar
+- 1 teaspoon (5 ml) pure vanilla extract
 - Unsweetened cocoa powder and/or bittersweet chocolate shavings, for topping
 
 ## Method

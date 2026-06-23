@@ -14,11 +14,11 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "4 beef filets cut into medallions (I used 2 small Filet Mignon)"
-  - "3 oz portabella or shiitake mushrooms diced"
+  - "3 oz (85 g) portabella or shiitake mushrooms diced"
   - "2 shallots, diced"
   - "2 TBLSP butter"
   - "2 TBLSP flour"
-  - "2 cups beef broth"
+  - "2 cups (480 ml) beef broth"
 steps:
   - "Heat the butter in a saucepan. Add the mushrooms and shallots and cook until limp. Whisk in the flour and cook for 3 minutes. Whisk in the broth, bring to just a boil, reduce heat and simmer 20 minutes. Heat a heavy skillet over medium-high flame. Add a small amount of oil. Add the beef and cook to desired temperature. Served topped with warm sauce."
 images: []
@@ -43,11 +43,11 @@ Tried this last evening. It was simple, quick, & delicious, but I gotta tell ya,
 ## Ingredients
 
 - 4 beef filets cut into medallions (I used 2 small Filet Mignon)
-- 3 oz portabella or shiitake mushrooms diced
+- 3 oz (85 g) portabella or shiitake mushrooms diced
 - 2 shallots, diced
 - 2 TBLSP butter
 - 2 TBLSP flour
-- 2 cups beef broth
+- 2 cups (480 ml) beef broth
 
 ## Method
 

@@ -13,8 +13,8 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup honey"
-  - "1 cup apple juice or cider"
+  - "1 cup (240 ml) honey"
+  - "1 cup (240 ml) apple juice or cider"
 steps:
   - "For the honey sauce: In a medium saucepan over medium-high heat, combine the honey and apple juice or cider and bring to a boil. Stirring constantly, continue boiling until the mixture thickens, 1 to 2 minutes. For a thicker sauce, reduce the heat to low and cook, stirring, a few minutes more, until it reaches the desired consistency."
 images: []
@@ -36,8 +36,8 @@ verification:
 
 ## Ingredients
 
-- 1 cup honey
-- 1 cup apple juice or cider
+- 1 cup (240 ml) honey
+- 1 cup (240 ml) apple juice or cider
 
 ## Method
 

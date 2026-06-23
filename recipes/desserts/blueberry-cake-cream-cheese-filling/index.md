@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "8 oz cream cheese, room temperature"
-  - "1/4 cup sugar"
-  - "1 tsp vanilla extract"
+  - "8 oz (225 g) cream cheese, room temperature"
+  - "1/4 cup (60 ml) sugar"
+  - "1 tsp (5 ml) vanilla extract"
   - "1 egg"
 steps:
   - "Beat cream cheese until very smooth. Gradually add sugar, scraping the sides of the mixing bowl well. Add vanilla and blend. Add egg and mix well."
@@ -38,9 +38,9 @@ verification:
 
 ## Ingredients
 
-- 8 oz cream cheese, room temperature
-- 1/4 cup sugar
-- 1 tsp vanilla extract
+- 8 oz (225 g) cream cheese, room temperature
+- 1/4 cup (60 ml) sugar
+- 1 tsp (5 ml) vanilla extract
 - 1 egg
 
 ## Method

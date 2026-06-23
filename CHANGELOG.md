@@ -12,6 +12,16 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Inline metric measurements on every recipe (curation phase).** Added a
+  deterministic, idempotent converter `tools/add_measurements.py` and ran it over
+  all recipes: every ingredient/step measurement now shows its metric equivalent
+  inline — volume → ml/L, weight → g/kg, °F → °C, pan inches → cm
+  (dimension-preserving and exact; no volume→weight density estimation). ~9,800
+  conversions across 483 recipes. Frontmatter and body stay in sync; re-running
+  the tool is a no-op. Converter QA caught and fixed (pre-commit) U+2044
+  fraction-slash parsing, temperature double-conversion, and abbreviation-period
+  spacing, so no incorrect conversion reached `main`.
+
 - **Curation phase opened (ADR 0002).** Recorded the owner's decision that, with
   the verbatim import complete, a defined set of post-import edits is sanctioned
   (inline metric+imperial conversions, logged corrections of clear defects,

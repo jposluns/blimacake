@@ -17,9 +17,9 @@ ingredients:
   - "7 ounces (200 g) butter, salted or unsalted, cut into pieces"
   - "5 large eggs, at room temperature"
   - "1 cup (200 g) sugar"
-  - "1⁄4 cup heavy cream"
-  - "1 tsp. instant espresso powder"
-  - "4 oz. semisweet chocolate, chopped"
+  - "1⁄4 cup (60 ml) heavy cream"
+  - "1 tsp. (5 ml) instant espresso powder"
+  - "4 oz. (115 g) semisweet chocolate, chopped"
   - "Pinch of salt"
 steps:
   - "Preheat the oven to 350F (175C)."
@@ -58,9 +58,9 @@ This cake is extremely rich, and tastes like the most delicious, silkiest, most 
 - 7 ounces (200 g) butter, salted or unsalted, cut into pieces
 - 5 large eggs, at room temperature
 - 1 cup (200 g) sugar
-- 1⁄4 cup heavy cream
-- 1 tsp. instant espresso powder
-- 4 oz. semisweet chocolate, chopped
+- 1⁄4 cup (60 ml) heavy cream
+- 1 tsp. (5 ml) instant espresso powder
+- 4 oz. (115 g) semisweet chocolate, chopped
 - Pinch of salt
 
 ## Method

@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup lemon juice"
-  - "1/4 cup vegetable oil"
-  - "3/4 cup plain yogurt"
+  - "1/4 cup (60 ml) lemon juice"
+  - "1/4 cup (60 ml) vegetable oil"
+  - "3/4 cup (180 ml) plain yogurt"
   - "4 cloves garlic, minced"
-  - "1 1/2 teaspoons salt"
-  - "1 teaspoon dried oregano"
-  - "1/4 teaspoon ground black pepper"
+  - "1 1/2 teaspoons (7.5 ml) salt"
+  - "1 teaspoon (5 ml) dried oregano"
+  - "1/4 teaspoon (1 ml) ground black pepper"
 steps:
   - "Whisk together the lemon juice, vegetable oil, plain yogurt, garlic, salt, oregano, pepper, in a large bowl; add the chicken and toss to coat. Transfer the chicken mixture into a large plastic bag; refrigerate at least 4 hours over night is better."
 images: []
@@ -41,13 +41,13 @@ verification:
 
 ## Ingredients
 
-- 1/4 cup lemon juice
-- 1/4 cup vegetable oil
-- 3/4 cup plain yogurt
+- 1/4 cup (60 ml) lemon juice
+- 1/4 cup (60 ml) vegetable oil
+- 3/4 cup (180 ml) plain yogurt
 - 4 cloves garlic, minced
-- 1 1/2 teaspoons salt
-- 1 teaspoon dried oregano
-- 1/4 teaspoon ground black pepper
+- 1 1/2 teaspoons (7.5 ml) salt
+- 1 teaspoon (5 ml) dried oregano
+- 1/4 teaspoon (1 ml) ground black pepper
 
 ## Method
 

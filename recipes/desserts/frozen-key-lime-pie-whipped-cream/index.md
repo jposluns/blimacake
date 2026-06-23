@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup (1/2 pint) cold heavy cream"
-  - "1/4 cup sugar"
-  - "1/4 teaspoon pure vanilla extract"
+  - "1 cup (1/2 pint (950 ml)) cold heavy cream"
+  - "1/4 cup (60 ml) sugar"
+  - "1/4 teaspoon (1 ml) pure vanilla extract"
 steps:
   - "For the decoration, beat the heavy cream on high speed in the bowl of an electric mixer fitted with the whisk attachment until soft peaks form. Add the sugar and vanilla and beat until firm. Spoon or pipe decoratively onto the pie and decorate with lime. Freeze for several hours or overnight."
 images: []
@@ -37,9 +37,9 @@ verification:
 
 ## Ingredients
 
-- 1 cup (1/2 pint) cold heavy cream
-- 1/4 cup sugar
-- 1/4 teaspoon pure vanilla extract
+- 1 cup (1/2 pint (950 ml)) cold heavy cream
+- 1/4 cup (60 ml) sugar
+- 1/4 teaspoon (1 ml) pure vanilla extract
 
 ## Method
 

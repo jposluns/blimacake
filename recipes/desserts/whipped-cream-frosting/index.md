@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 cups heavy cream"
-  - "3 tablespoons sugar"
-  - "1 teaspoon vanilla extract"
-  - "1/8 teaspoon table salt"
+  - "2 cups (480 ml) heavy cream"
+  - "3 tablespoons (45 ml) sugar"
+  - "1 teaspoon (5 ml) vanilla extract"
+  - "1/8 teaspoon (0.5 ml) table salt"
 steps:
   - "WHIPPED CREAM FROSTING: When cake has cooled, place whipping cream, 35 %, sugar, vanilla, and salt in bowl of standing mixer fitted with whisk attachment. Whisk at medium-high speed until light and fluffy, scraping down bowl with rubber spatula as needed."
 images: []
@@ -38,10 +38,10 @@ verification:
 
 ## Ingredients
 
-- 2 cups heavy cream
-- 3 tablespoons sugar
-- 1 teaspoon vanilla extract
-- 1/8 teaspoon table salt
+- 2 cups (480 ml) heavy cream
+- 3 tablespoons (45 ml) sugar
+- 1 teaspoon (5 ml) vanilla extract
+- 1/8 teaspoon (0.5 ml) table salt
 
 ## Method
 

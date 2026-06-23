@@ -13,23 +13,23 @@ prep_time: ""
 cook_time: "50-60 minutes"
 total_time: ""
 ingredients:
-  - "1/2 cup unsalted butter"
-  - "1/2 cup sugar"
+  - "1/2 cup (120 ml) unsalted butter"
+  - "1/2 cup (120 ml) sugar"
   - "1 egg"
-  - "1 tsp vanilla"
-  - "2 cups all purpose flour"
-  - "2 1/2 tsp baking powder"
-  - "1/4 tsp salt"
-  - "1/2 cup milk"
-  - "8 oz cream cheese, room temperature"
-  - "1/4 cup sugar"
-  - "1 tsp vanilla extract"
+  - "1 tsp (5 ml) vanilla"
+  - "2 cups (480 ml) all purpose flour"
+  - "2 1/2 tsp (10 ml) baking powder"
+  - "1/4 tsp (1 ml) salt"
+  - "1/2 cup (120 ml) milk"
+  - "8 oz (225 g) cream cheese, room temperature"
+  - "1/4 cup (60 ml) sugar"
+  - "1 tsp (5 ml) vanilla extract"
   - "1 egg"
-  - "2 cups blueberries"
-  - "1/3 cup sugar"
-  - "1/3 cup flour"
-  - "1/2 tsp cinnamon"
-  - "3 tbsp unsalted butter"
+  - "2 cups (480 ml) blueberries"
+  - "1/3 cup (80 ml) sugar"
+  - "1/3 cup (80 ml) flour"
+  - "1/2 tsp (2.5 ml) cinnamon"
+  - "3 tbsp (45 ml) unsalted butter"
 steps:
   - "Preheat oven to 350º F."
   - "Cream together butter and sugar until pale yellow and creamy. Add egg and vanilla and beat in."
@@ -63,29 +63,29 @@ This was just fabulous!
 
 ### Cake
 
-- 1/2 cup unsalted butter
-- 1/2 cup sugar
+- 1/2 cup (120 ml) unsalted butter
+- 1/2 cup (120 ml) sugar
 - 1 egg
-- 1 tsp vanilla
-- 2 cups all purpose flour
-- 2 1/2 tsp baking powder
-- 1/4 tsp salt
-- 1/2 cup milk
+- 1 tsp (5 ml) vanilla
+- 2 cups (480 ml) all purpose flour
+- 2 1/2 tsp (10 ml) baking powder
+- 1/4 tsp (1 ml) salt
+- 1/2 cup (120 ml) milk
 
 ### Cream Cheese Filling
 
-- 8 oz cream cheese, room temperature
-- 1/4 cup sugar
-- 1 tsp vanilla extract
+- 8 oz (225 g) cream cheese, room temperature
+- 1/4 cup (60 ml) sugar
+- 1 tsp (5 ml) vanilla extract
 - 1 egg
-- 2 cups blueberries
+- 2 cups (480 ml) blueberries
 
 ### Streusel
 
-- 1/3 cup sugar
-- 1/3 cup flour
-- 1/2 tsp cinnamon
-- 3 tbsp unsalted butter
+- 1/3 cup (80 ml) sugar
+- 1/3 cup (80 ml) flour
+- 1/2 tsp (2.5 ml) cinnamon
+- 3 tbsp (45 ml) unsalted butter
 
 ## Directions
 

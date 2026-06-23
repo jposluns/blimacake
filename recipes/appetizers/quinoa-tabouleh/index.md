@@ -13,17 +13,17 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup quinoa, rinsed"
-  - "1 3/4 cups water"
-  - "3 cups packed chopped fresh curly-leaf parsley"
-  - "1 cup packed chopped fresh cilantro"
-  - "½ cup chopped fresh mint"
+  - "1 cup (240 ml) quinoa, rinsed"
+  - "1 3/4 cups (420 ml) water"
+  - "3 cups (720 ml) packed chopped fresh curly-leaf parsley"
+  - "1 cup (240 ml) packed chopped fresh cilantro"
+  - "½ cup (120 ml) chopped fresh mint"
   - "3 Kirby or Persian cucumbers, diced"
   - "3 plum tomatoes, diced"
   - "3 scallions, green parts only, chopped"
-  - "½ cup olive oil"
-  - "Juice of 2 large lemons (about ½ cup)"
-  - "1 tsp kosher salt, or to taste"
+  - "½ cup (120 ml) olive oil"
+  - "Juice of 2 large lemons (about ½ cup (120 ml))"
+  - "1 tsp (5 ml) kosher salt, or to taste"
   - "Pinch of freshly ground black pepper"
 steps:
   - "Combine the quinoa and water in a medium pot. Bring to a boil, cover, reduce the heat, and simmer for 15 minutes."
@@ -54,17 +54,17 @@ verification:
 
 ## Ingredients
 
-- 1 cup quinoa, rinsed
-- 1 3/4 cups water
-- 3 cups packed chopped fresh curly-leaf parsley
-- 1 cup packed chopped fresh cilantro
-- ½ cup chopped fresh mint
+- 1 cup (240 ml) quinoa, rinsed
+- 1 3/4 cups (420 ml) water
+- 3 cups (720 ml) packed chopped fresh curly-leaf parsley
+- 1 cup (240 ml) packed chopped fresh cilantro
+- ½ cup (120 ml) chopped fresh mint
 - 3 Kirby or Persian cucumbers, diced
 - 3 plum tomatoes, diced
 - 3 scallions, green parts only, chopped
-- ½ cup olive oil
-- Juice of 2 large lemons (about ½ cup)
-- 1 tsp kosher salt, or to taste
+- ½ cup (120 ml) olive oil
+- Juice of 2 large lemons (about ½ cup (120 ml))
+- 1 tsp (5 ml) kosher salt, or to taste
 - Pinch of freshly ground black pepper
 
 ## Method

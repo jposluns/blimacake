@@ -16,10 +16,10 @@ ingredients:
   - "2 TBLSP Olive Oil, or a little more as needed"
   - "1 small onion chopped"
   - "1 TBLSP minced garlic"
-  - "2 cups of crimini, shitake, baby bello, or buttom mushrooms trimmed and sliced"
-  - "1/2 lb cut pasta like penne"
+  - "2 cups (480 ml) of crimini, shitake, baby bello, or buttom mushrooms trimmed and sliced"
+  - "1/2 lb (225 g) cut pasta like penne"
   - "1/2 dry white wine ( or water if u like, but why?)"
-  - "3-4 cups chicken broth"
+  - "3-4 cups (720–960 ml) chicken broth"
   - "2 chicken thighs ( or breasts) bite sized diced"
   - "salt & pepper"
   - "Chopped Italian parsley"
@@ -27,7 +27,7 @@ ingredients:
 steps:
   - "Put olive oil into a deep skillet over medium heat. add onion, garlic and mushrooms and cook until mushrooms soften and begin to brown on edges. Stirring occasionally ( 10 min)"
   - "Add pasta and stir until glossy and coated with oil. ( 2-3 min). Add salt & pepper and wine. Stir and let liquid bubble away."
-  - "Ladle broth into skillet 1/2 cup at a time, stirring after every entry, a minute or so. When liquid is just about evaporated, add another 1/2 cup, repeat. Mixture should be neither soupy, nor dry. Keep your heat at a constant medium and stir frequently."
+  - "Ladle broth into skillet 1/2 cup (120 ml) at a time, stirring after every entry, a minute or so. When liquid is just about evaporated, add another 1/2 cup (120 ml), repeat. Mixture should be neither soupy, nor dry. Keep your heat at a constant medium and stir frequently."
   - "Begin tasting pasta about 10 minutes in. You are looking for tender, but al dente, to the tooth crunch:) When pasta is on its last liquid addition, add chicken pieces and cook until white inside when cut ( 3-4 min)"
   - "Adjust seasonings, garnish with parsley, and serve with cheese."
 images: []
@@ -56,10 +56,10 @@ TIP: This can be a meatless side dish if you prefer. Feel free to play with diff
 - 2 TBLSP Olive Oil, or a little more as needed
 - 1 small onion chopped
 - 1 TBLSP minced garlic
-- 2 cups of crimini, shitake, baby bello, or buttom mushrooms trimmed and sliced
-- 1/2 lb cut pasta like penne
+- 2 cups (480 ml) of crimini, shitake, baby bello, or buttom mushrooms trimmed and sliced
+- 1/2 lb (225 g) cut pasta like penne
 - 1/2 dry white wine ( or water if u like, but why?)
-- 3-4 cups chicken broth
+- 3-4 cups (720–960 ml) chicken broth
 - 2 chicken thighs ( or breasts) bite sized diced
 - salt & pepper
 - Chopped Italian parsley
@@ -69,7 +69,7 @@ TIP: This can be a meatless side dish if you prefer. Feel free to play with diff
 
 1. Put olive oil into a deep skillet over medium heat. add onion, garlic and mushrooms and cook until mushrooms soften and begin to brown on edges. Stirring occasionally ( 10 min)
 2. Add pasta and stir until glossy and coated with oil. ( 2-3 min). Add salt & pepper and wine. Stir and let liquid bubble away.
-3. Ladle broth into skillet 1/2 cup at a time, stirring after every entry, a minute or so. When liquid is just about evaporated, add another 1/2 cup, repeat. Mixture should be neither soupy, nor dry. Keep your heat at a constant medium and stir frequently.
+3. Ladle broth into skillet 1/2 cup (120 ml) at a time, stirring after every entry, a minute or so. When liquid is just about evaporated, add another 1/2 cup (120 ml), repeat. Mixture should be neither soupy, nor dry. Keep your heat at a constant medium and stir frequently.
 4. Begin tasting pasta about 10 minutes in. You are looking for tender, but al dente, to the tooth crunch:) When pasta is on its last liquid addition, add chicken pieces and cook until white inside when cut ( 3-4 min)
 5. Adjust seasonings, garnish with parsley, and serve with cheese.
 

@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 2 1/4-pound butternut squash, peeled, seeded, cut into 1 1/2-inch pieces"
-  - "1 1/2 cups seedless red grapes (about 8 ounces)"
-  - "1 medium onion, cut into 1-inch pieces"
-  - "1 tablespoon thinly sliced fresh sage leaves"
-  - "2 tablespoons extra-virgin olive oil"
-  - "2 tablespoons (1/4 stick) unsalted butter, melted"
-  - "1/4 cup pine nuts, toasted"
+  - "1 2 1/4-pound (1.02 kg) butternut squash, peeled, seeded, cut into 1 1/2-inch (4 cm) pieces"
+  - "1 1/2 cups (360 ml) seedless red grapes (about 8 ounces (225 g))"
+  - "1 medium onion, cut into 1-inch (3 cm) pieces"
+  - "1 tablespoon (15 ml) thinly sliced fresh sage leaves"
+  - "2 tablespoons (30 ml) extra-virgin olive oil"
+  - "2 tablespoons (1/4 stick (450 g)) unsalted butter, melted"
+  - "1/4 cup (60 ml) pine nuts, toasted"
 steps:
-  - "Preheat oven to 425°F. Combine butternut squash, grapes, onion, and sage in large bowl. Drizzle with oil and melted butter. Season generously with salt and pepper. Toss to coat. Spread out onto large rimmed baking sheet. Roast until squash and onion begin to brown, stirring occasionally, about 50 minutes. Transfer to platter, sprinkle with toasted pine nuts, and serve."
+  - "Preheat oven to 425°F (220°C). Combine butternut squash, grapes, onion, and sage in large bowl. Drizzle with oil and melted butter. Season generously with salt and pepper. Toss to coat. Spread out onto large rimmed baking sheet. Roast until squash and onion begin to brown, stirring occasionally, about 50 minutes. Transfer to platter, sprinkle with toasted pine nuts, and serve."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -41,14 +41,14 @@ An inventive new take on a classic fall side.
 
 ## Ingredients
 
-- 1 2 1/4-pound butternut squash, peeled, seeded, cut into 1 1/2-inch pieces
-- 1 1/2 cups seedless red grapes (about 8 ounces)
-- 1 medium onion, cut into 1-inch pieces
-- 1 tablespoon thinly sliced fresh sage leaves
-- 2 tablespoons extra-virgin olive oil
-- 2 tablespoons (1/4 stick) unsalted butter, melted
-- 1/4 cup pine nuts, toasted
+- 1 2 1/4-pound (1.02 kg) butternut squash, peeled, seeded, cut into 1 1/2-inch (4 cm) pieces
+- 1 1/2 cups (360 ml) seedless red grapes (about 8 ounces (225 g))
+- 1 medium onion, cut into 1-inch (3 cm) pieces
+- 1 tablespoon (15 ml) thinly sliced fresh sage leaves
+- 2 tablespoons (30 ml) extra-virgin olive oil
+- 2 tablespoons (1/4 stick (450 g)) unsalted butter, melted
+- 1/4 cup (60 ml) pine nuts, toasted
 
 ## Method
 
-1. Preheat oven to 425°F. Combine butternut squash, grapes, onion, and sage in large bowl. Drizzle with oil and melted butter. Season generously with salt and pepper. Toss to coat. Spread out onto large rimmed baking sheet. Roast until squash and onion begin to brown, stirring occasionally, about 50 minutes. Transfer to platter, sprinkle with toasted pine nuts, and serve.
+1. Preheat oven to 425°F (220°C). Combine butternut squash, grapes, onion, and sage in large bowl. Drizzle with oil and melted butter. Season generously with salt and pepper. Toss to coat. Spread out onto large rimmed baking sheet. Roast until squash and onion begin to brown, stirring occasionally, about 50 minutes. Transfer to platter, sprinkle with toasted pine nuts, and serve.

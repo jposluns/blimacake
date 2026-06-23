@@ -17,11 +17,11 @@ ingredients:
   - "3 tomatoes"
   - "3 green onions"
   - "1  jalapeno (deseeded)"
-  - "3 tablespoon chopped parsley"
-  - "1/4 cup vinegar or lemon juice"
-  - "1/2 cup oil"
-  - "1 teaspoons salt"
-  - "1/4 teaspoon pepper"
+  - "3 tablespoon (45 ml) chopped parsley"
+  - "1/4 cup (60 ml) vinegar or lemon juice"
+  - "1/2 cup (120 ml) oil"
+  - "1 teaspoons (5 ml) salt"
+  - "1/4 teaspoon (1 ml) pepper"
 steps:
   - "Dice tomatoes and drain in a colander for 5 minutes. Chop the jalapeno and the onions. I did this all in the food processor."
   - "Mix the tomatoes, onions, jalapeno, the parsley with the vinegar, the oil the salt and the pepper,"
@@ -55,11 +55,11 @@ verification:
 - 3 tomatoes
 - 3 green onions
 - 1  jalapeno (deseeded)
-- 3 tablespoon chopped parsley
-- 1/4 cup vinegar or lemon juice
-- 1/2 cup oil
-- 1 teaspoons salt
-- 1/4 teaspoon pepper
+- 3 tablespoon (45 ml) chopped parsley
+- 1/4 cup (60 ml) vinegar or lemon juice
+- 1/2 cup (120 ml) oil
+- 1 teaspoons (5 ml) salt
+- 1/4 teaspoon (1 ml) pepper
 
 ## Method
 

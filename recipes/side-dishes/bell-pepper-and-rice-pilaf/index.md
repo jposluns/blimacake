@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "4 tablespoons) butter"
+  - "4 tablespoons (60 ml)) butter"
   - "1 large red onion, chopped"
   - "1 large red bell pepper, seeded, chopped"
   - "1 large yellow bell pepper, seeded, chopped"
-  - "2 cups long-grain white rice"
-  - "4 cups canned low-salt chicken broth"
-  - "1/2 cup chopped fresh cilantro"
-  - "1 cup toasted pecans."
+  - "2 cups (480 ml) long-grain white rice"
+  - "4 cups (960 ml) canned low-salt chicken broth"
+  - "1/2 cup (120 ml) chopped fresh cilantro"
+  - "1 cup (240 ml) toasted pecans."
 steps:
   - "Melt butter in heavy large pot over medium heat. Add onion and bell peppers and sauté until tender, about 12 minutes. Add rice, stir 1 minute. Add broth and bring to boil, stirring occasionally. Cover pot. Reduce heat to medium-low and simmer until rice si tender and broth is absorbed, about 25 minutes. Season pilaf to taste with salt and pepper. Sprinkle with cilantro and pecans serve."
 images: []
@@ -40,14 +40,14 @@ verification:
 
 ## Ingredients
 
-- 4 tablespoons) butter
+- 4 tablespoons (60 ml)) butter
 - 1 large red onion, chopped
 - 1 large red bell pepper, seeded, chopped
 - 1 large yellow bell pepper, seeded, chopped
-- 2 cups long-grain white rice
-- 4 cups canned low-salt chicken broth
-- 1/2 cup chopped fresh cilantro
-- 1 cup toasted pecans.
+- 2 cups (480 ml) long-grain white rice
+- 4 cups (960 ml) canned low-salt chicken broth
+- 1/2 cup (120 ml) chopped fresh cilantro
+- 1 cup (240 ml) toasted pecans.
 
 ## Method
 

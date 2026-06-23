@@ -13,26 +13,26 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "¼ cup dried parsley"
+  - "¼ cup (60 ml) dried parsley"
   - "4 cloves garlic"
-  - "2 , 19 oz cans chick peas, ( one drained, save liquid of the other)"
-  - "2/3 cup olive oil"
-  - "3/4 cup Tahini (sesame seed paste)"
-  - "3/4  cup fresh lemon juice"
-  - "2 teaspoon salt"
+  - "2 , 19 oz (540 g) cans chick peas, ( one drained, save liquid of the other)"
+  - "2/3 cup (160 ml) olive oil"
+  - "3/4 cup (180 ml) Tahini (sesame seed paste)"
+  - "3/4  cup (180 ml) fresh lemon juice"
+  - "2 teaspoon (10 ml) salt"
   - "Fresh ground pepper"
-  - "1 teaspoon cumin."
-  - "1/4 cup extra-virgin olive oil"
-  - "1/4 cup minced  onion"
+  - "1 teaspoon (5 ml) cumin."
+  - "1/4 cup (60 ml) extra-virgin olive oil"
+  - "1/4 cup (60 ml) minced  onion"
   - "4 garlic cloves, minced"
   - "1 jalapeño—halved lengthwise, seeded and thinly sliced crosswise( optional)"
-  - "One 14-ounce can chickpeas, rinsed and drained"
+  - "One 14-ounce (400 g) can chickpeas, rinsed and drained"
   - "Chili peppers, as little or as much as you like"
-  - "1 teaspoon ground cumin"
+  - "1 teaspoon (5 ml) ground cumin"
   - "Kosher salt"
 steps:
-  - "In your food processor. Drop garlic and process until minced, add the rest of the spices and parsley, process until all is blended, add chick peas and liquid from one can, 2/3 cup of olive oil, tahini, and lemon juice. Process until smooth."
-  - "Spread mixture on a large flat serving plate. Drizzle with 3 tablespoons of additional olive oil and sprinkle with parsley. May be garnished with paprika and olives or toasted pine nuts. Serve chilled or at room temperature with Pita bread. (If desired, split and cut triangles, toast lightly.)"
+  - "In your food processor. Drop garlic and process until minced, add the rest of the spices and parsley, process until all is blended, add chick peas and liquid from one can, 2/3 cup (160 ml) of olive oil, tahini, and lemon juice. Process until smooth."
+  - "Spread mixture on a large flat serving plate. Drizzle with 3 tablespoons (45 ml) of additional olive oil and sprinkle with parsley. May be garnished with paprika and olives or toasted pine nuts. Serve chilled or at room temperature with Pita bread. (If desired, split and cut triangles, toast lightly.)"
   - "Also great with assorted vegetables or crackers."
   - "In a medium skillet, heat the olive oil until shimmering. Add the onion, garlic and jalapeño and cook over moderate heat, stirring occasionally, until the vegetables are softened and golden, about 8 minutes. Add the chickpeas, chili pepper, cumin,  and cook, stirring occasionally, until the spices are fragrant and the chickpeas are golden , about 10 minutes. Season with salt and fresh parsley."
 images: []
@@ -54,27 +54,27 @@ verification:
 
 ## Ingredients
 
-- ¼ cup dried parsley
+- ¼ cup (60 ml) dried parsley
 - 4 cloves garlic
-- 2 , 19 oz cans chick peas, ( one drained, save liquid of the other)
-- 2/3 cup olive oil
-- 3/4 cup Tahini (sesame seed paste)
-- 3/4  cup fresh lemon juice
-- 2 teaspoon salt
+- 2 , 19 oz (540 g) cans chick peas, ( one drained, save liquid of the other)
+- 2/3 cup (160 ml) olive oil
+- 3/4 cup (180 ml) Tahini (sesame seed paste)
+- 3/4  cup (180 ml) fresh lemon juice
+- 2 teaspoon (10 ml) salt
 - Fresh ground pepper
-- 1 teaspoon cumin.
-- 1/4 cup extra-virgin olive oil
-- 1/4 cup minced  onion
+- 1 teaspoon (5 ml) cumin.
+- 1/4 cup (60 ml) extra-virgin olive oil
+- 1/4 cup (60 ml) minced  onion
 - 4 garlic cloves, minced
 - 1 jalapeño—halved lengthwise, seeded and thinly sliced crosswise( optional)
-- One 14-ounce can chickpeas, rinsed and drained
+- One 14-ounce (400 g) can chickpeas, rinsed and drained
 - Chili peppers, as little or as much as you like
-- 1 teaspoon ground cumin
+- 1 teaspoon (5 ml) ground cumin
 - Kosher salt
 
 ## Method
 
-1. In your food processor. Drop garlic and process until minced, add the rest of the spices and parsley, process until all is blended, add chick peas and liquid from one can, 2/3 cup of olive oil, tahini, and lemon juice. Process until smooth.
-2. Spread mixture on a large flat serving plate. Drizzle with 3 tablespoons of additional olive oil and sprinkle with parsley. May be garnished with paprika and olives or toasted pine nuts. Serve chilled or at room temperature with Pita bread. (If desired, split and cut triangles, toast lightly.)
+1. In your food processor. Drop garlic and process until minced, add the rest of the spices and parsley, process until all is blended, add chick peas and liquid from one can, 2/3 cup (160 ml) of olive oil, tahini, and lemon juice. Process until smooth.
+2. Spread mixture on a large flat serving plate. Drizzle with 3 tablespoons (45 ml) of additional olive oil and sprinkle with parsley. May be garnished with paprika and olives or toasted pine nuts. Serve chilled or at room temperature with Pita bread. (If desired, split and cut triangles, toast lightly.)
 3. Also great with assorted vegetables or crackers.
 4. In a medium skillet, heat the olive oil until shimmering. Add the onion, garlic and jalapeño and cook over moderate heat, stirring occasionally, until the vegetables are softened and golden, about 8 minutes. Add the chickpeas, chili pepper, cumin,  and cook, stirring occasionally, until the spices are fragrant and the chickpeas are golden , about 10 minutes. Season with salt and fresh parsley.

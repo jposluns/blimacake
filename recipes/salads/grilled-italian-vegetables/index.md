@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "½ cup olive oil"
+  - "½ cup (120 ml) olive oil"
   - "3 medium cloves garlic, minced"
-  - "1/2 teaspoon dried oregano"
-  - "1/2 teaspoon dried basil"
+  - "1/2 teaspoon (2.5 ml) dried oregano"
+  - "1/2 teaspoon (2.5 ml) dried basil"
   - "Salt and ground black pepper"
-  - "2 large red onions, peeled and cut into 1/2-inch thick slices"
-  - "3 medium zucchini, ends removed, sliced lengthwise into 1/2-inch thick strips,"
-  - "3 small eggplants, ends removed, sliced lengthwise into 1/2-inch-thick strips,"
+  - "2 large red onions, peeled and cut into 1/2-inch (1 cm) thick slices"
+  - "3 medium zucchini, ends removed, sliced lengthwise into 1/2-inch (1 cm) thick strips,"
+  - "3 small eggplants, ends removed, sliced lengthwise into 1/2-inch (1 cm)-thick strips,"
   - "1 large red bell pepper, cored, seeded and cut into large wedges"
 steps:
   - "Light grill fire. Combine oil, garlic, thyme, and salt and pepper to taste in small bowl. Place vegetables on platter; brush both sides with flavored oil."
@@ -46,14 +46,14 @@ These vegetables are fine warm or at room temperature, so grill them before the 
 
 ## Ingredients
 
-- ½ cup olive oil
+- ½ cup (120 ml) olive oil
 - 3 medium cloves garlic, minced
-- 1/2 teaspoon dried oregano
-- 1/2 teaspoon dried basil
+- 1/2 teaspoon (2.5 ml) dried oregano
+- 1/2 teaspoon (2.5 ml) dried basil
 - Salt and ground black pepper
-- 2 large red onions, peeled and cut into 1/2-inch thick slices
-- 3 medium zucchini, ends removed, sliced lengthwise into 1/2-inch thick strips,
-- 3 small eggplants, ends removed, sliced lengthwise into 1/2-inch-thick strips,
+- 2 large red onions, peeled and cut into 1/2-inch (1 cm) thick slices
+- 3 medium zucchini, ends removed, sliced lengthwise into 1/2-inch (1 cm) thick strips,
+- 3 small eggplants, ends removed, sliced lengthwise into 1/2-inch (1 cm)-thick strips,
 - 1 large red bell pepper, cored, seeded and cut into large wedges
 
 ## Method

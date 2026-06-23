@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2/3 cup sugar"
-  - "6 tablespoons heavy whipping cream"
-  - "1/4 cup honey"
-  - "3/4 cup plus 6 tablespoons chilled unsalted butter, cut into 1/2-inch cubes"
-  - "6 ounces pecans, coarsely chopped"
+  - "2/3 cup (160 ml) sugar"
+  - "6 tablespoons (90 ml) heavy whipping cream"
+  - "1/4 cup (60 ml) honey"
+  - "3/4 cup (180 ml) plus 6 tablespoons (90 ml) chilled unsalted butter, cut into 1/2-inch (1 cm) cubes"
+  - "6 ounces (170 g) pecans, coarsely chopped"
 steps:
-  - "Bring 6 tablespoons butter, 2/3 cup sugar, cream and honey to boil in heavy small saucepan, stirring until sugar dissolves and butter melts. Boil until about 8 minutes or until golden. Stir in nuts."
+  - "Bring 6 tablespoons (90 ml) butter, 2/3 cup (160 ml) sugar, cream and honey to boil in heavy small saucepan, stirring until sugar dissolves and butter melts. Boil until about 8 minutes or until golden. Stir in nuts."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone caramel-pecan topping extracted (a \"fork\") from Chocolate Pecan Caramel Squares; the caramel-pecan topping also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -39,12 +39,12 @@ verification:
 
 ## Ingredients
 
-- 2/3 cup sugar
-- 6 tablespoons heavy whipping cream
-- 1/4 cup honey
-- 3/4 cup plus 6 tablespoons chilled unsalted butter, cut into 1/2-inch cubes
-- 6 ounces pecans, coarsely chopped
+- 2/3 cup (160 ml) sugar
+- 6 tablespoons (90 ml) heavy whipping cream
+- 1/4 cup (60 ml) honey
+- 3/4 cup (180 ml) plus 6 tablespoons (90 ml) chilled unsalted butter, cut into 1/2-inch (1 cm) cubes
+- 6 ounces (170 g) pecans, coarsely chopped
 
 ## Method
 
-1. Bring 6 tablespoons butter, 2/3 cup sugar, cream and honey to boil in heavy small saucepan, stirring until sugar dissolves and butter melts. Boil until about 8 minutes or until golden. Stir in nuts.
+1. Bring 6 tablespoons (90 ml) butter, 2/3 cup (160 ml) sugar, cream and honey to boil in heavy small saucepan, stirring until sugar dissolves and butter melts. Boil until about 8 minutes or until golden. Stir in nuts.

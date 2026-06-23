@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 Tbsp brown sugar"
-  - "1/2 tsp red pepper flakes"
-  - "1/2 tsp salt"
-  - "1/4tsp pepper"
+  - "2 Tbsp (30 ml) brown sugar"
+  - "1/2 tsp (2.5 ml) red pepper flakes"
+  - "1/2 tsp (2.5 ml) salt"
+  - "1/4tsp (1 ml) pepper"
 steps:
   - "Mix brown sugar, red pepper, and salt & pepper to create rub. Generously rub salmon fillets. Set aside."
 images: []
@@ -38,10 +38,10 @@ verification:
 
 ## Ingredients
 
-- 2 Tbsp brown sugar
-- 1/2 tsp red pepper flakes
-- 1/2 tsp salt
-- 1/4tsp pepper
+- 2 Tbsp (30 ml) brown sugar
+- 1/2 tsp (2.5 ml) red pepper flakes
+- 1/2 tsp (2.5 ml) salt
+- 1/4tsp (1 ml) pepper
 
 ## Method
 

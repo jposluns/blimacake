@@ -13,24 +13,24 @@ prep_time: ""
 cook_time: "approximately 1 hour"
 total_time: ""
 ingredients:
-  - "1 ¾ cups  blanched almond flour"
-  - "¾ cup  cornstarch or potato starch*, sifted"
+  - "1 ¾ cups (420 ml)  blanched almond flour"
+  - "¾ cup (180 ml)  cornstarch or potato starch*, sifted"
   - "1 cup (7 ounces) granulated sugar"
-  - "2 teaspoons baking powder"
-  - "3/4 teaspoon salt"
+  - "2 teaspoons (10 ml) baking powder"
+  - "3/4 teaspoon (4 ml) salt"
   - "½ cup (4 fluid ounces) vegetable oil"
   - "6 egg yolks"
   - "½ cup (4 fluid ounces) orange juice"
-  - "1 Tablespoon grated orange zest, about 2 oranges"
-  - "1 teaspoon vanilla extract"
+  - "1 Tablespoon (15 ml) grated orange zest, about 2 oranges"
+  - "1 teaspoon (5 ml) vanilla extract"
   - "8 egg whites"
-  - "3 ounces powdered sugar, sifted"
-  - "2 Tablespoons orange juice"
-  - "2 teaspoons grated orange zest"
+  - "3 ounces (85 g) powdered sugar, sifted"
+  - "2 Tablespoons (30 ml) orange juice"
+  - "2 teaspoons (10 ml) grated orange zest"
   - "Sliced almonds and strawberries, for garnish, optional"
 steps:
-  - "Preheat the oven to 325°F. Have an ungreased 10-inch tube or angel food cake pan ready. Find a long-necked wine bottle to use when cooling the cake in Step 7. (If it is empty, fill it with water to keep it from falling over when used.)"
-  - "Stir together the almond flour, cornstarch, ¾ cup of the sugar, the baking powder and salt in a medium size bowl."
+  - "Preheat the oven to 325°F (165°C). Have an ungreased 10-inch (25 cm) tube or angel food cake pan ready. Find a long-necked wine bottle to use when cooling the cake in Step 7. (If it is empty, fill it with water to keep it from falling over when used.)"
+  - "Stir together the almond flour, cornstarch, ¾ cup (180 ml) of the sugar, the baking powder and salt in a medium size bowl."
   - "In a separate bowl whisk together the oil, egg yolks, orange juice, orange zest and vanilla until well combined. Make sure there are no lumps in the mixture. Fold the almond flour mixture into the egg yolk mixture."
   - "Beat the egg whites until foamy in the clean, grease-free bowl of a mixer fitted with the whip attachment. Slowly beat in the remaining sugar. Continue beating until the egg whites are stiff but not dry."
   - "Stir one-third of the egg whites into the batter to lighten it. Fold in the remaining egg whites."
@@ -62,31 +62,31 @@ Yield: One 10-inch Tube Cake
 
 ## Ingredients
 
-- 1 ¾ cups  blanched almond flour
-- ¾ cup  cornstarch or potato starch*, sifted
+- 1 ¾ cups (420 ml)  blanched almond flour
+- ¾ cup (180 ml)  cornstarch or potato starch*, sifted
 - 1 cup (7 ounces) granulated sugar
-- 2 teaspoons baking powder
-- 3/4 teaspoon salt
+- 2 teaspoons (10 ml) baking powder
+- 3/4 teaspoon (4 ml) salt
 - ½ cup (4 fluid ounces) vegetable oil
 - 6 egg yolks
 - ½ cup (4 fluid ounces) orange juice
-- 1 Tablespoon grated orange zest, about 2 oranges
-- 1 teaspoon vanilla extract
+- 1 Tablespoon (15 ml) grated orange zest, about 2 oranges
+- 1 teaspoon (5 ml) vanilla extract
 - 8 egg whites
 
 *\* To make this cake Kosher for Passover, use potato starch.*
 
 ### Orange Glaze
 
-- 3 ounces powdered sugar, sifted
-- 2 Tablespoons orange juice
-- 2 teaspoons grated orange zest
+- 3 ounces (85 g) powdered sugar, sifted
+- 2 Tablespoons (30 ml) orange juice
+- 2 teaspoons (10 ml) grated orange zest
 - Sliced almonds and strawberries, for garnish, optional
 
 ## Directions
 
-1. Preheat the oven to 325°F. Have an ungreased 10-inch tube or angel food cake pan ready. Find a long-necked wine bottle to use when cooling the cake in Step 7. (If it is empty, fill it with water to keep it from falling over when used.)
-2. Stir together the almond flour, cornstarch, ¾ cup of the sugar, the baking powder and salt in a medium size bowl.
+1. Preheat the oven to 325°F (165°C). Have an ungreased 10-inch (25 cm) tube or angel food cake pan ready. Find a long-necked wine bottle to use when cooling the cake in Step 7. (If it is empty, fill it with water to keep it from falling over when used.)
+2. Stir together the almond flour, cornstarch, ¾ cup (180 ml) of the sugar, the baking powder and salt in a medium size bowl.
 3. In a separate bowl whisk together the oil, egg yolks, orange juice, orange zest and vanilla until well combined. Make sure there are no lumps in the mixture. Fold the almond flour mixture into the egg yolk mixture.
 4. Beat the egg whites until foamy in the clean, grease-free bowl of a mixer fitted with the whip attachment. Slowly beat in the remaining sugar. Continue beating until the egg whites are stiff but not dry.
 5. Stir one-third of the egg whites into the batter to lighten it. Fold in the remaining egg whites.

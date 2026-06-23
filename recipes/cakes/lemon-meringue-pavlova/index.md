@@ -13,22 +13,22 @@ prep_time: ""
 cook_time: "1 hour and 30 minutes"
 total_time: ""
 ingredients:
-  - "1 cup granulated Caster sugar ( in a food processor for a minute or two)"
-  - "2 tsp cornstarch"
+  - "1 cup (240 ml) granulated Caster sugar ( in a food processor for a minute or two)"
+  - "2 tsp (10 ml) cornstarch"
   - "6 large egg whites"
   - "3 egg yolks"
-  - "1/2 cup sugar"
+  - "1/2 cup (120 ml) sugar"
   - "zest from 1 lemon"
-  - "1/4 cup lemon juice"
-  - "1/4 cup butter"
-  - "2 cups whipping cream"
+  - "1/4 cup (60 ml) lemon juice"
+  - "1/4 cup (60 ml) butter"
+  - "2 cups (480 ml) whipping cream"
 steps:
-  - "Preheat your oven to 250 degrees."
+  - "Preheat your oven to 250 degrees (120°C)."
   - "In a small bowl whisk together the sugar and cornstarch.  Set aside."
   - "In a large glass or stainless steel bowl, whip the egg whites until they are foamy with stiff peaks."
-  - "Then while the egg whites are still whipping, gradually add the sugar and cornstarch mixture, 1 tbsp at a time, until the mixture becomes glossy and forms stiff peaks.  The texture will be kind of like stiff shaving foam."
+  - "Then while the egg whites are still whipping, gradually add the sugar and cornstarch mixture, 1 tbsp (15 ml) at a time, until the mixture becomes glossy and forms stiff peaks.  The texture will be kind of like stiff shaving foam."
   - "Line a baking sheet with a sheet of parchment paper."
-  - "Using a spoon, pile the meringue onto the parchment paper in a circle about 8 inches wide, and 3 inches tall. Make the sides of the meringue a little higher than the centre, leaving a slight bowl like indent in the middle…this creates a nice little spot for the lemon curd and whipped cream."
+  - "Using a spoon, pile the meringue onto the parchment paper in a circle about 8 inches (20 cm) wide, and 3 inches (8 cm) tall. Make the sides of the meringue a little higher than the centre, leaving a slight bowl like indent in the middle…this creates a nice little spot for the lemon curd and whipped cream."
   - "Bake for 1 hour and 30 minutes, until the pavlova meringue is barely golden in colour, has slight cracking and appears dry."
   - "Set aside to cool. Let the meringue cool completely before adding the lemon curd and whipping cream."
   - "While the Pavlova is baking, make the lemon curd."
@@ -64,32 +64,32 @@ This Lemon Meringue Pavlova is lemony, sweet, and so delicious! All the flavour 
 
 ### Pavlova
 
-- 1 cup granulated Caster sugar ( in a food processor for a minute or two)
-- 2 tsp cornstarch
+- 1 cup (240 ml) granulated Caster sugar ( in a food processor for a minute or two)
+- 2 tsp (10 ml) cornstarch
 - 6 large egg whites
 
 ### Lemon Curd
 
 - 3 egg yolks
-- 1/2 cup sugar
+- 1/2 cup (120 ml) sugar
 - zest from 1 lemon
-- 1/4 cup lemon juice
-- 1/4 cup butter
+- 1/4 cup (60 ml) lemon juice
+- 1/4 cup (60 ml) butter
 
 ### Whipped Cream
 
-- 2 cups whipping cream
+- 2 cups (480 ml) whipping cream
 
 ## Instructions
 
 ### Making the Pavlova
 
-1. Preheat your oven to 250 degrees.
+1. Preheat your oven to 250 degrees (120°C).
 2. In a small bowl whisk together the sugar and cornstarch.  Set aside.
 3. In a large glass or stainless steel bowl, whip the egg whites until they are foamy with stiff peaks.
-4. Then while the egg whites are still whipping, gradually add the sugar and cornstarch mixture, 1 tbsp at a time, until the mixture becomes glossy and forms stiff peaks.  The texture will be kind of like stiff shaving foam.
+4. Then while the egg whites are still whipping, gradually add the sugar and cornstarch mixture, 1 tbsp (15 ml) at a time, until the mixture becomes glossy and forms stiff peaks.  The texture will be kind of like stiff shaving foam.
 5. Line a baking sheet with a sheet of parchment paper.
-6. Using a spoon, pile the meringue onto the parchment paper in a circle about 8 inches wide, and 3 inches tall. Make the sides of the meringue a little higher than the centre, leaving a slight bowl like indent in the middle…this creates a nice little spot for the lemon curd and whipped cream.
+6. Using a spoon, pile the meringue onto the parchment paper in a circle about 8 inches (20 cm) wide, and 3 inches (8 cm) tall. Make the sides of the meringue a little higher than the centre, leaving a slight bowl like indent in the middle…this creates a nice little spot for the lemon curd and whipped cream.
 7. Bake for 1 hour and 30 minutes, until the pavlova meringue is barely golden in colour, has slight cracking and appears dry.
 8. Set aside to cool. Let the meringue cool completely before adding the lemon curd and whipping cream.
 

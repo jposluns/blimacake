@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 ½ cups heavy cream cold"
-  - "½ cup powdered sugar"
-  - "1 teaspoon vanilla extract"
+  - "1 ½ cups (360 ml) heavy cream cold"
+  - "½ cup (120 ml) powdered sugar"
+  - "1 teaspoon (5 ml) vanilla extract"
 steps:
   - "Using a hand or stand mixer with a whisk attachment, beat cold heavy cream, powdered sugar, and vanilla extract until stiff peaks."
 images: []
@@ -37,9 +37,9 @@ verification:
 
 ## Ingredients
 
-- 1 ½ cups heavy cream cold
-- ½ cup powdered sugar
-- 1 teaspoon vanilla extract
+- 1 ½ cups (360 ml) heavy cream cold
+- ½ cup (120 ml) powdered sugar
+- 1 teaspoon (5 ml) vanilla extract
 
 ## Method
 

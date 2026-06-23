@@ -13,12 +13,12 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 tablespoon butter"
-  - "1/4 cup granulated sugar"
-  - "1/3 cup water"
-  - "4 ounces bittersweet chocolate, cut into 1/2-inch pieces"
-  - "1 ounce unsweetened chocolate, finely chopped"
-  - "1 teaspoon pure vanilla extract"
+  - "1 tablespoon (15 ml) butter"
+  - "1/4 cup (60 ml) granulated sugar"
+  - "1/3 cup (80 ml) water"
+  - "4 ounces (115 g) bittersweet chocolate, cut into 1/2-inch (1 cm) pieces"
+  - "1 ounce (30 g) unsweetened chocolate, finely chopped"
+  - "1 teaspoon (5 ml) pure vanilla extract"
 steps:
   - "In a small saucepan, combine the shortening with the granulated sugar and water and bring to a simmer. Off the heat, add the bittersweet and unsweetened chocolate and let stand until melted, 2 minutes. Whisk in the vanilla. Let the glaze cool until slightly thickened, about 30 minutes."
 images: []
@@ -40,12 +40,12 @@ verification:
 
 ## Ingredients
 
-- 1 tablespoon butter
-- 1/4 cup granulated sugar
-- 1/3 cup water
-- 4 ounces bittersweet chocolate, cut into 1/2-inch pieces
-- 1 ounce unsweetened chocolate, finely chopped
-- 1 teaspoon pure vanilla extract
+- 1 tablespoon (15 ml) butter
+- 1/4 cup (60 ml) granulated sugar
+- 1/3 cup (80 ml) water
+- 4 ounces (115 g) bittersweet chocolate, cut into 1/2-inch (1 cm) pieces
+- 1 ounce (30 g) unsweetened chocolate, finely chopped
+- 1 teaspoon (5 ml) pure vanilla extract
 
 ## Method
 

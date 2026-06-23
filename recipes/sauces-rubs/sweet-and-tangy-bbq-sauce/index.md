@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup ketchup"
-  - "2 tablespoons Worcestershire sauce"
-  - "2 tablespoons Dijon mustard"
-  - "3 tablespoons molasses"
-  - "2 tablespoons maple syrup"
-  - "3 tablespoons vinegar"
-  - "1 teaspoon chili powder"
-  - "1/4 teaspoon cayenne pepper"
+  - "1 cup (240 ml) ketchup"
+  - "2 tablespoons (30 ml) Worcestershire sauce"
+  - "2 tablespoons (30 ml) Dijon mustard"
+  - "3 tablespoons (45 ml) molasses"
+  - "2 tablespoons (30 ml) maple syrup"
+  - "3 tablespoons (45 ml) vinegar"
+  - "1 teaspoon (5 ml) chili powder"
+  - "1/4 teaspoon (1 ml) cayenne pepper"
 steps:
   - "Whisk ketchup, Worcestershire, mustard, molasses, maple syrup, vinegar, chili powder, and cayenne in small sauce pan."
   - "bake chicken with your favorite dry rub,350 for an hour."
@@ -43,14 +43,14 @@ verification:
 
 ## Ingredients
 
-- 1 cup ketchup
-- 2 tablespoons Worcestershire sauce
-- 2 tablespoons Dijon mustard
-- 3 tablespoons molasses
-- 2 tablespoons maple syrup
-- 3 tablespoons vinegar
-- 1 teaspoon chili powder
-- 1/4 teaspoon cayenne pepper
+- 1 cup (240 ml) ketchup
+- 2 tablespoons (30 ml) Worcestershire sauce
+- 2 tablespoons (30 ml) Dijon mustard
+- 3 tablespoons (45 ml) molasses
+- 2 tablespoons (30 ml) maple syrup
+- 3 tablespoons (45 ml) vinegar
+- 1 teaspoon (5 ml) chili powder
+- 1/4 teaspoon (1 ml) cayenne pepper
 
 ## Method
 

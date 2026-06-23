@@ -13,27 +13,27 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 Tbs. olive oil"
-  - "2-1/2 tsp. kosher salt"
-  - "1 tsp. chili powder"
-  - "1 tsp. sweet paprika, preferably Hungarian"
-  - "1 tsp. light brown sugar"
-  - "1 tsp. chopped fresh thyme"
-  - "3/4 tsp. freshly ground black pepper"
-  - "1/4 tsp. chipotle chile powder"
+  - "2 Tbs. (30 ml) olive oil"
+  - "2-1/2 tsp (10–2.5 ml). kosher salt"
+  - "1 tsp. (5 ml) chili powder"
+  - "1 tsp. (5 ml) sweet paprika, preferably Hungarian"
+  - "1 tsp. (5 ml) light brown sugar"
+  - "1 tsp. (5 ml) chopped fresh thyme"
+  - "3/4 tsp. (4 ml) freshly ground black pepper"
+  - "1/4 tsp. (1 ml) chipotle chile powder"
   - "1 clove garlic, minced"
-  - "4-lb. chicken, butterflied, patted dry ( I used 8 bone in chicken thighs)"
+  - "4-lb. (1.81 kg) chicken, butterflied, patted dry ( I used 8 bone in chicken thighs)"
   - "1 recipe Honey Glaze"
-  - "1/4 cup honey"
-  - "1 Tbs. soy sauce"
-  - "1 Tbs. ketchup"
-  - "2 tsp. Dijon mustard"
-  - "2 tsp. Worcestershire sauce"
-  - "1 tsp. cider vinegar"
-  - "1/2 to 1 tsp. Asian chile paste, like Sriracha"
+  - "1/4 cup (60 ml) honey"
+  - "1 Tbs. (15 ml) soy sauce"
+  - "1 Tbs. (15 ml) ketchup"
+  - "2 tsp. (10 ml) Dijon mustard"
+  - "2 tsp. (10 ml) Worcestershire sauce"
+  - "1 tsp. (5 ml) cider vinegar"
+  - "1/2 to 1 tsp (2.5–5 ml). Asian chile paste, like Sriracha"
 steps:
   - "In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, thyme, black pepper, chipotle powder, and garlic. Rub all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours or let sit at room temperature for 30 minutes."
-  - "In a small bowl, mix all the ingredients. Set aside 1/4 cup of the glaze for drizzling over the cooked chicken."
+  - "In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: ingredients cover the spice rub plus a Honey Barbecue Glaze (the source notes the glaze yields about 1/2 cup). The source gives the rub and glaze; explicit grilling steps are not spelled out (the headnote covers basting the glaze on near the end).."
 license: "CC-BY-4.0"
@@ -59,26 +59,26 @@ we ate it all before I remember to take a picture :))
 
 ## Ingredients
 
-- 2 Tbs. olive oil
-- 2-1/2 tsp. kosher salt
-- 1 tsp. chili powder
-- 1 tsp. sweet paprika, preferably Hungarian
-- 1 tsp. light brown sugar
-- 1 tsp. chopped fresh thyme
-- 3/4 tsp. freshly ground black pepper
-- 1/4 tsp. chipotle chile powder
+- 2 Tbs. (30 ml) olive oil
+- 2-1/2 tsp (10–2.5 ml). kosher salt
+- 1 tsp. (5 ml) chili powder
+- 1 tsp. (5 ml) sweet paprika, preferably Hungarian
+- 1 tsp. (5 ml) light brown sugar
+- 1 tsp. (5 ml) chopped fresh thyme
+- 3/4 tsp. (4 ml) freshly ground black pepper
+- 1/4 tsp. (1 ml) chipotle chile powder
 - 1 clove garlic, minced
-- 4-lb. chicken, butterflied, patted dry ( I used 8 bone in chicken thighs)
+- 4-lb. (1.81 kg) chicken, butterflied, patted dry ( I used 8 bone in chicken thighs)
 - 1 recipe Honey Glaze
-- 1/4 cup honey
-- 1 Tbs. soy sauce
-- 1 Tbs. ketchup
-- 2 tsp. Dijon mustard
-- 2 tsp. Worcestershire sauce
-- 1 tsp. cider vinegar
-- 1/2 to 1 tsp. Asian chile paste, like Sriracha
+- 1/4 cup (60 ml) honey
+- 1 Tbs. (15 ml) soy sauce
+- 1 Tbs. (15 ml) ketchup
+- 2 tsp. (10 ml) Dijon mustard
+- 2 tsp. (10 ml) Worcestershire sauce
+- 1 tsp. (5 ml) cider vinegar
+- 1/2 to 1 tsp (2.5–5 ml). Asian chile paste, like Sriracha
 
 ## Method
 
 1. In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, thyme, black pepper, chipotle powder, and garlic. Rub all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours or let sit at room temperature for 30 minutes.
-2. In a small bowl, mix all the ingredients. Set aside 1/4 cup of the glaze for drizzling over the cooked chicken.
+2. In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken.

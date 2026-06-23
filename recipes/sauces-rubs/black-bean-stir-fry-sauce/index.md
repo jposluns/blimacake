@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 tablespoon oyster sauce"
-  - "1 1/2 teaspoons sesame oil"
-  - "1 1/2 teaspoons dark soy sauce"
-  - "1 1/2 teaspoons sugar"
-  - "1/8 teaspoon white pepper"
-  - "1 tablespoon cornstarch"
-  - "1/4 cup Chicken Stock"
+  - "1 tablespoon (15 ml) oyster sauce"
+  - "1 1/2 teaspoons (7.5 ml) sesame oil"
+  - "1 1/2 teaspoons (7.5 ml) dark soy sauce"
+  - "1 1/2 teaspoons (7.5 ml) sugar"
+  - "1/8 teaspoon (0.5 ml) white pepper"
+  - "1 tablespoon (15 ml) cornstarch"
+  - "1/4 cup (60 ml) Chicken Stock"
 steps:
   - "In a small bowl, mix sauce ingredients together and reserve."
 images: []
@@ -41,13 +41,13 @@ verification:
 
 ## Ingredients
 
-- 1 tablespoon oyster sauce
-- 1 1/2 teaspoons sesame oil
-- 1 1/2 teaspoons dark soy sauce
-- 1 1/2 teaspoons sugar
-- 1/8 teaspoon white pepper
-- 1 tablespoon cornstarch
-- 1/4 cup Chicken Stock
+- 1 tablespoon (15 ml) oyster sauce
+- 1 1/2 teaspoons (7.5 ml) sesame oil
+- 1 1/2 teaspoons (7.5 ml) dark soy sauce
+- 1 1/2 teaspoons (7.5 ml) sugar
+- 1/8 teaspoon (0.5 ml) white pepper
+- 1 tablespoon (15 ml) cornstarch
+- 1/4 cup (60 ml) Chicken Stock
 
 ## Method
 

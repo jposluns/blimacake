@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 cups grated ginger"
-  - "2 cups water"
+  - "2 cups (480 ml) grated ginger"
+  - "2 cups (480 ml) water"
   - "Juice and zest from 2 lemons"
-  - "2 cups sugar"
+  - "2 cups (480 ml) sugar"
 steps:
-  - "Wash, peel, and grate ginger into fine threads.  Peeling ginger is easiest with the edge of a spoon. Place ginger into a heavy bottomed 2 quart saucepan."
+  - "Wash, peel, and grate ginger into fine threads.  Peeling ginger is easiest with the edge of a spoon. Place ginger into a heavy bottomed 2 quart (1.89 L) saucepan."
   - "Add water, lemon juice and zest.  Stir in sugar until it is fully dissolved."
-  - "Put pan over medium heat and  bring to a rapid boil.   Cook till jam reaches 220°F on a candy thermometer."
+  - "Put pan over medium heat and  bring to a rapid boil.   Cook till jam reaches 220°F (105°C) on a candy thermometer."
   - "Remove from heat and skim off any foam, until the surface of the jam is clear."
 images:
   - file: "images/ginger-lemon-jam-01.jpg"
@@ -47,14 +47,14 @@ A sweet and spicy jam that is perfect with savory dishes.
 
 ## Ingredients
 
-- 2 cups grated ginger
-- 2 cups water
+- 2 cups (480 ml) grated ginger
+- 2 cups (480 ml) water
 - Juice and zest from 2 lemons
-- 2 cups sugar
+- 2 cups (480 ml) sugar
 
 ## Method
 
-1. Wash, peel, and grate ginger into fine threads.  Peeling ginger is easiest with the edge of a spoon. Place ginger into a heavy bottomed 2 quart saucepan.
+1. Wash, peel, and grate ginger into fine threads.  Peeling ginger is easiest with the edge of a spoon. Place ginger into a heavy bottomed 2 quart (1.89 L) saucepan.
 2. Add water, lemon juice and zest.  Stir in sugar until it is fully dissolved.
-3. Put pan over medium heat and  bring to a rapid boil.   Cook till jam reaches 220°F on a candy thermometer.
+3. Put pan over medium heat and  bring to a rapid boil.   Cook till jam reaches 220°F (105°C) on a candy thermometer.
 4. Remove from heat and skim off any foam, until the surface of the jam is clear.

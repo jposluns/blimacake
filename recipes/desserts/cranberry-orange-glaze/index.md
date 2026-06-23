@@ -13,8 +13,8 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup confectioners' sugar"
-  - "1-1/2 Tablespoons orange juice"
+  - "1 cup (240 ml) confectioners' sugar"
+  - "1-1/2 Tablespoons (15–7.5 ml) orange juice"
 steps:
   - "When cake is cool, whisk together confectioners' sugar and juice until glaze is smooth and has desired consistency (add more juice or sugar if too thick or thin). Drizzle glaze over cake. Let stand until glaze sets, about 10 minutes."
 images: []
@@ -36,8 +36,8 @@ verification:
 
 ## Ingredients
 
-- 1 cup confectioners' sugar
-- 1-1/2 Tablespoons orange juice
+- 1 cup (240 ml) confectioners' sugar
+- 1-1/2 Tablespoons (15–7.5 ml) orange juice
 
 ## Method
 

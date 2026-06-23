@@ -13,17 +13,17 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "3 pounds chicken, cut into 6 or 8 pices"
+  - "3 pounds (1.36 kg) chicken, cut into 6 or 8 pices"
   - "3 large potatoes"
   - "juice from 2 medium lemons"
-  - "2 teaspoons of salt"
+  - "2 teaspoons (10 ml) of salt"
   - "1 heaping tablespoon of oregano"
-  - "1/2 teaspoon of pepper"
+  - "1/2 teaspoon (2.5 ml) of pepper"
   - "8 cloves of garlic, finely chopped"
-  - "1/2 cup of olive oil"
-  - "1 cup of water or chicken stock"
+  - "1/2 cup (120 ml) of olive oil"
+  - "1 cup (240 ml) of water or chicken stock"
 steps:
-  - "Preheat oven to 355°F Rinse the chicken and pat dry. Peel the potatoes and cut into quarters, lengthwise. Salt and pepper the chicken and potatoes. Transfer chicken to a roasting pan,skin side down for the first 50 minutes, and add potatoes, on and around the chicken. Add oregano, garlic, olive oil, and lemon juice, distributing evenly across the pan. Add water or broth and roast uncovered at 355°F for a total of 1 hour and 40 minutes. Half way through (50 minutes), turn the chicken skin side up."
+  - "Preheat oven to 355°F (180°C) Rinse the chicken and pat dry. Peel the potatoes and cut into quarters, lengthwise. Salt and pepper the chicken and potatoes. Transfer chicken to a roasting pan,skin side down for the first 50 minutes, and add potatoes, on and around the chicken. Add oregano, garlic, olive oil, and lemon juice, distributing evenly across the pan. Add water or broth and roast uncovered at 355°F (180°C) for a total of 1 hour and 40 minutes. Half way through (50 minutes), turn the chicken skin side up."
 images:
   - file: "images/lemon-garlic-chicken-with-potatoes-01.jpg"
     alt: "Lemon Garlic Chicken"
@@ -49,18 +49,18 @@ This is one of the easiest recipes to make, and very good. Adjust the garlic dow
 
 ## Ingredients
 
-- 3 pounds chicken, cut into 6 or 8 pices
+- 3 pounds (1.36 kg) chicken, cut into 6 or 8 pices
 - 3 large potatoes
 - juice from 2 medium lemons
-- 2 teaspoons of salt
+- 2 teaspoons (10 ml) of salt
 - 1 heaping tablespoon of oregano
-- 1/2 teaspoon of pepper
+- 1/2 teaspoon (2.5 ml) of pepper
 - 8 cloves of garlic, finely chopped
-- 1/2 cup of olive oil
-- 1 cup of water or chicken stock
+- 1/2 cup (120 ml) of olive oil
+- 1 cup (240 ml) of water or chicken stock
 
 ## Method
 
-1. Preheat oven to 355°F Rinse the chicken and pat dry. Peel the potatoes and cut into quarters, lengthwise. Salt and pepper the chicken and potatoes. Transfer chicken to a roasting pan,skin side down for the first 50 minutes, and add potatoes, on and around the chicken. Add oregano, garlic, olive oil, and lemon juice, distributing evenly across the pan. Add water or broth and roast uncovered at 355°F for a total of 1 hour and 40 minutes. Half way through (50 minutes), turn the chicken skin side up.
+1. Preheat oven to 355°F (180°C) Rinse the chicken and pat dry. Peel the potatoes and cut into quarters, lengthwise. Salt and pepper the chicken and potatoes. Transfer chicken to a roasting pan,skin side down for the first 50 minutes, and add potatoes, on and around the chicken. Add oregano, garlic, olive oil, and lemon juice, distributing evenly across the pan. Add water or broth and roast uncovered at 355°F (180°C) for a total of 1 hour and 40 minutes. Half way through (50 minutes), turn the chicken skin side up.
 
 Note: Check periodically to make sure there is still a little water in the pan. If needed, add 1/4 to 1/2 cup more

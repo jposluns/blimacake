@@ -14,20 +14,20 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "4 medium red, yellow or orange bell peppers, washed and dried"
-  - "3 tablespoons extra-virgin olive oil, plus more as needed"
-  - "4 pounds bone-in, skin-on chicken thighs and drumsticks, excess fat trimmed"
-  - "1/4 teaspoon fine salt, plus more as needed"
+  - "3 tablespoons (45 ml) extra-virgin olive oil, plus more as needed"
+  - "4 pounds (1.81 kg) bone-in, skin-on chicken thighs and drumsticks, excess fat trimmed"
+  - "1/4 teaspoon (1 ml) fine salt, plus more as needed"
   - "Freshly ground black pepper"
   - "4 cloves garlic, thinly sliced"
-  - "1/4 teaspoon crushed red pepper flakes"
-  - "1/2 cup dry white wine, such as pinot grigio or soave"
-  - "1 (14.5-ounce) can whole peeled tomatoes (see Substitutions)"
+  - "1/4 teaspoon (1 ml) crushed red pepper flakes"
+  - "1/2 cup (120 ml) dry white wine, such as pinot grigio or soave"
+  - "1 (14.5-ounce (140 g)) can whole peeled tomatoes (see Substitutions)"
   - "Chopped fresh basil leaves, for serving"
 steps:
-  - "Roast the peppers: Position a rack about 6 inches from the broiling element and preheat the broiler. Arrange the peppers on a large, rimmed baking sheet and broil, turning every 3 to 5 minutes with tongs, or until they are blistered all over and collapsing on themselves, 15 to 20 minutes total. (Keep an eye on the peppers as they can go over the edge in seconds.) Transfer the peppers to a medium bowl, cover with a wide plate and let sit until cool enough to handle, aboutRemove and discard the skins and seeds, slice the peppers into 1/2-inch-wide strips and set aside on the cutting board. If not using right away, transfer to a lidded container and refrigerate until needed."
+  - "Roast the peppers: Position a rack about 6 inches (15 cm) from the broiling element and preheat the broiler. Arrange the peppers on a large, rimmed baking sheet and broil, turning every 3 to 5 minutes with tongs, or until they are blistered all over and collapsing on themselves, 15 to 20 minutes total. (Keep an eye on the peppers as they can go over the edge in seconds.) Transfer the peppers to a medium bowl, cover with a wide plate and let sit until cool enough to handle, aboutRemove and discard the skins and seeds, slice the peppers into 1/2-inch (1 cm)-wide strips and set aside on the cutting board. If not using right away, transfer to a lidded container and refrigerate until needed."
   - "Make the chicken: While the peppers are cooling, in a large Dutch oven or other heavy-bottomed pot over medium-high heat, heat the oil until shimmering. Pat the chicken dry and season lightly all over with salt and pepper. Working in batches, add the chicken, skin side down, to the pot. Sear, turning once, until golden brown on both sides, 10 to 12 minutes total; transfer the chicken to a plate."
   - "Decrease the heat to medium and add a drizzle of oil if the bottom of the pot looks dry. Add half of the roasted peppers, the garlic, and red pepper flakes, if using, and cook, stirring occasionally, until the garlic is tender and fragrant, about 2 minutes. Stir in the wine and let cook down by about half, 1 to 2 minutes."
-  - "Meanwhile, put the tomatoes, with their juices, in the same bowl you used for the peppers and gently break them up into small pieces. Add the tomatoes with their to the pot, along with the 1/4 teaspoon salt and a generous amount of black pepper."
+  - "Meanwhile, put the tomatoes, with their juices, in the same bowl you used for the peppers and gently break them up into small pieces. Add the tomatoes with their to the pot, along with the 1/4 teaspoon (1 ml) salt and a generous amount of black pepper."
   - "Nestle the chicken pieces in the sauce, spooning some of it over the top. Increase the heat to medium-high and bring to a boil, then reduce the heat to medium-low, cover, and cook, stirring occasionally, until the chicken is tender, about 45 minutes."
   - "Uncover, increase the heat to medium-high, and cook at a lively simmer, stirring often, until the sauce thickens a bit, about 10 minutes, adjusting the heat as needed."
   - "Stir in the remaining pepper strips, taste, and season with more salt, if desired."
@@ -58,22 +58,22 @@ This saucy, brightly hued chicken braise from “Portico: Cooking and Feasting i
 ## Ingredients
 
 - 4 medium red, yellow or orange bell peppers, washed and dried
-- 3 tablespoons extra-virgin olive oil, plus more as needed
-- 4 pounds bone-in, skin-on chicken thighs and drumsticks, excess fat trimmed
-- 1/4 teaspoon fine salt, plus more as needed
+- 3 tablespoons (45 ml) extra-virgin olive oil, plus more as needed
+- 4 pounds (1.81 kg) bone-in, skin-on chicken thighs and drumsticks, excess fat trimmed
+- 1/4 teaspoon (1 ml) fine salt, plus more as needed
 - Freshly ground black pepper
 - 4 cloves garlic, thinly sliced
-- 1/4 teaspoon crushed red pepper flakes
-- 1/2 cup dry white wine, such as pinot grigio or soave
-- 1 (14.5-ounce) can whole peeled tomatoes (see Substitutions)
+- 1/4 teaspoon (1 ml) crushed red pepper flakes
+- 1/2 cup (120 ml) dry white wine, such as pinot grigio or soave
+- 1 (14.5-ounce (140 g)) can whole peeled tomatoes (see Substitutions)
 - Chopped fresh basil leaves, for serving
 
 ## Method
 
-1. Roast the peppers: Position a rack about 6 inches from the broiling element and preheat the broiler. Arrange the peppers on a large, rimmed baking sheet and broil, turning every 3 to 5 minutes with tongs, or until they are blistered all over and collapsing on themselves, 15 to 20 minutes total. (Keep an eye on the peppers as they can go over the edge in seconds.) Transfer the peppers to a medium bowl, cover with a wide plate and let sit until cool enough to handle, aboutRemove and discard the skins and seeds, slice the peppers into 1/2-inch-wide strips and set aside on the cutting board. If not using right away, transfer to a lidded container and refrigerate until needed.
+1. Roast the peppers: Position a rack about 6 inches (15 cm) from the broiling element and preheat the broiler. Arrange the peppers on a large, rimmed baking sheet and broil, turning every 3 to 5 minutes with tongs, or until they are blistered all over and collapsing on themselves, 15 to 20 minutes total. (Keep an eye on the peppers as they can go over the edge in seconds.) Transfer the peppers to a medium bowl, cover with a wide plate and let sit until cool enough to handle, aboutRemove and discard the skins and seeds, slice the peppers into 1/2-inch (1 cm)-wide strips and set aside on the cutting board. If not using right away, transfer to a lidded container and refrigerate until needed.
 2. Make the chicken: While the peppers are cooling, in a large Dutch oven or other heavy-bottomed pot over medium-high heat, heat the oil until shimmering. Pat the chicken dry and season lightly all over with salt and pepper. Working in batches, add the chicken, skin side down, to the pot. Sear, turning once, until golden brown on both sides, 10 to 12 minutes total; transfer the chicken to a plate.
 3. Decrease the heat to medium and add a drizzle of oil if the bottom of the pot looks dry. Add half of the roasted peppers, the garlic, and red pepper flakes, if using, and cook, stirring occasionally, until the garlic is tender and fragrant, about 2 minutes. Stir in the wine and let cook down by about half, 1 to 2 minutes.
-4. Meanwhile, put the tomatoes, with their juices, in the same bowl you used for the peppers and gently break them up into small pieces. Add the tomatoes with their to the pot, along with the 1/4 teaspoon salt and a generous amount of black pepper.
+4. Meanwhile, put the tomatoes, with their juices, in the same bowl you used for the peppers and gently break them up into small pieces. Add the tomatoes with their to the pot, along with the 1/4 teaspoon (1 ml) salt and a generous amount of black pepper.
 5. Nestle the chicken pieces in the sauce, spooning some of it over the top. Increase the heat to medium-high and bring to a boil, then reduce the heat to medium-low, cover, and cook, stirring occasionally, until the chicken is tender, about 45 minutes.
 6. Uncover, increase the heat to medium-high, and cook at a lively simmer, stirring often, until the sauce thickens a bit, about 10 minutes, adjusting the heat as needed.
 7. Stir in the remaining pepper strips, taste, and season with more salt, if desired.

@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup red wine vinegar"
-  - "2 to 3 tablespoons hot honey"
+  - "1/4 cup (60 ml) red wine vinegar"
+  - "2 to 3 tablespoons (30–45 ml) hot honey"
   - "1 finely chopped red onion or shallot"
-  - "1 teaspoon minced garlic ( 2 med cloves)"
-  - "1 teaspoon dijon mustard"
+  - "1 teaspoon (5 ml) minced garlic ( 2 med cloves)"
+  - "1 teaspoon (5 ml) dijon mustard"
   - "pinch red pepper flakes."
-  - "1/2 cup olive oil"
+  - "1/2 cup (120 ml) olive oil"
 steps:
-  - "vinaigrette, in a screw-top jar combine 1/2 cup olive oil, the vinegar, hot honey, onion, garlic, mustard, crushed red pepper (if using), 1/2 tsp. salt, and 1/4 tsp. ground black pepper. Cover; shake well. (Dressing can be made ahead and chilled up to 3 days.)"
+  - "vinaigrette, in a screw-top jar combine 1/2 cup (120 ml) olive oil, the vinegar, hot honey, onion, garlic, mustard, crushed red pepper (if using), 1/2 tsp. (2.5 ml) salt, and 1/4 tsp. (1 ml) ground black pepper. Cover; shake well. (Dressing can be made ahead and chilled up to 3 days.)"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -39,14 +39,14 @@ verification:
 
 ## Ingredients
 
-- 1/4 cup red wine vinegar
-- 2 to 3 tablespoons hot honey
+- 1/4 cup (60 ml) red wine vinegar
+- 2 to 3 tablespoons (30–45 ml) hot honey
 - 1 finely chopped red onion or shallot
-- 1 teaspoon minced garlic ( 2 med cloves)
-- 1 teaspoon dijon mustard
+- 1 teaspoon (5 ml) minced garlic ( 2 med cloves)
+- 1 teaspoon (5 ml) dijon mustard
 - pinch red pepper flakes.
-- 1/2 cup olive oil
+- 1/2 cup (120 ml) olive oil
 
 ## Method
 
-1. vinaigrette, in a screw-top jar combine 1/2 cup olive oil, the vinegar, hot honey, onion, garlic, mustard, crushed red pepper (if using), 1/2 tsp. salt, and 1/4 tsp. ground black pepper. Cover; shake well. (Dressing can be made ahead and chilled up to 3 days.)
+1. vinaigrette, in a screw-top jar combine 1/2 cup (120 ml) olive oil, the vinegar, hot honey, onion, garlic, mustard, crushed red pepper (if using), 1/2 tsp. (2.5 ml) salt, and 1/4 tsp. (1 ml) ground black pepper. Cover; shake well. (Dressing can be made ahead and chilled up to 3 days.)

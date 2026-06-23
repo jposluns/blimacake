@@ -13,21 +13,21 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 cups all-purpose flour"
-  - "2 cups quick-cooking oats"
-  - "2 cups chopped unsalted cashews chopped"
-  - "1 & 3/4 cup granulated sugar, divided into 1 cup and 3/4 cup"
-  - "1/2 teaspoon baking soda"
-  - "1 cup butter, melted"
-  - "16 ounces cream cheese, softened"
+  - "2 cups (480 ml) all-purpose flour"
+  - "2 cups (480 ml) quick-cooking oats"
+  - "2 cups (480 ml) chopped unsalted cashews chopped"
+  - "1 & 3/4 cup (180 ml) granulated sugar, divided into 1 cup (240 ml) and 3/4 cup (180 ml)"
+  - "1/2 teaspoon (2.5 ml) baking soda"
+  - "1 cup (240 ml) butter, melted"
+  - "16 ounces (450 g) cream cheese, softened"
   - "2 large eggs"
-  - "1 tablespoon fresh lemon juice"
-  - "2 teaspoons vanilla extract"
-  - "2 cups prepared apple butter"
+  - "1 tablespoon (15 ml) fresh lemon juice"
+  - "2 teaspoons (10 ml) vanilla extract"
+  - "2 cups (480 ml) prepared apple butter"
 steps:
-  - "Preheat oven to 350°. Spray a 9″x 13″x 2″ baking pan with nonstick cooking spray."
-  - "Combine flour, oats, cashews, 1 cup sugar, and baking soda in a large bowl. Stir in melted butter. Reserve 1 & 1/2 cups of mixture for topping. Press remaining mixture into bottom of prepared pan. Bake for 12-15 minutes or until lightly browned. Set pan on wire rack to cool."
-  - "Beat cream cheese and 3/4 cup sugar at medium speed with an electric mixer. When mixture is creamy, add eggs, one at a time, beating well after each addition. Add lemon juice and vanilla extract. Beat until combined."
+  - "Preheat oven to 350° (175°C). Spray a 9″x 13″x 2″ baking pan with nonstick cooking spray."
+  - "Combine flour, oats, cashews, 1 cup (240 ml) sugar, and baking soda in a large bowl. Stir in melted butter. Reserve 1 & 1/2 cups (120 ml) of mixture for topping. Press remaining mixture into bottom of prepared pan. Bake for 12-15 minutes or until lightly browned. Set pan on wire rack to cool."
+  - "Beat cream cheese and 3/4 cup (180 ml) sugar at medium speed with an electric mixer. When mixture is creamy, add eggs, one at a time, beating well after each addition. Add lemon juice and vanilla extract. Beat until combined."
   - "Spread apple butter over cooled crust. Spread cream cheese mixture over apple butter. Top with reserved oat mixture. Bake 35-40 minutes or until cream cheese layer is set. Cool completely before cutting into bars"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
@@ -52,21 +52,21 @@ If you cant find unsalted cashews, almonds work well with this recipe
 
 ## Ingredients
 
-- 2 cups all-purpose flour
-- 2 cups quick-cooking oats
-- 2 cups chopped unsalted cashews chopped
-- 1 & 3/4 cup granulated sugar, divided into 1 cup and 3/4 cup
-- 1/2 teaspoon baking soda
-- 1 cup butter, melted
-- 16 ounces cream cheese, softened
+- 2 cups (480 ml) all-purpose flour
+- 2 cups (480 ml) quick-cooking oats
+- 2 cups (480 ml) chopped unsalted cashews chopped
+- 1 & 3/4 cup (180 ml) granulated sugar, divided into 1 cup (240 ml) and 3/4 cup (180 ml)
+- 1/2 teaspoon (2.5 ml) baking soda
+- 1 cup (240 ml) butter, melted
+- 16 ounces (450 g) cream cheese, softened
 - 2 large eggs
-- 1 tablespoon fresh lemon juice
-- 2 teaspoons vanilla extract
-- 2 cups prepared apple butter
+- 1 tablespoon (15 ml) fresh lemon juice
+- 2 teaspoons (10 ml) vanilla extract
+- 2 cups (480 ml) prepared apple butter
 
 ## Method
 
-1. Preheat oven to 350°. Spray a 9″x 13″x 2″ baking pan with nonstick cooking spray.
-2. Combine flour, oats, cashews, 1 cup sugar, and baking soda in a large bowl. Stir in melted butter. Reserve 1 & 1/2 cups of mixture for topping. Press remaining mixture into bottom of prepared pan. Bake for 12-15 minutes or until lightly browned. Set pan on wire rack to cool.
-3. Beat cream cheese and 3/4 cup sugar at medium speed with an electric mixer. When mixture is creamy, add eggs, one at a time, beating well after each addition. Add lemon juice and vanilla extract. Beat until combined.
+1. Preheat oven to 350° (175°C). Spray a 9″x 13″x 2″ baking pan with nonstick cooking spray.
+2. Combine flour, oats, cashews, 1 cup (240 ml) sugar, and baking soda in a large bowl. Stir in melted butter. Reserve 1 & 1/2 cups (120 ml) of mixture for topping. Press remaining mixture into bottom of prepared pan. Bake for 12-15 minutes or until lightly browned. Set pan on wire rack to cool.
+3. Beat cream cheese and 3/4 cup (180 ml) sugar at medium speed with an electric mixer. When mixture is creamy, add eggs, one at a time, beating well after each addition. Add lemon juice and vanilla extract. Beat until combined.
 4. Spread apple butter over cooled crust. Spread cream cheese mixture over apple butter. Top with reserved oat mixture. Bake 35-40 minutes or until cream cheese layer is set. Cool completely before cutting into bars

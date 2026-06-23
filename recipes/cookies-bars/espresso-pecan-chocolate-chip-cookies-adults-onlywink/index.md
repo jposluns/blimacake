@@ -13,21 +13,21 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 1/4 cups flour"
-  - "1 teaspoon baking soda"
-  - "1 teaspoon salt"
-  - "1 teaspoon of instant espresso powder (made for baking)"
+  - "2 1/4 cups (540 ml) flour"
+  - "1 teaspoon (5 ml) baking soda"
+  - "1 teaspoon (5 ml) salt"
+  - "1 teaspoon (5 ml) of instant espresso powder (made for baking)"
   - "3/4 white sugar"
   - "3/4 brown sugar"
   - "2 large eggs"
-  - "3 teaspoons of good Vanilla"
-  - "2 cups of chocolate chips"
+  - "3 teaspoons (15 ml) of good Vanilla"
+  - "2 cups (480 ml) of chocolate chips"
 steps:
   - "Wisk all these dry ingredients together. Put aside"
-  - "In a food processor pulverize 2/3 cups of pecans"
+  - "In a food processor pulverize 2/3 cups (160 ml) of pecans"
   - "Mix in with the dry ingredients"
-  - "1cup of butter beat until smooth add"
-  - "gently fold in the wet ingredients with the dry ingredients. Preheat oven to 375 degrees. Using a cookie scoop, or ¼ measuring cup scoop onto a cookie sheet. Bake for 10 mins for chewy cookies. Cool on the cookie sheet first for 2 mins than move to cooling rack"
+  - "1cup (240 ml) of butter beat until smooth add"
+  - "gently fold in the wet ingredients with the dry ingredients. Preheat oven to 375 degrees (190°C). Using a cookie scoop, or ¼ measuring cup scoop onto a cookie sheet. Bake for 10 mins for chewy cookies. Cool on the cookie sheet first for 2 mins than move to cooling rack"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: dropped transition header \"Then:\". The source interleaves ingredients with instructions and is informally written; partitioned for the archive with all text preserved verbatim (the butter and pecans appear inside instruction lines)."
 license: "CC-BY-4.0"
@@ -45,20 +45,20 @@ verification:
 
 ## Ingredients
 
-- 2 1/4 cups flour
-- 1 teaspoon baking soda
-- 1 teaspoon salt
-- 1 teaspoon of instant espresso powder (made for baking)
+- 2 1/4 cups (540 ml) flour
+- 1 teaspoon (5 ml) baking soda
+- 1 teaspoon (5 ml) salt
+- 1 teaspoon (5 ml) of instant espresso powder (made for baking)
 - 3/4 white sugar
 - 3/4 brown sugar
 - 2 large eggs
-- 3 teaspoons of good Vanilla
-- 2 cups of chocolate chips
+- 3 teaspoons (15 ml) of good Vanilla
+- 2 cups (480 ml) of chocolate chips
 
 ## Method
 
 1. Wisk all these dry ingredients together. Put aside
-2. In a food processor pulverize 2/3 cups of pecans
+2. In a food processor pulverize 2/3 cups (160 ml) of pecans
 3. Mix in with the dry ingredients
-4. 1cup of butter beat until smooth add
-5. gently fold in the wet ingredients with the dry ingredients. Preheat oven to 375 degrees. Using a cookie scoop, or ¼ measuring cup scoop onto a cookie sheet. Bake for 10 mins for chewy cookies. Cool on the cookie sheet first for 2 mins than move to cooling rack
+4. 1cup (240 ml) of butter beat until smooth add
+5. gently fold in the wet ingredients with the dry ingredients. Preheat oven to 375 degrees (190°C). Using a cookie scoop, or ¼ measuring cup scoop onto a cookie sheet. Bake for 10 mins for chewy cookies. Cool on the cookie sheet first for 2 mins than move to cooling rack

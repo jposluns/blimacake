@@ -14,18 +14,18 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "3 eggs"
-  - "1 cup sugar"
-  - "1 cup oil"
-  - "1 teaspoon vanilla"
-  - "3 cups all purpose flour"
-  - "2 teaspoons baking powder"
-  - "1/2 cup chopped toasted almonds"
-  - "1/2 cup chocolate chips"
-  - "3/4 cup toasted coconut, cooled."
-  - "1/4 cup chopped maraschino cherries"
+  - "1 cup (240 ml) sugar"
+  - "1 cup (240 ml) oil"
+  - "1 teaspoon (5 ml) vanilla"
+  - "3 cups (720 ml) all purpose flour"
+  - "2 teaspoons (10 ml) baking powder"
+  - "1/2 cup (120 ml) chopped toasted almonds"
+  - "1/2 cup (120 ml) chocolate chips"
+  - "3/4 cup (180 ml) toasted coconut, cooled."
+  - "1/4 cup (60 ml) chopped maraschino cherries"
 steps:
   - "beat eggs and sugar, add oil, vanilla, add flour and baking powder till a soft dough forms, add rest of ingredients."
-  - "divide and shape into 2 long logs, use parchment paper on your cookie sheet and bake at 350 degrees for 20 minutes, take out of the oven and let rest for 10 minutes, slice and put back in the oven for 15 minutes."
+  - "divide and shape into 2 long logs, use parchment paper on your cookie sheet and bake at 350 degrees (175°C) for 20 minutes, take out of the oven and let rest for 10 minutes, slice and put back in the oven for 15 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/VmsYE3) that is not an embedded image; not archived."
 license: "CC-BY-4.0"
@@ -44,19 +44,19 @@ verification:
 ## Ingredients
 
 - 3 eggs
-- 1 cup sugar
-- 1 cup oil
-- 1 teaspoon vanilla
-- 3 cups all purpose flour
-- 2 teaspoons baking powder
-- 1/2 cup chopped toasted almonds
-- 1/2 cup chocolate chips
-- 3/4 cup toasted coconut, cooled.
-- 1/4 cup chopped maraschino cherries
+- 1 cup (240 ml) sugar
+- 1 cup (240 ml) oil
+- 1 teaspoon (5 ml) vanilla
+- 3 cups (720 ml) all purpose flour
+- 2 teaspoons (10 ml) baking powder
+- 1/2 cup (120 ml) chopped toasted almonds
+- 1/2 cup (120 ml) chocolate chips
+- 3/4 cup (180 ml) toasted coconut, cooled.
+- 1/4 cup (60 ml) chopped maraschino cherries
 
 ## Method
 
 1. beat eggs and sugar, add oil, vanilla, add flour and baking powder till a soft dough forms, add rest of ingredients.
-2. divide and shape into 2 long logs, use parchment paper on your cookie sheet and bake at 350 degrees for 20 minutes, take out of the oven and let rest for 10 minutes, slice and put back in the oven for 15 minutes.
+2. divide and shape into 2 long logs, use parchment paper on your cookie sheet and bake at 350 degrees (175°C) for 20 minutes, take out of the oven and let rest for 10 minutes, slice and put back in the oven for 15 minutes.
 
 enjoy!

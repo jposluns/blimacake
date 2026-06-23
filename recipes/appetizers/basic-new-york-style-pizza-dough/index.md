@@ -13,12 +13,12 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "4 1/2 cups bread flour, plus more for dusting"
-  - "1 1/2 tablespoons sugar"
-  - "1 tablespoon kosher salt"
-  - "2 teaspoons instant yeast,"
-  - "3 tablespoons extra virgin olive oil"
-  - "15 ounces lukewarm water about 1 3/4 cups)"
+  - "4 1/2 cups (1.08 L) bread flour, plus more for dusting"
+  - "1 1/2 tablespoons (20 ml) sugar"
+  - "1 tablespoon (15 ml) kosher salt"
+  - "2 teaspoons (10 ml) instant yeast,"
+  - "3 tablespoons (45 ml) extra virgin olive oil"
+  - "15 ounces (430 g) lukewarm water about 1 3/4 cups (420 ml))"
 steps:
   - "Combine flour, sugar, salt, and yeast in bowl of food processor. Pulse 3 to 4 times until incorporated. Add olive oil and water. Run food processor until mixture forms ball that rides around the bowl above the blade, about 15 seconds. Continue processing 15 seconds longer."
   - "Transfer dough ball to lightly floured surface and knead once or twice by hand until smooth ball is formed. Divide dough into three even parts and place each in a covered quart-sized container or in a zipper-lock freezer bag. Place in refrigerator and allow to rise at least 1 day, and up to 5. Remove from refrigerator, shape into balls, and allow to rest at room temperature for at least 2 hours before baking."
@@ -45,12 +45,12 @@ verification:
 
 ## Ingredients
 
-- 4 1/2 cups bread flour, plus more for dusting
-- 1 1/2 tablespoons sugar
-- 1 tablespoon kosher salt
-- 2 teaspoons instant yeast,
-- 3 tablespoons extra virgin olive oil
-- 15 ounces lukewarm water about 1 3/4 cups)
+- 4 1/2 cups (1.08 L) bread flour, plus more for dusting
+- 1 1/2 tablespoons (20 ml) sugar
+- 1 tablespoon (15 ml) kosher salt
+- 2 teaspoons (10 ml) instant yeast,
+- 3 tablespoons (45 ml) extra virgin olive oil
+- 15 ounces (430 g) lukewarm water about 1 3/4 cups (420 ml))
 
 ## Method
 

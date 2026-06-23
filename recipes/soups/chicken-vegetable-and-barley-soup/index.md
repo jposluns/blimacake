@@ -13,16 +13,16 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup canola oil"
+  - "1/4 cup (60 ml) canola oil"
   - "1 1/2 large onions, diced"
   - "3 carrots, peeled and diced"
   - "1 parsnip, peeled and diced"
   - "6 stalks of celery diced"
   - "3 skinless, boneless chicken breasts, cubed"
-  - "2/3 cup barley"
-  - "2 teaspoons salt"
-  - "1/2 teaspoon black pepper"
-  - "10 - 12 cups water, enough to cover"
+  - "2/3 cup (160 ml) barley"
+  - "2 teaspoons (10 ml) salt"
+  - "1/2 teaspoon (2.5 ml) black pepper"
+  - "10 - 12 cups (2.4–2.88 L) water, enough to cover"
 steps:
   - "Heat the oil in a large pot on medium heat. Add the diced onions and sauté for five minutes, until translucent."
   - "Add the diced carrot,parsnip and celery. Sauté for an additional five minutes."
@@ -47,16 +47,16 @@ This soup is delicious, easy and filling,  it is comfort food done right.
 
 ## Ingredients
 
-- 1/4 cup canola oil
+- 1/4 cup (60 ml) canola oil
 - 1 1/2 large onions, diced
 - 3 carrots, peeled and diced
 - 1 parsnip, peeled and diced
 - 6 stalks of celery diced
 - 3 skinless, boneless chicken breasts, cubed
-- 2/3 cup barley
-- 2 teaspoons salt
-- 1/2 teaspoon black pepper
-- 10 - 12 cups water, enough to cover
+- 2/3 cup (160 ml) barley
+- 2 teaspoons (10 ml) salt
+- 1/2 teaspoon (2.5 ml) black pepper
+- 10 - 12 cups (2.4–2.88 L) water, enough to cover
 
 ## Method
 

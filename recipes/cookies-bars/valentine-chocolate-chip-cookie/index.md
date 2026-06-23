@@ -13,21 +13,21 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup plus 2 tablespoons all purpose flour"
-  - "1/2 teaspoon baking soda"
-  - "1/2 teaspoon salt"
-  - "1/2 cup butter or margerine softened"
-  - "1/2 cup brown sugar"
-  - "1/3 cup granulated sugar"
-  - "1/2 teaspoon vanilla"
+  - "1 cup (240 ml) plus 2 tablespoons (30 ml) all purpose flour"
+  - "1/2 teaspoon (2.5 ml) baking soda"
+  - "1/2 teaspoon (2.5 ml) salt"
+  - "1/2 cup (120 ml) butter or margerine softened"
+  - "1/2 cup (120 ml) brown sugar"
+  - "1/3 cup (80 ml) granulated sugar"
+  - "1/2 teaspoon (2.5 ml) vanilla"
   - "1 egg"
-  - "1 cup semi sweet chocolate chips."
+  - "1 cup (240 ml) semi sweet chocolate chips."
 steps:
   - "combine flour baking soda and salt in small bowl."
   - "Beat butter sugars and vanilla in large mixer bowl, beat in egg."
   - "Gradually beat in flour mixture, stir in chocolate chips."
-  - "Spread into a greased 8 in or 9 inch heart shaped pan."
-  - "Bake in preheated 375 deg oven for 18 to 20 min or until light golden brown. Let stand for 10 minutes, remove to wire rack to cool."
+  - "Spread into a greased 8 in or 9 inch (23 cm) heart shaped pan."
+  - "Bake in preheated 375 deg (190°C) oven for 18 to 20 min or until light golden brown. Let stand for 10 minutes, remove to wire rack to cool."
 images:
   - file: "images/valentine-chocolate-chip-cookie-01.jpg"
     alt: "Feb 14, 2012 Valentines Day 004"
@@ -57,20 +57,20 @@ verification:
 
 ## Ingredients
 
-- 1 cup plus 2 tablespoons all purpose flour
-- 1/2 teaspoon baking soda
-- 1/2 teaspoon salt
-- 1/2 cup butter or margerine softened
-- 1/2 cup brown sugar
-- 1/3 cup granulated sugar
-- 1/2 teaspoon vanilla
+- 1 cup (240 ml) plus 2 tablespoons (30 ml) all purpose flour
+- 1/2 teaspoon (2.5 ml) baking soda
+- 1/2 teaspoon (2.5 ml) salt
+- 1/2 cup (120 ml) butter or margerine softened
+- 1/2 cup (120 ml) brown sugar
+- 1/3 cup (80 ml) granulated sugar
+- 1/2 teaspoon (2.5 ml) vanilla
 - 1 egg
-- 1 cup semi sweet chocolate chips.
+- 1 cup (240 ml) semi sweet chocolate chips.
 
 ## Method
 
 1. combine flour baking soda and salt in small bowl.
 2. Beat butter sugars and vanilla in large mixer bowl, beat in egg.
 3. Gradually beat in flour mixture, stir in chocolate chips.
-4. Spread into a greased 8 in or 9 inch heart shaped pan.
-5. Bake in preheated 375 deg oven for 18 to 20 min or until light golden brown. Let stand for 10 minutes, remove to wire rack to cool.
+4. Spread into a greased 8 in or 9 inch (23 cm) heart shaped pan.
+5. Bake in preheated 375 deg (190°C) oven for 18 to 20 min or until light golden brown. Let stand for 10 minutes, remove to wire rack to cool.

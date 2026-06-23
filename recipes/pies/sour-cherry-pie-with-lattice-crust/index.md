@@ -13,25 +13,25 @@ prep_time: ""
 cook_time: "about 1 hour"
 total_time: ""
 ingredients:
-  - "2 1/2 cups  all purpose flour"
-  - "1 tablespoon sugar"
-  - "3/4 teaspoon salt"
-  - "1 cup  chilled unsalted butter, cut into 1/2-inch cubes"
-  - "5 tablespoons  ice water"
-  - "1 cup plus 1 tablespoon sugar"
-  - "3 tablespoons cornstarch"
-  - "1/4 teaspoon salt"
-  - "5 cups whole pitted sour cherries"
-  - "1 teaspoon fresh lemon juice"
-  - "1/2 teaspoon vanilla extract"
-  - "2 tablespoons  unsalted butter, cut into 1/2-inch cubes"
-  - "1 tablespoon  milk"
+  - "2 1/2 cups (600 ml)  all purpose flour"
+  - "1 tablespoon (15 ml) sugar"
+  - "3/4 teaspoon (4 ml) salt"
+  - "1 cup (240 ml)  chilled unsalted butter, cut into 1/2-inch (1 cm) cubes"
+  - "5 tablespoons (75 ml)  ice water"
+  - "1 cup (240 ml) plus 1 tablespoon (15 ml) sugar"
+  - "3 tablespoons (45 ml) cornstarch"
+  - "1/4 teaspoon (1 ml) salt"
+  - "5 cups (1.2 L) whole pitted sour cherries"
+  - "1 teaspoon (5 ml) fresh lemon juice"
+  - "1/2 teaspoon (2.5 ml) vanilla extract"
+  - "2 tablespoons (30 ml)  unsalted butter, cut into 1/2-inch (1 cm) cubes"
+  - "1 tablespoon (15 ml)  milk"
   - "Vanilla ice cream"
 steps:
-  - "For crust:A few quick pulses in your food processor.  flour, sugar, and salt in large bowl to blend. Add butter and rub in with fingertips until small pea-size clumps form. Add 5 tablespoons ice water; mix lightly with fork until dough holds together when small pieces are pressed between fingertips, adding more water by teaspoonfuls if dough is dry. Gather dough together; divide into 2 pieces. Form each piece into ball, then flatten into disk and wrap in plastic. Refrigerate at least 30 minutes. Keep chilled. Let dough soften slightly before rolling out."
-  - "For filling: Position rack in lower third of oven and preheat to 425°F. Whisk 1 cup sugar, cornstarch, and salt in medium bowl to blend. Stir in cherries, lemon juice, and vanilla; set aside."
-  - "Roll out 1 dough disk on floured surface to 12-inch round. Transfer to 9-inch glass pie dish. Trim dough overhang to 1/2 inch. Roll out second dough disk on floured surface to 12-inch round. Using large knife or pastry wheel with fluted edge, cut ten 3/4-inch-wide strips from dough round. Transfer filling to dough-lined dish, mounding slightly in center. Dot with butter. Arrange dough strips atop filling, forming lattice; trim dough strip overhang to 1/2 inch. Fold bottom crust up over ends of strips and crimp edges to seal. Brush lattice crust (not edges) with milk. Sprinkle lattice with remaining 1 tablespoon sugar."
-  - "Place pie on rimmed baking sheet and bake 15 minutes. Reduce oven temperature to 375°F. Bake pie until filling is bubbling and crust is golden brown, covering edges with foil collar if browning too quickly, about 1 hour longer. Transfer pie to rack and cool completely. Cut into wedges and serve with vanilla ice cream."
+  - "For crust:A few quick pulses in your food processor.  flour, sugar, and salt in large bowl to blend. Add butter and rub in with fingertips until small pea-size clumps form. Add 5 tablespoons (75 ml) ice water; mix lightly with fork until dough holds together when small pieces are pressed between fingertips, adding more water by teaspoonfuls if dough is dry. Gather dough together; divide into 2 pieces. Form each piece into ball, then flatten into disk and wrap in plastic. Refrigerate at least 30 minutes. Keep chilled. Let dough soften slightly before rolling out."
+  - "For filling: Position rack in lower third of oven and preheat to 425°F (220°C). Whisk 1 cup (240 ml) sugar, cornstarch, and salt in medium bowl to blend. Stir in cherries, lemon juice, and vanilla; set aside."
+  - "Roll out 1 dough disk on floured surface to 12-inch (30 cm) round. Transfer to 9-inch (23 cm) glass pie dish. Trim dough overhang to 1/2 inch (1 cm). Roll out second dough disk on floured surface to 12-inch (30 cm) round. Using large knife or pastry wheel with fluted edge, cut ten 3/4-inch (2 cm)-wide strips from dough round. Transfer filling to dough-lined dish, mounding slightly in center. Dot with butter. Arrange dough strips atop filling, forming lattice; trim dough strip overhang to 1/2 inch (1 cm). Fold bottom crust up over ends of strips and crimp edges to seal. Brush lattice crust (not edges) with milk. Sprinkle lattice with remaining 1 tablespoon (15 ml) sugar."
+  - "Place pie on rimmed baking sheet and bake 15 minutes. Reduce oven temperature to 375°F (190°C). Bake pie until filling is bubbling and crust is golden brown, covering edges with foil collar if browning too quickly, about 1 hour longer. Transfer pie to rack and cool completely. Cut into wedges and serve with vanilla ice cream."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Crust; Filling). IMAGE UNAVAILABLE: both source Flickr photos (9220111958, 9217342457) are gone upstream (404), so no image is archived; one can be added later."
 license: "CC-BY-4.0"
@@ -51,27 +51,27 @@ verification:
 
 ### Crust
 
-- 2 1/2 cups  all purpose flour
-- 1 tablespoon sugar
-- 3/4 teaspoon salt
-- 1 cup  chilled unsalted butter, cut into 1/2-inch cubes
-- 5 tablespoons  ice water
+- 2 1/2 cups (600 ml)  all purpose flour
+- 1 tablespoon (15 ml) sugar
+- 3/4 teaspoon (4 ml) salt
+- 1 cup (240 ml)  chilled unsalted butter, cut into 1/2-inch (1 cm) cubes
+- 5 tablespoons (75 ml)  ice water
 
 ### Filling
 
-- 1 cup plus 1 tablespoon sugar
-- 3 tablespoons cornstarch
-- 1/4 teaspoon salt
-- 5 cups whole pitted sour cherries
-- 1 teaspoon fresh lemon juice
-- 1/2 teaspoon vanilla extract
-- 2 tablespoons  unsalted butter, cut into 1/2-inch cubes
-- 1 tablespoon  milk
+- 1 cup (240 ml) plus 1 tablespoon (15 ml) sugar
+- 3 tablespoons (45 ml) cornstarch
+- 1/4 teaspoon (1 ml) salt
+- 5 cups (1.2 L) whole pitted sour cherries
+- 1 teaspoon (5 ml) fresh lemon juice
+- 1/2 teaspoon (2.5 ml) vanilla extract
+- 2 tablespoons (30 ml)  unsalted butter, cut into 1/2-inch (1 cm) cubes
+- 1 tablespoon (15 ml)  milk
 - Vanilla ice cream
 
 ## Preparation
 
-1. For crust:A few quick pulses in your food processor.  flour, sugar, and salt in large bowl to blend. Add butter and rub in with fingertips until small pea-size clumps form. Add 5 tablespoons ice water; mix lightly with fork until dough holds together when small pieces are pressed between fingertips, adding more water by teaspoonfuls if dough is dry. Gather dough together; divide into 2 pieces. Form each piece into ball, then flatten into disk and wrap in plastic. Refrigerate at least 30 minutes. Keep chilled. Let dough soften slightly before rolling out.
-2. For filling: Position rack in lower third of oven and preheat to 425°F. Whisk 1 cup sugar, cornstarch, and salt in medium bowl to blend. Stir in cherries, lemon juice, and vanilla; set aside.
-3. Roll out 1 dough disk on floured surface to 12-inch round. Transfer to 9-inch glass pie dish. Trim dough overhang to 1/2 inch. Roll out second dough disk on floured surface to 12-inch round. Using large knife or pastry wheel with fluted edge, cut ten 3/4-inch-wide strips from dough round. Transfer filling to dough-lined dish, mounding slightly in center. Dot with butter. Arrange dough strips atop filling, forming lattice; trim dough strip overhang to 1/2 inch. Fold bottom crust up over ends of strips and crimp edges to seal. Brush lattice crust (not edges) with milk. Sprinkle lattice with remaining 1 tablespoon sugar.
-4. Place pie on rimmed baking sheet and bake 15 minutes. Reduce oven temperature to 375°F. Bake pie until filling is bubbling and crust is golden brown, covering edges with foil collar if browning too quickly, about 1 hour longer. Transfer pie to rack and cool completely. Cut into wedges and serve with vanilla ice cream.
+1. For crust:A few quick pulses in your food processor.  flour, sugar, and salt in large bowl to blend. Add butter and rub in with fingertips until small pea-size clumps form. Add 5 tablespoons (75 ml) ice water; mix lightly with fork until dough holds together when small pieces are pressed between fingertips, adding more water by teaspoonfuls if dough is dry. Gather dough together; divide into 2 pieces. Form each piece into ball, then flatten into disk and wrap in plastic. Refrigerate at least 30 minutes. Keep chilled. Let dough soften slightly before rolling out.
+2. For filling: Position rack in lower third of oven and preheat to 425°F (220°C). Whisk 1 cup (240 ml) sugar, cornstarch, and salt in medium bowl to blend. Stir in cherries, lemon juice, and vanilla; set aside.
+3. Roll out 1 dough disk on floured surface to 12-inch (30 cm) round. Transfer to 9-inch (23 cm) glass pie dish. Trim dough overhang to 1/2 inch (1 cm). Roll out second dough disk on floured surface to 12-inch (30 cm) round. Using large knife or pastry wheel with fluted edge, cut ten 3/4-inch (2 cm)-wide strips from dough round. Transfer filling to dough-lined dish, mounding slightly in center. Dot with butter. Arrange dough strips atop filling, forming lattice; trim dough strip overhang to 1/2 inch (1 cm). Fold bottom crust up over ends of strips and crimp edges to seal. Brush lattice crust (not edges) with milk. Sprinkle lattice with remaining 1 tablespoon (15 ml) sugar.
+4. Place pie on rimmed baking sheet and bake 15 minutes. Reduce oven temperature to 375°F (190°C). Bake pie until filling is bubbling and crust is golden brown, covering edges with foil collar if browning too quickly, about 1 hour longer. Transfer pie to rack and cool completely. Cut into wedges and serve with vanilla ice cream.

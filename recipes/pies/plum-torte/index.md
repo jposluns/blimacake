@@ -13,18 +13,18 @@ prep_time: ""
 cook_time: "40 to 50 minutes"
 total_time: ""
 ingredients:
-  - "3/4 cup PLUS 1 or 2 tablespoons sugar"
+  - "3/4 cup (180 ml) PLUS 1 or 2 tablespoons (30 ml) sugar"
   - "8 tablespoons (1 stick) unsalted butter"
-  - "1 cup  all-purpose flour, sifted"
-  - "1 teaspoon baking powder"
+  - "1 cup (240 ml)  all-purpose flour, sifted"
+  - "1 teaspoon (5 ml) baking powder"
   - "2 eggs"
   - "Pinch salt"
   - "24 halves pitted Italian (aka prune or purple) plums"
-  - "1 teaspoon ground cinnamon, or more"
+  - "1 teaspoon (5 ml) ground cinnamon, or more"
   - "Vanilla ice cream, optional"
 steps:
-  - "Arrange a rack in the lower third of the oven. Preheat the oven to 350°F."
-  - "In an electric mixer, cream the 3/4 cup sugar and butter. Add the flour, baking powder, eggs, and salt and beat to mix well. Place in a 9-inch greased springform pan. Cover the top with the plums, skin side down. Mix the cinnamon with the remaining 1 or 2 tablespoons of sugar and sprinkle over the top."
+  - "Arrange a rack in the lower third of the oven. Preheat the oven to 350°F (175°C)."
+  - "In an electric mixer, cream the 3/4 cup (180 ml) sugar and butter. Add the flour, baking powder, eggs, and salt and beat to mix well. Place in a 9-inch (23 cm) greased springform pan. Cover the top with the plums, skin side down. Mix the cinnamon with the remaining 1 or 2 tablespoons (30 ml) of sugar and sprinkle over the top."
   - "Bake for 40 to 50 minutes, until the center tests done with a toothpick. Remove and cool to room temperature or serve warm."
 images:
   - file: "images/plum-torte-01.jpg"
@@ -47,20 +47,20 @@ verification:
 
 ## Ingredients
 
-- 3/4 cup PLUS 1 or 2 tablespoons sugar
+- 3/4 cup (180 ml) PLUS 1 or 2 tablespoons (30 ml) sugar
 - 8 tablespoons (1 stick) unsalted butter
-- 1 cup  all-purpose flour, sifted
-- 1 teaspoon baking powder
+- 1 cup (240 ml)  all-purpose flour, sifted
+- 1 teaspoon (5 ml) baking powder
 - 2 eggs
 - Pinch salt
 - 24 halves pitted Italian (aka prune or purple) plums
-- 1 teaspoon ground cinnamon, or more
+- 1 teaspoon (5 ml) ground cinnamon, or more
 - Vanilla ice cream, optional
 
 ## Preparation
 
-1. Arrange a rack in the lower third of the oven. Preheat the oven to 350°F.
-2. In an electric mixer, cream the 3/4 cup sugar and butter. Add the flour, baking powder, eggs, and salt and beat to mix well. Place in a 9-inch greased springform pan. Cover the top with the plums, skin side down. Mix the cinnamon with the remaining 1 or 2 tablespoons of sugar and sprinkle over the top.
+1. Arrange a rack in the lower third of the oven. Preheat the oven to 350°F (175°C).
+2. In an electric mixer, cream the 3/4 cup (180 ml) sugar and butter. Add the flour, baking powder, eggs, and salt and beat to mix well. Place in a 9-inch (23 cm) greased springform pan. Cover the top with the plums, skin side down. Mix the cinnamon with the remaining 1 or 2 tablespoons (30 ml) of sugar and sprinkle over the top.
 3. Bake for 40 to 50 minutes, until the center tests done with a toothpick. Remove and cool to room temperature or serve warm.
 
 Serve with vanilla ice cream.

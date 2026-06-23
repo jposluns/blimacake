@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "3 ounces powdered sugar, sifted"
-  - "2 Tablespoons orange juice"
-  - "2 teaspoons grated orange zest"
+  - "3 ounces (85 g) powdered sugar, sifted"
+  - "2 Tablespoons (30 ml) orange juice"
+  - "2 teaspoons (10 ml) grated orange zest"
 steps:
   - "Stir the glaze ingredients together in a small bowl and drizzle over the top of the cooled cake."
 images: []
@@ -37,9 +37,9 @@ verification:
 
 ## Ingredients
 
-- 3 ounces powdered sugar, sifted
-- 2 Tablespoons orange juice
-- 2 teaspoons grated orange zest
+- 3 ounces (85 g) powdered sugar, sifted
+- 2 Tablespoons (30 ml) orange juice
+- 2 teaspoons (10 ml) grated orange zest
 
 ## Method
 

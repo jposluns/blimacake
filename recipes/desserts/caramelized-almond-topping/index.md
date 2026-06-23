@@ -13,12 +13,12 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 1/2 cups  sliced almonds, lightly toasted"
+  - "1 1/2 cups (360 ml)  sliced almonds, lightly toasted"
   - "8 tablespoons (4 ounces), unsalted butter, cubed, at room temperature"
-  - "2/3 cup, packed light brown sugar"
-  - "1/4 cup  whole milk"
-  - "1/2 teaspoon vanilla extract"
-  - "1/2 teaspoon salt"
+  - "2/3 cup (160 ml), packed light brown sugar"
+  - "1/4 cup (60 ml)  whole milk"
+  - "1/2 teaspoon (2.5 ml) vanilla extract"
+  - "1/2 teaspoon (2.5 ml) salt"
 steps:
   - "While the cake is baking, make the caramel-almond topping by melting the butter in the saucepan along with the brown sugar, milk, vanilla, and salt. Bring the mixture to a boil and cook for 2 minutes, or sooner, until it starts to thicken. Remove from heat and stir in the toasted almonds."
 images: []
@@ -40,12 +40,12 @@ verification:
 
 ## Ingredients
 
-- 1 1/2 cups  sliced almonds, lightly toasted
+- 1 1/2 cups (360 ml)  sliced almonds, lightly toasted
 - 8 tablespoons (4 ounces), unsalted butter, cubed, at room temperature
-- 2/3 cup, packed light brown sugar
-- 1/4 cup  whole milk
-- 1/2 teaspoon vanilla extract
-- 1/2 teaspoon salt
+- 2/3 cup (160 ml), packed light brown sugar
+- 1/4 cup (60 ml)  whole milk
+- 1/2 teaspoon (2.5 ml) vanilla extract
+- 1/2 teaspoon (2.5 ml) salt
 
 ## Method
 

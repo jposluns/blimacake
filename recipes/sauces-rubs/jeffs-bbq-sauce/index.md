@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 1/2 cups ketchup"
-  - "2/3 cup white vinegar"
-  - "1/2cup molasses"
-  - "1/2 cup honey"
-  - "2 teaspoon liquid smoke"
-  - "1 teaspoon salt"
-  - "1/2 teaspoon onion powder"
-  - "1/2 teaspoon chili powder"
-  - "1/4 teaspoon cayene powder"
+  - "2 1/2 cups (600 ml) ketchup"
+  - "2/3 cup (160 ml) white vinegar"
+  - "1/2cup (120 ml) molasses"
+  - "1/2 cup (120 ml) honey"
+  - "2 teaspoon (10 ml) liquid smoke"
+  - "1 teaspoon (5 ml) salt"
+  - "1/2 teaspoon (2.5 ml) onion powder"
+  - "1/2 teaspoon (2.5 ml) chili powder"
+  - "1/4 teaspoon (1 ml) cayene powder"
 steps:
   - "Combine the sauce ingredients in a small saucepan over medium heat. Stir until ingredients are well combined and bring to a boil. Then reduce heat and simmer uncovered for 30 minutes."
 images: []
@@ -41,15 +41,15 @@ verification:
 
 ## Ingredients
 
-- 2 1/2 cups ketchup
-- 2/3 cup white vinegar
-- 1/2cup molasses
-- 1/2 cup honey
-- 2 teaspoon liquid smoke
-- 1 teaspoon salt
-- 1/2 teaspoon onion powder
-- 1/2 teaspoon chili powder
-- 1/4 teaspoon cayene powder
+- 2 1/2 cups (600 ml) ketchup
+- 2/3 cup (160 ml) white vinegar
+- 1/2cup (120 ml) molasses
+- 1/2 cup (120 ml) honey
+- 2 teaspoon (10 ml) liquid smoke
+- 1 teaspoon (5 ml) salt
+- 1/2 teaspoon (2.5 ml) onion powder
+- 1/2 teaspoon (2.5 ml) chili powder
+- 1/4 teaspoon (1 ml) cayene powder
 
 ## Method
 

@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "¾ cup heavy cream"
-  - "¾ cup semisweet chocolate chips"
+  - "¾ cup (180 ml) heavy cream"
+  - "¾ cup (180 ml) semisweet chocolate chips"
 steps:
-  - "To make the chocolate glaze, in a small saucepan over medium heat, bring the cream to a froth just before it boils, monitoring it carefully so it doesn’t boil over. Remove the pan from the heat and add the chocolate chips. Using a whisk, combine the cream and chocolate; they will melt into a smooth glaze. Dip a spoon into the glaze and streak the top of each cake in a tight zigzag pattern. While the chocolate is still warm, sprinkle the remaining 1⁄4 cup almonds down the center of each loaf."
+  - "To make the chocolate glaze, in a small saucepan over medium heat, bring the cream to a froth just before it boils, monitoring it carefully so it doesn’t boil over. Remove the pan from the heat and add the chocolate chips. Using a whisk, combine the cream and chocolate; they will melt into a smooth glaze. Dip a spoon into the glaze and streak the top of each cake in a tight zigzag pattern. While the chocolate is still warm, sprinkle the remaining 1⁄4 cup (60 ml) almonds down the center of each loaf."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone glaze extracted (a \"fork\") from Orange- Chocolate Coffee Cake; the glaze also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -36,9 +36,9 @@ verification:
 
 ## Ingredients
 
-- ¾ cup heavy cream
-- ¾ cup semisweet chocolate chips
+- ¾ cup (180 ml) heavy cream
+- ¾ cup (180 ml) semisweet chocolate chips
 
 ## Method
 
-1. To make the chocolate glaze, in a small saucepan over medium heat, bring the cream to a froth just before it boils, monitoring it carefully so it doesn’t boil over. Remove the pan from the heat and add the chocolate chips. Using a whisk, combine the cream and chocolate; they will melt into a smooth glaze. Dip a spoon into the glaze and streak the top of each cake in a tight zigzag pattern. While the chocolate is still warm, sprinkle the remaining 1⁄4 cup almonds down the center of each loaf.
+1. To make the chocolate glaze, in a small saucepan over medium heat, bring the cream to a froth just before it boils, monitoring it carefully so it doesn’t boil over. Remove the pan from the heat and add the chocolate chips. Using a whisk, combine the cream and chocolate; they will melt into a smooth glaze. Dip a spoon into the glaze and streak the top of each cake in a tight zigzag pattern. While the chocolate is still warm, sprinkle the remaining 1⁄4 cup (60 ml) almonds down the center of each loaf.

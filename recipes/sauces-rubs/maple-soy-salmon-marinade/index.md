@@ -13,8 +13,8 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "3/4 cup maple syrup"
-  - "1/4 cup soy sauce"
+  - "3/4 cup (180 ml) maple syrup"
+  - "1/4 cup (60 ml) soy sauce"
 steps:
   - "In a small deep bowl, or a plastic bag, mix maple syrup and soy sauce. Arrange fillets so that marinade completely covers fish. Marinate in a refrigerator for as long as possible (a minimum of 4 hours, but ideally 24 to do it justice). Turn salmon every few hours."
 images: []
@@ -36,8 +36,8 @@ verification:
 
 ## Ingredients
 
-- 3/4 cup maple syrup
-- 1/4 cup soy sauce
+- 3/4 cup (180 ml) maple syrup
+- 1/4 cup (60 ml) soy sauce
 
 ## Method
 

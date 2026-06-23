@@ -13,23 +13,23 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup vegetable oil"
+  - "1 cup (240 ml) vegetable oil"
   - "4 large shallots, thinly sliced"
-  - "5 pounds Idaho potatoes, peeled and coarsely shredded"
+  - "5 pounds (2.27 kg) Idaho potatoes, peeled and coarsely shredded"
   - "1 large yellow onion, coarsely grated"
-  - "1/3 cup potato starch"
-  - "1 tablespoon kosher salt"
-  - "1/2 teaspoon freshly ground black pepper"
+  - "1/3 cup (80 ml) potato starch"
+  - "1 tablespoon (15 ml) kosher salt"
+  - "1/2 teaspoon (2.5 ml) freshly ground black pepper"
   - "Pinch of freshly grated nutmeg"
   - "5 large eggs, beaten"
   - "2 large egg yolks, beaten"
-  - "1/2 cup extra-virgin olive oil"
-  - "1 cup boiling water"
+  - "1/2 cup (120 ml) extra-virgin olive oil"
+  - "1 cup (240 ml) boiling water"
 steps:
-  - "Preheat the oven to 450°. In a medium saucepan, heat the vegetable oil until shimmering. Add the shallots and cook over high heat, stirring occasionally, until golden and crisp, about 6 minutes. Using a slotted spoon, transfer the shallots to a plate. Reserve the shallot oil."
+  - "Preheat the oven to 450° (230°C). In a medium saucepan, heat the vegetable oil until shimmering. Add the shallots and cook over high heat, stirring occasionally, until golden and crisp, about 6 minutes. Using a slotted spoon, transfer the shallots to a plate. Reserve the shallot oil."
   - "Working in batches, squeeze out as much of the liquid as possible from the potatoes and transfer them to a large bowl as you go. Add the grated onion, potato starch, salt, black pepper and grated nutmeg and stir well. Stir in the whole eggs, egg yolks, olive oil and boiling water, then stir in the fried shallots."
-  - "Heat two 8-by-11 1/2-inch flameproof or enameled cast-iron baking dishes over high heat until they are very hot to the touch. Add 2 tablespoons of the shallot oil to each baking dish and heat until smoking. Carefully spread the potato mixture in the sizzling baking dishes."
-  - "Transfer the potato kugels to the oven and bake them for 20 minutes. Lower the temperature to 375° and bake the kugels for 40 minutes longer, until golden and crisp on the sides."
+  - "Heat two 8-by-11 1/2-inch (29 cm) flameproof or enameled cast-iron baking dishes over high heat until they are very hot to the touch. Add 2 tablespoons (30 ml) of the shallot oil to each baking dish and heat until smoking. Carefully spread the potato mixture in the sizzling baking dishes."
+  - "Transfer the potato kugels to the oven and bake them for 20 minutes. Lower the temperature to 375° (190°C) and bake the kugels for 40 minutes longer, until golden and crisp on the sides."
   - "Preheat the broiler. Broil the potato kugels as close to the heat as possible for about 2 minutes, until they are browned and crisp on top. Let the potato kugels stand for 20 minutes before cutting into squares and serving."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
@@ -50,25 +50,25 @@ Kugel is a baked pudding, usually made with noodles or potatoes. This version, p
 
 ## Ingredients
 
-- 1 cup vegetable oil
+- 1 cup (240 ml) vegetable oil
 - 4 large shallots, thinly sliced
-- 5 pounds Idaho potatoes, peeled and coarsely shredded
+- 5 pounds (2.27 kg) Idaho potatoes, peeled and coarsely shredded
 - 1 large yellow onion, coarsely grated
-- 1/3 cup potato starch
-- 1 tablespoon kosher salt
-- 1/2 teaspoon freshly ground black pepper
+- 1/3 cup (80 ml) potato starch
+- 1 tablespoon (15 ml) kosher salt
+- 1/2 teaspoon (2.5 ml) freshly ground black pepper
 - Pinch of freshly grated nutmeg
 - 5 large eggs, beaten
 - 2 large egg yolks, beaten
-- 1/2 cup extra-virgin olive oil
-- 1 cup boiling water
+- 1/2 cup (120 ml) extra-virgin olive oil
+- 1 cup (240 ml) boiling water
 
 ## Method
 
-1. Preheat the oven to 450°. In a medium saucepan, heat the vegetable oil until shimmering. Add the shallots and cook over high heat, stirring occasionally, until golden and crisp, about 6 minutes. Using a slotted spoon, transfer the shallots to a plate. Reserve the shallot oil.
+1. Preheat the oven to 450° (230°C). In a medium saucepan, heat the vegetable oil until shimmering. Add the shallots and cook over high heat, stirring occasionally, until golden and crisp, about 6 minutes. Using a slotted spoon, transfer the shallots to a plate. Reserve the shallot oil.
 2. Working in batches, squeeze out as much of the liquid as possible from the potatoes and transfer them to a large bowl as you go. Add the grated onion, potato starch, salt, black pepper and grated nutmeg and stir well. Stir in the whole eggs, egg yolks, olive oil and boiling water, then stir in the fried shallots.
-3. Heat two 8-by-11 1/2-inch flameproof or enameled cast-iron baking dishes over high heat until they are very hot to the touch. Add 2 tablespoons of the shallot oil to each baking dish and heat until smoking. Carefully spread the potato mixture in the sizzling baking dishes.
-4. Transfer the potato kugels to the oven and bake them for 20 minutes. Lower the temperature to 375° and bake the kugels for 40 minutes longer, until golden and crisp on the sides.
+3. Heat two 8-by-11 1/2-inch (29 cm) flameproof or enameled cast-iron baking dishes over high heat until they are very hot to the touch. Add 2 tablespoons (30 ml) of the shallot oil to each baking dish and heat until smoking. Carefully spread the potato mixture in the sizzling baking dishes.
+4. Transfer the potato kugels to the oven and bake them for 20 minutes. Lower the temperature to 375° (190°C) and bake the kugels for 40 minutes longer, until golden and crisp on the sides.
 5. Preheat the broiler. Broil the potato kugels as close to the heat as possible for about 2 minutes, until they are browned and crisp on top. Let the potato kugels stand for 20 minutes before cutting into squares and serving.
 
 MAKE AHEAD The baked potato kugels can be refrigerated overnight and reheated in a 375° oven

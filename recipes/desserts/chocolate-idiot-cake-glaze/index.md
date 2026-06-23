@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1⁄4 cup heavy cream"
-  - "1 tsp. instant espresso powder"
-  - "4 oz. semisweet chocolate, chopped"
+  - "1⁄4 cup (60 ml) heavy cream"
+  - "1 tsp. (5 ml) instant espresso powder"
+  - "4 oz. (115 g) semisweet chocolate, chopped"
   - "Pinch of salt"
 steps:
   - "Meanwhile, make the glaze: In a small saucepan over medium heat, combine the cream and espresso powder and heat, stirring, just until the powder is dissolved and bubbles start to appear around the pan edges. Add the chocolate and salt, remove from the heat and stir just until the chocolate is melted. Let cool to room temperature."
@@ -38,9 +38,9 @@ verification:
 
 ## Ingredients
 
-- 1⁄4 cup heavy cream
-- 1 tsp. instant espresso powder
-- 4 oz. semisweet chocolate, chopped
+- 1⁄4 cup (60 ml) heavy cream
+- 1 tsp. (5 ml) instant espresso powder
+- 4 oz. (115 g) semisweet chocolate, chopped
 - Pinch of salt
 
 ## Method

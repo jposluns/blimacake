@@ -13,8 +13,8 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "8 ounces cream cheese, room temp"
-  - "1/3 cup sugar"
+  - "8 ounces (225 g) cream cheese, room temp"
+  - "1/3 cup (80 ml) sugar"
   - "1 large egg"
   - "dash salt"
   - "1 small bag milk chocolate chips"
@@ -39,8 +39,8 @@ verification:
 
 ## Ingredients
 
-- 8 ounces cream cheese, room temp
-- 1/3 cup sugar
+- 8 ounces (225 g) cream cheese, room temp
+- 1/3 cup (80 ml) sugar
 - 1 large egg
 - dash salt
 - 1 small bag milk chocolate chips

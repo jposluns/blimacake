@@ -13,19 +13,19 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 Tbs. unsalted butter or nondairy margarine, melted"
-  - "2 cups pitted dates, thinly sliced"
-  - "2 cups dried apricots, quartered"
-  - "1 cup golden raisins"
-  - "1 1/2 cups toasted whole almonds"
-  - "1 1/2 cups toasted walnut pieces"
+  - "2 Tbs. (30 ml) unsalted butter or nondairy margarine, melted"
+  - "2 cups (480 ml) pitted dates, thinly sliced"
+  - "2 cups (480 ml) dried apricots, quartered"
+  - "1 cup (240 ml) golden raisins"
+  - "1 1/2 cups (360 ml) toasted whole almonds"
+  - "1 1/2 cups (360 ml) toasted walnut pieces"
   - "3 eggs"
-  - "1 tsp. vanilla extract"
-  - "3/4 cup matza cake meal"
-  - "1 Tbs. potato starch"
-  - "3/4 cup sugar"
+  - "1 tsp. (5 ml) vanilla extract"
+  - "3/4 cup (180 ml) matza cake meal"
+  - "1 Tbs. (15 ml) potato starch"
+  - "3/4 cup (180 ml) sugar"
 steps:
-  - "Position a rack in the lower third of an oven and preheat to 300°F. Brush a 5-by-9-inch loaf pan with the melted butter and line with parchment paper."
+  - "Position a rack in the lower third of an oven and preheat to 300°F (150°C). Brush a 5-by-9-inch (23 cm) loaf pan with the melted butter and line with parchment paper."
   - "In a bowl, stir together the dates, apricots, raisins, almonds and walnuts; set aside."
   - "In a small bowl, whisk together the eggs and vanilla just until combined; set aside."
   - "In a large bowl, whisk together the matza cake meal, potato starch and sugar. Add the fruit mixture and stir to combine, then stir in the egg mixture."
@@ -57,21 +57,21 @@ This fruitcake recipe was adapted for the Passover holiday by substituting matza
 
 ## Ingredients
 
-- 2 Tbs. unsalted butter or nondairy margarine, melted
-- 2 cups pitted dates, thinly sliced
-- 2 cups dried apricots, quartered
-- 1 cup golden raisins
-- 1 1/2 cups toasted whole almonds
-- 1 1/2 cups toasted walnut pieces
+- 2 Tbs. (30 ml) unsalted butter or nondairy margarine, melted
+- 2 cups (480 ml) pitted dates, thinly sliced
+- 2 cups (480 ml) dried apricots, quartered
+- 1 cup (240 ml) golden raisins
+- 1 1/2 cups (360 ml) toasted whole almonds
+- 1 1/2 cups (360 ml) toasted walnut pieces
 - 3 eggs
-- 1 tsp. vanilla extract
-- 3/4 cup matza cake meal
-- 1 Tbs. potato starch
-- 3/4 cup sugar
+- 1 tsp. (5 ml) vanilla extract
+- 3/4 cup (180 ml) matza cake meal
+- 1 Tbs. (15 ml) potato starch
+- 3/4 cup (180 ml) sugar
 
 ## Method
 
-1. Position a rack in the lower third of an oven and preheat to 300°F. Brush a 5-by-9-inch loaf pan with the melted butter and line with parchment paper.
+1. Position a rack in the lower third of an oven and preheat to 300°F (150°C). Brush a 5-by-9-inch (23 cm) loaf pan with the melted butter and line with parchment paper.
 2. In a bowl, stir together the dates, apricots, raisins, almonds and walnuts; set aside.
 3. In a small bowl, whisk together the eggs and vanilla just until combined; set aside.
 4. In a large bowl, whisk together the matza cake meal, potato starch and sugar. Add the fruit mixture and stir to combine, then stir in the egg mixture.

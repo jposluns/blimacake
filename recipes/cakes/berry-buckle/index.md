@@ -14,18 +14,18 @@ cook_time: "40 to 50 minutes"
 total_time: ""
 ingredients:
   - "½ cup (1 stick) butter, at room temperature, plus more for greasing pan"
-  - "½ cup granulated sugar, more for sprinkling"
-  - "¼ cup light brown sugar"
+  - "½ cup (120 ml) granulated sugar, more for sprinkling"
+  - "¼ cup (60 ml) light brown sugar"
   - "3 large eggs, at room temperature"
-  - "1 tablespoon finely grated lemon zest"
-  - "1 teaspoon vanilla extract"
-  - "1 ¼ cups all-purpose flour"
-  - "½ teaspoon  salt"
-  - "¼ teaspoon baking powder"
-  - "4 ½ cups summer berries (a mix of blueberries, raspberries, blackberries or use any one kind)"
+  - "1 tablespoon (15 ml) finely grated lemon zest"
+  - "1 teaspoon (5 ml) vanilla extract"
+  - "1 ¼ cups (300 ml) all-purpose flour"
+  - "½ teaspoon (2.5 ml)  salt"
+  - "¼ teaspoon (1 ml) baking powder"
+  - "4 ½ cups (1.08 L) summer berries (a mix of blueberries, raspberries, blackberries or use any one kind)"
   - "Confectioners sugar, for dusting"
 steps:
-  - "Heat oven to 375 degrees. Butter a 9-inch round cake pan."
+  - "Heat oven to 375 degrees (190°C). Butter a 9-inch (23 cm) round cake pan."
   - "In the bowl of an electric mixer, add butter, granulated sugar and brown sugar and beat until light and fluffy. Add eggs one at a time, then add lemon zest and vanilla and mix until combined."
   - "In a separate bowl, combine flour, salt,  and baking powder, and whisk to combine. Add dry ingredients to egg mixture and mix until just combined."
   - "Gently fold berries into the batter, then spread batter in pan and sprinkle lightly with more granulated sugar. Bake 40 to 50 minutes, or until top is golden and cake is cooked through."
@@ -50,20 +50,20 @@ Softer and more fruit-filled than a coffeecake, but with a higher percentage of 
 ## Ingredients
 
 - ½ cup (1 stick) butter, at room temperature, plus more for greasing pan
-- ½ cup granulated sugar, more for sprinkling
-- ¼ cup light brown sugar
+- ½ cup (120 ml) granulated sugar, more for sprinkling
+- ¼ cup (60 ml) light brown sugar
 - 3 large eggs, at room temperature
-- 1 tablespoon finely grated lemon zest
-- 1 teaspoon vanilla extract
-- 1 ¼ cups all-purpose flour
-- ½ teaspoon  salt
-- ¼ teaspoon baking powder
-- 4 ½ cups summer berries (a mix of blueberries, raspberries, blackberries or use any one kind)
+- 1 tablespoon (15 ml) finely grated lemon zest
+- 1 teaspoon (5 ml) vanilla extract
+- 1 ¼ cups (300 ml) all-purpose flour
+- ½ teaspoon (2.5 ml)  salt
+- ¼ teaspoon (1 ml) baking powder
+- 4 ½ cups (1.08 L) summer berries (a mix of blueberries, raspberries, blackberries or use any one kind)
 - Confectioners sugar, for dusting
 
 ## Preparation
 
-1. Heat oven to 375 degrees. Butter a 9-inch round cake pan.
+1. Heat oven to 375 degrees (190°C). Butter a 9-inch (23 cm) round cake pan.
 2. In the bowl of an electric mixer, add butter, granulated sugar and brown sugar and beat until light and fluffy. Add eggs one at a time, then add lemon zest and vanilla and mix until combined.
 3. In a separate bowl, combine flour, salt,  and baking powder, and whisk to combine. Add dry ingredients to egg mixture and mix until just combined.
 4. Gently fold berries into the batter, then spread batter in pan and sprinkle lightly with more granulated sugar. Bake 40 to 50 minutes, or until top is golden and cake is cooked through.

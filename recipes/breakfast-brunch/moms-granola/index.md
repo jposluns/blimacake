@@ -13,20 +13,20 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "3 cups large flake oatmeal, (not quick cooking)"
-  - "¼ cup chopped pecans"
-  - "¼ cup slivered almonds"
-  - "¼ cup sunflower seeds"
-  - "¼ cup dried cranberries"
-  - "¼ cup pumpkin seeds"
-  - "¼ cup raisins or currents"
-  - "¼ cup coconut"
-  - "½ teaspoon cinnamon (optional)"
-  - "½ cup honey or maple syrup"
-  - "¼ cup vegetable oil."
+  - "3 cups (720 ml) large flake oatmeal, (not quick cooking)"
+  - "¼ cup (60 ml) chopped pecans"
+  - "¼ cup (60 ml) slivered almonds"
+  - "¼ cup (60 ml) sunflower seeds"
+  - "¼ cup (60 ml) dried cranberries"
+  - "¼ cup (60 ml) pumpkin seeds"
+  - "¼ cup (60 ml) raisins or currents"
+  - "¼ cup (60 ml) coconut"
+  - "½ teaspoon (2.5 ml) cinnamon (optional)"
+  - "½ cup (120 ml) honey or maple syrup"
+  - "¼ cup (60 ml) vegetable oil."
 steps:
   - "Combine all ingredients except dried fruit, oil and honey in a large bowl"
-  - "Heat honey and oil together till warm, Not hot and pour over mixture, mix well, spread on a parchment lined cookie sheet and bake @ 325 deg until toasted, 15 – 20 min depending on your oven. Stir every 10 min,  when done add the dried fruit."
+  - "Heat honey and oil together till warm, Not hot and pour over mixture, mix well, spread on a parchment lined cookie sheet and bake @ 325 deg (165°C) until toasted, 15 – 20 min depending on your oven. Stir every 10 min,  when done add the dried fruit."
 images:
   - file: "images/moms-granola-01.jpg"
     alt: "Granola"
@@ -50,19 +50,19 @@ verification:
 
 ## Ingredients
 
-- 3 cups large flake oatmeal, (not quick cooking)
-- ¼ cup chopped pecans
-- ¼ cup slivered almonds
-- ¼ cup sunflower seeds
-- ¼ cup dried cranberries
-- ¼ cup pumpkin seeds
-- ¼ cup raisins or currents
-- ¼ cup coconut
-- ½ teaspoon cinnamon (optional)
-- ½ cup honey or maple syrup
-- ¼ cup vegetable oil.
+- 3 cups (720 ml) large flake oatmeal, (not quick cooking)
+- ¼ cup (60 ml) chopped pecans
+- ¼ cup (60 ml) slivered almonds
+- ¼ cup (60 ml) sunflower seeds
+- ¼ cup (60 ml) dried cranberries
+- ¼ cup (60 ml) pumpkin seeds
+- ¼ cup (60 ml) raisins or currents
+- ¼ cup (60 ml) coconut
+- ½ teaspoon (2.5 ml) cinnamon (optional)
+- ½ cup (120 ml) honey or maple syrup
+- ¼ cup (60 ml) vegetable oil.
 
 ## Method
 
 1. Combine all ingredients except dried fruit, oil and honey in a large bowl
-2. Heat honey and oil together till warm, Not hot and pour over mixture, mix well, spread on a parchment lined cookie sheet and bake @ 325 deg until toasted, 15 – 20 min depending on your oven. Stir every 10 min,  when done add the dried fruit.
+2. Heat honey and oil together till warm, Not hot and pour over mixture, mix well, spread on a parchment lined cookie sheet and bake @ 325 deg (165°C) until toasted, 15 – 20 min depending on your oven. Stir every 10 min,  when done add the dried fruit.

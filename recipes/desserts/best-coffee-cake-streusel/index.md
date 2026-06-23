@@ -14,10 +14,10 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "1 cup (packed) golden brown sugar"
-  - "1 tablespoon ground cinnamon"
-  - "6 tablespoons (3/4 stick) chilled salted butter, diced"
-  - "1  cups coarsely chopped pecans"
-  - "1 cup  semisweet chocolate chips"
+  - "1 tablespoon (15 ml) ground cinnamon"
+  - "6 tablespoons (3/4 stick (450 g)) chilled salted butter, diced"
+  - "1  cups (240 ml) coarsely chopped pecans"
+  - "1 cup (240 ml)  semisweet chocolate chips"
 steps:
   - "For streusel: Whisk brown sugar and cinnamon in medium bowl to blend. Add butter and rub in with fingertips until mixture holds together in small, moist clumps. Mix in pecans and chocolate chips. (Can be made up to 3 days ahead. Cover and refrigerate.)"
 images: []
@@ -40,10 +40,10 @@ verification:
 ## Ingredients
 
 - 1 cup (packed) golden brown sugar
-- 1 tablespoon ground cinnamon
-- 6 tablespoons (3/4 stick) chilled salted butter, diced
-- 1  cups coarsely chopped pecans
-- 1 cup  semisweet chocolate chips
+- 1 tablespoon (15 ml) ground cinnamon
+- 6 tablespoons (3/4 stick (450 g)) chilled salted butter, diced
+- 1  cups (240 ml) coarsely chopped pecans
+- 1 cup (240 ml)  semisweet chocolate chips
 
 ## Method
 

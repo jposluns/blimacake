@@ -13,20 +13,20 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup unsalted butter, softened; more for the pan"
-  - "3 cups all-purpose flour"
-  - "1-1/2 cups old-fashioned rolled oats (not quick oats)"
-  - "1-1/3 cups packed light brown sugar"
-  - "1 tsp. table salt"
-  - "1 tsp. baking powder"
+  - "1 cup (240 ml) unsalted butter, softened; more for the pan"
+  - "3 cups (720 ml) all-purpose flour"
+  - "1-1/2 cups (240–120 ml) old-fashioned rolled oats (not quick oats)"
+  - "1-1/3 cups (240–80 ml) packed light brown sugar"
+  - "1 tsp. (5 ml) table salt"
+  - "1 tsp. (5 ml) baking powder"
   - "1 large egg, separated"
-  - "14-oz. can sweetened condensed milk"
-  - "1/2 cup fresh lemon juice"
-  - "2 tsp. grated lemon zest"
-  - "2-1/2 cups room-temperature blueberries washed and drained on paper towels"
+  - "14-oz. (400 g) can sweetened condensed milk"
+  - "1/2 cup (120 ml) fresh lemon juice"
+  - "2 tsp. (10 ml) grated lemon zest"
+  - "2-1/2 cups (480–120 ml) room-temperature blueberries washed and drained on paper towels"
 steps:
-  - "Position a rack in the center of the oven and heat the oven to 350°F. Line a 9x13-inch metal baking pan with foil, leaving a 1-inch overhang on the ends. Lightly butter the bottom and sides of the foil."
-  - "In a large bowl, combine the flour, oats, sugar, salt, and baking powder. Using your fingers, blend the butter completely into the flour mixture. Transfer 2 cups of crumb mixture to another bowl and reserve for the topping. Blend the egg white into the remaining crumbs and then press the mixture into the bottom of the pan to form a level crust. You can tamp it with the bottom of a measuring cup to even it out. Bake the crust until it starts to form a dry top, 10 to 12 minutes."
+  - "Position a rack in the center of the oven and heat the oven to 350°F (175°C). Line a 9x13-inch (23x33 cm) metal baking pan with foil, leaving a 1-inch (3 cm) overhang on the ends. Lightly butter the bottom and sides of the foil."
+  - "In a large bowl, combine the flour, oats, sugar, salt, and baking powder. Using your fingers, blend the butter completely into the flour mixture. Transfer 2 cups (480 ml) of crumb mixture to another bowl and reserve for the topping. Blend the egg white into the remaining crumbs and then press the mixture into the bottom of the pan to form a level crust. You can tamp it with the bottom of a measuring cup to even it out. Bake the crust until it starts to form a dry top, 10 to 12 minutes."
   - "Meanwhile, in a medium bowl, whisk the condensed milk, lemon juice, lemon zest, and egg yolk. Let this mixture stand for 5 minutes; it will begin to thicken."
   - "Sprinkle the blueberries evenly over the hot crust and then drop spoonfuls of the lemon mixture over the blueberries. Spread gently with a spatula to distribute a little more evenly, but take care not to crush the berries; it’s fine if the lemon mixture isn’t perfectly even. Bake until the lemon mixture just begins to form a shiny skin, 7 to 8 minutes."
   - "Sprinkle the reserved topping over the lemon-blueberry layer, pressing the streusel between your fingers into small lumps as you sprinkle. Bake until the filling is bubbling at the edges and the topping is brown, 25 to 30 minutes."
@@ -48,22 +48,22 @@ verification:
 
 ## Ingredients
 
-- 1 cup unsalted butter, softened; more for the pan
-- 3 cups all-purpose flour
-- 1-1/2 cups old-fashioned rolled oats (not quick oats)
-- 1-1/3 cups packed light brown sugar
-- 1 tsp. table salt
-- 1 tsp. baking powder
+- 1 cup (240 ml) unsalted butter, softened; more for the pan
+- 3 cups (720 ml) all-purpose flour
+- 1-1/2 cups (240–120 ml) old-fashioned rolled oats (not quick oats)
+- 1-1/3 cups (240–80 ml) packed light brown sugar
+- 1 tsp. (5 ml) table salt
+- 1 tsp. (5 ml) baking powder
 - 1 large egg, separated
-- 14-oz. can sweetened condensed milk
-- 1/2 cup fresh lemon juice
-- 2 tsp. grated lemon zest
-- 2-1/2 cups room-temperature blueberries washed and drained on paper towels
+- 14-oz. (400 g) can sweetened condensed milk
+- 1/2 cup (120 ml) fresh lemon juice
+- 2 tsp. (10 ml) grated lemon zest
+- 2-1/2 cups (480–120 ml) room-temperature blueberries washed and drained on paper towels
 
 ## Method
 
-1. Position a rack in the center of the oven and heat the oven to 350°F. Line a 9x13-inch metal baking pan with foil, leaving a 1-inch overhang on the ends. Lightly butter the bottom and sides of the foil.
-2. In a large bowl, combine the flour, oats, sugar, salt, and baking powder. Using your fingers, blend the butter completely into the flour mixture. Transfer 2 cups of crumb mixture to another bowl and reserve for the topping. Blend the egg white into the remaining crumbs and then press the mixture into the bottom of the pan to form a level crust. You can tamp it with the bottom of a measuring cup to even it out. Bake the crust until it starts to form a dry top, 10 to 12 minutes.
+1. Position a rack in the center of the oven and heat the oven to 350°F (175°C). Line a 9x13-inch (23x33 cm) metal baking pan with foil, leaving a 1-inch (3 cm) overhang on the ends. Lightly butter the bottom and sides of the foil.
+2. In a large bowl, combine the flour, oats, sugar, salt, and baking powder. Using your fingers, blend the butter completely into the flour mixture. Transfer 2 cups (480 ml) of crumb mixture to another bowl and reserve for the topping. Blend the egg white into the remaining crumbs and then press the mixture into the bottom of the pan to form a level crust. You can tamp it with the bottom of a measuring cup to even it out. Bake the crust until it starts to form a dry top, 10 to 12 minutes.
 3. Meanwhile, in a medium bowl, whisk the condensed milk, lemon juice, lemon zest, and egg yolk. Let this mixture stand for 5 minutes; it will begin to thicken.
 4. Sprinkle the blueberries evenly over the hot crust and then drop spoonfuls of the lemon mixture over the blueberries. Spread gently with a spatula to distribute a little more evenly, but take care not to crush the berries; it’s fine if the lemon mixture isn’t perfectly even. Bake until the lemon mixture just begins to form a shiny skin, 7 to 8 minutes.
 5. Sprinkle the reserved topping over the lemon-blueberry layer, pressing the streusel between your fingers into small lumps as you sprinkle. Bake until the filling is bubbling at the edges and the topping is brown, 25 to 30 minutes.

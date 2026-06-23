@@ -13,17 +13,17 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 cups orange juice"
-  - "1 cup pineapple juice"
-  - "2 tablespoons orange zest"
-  - "2 tablespoons minced garlic"
-  - "2 tablespoons minced ginger"
-  - "2 tablespoons minced green onion"
-  - "1 tablespoon sesame oil"
-  - "1/2 cup soy sauce"
-  - "1/2 cup mirin (sweet rice wine)"
-  - "1 cup sugar"
-  - "1 1/2 teaspoons crushed red pepper flakes ( i cut the pepper flakes to 1 teaspoon )"
+  - "2 cups (480 ml) orange juice"
+  - "1 cup (240 ml) pineapple juice"
+  - "2 tablespoons (30 ml) orange zest"
+  - "2 tablespoons (30 ml) minced garlic"
+  - "2 tablespoons (30 ml) minced ginger"
+  - "2 tablespoons (30 ml) minced green onion"
+  - "1 tablespoon (15 ml) sesame oil"
+  - "1/2 cup (120 ml) soy sauce"
+  - "1/2 cup (120 ml) mirin (sweet rice wine)"
+  - "1 cup (240 ml) sugar"
+  - "1 1/2 teaspoons (7.5 ml) crushed red pepper flakes ( i cut the pepper flakes to 1 teaspoon (5 ml) )"
 steps:
   - "In a large saute pan set over medium-high heat, place the orange juice, pineapple juice, orange zest, garlic, ginger, green onion, sesame oil, soy sauce, mirin, sugar and red pepper flakes. Bring the pan to a boil and stir occasionally until the sugar is dissolved and the liquid has reduced to a thick syrup, about 40 minutes."
 images: []
@@ -45,17 +45,17 @@ verification:
 
 ## Ingredients
 
-- 2 cups orange juice
-- 1 cup pineapple juice
-- 2 tablespoons orange zest
-- 2 tablespoons minced garlic
-- 2 tablespoons minced ginger
-- 2 tablespoons minced green onion
-- 1 tablespoon sesame oil
-- 1/2 cup soy sauce
-- 1/2 cup mirin (sweet rice wine)
-- 1 cup sugar
-- 1 1/2 teaspoons crushed red pepper flakes ( i cut the pepper flakes to 1 teaspoon )
+- 2 cups (480 ml) orange juice
+- 1 cup (240 ml) pineapple juice
+- 2 tablespoons (30 ml) orange zest
+- 2 tablespoons (30 ml) minced garlic
+- 2 tablespoons (30 ml) minced ginger
+- 2 tablespoons (30 ml) minced green onion
+- 1 tablespoon (15 ml) sesame oil
+- 1/2 cup (120 ml) soy sauce
+- 1/2 cup (120 ml) mirin (sweet rice wine)
+- 1 cup (240 ml) sugar
+- 1 1/2 teaspoons (7.5 ml) crushed red pepper flakes ( i cut the pepper flakes to 1 teaspoon (5 ml) )
 
 ## Method
 

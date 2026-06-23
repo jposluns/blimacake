@@ -13,12 +13,12 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "½ cup extra-virgin olive oil"
-  - "2 tablespoons  white vinegar or your choice (1 tbsp.balsamic vinegar, red wine vinegar, white wine vinegar)"
-  - "1 tablespoon Dijon mustard"
-  - "1 tablespoon maple syrup or honey"
+  - "½ cup (120 ml) extra-virgin olive oil"
+  - "2 tablespoons (30 ml)  white vinegar or your choice (1 tbsp.balsamic vinegar, red wine vinegar, white wine vinegar)"
+  - "1 tablespoon (15 ml) Dijon mustard"
+  - "1 tablespoon (15 ml) maple syrup or honey"
   - "2 medium cloves garlic, pressed or minced"
-  - "¼ teaspoon fine sea salt, to taste"
+  - "¼ teaspoon (1 ml) fine sea salt, to taste"
   - "Freshly ground black pepper, to taste"
 steps:
   - "In a liquid measuring cup or bowl, combine all of the ingredients. Stir well with a small whisk or a fork until the ingredients are completely mixed together."
@@ -46,12 +46,12 @@ verification:
 
 ## Ingredients
 
-- ½ cup extra-virgin olive oil
-- 2 tablespoons  white vinegar or your choice (1 tbsp.balsamic vinegar, red wine vinegar, white wine vinegar)
-- 1 tablespoon Dijon mustard
-- 1 tablespoon maple syrup or honey
+- ½ cup (120 ml) extra-virgin olive oil
+- 2 tablespoons (30 ml)  white vinegar or your choice (1 tbsp.balsamic vinegar, red wine vinegar, white wine vinegar)
+- 1 tablespoon (15 ml) Dijon mustard
+- 1 tablespoon (15 ml) maple syrup or honey
 - 2 medium cloves garlic, pressed or minced
-- ¼ teaspoon fine sea salt, to taste
+- ¼ teaspoon (1 ml) fine sea salt, to taste
 - Freshly ground black pepper, to taste
 
 ## Method

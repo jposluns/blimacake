@@ -13,27 +13,27 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 tsp dry active yeast"
-  - "4 tbsp warm water"
-  - "1/2 cup milk, room temperature"
+  - "2 tsp (10 ml) dry active yeast"
+  - "4 tbsp (60 ml) warm water"
+  - "1/2 cup (120 ml) milk, room temperature"
   - "1 egg, room temperature"
-  - "2 tbsp sugar"
-  - "2 1/2 cups all purpose flour"
-  - "1/2 tsp salt"
-  - "1/2 cup unsalted butter, room temperature"
-  - "1/2 cup cream cheese"
-  - "1 cup unsalted butter, room temperature"
-  - "1 cup brown sugar"
-  - "1 tbsp cinnamon"
-  - "1 cup pecans or walnuts"
+  - "2 tbsp (30 ml) sugar"
+  - "2 1/2 cups (600 ml) all purpose flour"
+  - "1/2 tsp (2.5 ml) salt"
+  - "1/2 cup (120 ml) unsalted butter, room temperature"
+  - "1/2 cup (120 ml) cream cheese"
+  - "1 cup (240 ml) unsalted butter, room temperature"
+  - "1 cup (240 ml) brown sugar"
+  - "1 tbsp (15 ml) cinnamon"
+  - "1 cup (240 ml) pecans or walnuts"
 steps:
   - "Using a mixer, dissolve yeast in water and allow to sit for 5 minutes."
   - "Add milk, egg and sugar and blend. Add flour and salt and mix for 1 minute to combine. Add butter and cream cheese and knead for 5 minutes on medium speed."
   - "Place dough in a lightly oiled bowl, cover and let rest 1 hour."
   - "Combine butter, sugar and cinnamon . Chop pecans and add to mixture."
-  - "Spread half of the filling in a 9-by-13 inch baking pan."
+  - "Spread half of the filling in a 9-by-13 inch (33 cm) baking pan."
   - "Preheat oven to 350 F."
-  - "On a lightly floured surface, roll out dough into a rectangle 1/2- inch thick."
+  - "On a lightly floured surface, roll out dough into a rectangle 1/2- inch (1 cm) thick."
   - "Spread remaining filling over the dough and roll up lengthwise. Slice dough into 12 equal portions and arrange them in baking pan, leaving some room between buns. Allow to rise for 1/2 hour. Bake 30 minutes."
 images:
   - file: "images/sticky-cinnamon-buns-02.jpg"
@@ -60,19 +60,19 @@ verification:
 
 ## Ingredients
 
-- 2 tsp dry active yeast
-- 4 tbsp warm water
-- 1/2 cup milk, room temperature
+- 2 tsp (10 ml) dry active yeast
+- 4 tbsp (60 ml) warm water
+- 1/2 cup (120 ml) milk, room temperature
 - 1 egg, room temperature
-- 2 tbsp sugar
-- 2 1/2 cups all purpose flour
-- 1/2 tsp salt
-- 1/2 cup unsalted butter, room temperature
-- 1/2 cup cream cheese
-- 1 cup unsalted butter, room temperature
-- 1 cup brown sugar
-- 1 tbsp cinnamon
-- 1 cup pecans or walnuts
+- 2 tbsp (30 ml) sugar
+- 2 1/2 cups (600 ml) all purpose flour
+- 1/2 tsp (2.5 ml) salt
+- 1/2 cup (120 ml) unsalted butter, room temperature
+- 1/2 cup (120 ml) cream cheese
+- 1 cup (240 ml) unsalted butter, room temperature
+- 1 cup (240 ml) brown sugar
+- 1 tbsp (15 ml) cinnamon
+- 1 cup (240 ml) pecans or walnuts
 
 ## Method
 
@@ -80,7 +80,7 @@ verification:
 2. Add milk, egg and sugar and blend. Add flour and salt and mix for 1 minute to combine. Add butter and cream cheese and knead for 5 minutes on medium speed.
 3. Place dough in a lightly oiled bowl, cover and let rest 1 hour.
 4. Combine butter, sugar and cinnamon . Chop pecans and add to mixture.
-5. Spread half of the filling in a 9-by-13 inch baking pan.
+5. Spread half of the filling in a 9-by-13 inch (33 cm) baking pan.
 6. Preheat oven to 350 F.
-7. On a lightly floured surface, roll out dough into a rectangle 1/2- inch thick.
+7. On a lightly floured surface, roll out dough into a rectangle 1/2- inch (1 cm) thick.
 8. Spread remaining filling over the dough and roll up lengthwise. Slice dough into 12 equal portions and arrange them in baking pan, leaving some room between buns. Allow to rise for 1/2 hour. Bake 30 minutes.

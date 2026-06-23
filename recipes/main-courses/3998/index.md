@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 pound linguini"
+  - "1 pound (450 g) linguini"
   - "Salt"
-  - "1/4 cup extra-virgin olive oil,"
+  - "1/4 cup (60 ml) extra-virgin olive oil,"
   - "6 fillets flat anchovies, chopped"
   - "4 cloves garlic, chopped"
-  - "1 teaspoon dried thyme leaves"
-  - "1/2 to 1 teaspoon crushed red pepper flakes"
-  - "1/2 cup dry white wine,"
+  - "1 teaspoon (5 ml) dried thyme leaves"
+  - "1/2 to 1 teaspoon (2.5–5 ml) crushed red pepper flakes"
+  - "1/2 cup (120 ml) dry white wine,"
   - "1 (15-ounce) can whole baby clams, with their juice"
   - "Handful flat-leaf parsley, chopped"
 steps:
@@ -44,14 +44,14 @@ verification:
 
 ## Ingredients
 
-- 1 pound linguini
+- 1 pound (450 g) linguini
 - Salt
-- 1/4 cup extra-virgin olive oil,
+- 1/4 cup (60 ml) extra-virgin olive oil,
 - 6 fillets flat anchovies, chopped
 - 4 cloves garlic, chopped
-- 1 teaspoon dried thyme leaves
-- 1/2 to 1 teaspoon crushed red pepper flakes
-- 1/2 cup dry white wine,
+- 1 teaspoon (5 ml) dried thyme leaves
+- 1/2 to 1 teaspoon (2.5–5 ml) crushed red pepper flakes
+- 1/2 cup (120 ml) dry white wine,
 - 1 (15-ounce) can whole baby clams, with their juice
 - Handful flat-leaf parsley, chopped
 

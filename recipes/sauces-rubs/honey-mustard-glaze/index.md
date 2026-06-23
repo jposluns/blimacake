@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup honey"
-  - "2 tablespoons Dijon mustard"
-  - "1 teaspoon coarsely ground pepper"
+  - "1 cup (240 ml) honey"
+  - "2 tablespoons (30 ml) Dijon mustard"
+  - "1 teaspoon (5 ml) coarsely ground pepper"
 steps:
   - "In a saucepan, bring the honey, mustard, pepper and a pinch of salt to a boil."
 images: []
@@ -37,9 +37,9 @@ verification:
 
 ## Ingredients
 
-- 1 cup honey
-- 2 tablespoons Dijon mustard
-- 1 teaspoon coarsely ground pepper
+- 1 cup (240 ml) honey
+- 2 tablespoons (30 ml) Dijon mustard
+- 1 teaspoon (5 ml) coarsely ground pepper
 
 ## Method
 

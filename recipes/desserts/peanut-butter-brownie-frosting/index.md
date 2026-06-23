@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup chunky peanut butter (do not use natural or old-fashioned)"
+  - "1 cup (240 ml) chunky peanut butter (do not use natural or old-fashioned)"
   - "1/2 cup (1 stick) unsalted butter, divided, room temperature"
-  - "3/4 cup powdered sugar"
-  - "1/8 teaspoon salt"
-  - "1/8 teaspoon ground nutmeg"
-  - "1 tablespoon whole milk"
-  - "1 teaspoon vanilla extract"
+  - "3/4 cup (180 ml) powdered sugar"
+  - "1/8 teaspoon (0.5 ml) salt"
+  - "1/8 teaspoon (0.5 ml) ground nutmeg"
+  - "1 tablespoon (15 ml) whole milk"
+  - "1 teaspoon (5 ml) vanilla extract"
 steps:
-  - "Using electric mixer, beat peanut butter and 1/4 cup butter in medium bowl to blend. Beat in powdered sugar, salt, and nutmeg, then milk and vanilla. Spread frosting over brownies."
+  - "Using electric mixer, beat peanut butter and 1/4 cup (60 ml) butter in medium bowl to blend. Beat in powdered sugar, salt, and nutmeg, then milk and vanilla. Spread frosting over brownies."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone peanut butter frosting extracted (a \"fork\") from Peanutbutter Brownies; the peanut butter frosting also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -41,14 +41,14 @@ verification:
 
 ## Ingredients
 
-- 1 cup chunky peanut butter (do not use natural or old-fashioned)
+- 1 cup (240 ml) chunky peanut butter (do not use natural or old-fashioned)
 - 1/2 cup (1 stick) unsalted butter, divided, room temperature
-- 3/4 cup powdered sugar
-- 1/8 teaspoon salt
-- 1/8 teaspoon ground nutmeg
-- 1 tablespoon whole milk
-- 1 teaspoon vanilla extract
+- 3/4 cup (180 ml) powdered sugar
+- 1/8 teaspoon (0.5 ml) salt
+- 1/8 teaspoon (0.5 ml) ground nutmeg
+- 1 tablespoon (15 ml) whole milk
+- 1 teaspoon (5 ml) vanilla extract
 
 ## Method
 
-1. Using electric mixer, beat peanut butter and 1/4 cup butter in medium bowl to blend. Beat in powdered sugar, salt, and nutmeg, then milk and vanilla. Spread frosting over brownies.
+1. Using electric mixer, beat peanut butter and 1/4 cup (60 ml) butter in medium bowl to blend. Beat in powdered sugar, salt, and nutmeg, then milk and vanilla. Spread frosting over brownies.

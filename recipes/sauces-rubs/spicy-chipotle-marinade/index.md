@@ -13,15 +13,15 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup canned chipotle chiles in adobo*"
-  - "3 tablespoons olive oil"
+  - "1/4 cup (60 ml) canned chipotle chiles in adobo*"
+  - "3 tablespoons (45 ml) olive oil"
   - "2 garlic cloves, pressed"
   - "1/2 onion, coarsely chopped"
-  - "2 tablespoons chopped fresh cilantro"
-  - "1 tablespoon paprika"
-  - "1 teaspoon ground cumin"
-  - "1 teaspoon chili powder"
-  - "1 teaspoon salt"
+  - "2 tablespoons (30 ml) chopped fresh cilantro"
+  - "1 tablespoon (15 ml) paprika"
+  - "1 teaspoon (5 ml) ground cumin"
+  - "1 teaspoon (5 ml) chili powder"
+  - "1 teaspoon (5 ml) salt"
 steps:
   - "Combine chipotles in adobo, olive oil, and garlic cloves in processor; puree until paste forms. Add chopped onion, chopped cilantro, paprika, ground cumin, chili powder, and salt; process until onion is finely chopped."
 images: []
@@ -43,15 +43,15 @@ verification:
 
 ## Ingredients
 
-- 1/4 cup canned chipotle chiles in adobo*
-- 3 tablespoons olive oil
+- 1/4 cup (60 ml) canned chipotle chiles in adobo*
+- 3 tablespoons (45 ml) olive oil
 - 2 garlic cloves, pressed
 - 1/2 onion, coarsely chopped
-- 2 tablespoons chopped fresh cilantro
-- 1 tablespoon paprika
-- 1 teaspoon ground cumin
-- 1 teaspoon chili powder
-- 1 teaspoon salt
+- 2 tablespoons (30 ml) chopped fresh cilantro
+- 1 tablespoon (15 ml) paprika
+- 1 teaspoon (5 ml) ground cumin
+- 1 teaspoon (5 ml) chili powder
+- 1 teaspoon (5 ml) salt
 
 ## Method
 

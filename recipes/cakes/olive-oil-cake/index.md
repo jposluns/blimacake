@@ -13,22 +13,22 @@ prep_time: ""
 cook_time: "1 hour"
 total_time: ""
 ingredients:
-  - "2 cups all-purpose flour"
-  - "1/2 teaspoon baking soda"
-  - "1/2 teaspoon baking powder"
-  - "1 teaspoon kosher salt"
+  - "2 cups (480 ml) all-purpose flour"
+  - "1/2 teaspoon (2.5 ml) baking soda"
+  - "1/2 teaspoon (2.5 ml) baking powder"
+  - "1 teaspoon (5 ml) kosher salt"
   - "3 large eggs"
-  - "2 cups sugar"
-  - "1/4 cup fresh orange juice"
-  - "1 1/4 cups milk"
-  - "1 1/2 cups good-quality extra-virgin olive oil"
-  - "1/4 cup orange liqueur, such as Grand Marnier"
-  - "3 teaspoons finely grated lemon zest"
-  - "1/2 cup bleached almonds, chopped fine"
+  - "2 cups (480 ml) sugar"
+  - "1/4 cup (60 ml) fresh orange juice"
+  - "1 1/4 cups (300 ml) milk"
+  - "1 1/2 cups (360 ml) good-quality extra-virgin olive oil"
+  - "1/4 cup (60 ml) orange liqueur, such as Grand Marnier"
+  - "3 teaspoons (15 ml) finely grated lemon zest"
+  - "1/2 cup (120 ml) bleached almonds, chopped fine"
   - "Confectioners’ sugar, for dusting"
   - "Fresh berries and mint, for garnish"
 steps:
-  - "Preheat the oven to 350 degrees F. Spray the bottom and sides of a 10-inch round cake pan with nonstick spray. Cut a piece of parchment paper into a circle and set in the bottom of the pan."
+  - "Preheat the oven to 350 degrees F (175°C). Spray the bottom and sides of a 10-inch (25 cm) round cake pan with nonstick spray. Cut a piece of parchment paper into a circle and set in the bottom of the pan."
   - "In a mixing bowl, sift together the flour, baking soda, baking powder and salt. In a separate large bowl, cream together the eggs and sugar with a whisk. Add the orange juice, milk, olive oil, orange liqueur and lemon zest."
   - "Mix the dry mixture into the wet mixture. Whisk until blended well. Pour the mix into the prepared cake pan. Sprinkle the almonds on top of the cake."
   - "Bake for 1 hour, until the cake springs back to the touch. Remove cake from pan and place on a rack to cool. Run a knife around the edges and place the olive oil cake on a stand. Dust with confectioners’ sugar, garnish with fresh berries and mint"
@@ -53,24 +53,24 @@ I did cut the oil to 1 cup, still very moist and light.
 
 ## Ingredients
 
-- 2 cups all-purpose flour
-- 1/2 teaspoon baking soda
-- 1/2 teaspoon baking powder
-- 1 teaspoon kosher salt
+- 2 cups (480 ml) all-purpose flour
+- 1/2 teaspoon (2.5 ml) baking soda
+- 1/2 teaspoon (2.5 ml) baking powder
+- 1 teaspoon (5 ml) kosher salt
 - 3 large eggs
-- 2 cups sugar
-- 1/4 cup fresh orange juice
-- 1 1/4 cups milk
-- 1 1/2 cups good-quality extra-virgin olive oil
-- 1/4 cup orange liqueur, such as Grand Marnier
-- 3 teaspoons finely grated lemon zest
-- 1/2 cup bleached almonds, chopped fine
+- 2 cups (480 ml) sugar
+- 1/4 cup (60 ml) fresh orange juice
+- 1 1/4 cups (300 ml) milk
+- 1 1/2 cups (360 ml) good-quality extra-virgin olive oil
+- 1/4 cup (60 ml) orange liqueur, such as Grand Marnier
+- 3 teaspoons (15 ml) finely grated lemon zest
+- 1/2 cup (120 ml) bleached almonds, chopped fine
 - Confectioners’ sugar, for dusting
 - Fresh berries and mint, for garnish
 
 ## Directions
 
-1. Preheat the oven to 350 degrees F. Spray the bottom and sides of a 10-inch round cake pan with nonstick spray. Cut a piece of parchment paper into a circle and set in the bottom of the pan.
+1. Preheat the oven to 350 degrees F (175°C). Spray the bottom and sides of a 10-inch (25 cm) round cake pan with nonstick spray. Cut a piece of parchment paper into a circle and set in the bottom of the pan.
 2. In a mixing bowl, sift together the flour, baking soda, baking powder and salt. In a separate large bowl, cream together the eggs and sugar with a whisk. Add the orange juice, milk, olive oil, orange liqueur and lemon zest.
 3. Mix the dry mixture into the wet mixture. Whisk until blended well. Pour the mix into the prepared cake pan. Sprinkle the almonds on top of the cake.
 4. Bake for 1 hour, until the cake springs back to the touch. Remove cake from pan and place on a rack to cool. Run a knife around the edges and place the olive oil cake on a stand. Dust with confectioners’ sugar, garnish with fresh berries and mint

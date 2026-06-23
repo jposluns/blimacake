@@ -13,30 +13,30 @@ prep_time: ""
 cook_time: "1 1/2 hours"
 total_time: ""
 ingredients:
-  - "2 cups of Graham cracker crumbs"
-  - "2 Tbsp sugar"
+  - "2 cups (480 ml) of Graham cracker crumbs"
+  - "2 Tbsp (30 ml) sugar"
   - "Pinch salt"
-  - "5 Tbsp  unsalted butter (if using salted butter, omit the pinch of salt), melted"
-  - "2 pounds cream cheese  room temperature"
-  - "1 1/3 cup granulated sugar"
+  - "5 Tbsp (75 ml)  unsalted butter (if using salted butter, omit the pinch of salt), melted"
+  - "2 pounds (910 g) cream cheese  room temperature"
+  - "1 1/3 cup (320 ml) granulated sugar"
   - "Pinch of salt"
-  - "2 teaspoons vanilla"
+  - "2 teaspoons (10 ml) vanilla"
   - "4 large eggs"
-  - "2/3 cup sour cream"
-  - "2/3 cup heavy whipping cream"
-  - "2 cups sour cream"
-  - "1/3 cup powdered sugar"
-  - "1 teaspoon vanilla"
-  - "12 ounces fresh raspberries"
-  - "1/2 cup granulated sugar"
-  - "1/2 cup water"
+  - "2/3 cup (160 ml) sour cream"
+  - "2/3 cup (160 ml) heavy whipping cream"
+  - "2 cups (480 ml) sour cream"
+  - "1/3 cup (80 ml) powdered sugar"
+  - "1 teaspoon (5 ml) vanilla"
+  - "12 ounces (340 g) fresh raspberries"
+  - "1/2 cup (120 ml) granulated sugar"
+  - "1/2 cup (120 ml) water"
 steps:
-  - "Prepare the springform pan so that no water leaks into it while cooking. Place a large 18-inch by 18-inch square of heavy duty aluminum foil on a flat surface. Place the springform pan in the middle of the foil. Gently fold up the sides of the foil around the pan. Make sure to do this gently so that you don't create any holes in the foil. If there are any holes, water will get into the pan and ruin the crust. Press the foil around the edges of the pan. Place a second large square of foil underneath the pan, and repeat, gently folding up the sides of the foil around the pan and pressing the foil against the pan. To be triply safe, repeat with a third layer of heavy duty foil. Gently crimp the top of the foil sheets around the top edge of the pan."
-  - "Preheat oven to 350°F, with rack in lower third of oven. Pulse the graham crackers in a food processor or blender until finely ground. Put in a large bowl, and stir in the sugar and salt. Use your (clean) hands to stir in the melted butter."
-  - "Put all but 1/4 cup of the graham cracker crumbs in the bottom of the springform pan. (Save the remaining 1/4 cup for if you happen to have any holes that need to be filled in, either while you are making the crust, or after the cake has cooked and you've unmolded it.) Gently press down on the crumbs using your fingers, until the crumbs are a nice even layer at the bottom of the pan, with maybe just a slight rise along the inside edges of the pan. Be careful as you do this, as not to tear the aluminum foil. Place in the oven for 10 minutes. Remove from the oven and let cool. Reduce the oven temperature to 325°F."
+  - "Prepare the springform pan so that no water leaks into it while cooking. Place a large 18-inch (46 cm) by 18-inch (46 cm) square of heavy duty aluminum foil on a flat surface. Place the springform pan in the middle of the foil. Gently fold up the sides of the foil around the pan. Make sure to do this gently so that you don't create any holes in the foil. If there are any holes, water will get into the pan and ruin the crust. Press the foil around the edges of the pan. Place a second large square of foil underneath the pan, and repeat, gently folding up the sides of the foil around the pan and pressing the foil against the pan. To be triply safe, repeat with a third layer of heavy duty foil. Gently crimp the top of the foil sheets around the top edge of the pan."
+  - "Preheat oven to 350°F (175°C), with rack in lower third of oven. Pulse the graham crackers in a food processor or blender until finely ground. Put in a large bowl, and stir in the sugar and salt. Use your (clean) hands to stir in the melted butter."
+  - "Put all but 1/4 cup (60 ml) of the graham cracker crumbs in the bottom of the springform pan. (Save the remaining 1/4 cup (60 ml) for if you happen to have any holes that need to be filled in, either while you are making the crust, or after the cake has cooked and you've unmolded it.) Gently press down on the crumbs using your fingers, until the crumbs are a nice even layer at the bottom of the pan, with maybe just a slight rise along the inside edges of the pan. Be careful as you do this, as not to tear the aluminum foil. Place in the oven for 10 minutes. Remove from the oven and let cool. Reduce the oven temperature to 325°F (165°C)."
   - "Cut the cream cheese into chunks and place in the bowl of an electric mixer, with the paddle attachment. Mix on medium speed for 4 minutes until smooth, soft and creamy. Add the sugar, beat for 4 minutes more. Add the salt and vanilla, beating after each addition. Add the eggs, one at a time, beating for one minute after each addition. Add the sour cream, beat until incorporated. Add the heavy cream, beat until incorporated. Remember to scrape down the sides of the mixer bowl, and scrape up any thicker bits of cream cheese that have stuck to the bottom of the mixer that paddle attachment has failed to incorporate."
-  - "Place the foil-wrapped springform pan in a large, high-sided roasting pan. Prepare 2 quarts of boiling water. Pour the cream cheese filling into the springform pan, over the graham cracker bottom layer. Smooth the top with a rubber spatula. Place the roasting pan with the springform pan in it, in the oven, on the lower rack. Carefully pour the hot water into the roasting pan (without touching the hot oven), to create a water bath for the cheesecake, pouring until the water reaches halfway up the side of the springform pan, about 1 1/4 inches. (Alternatively you can add the water before putting the pan in the oven, whichever is easier for you.) Cook at 325°F for 1 1/2 hours."
-  - "Turn off the heat of the oven. Crack open the oven door 1-inch, and let the cake cool in the oven, as the oven cools, for another hour. This gentle cooling will help prevent the cheesecake surface from cracking."
+  - "Place the foil-wrapped springform pan in a large, high-sided roasting pan. Prepare 2 quarts (1.89 L) of boiling water. Pour the cream cheese filling into the springform pan, over the graham cracker bottom layer. Smooth the top with a rubber spatula. Place the roasting pan with the springform pan in it, in the oven, on the lower rack. Carefully pour the hot water into the roasting pan (without touching the hot oven), to create a water bath for the cheesecake, pouring until the water reaches halfway up the side of the springform pan, about 1 1/4 inches (3 cm). (Alternatively you can add the water before putting the pan in the oven, whichever is easier for you.) Cook at 325°F (165°C) for 1 1/2 hours."
+  - "Turn off the heat of the oven. Crack open the oven door 1-inch (3 cm), and let the cake cool in the oven, as the oven cools, for another hour. This gentle cooling will help prevent the cheesecake surface from cracking."
   - "Cover the top of the cheesecake with foil, so that it doesn't actually touch the cheesecake. Chill in the refrigerator for a minimum of 4 hours, or overnight."
   - "Place sour cream in a medium sized bowl, stir in the powdered sugar and vanilla, until smooth. Chill until you are ready to serve the cake. Note that this recipe produces enough sour cream topping for a thick topping and some extra to spoon over individual pieces of cheesecake, if desired. If you would like a thinner layer of topping and no extra, reduce the sour cream topping ingredients in half."
   - "Place raspberries, sugar, and water in a small saucepan. Use a potato masher to mash the raspberries. Heat on medium, whisking, about 5 minutes, until the sauce begins to thicken. Remove from heat. Let cool."
@@ -74,43 +74,43 @@ Beautiful, classic cheesecake, tangy and sweet, with a velvety smooth and rich t
 
 ### Crust
 
-- 2 cups of Graham cracker crumbs
-- 2 Tbsp sugar
+- 2 cups (480 ml) of Graham cracker crumbs
+- 2 Tbsp (30 ml) sugar
 - Pinch salt
-- 5 Tbsp  unsalted butter (if using salted butter, omit the pinch of salt), melted
+- 5 Tbsp (75 ml)  unsalted butter (if using salted butter, omit the pinch of salt), melted
 
 ### Filling
 
-- 2 pounds cream cheese  room temperature
-- 1 1/3 cup granulated sugar
+- 2 pounds (910 g) cream cheese  room temperature
+- 1 1/3 cup (320 ml) granulated sugar
 - Pinch of salt
-- 2 teaspoons vanilla
+- 2 teaspoons (10 ml) vanilla
 - 4 large eggs
-- 2/3 cup sour cream
-- 2/3 cup heavy whipping cream
+- 2/3 cup (160 ml) sour cream
+- 2/3 cup (160 ml) heavy whipping cream
 
 ### Toppings
 
-- 2 cups sour cream
-- 1/3 cup powdered sugar
-- 1 teaspoon vanilla
-- 12 ounces fresh raspberries
-- 1/2 cup granulated sugar
-- 1/2 cup water
+- 2 cups (480 ml) sour cream
+- 1/3 cup (80 ml) powdered sugar
+- 1 teaspoon (5 ml) vanilla
+- 12 ounces (340 g) fresh raspberries
+- 1/2 cup (120 ml) granulated sugar
+- 1/2 cup (120 ml) water
 
 ### Special equipment needed
 
-- 9-inch, 2 3/4-inch high springform pan
-- Heavy-duty, 18-inch wide aluminum foil
+- 9-inch (23 cm), 2 3/4-inch (7 cm) high springform pan
+- Heavy-duty, 18-inch (46 cm) wide aluminum foil
 - A large, high-sided roasting pan
 
 ## Method
 
 ### Prepare the crust
 
-1. Prepare the springform pan so that no water leaks into it while cooking. Place a large 18-inch by 18-inch square of heavy duty aluminum foil on a flat surface. Place the springform pan in the middle of the foil. Gently fold up the sides of the foil around the pan. Make sure to do this gently so that you don't create any holes in the foil. If there are any holes, water will get into the pan and ruin the crust. Press the foil around the edges of the pan. Place a second large square of foil underneath the pan, and repeat, gently folding up the sides of the foil around the pan and pressing the foil against the pan. To be triply safe, repeat with a third layer of heavy duty foil. Gently crimp the top of the foil sheets around the top edge of the pan.
-2. Preheat oven to 350°F, with rack in lower third of oven. Pulse the graham crackers in a food processor or blender until finely ground. Put in a large bowl, and stir in the sugar and salt. Use your (clean) hands to stir in the melted butter.
-3. Put all but 1/4 cup of the graham cracker crumbs in the bottom of the springform pan. (Save the remaining 1/4 cup for if you happen to have any holes that need to be filled in, either while you are making the crust, or after the cake has cooked and you've unmolded it.) Gently press down on the crumbs using your fingers, until the crumbs are a nice even layer at the bottom of the pan, with maybe just a slight rise along the inside edges of the pan. Be careful as you do this, as not to tear the aluminum foil. Place in the oven for 10 minutes. Remove from the oven and let cool. Reduce the oven temperature to 325°F.
+1. Prepare the springform pan so that no water leaks into it while cooking. Place a large 18-inch (46 cm) by 18-inch (46 cm) square of heavy duty aluminum foil on a flat surface. Place the springform pan in the middle of the foil. Gently fold up the sides of the foil around the pan. Make sure to do this gently so that you don't create any holes in the foil. If there are any holes, water will get into the pan and ruin the crust. Press the foil around the edges of the pan. Place a second large square of foil underneath the pan, and repeat, gently folding up the sides of the foil around the pan and pressing the foil against the pan. To be triply safe, repeat with a third layer of heavy duty foil. Gently crimp the top of the foil sheets around the top edge of the pan.
+2. Preheat oven to 350°F (175°C), with rack in lower third of oven. Pulse the graham crackers in a food processor or blender until finely ground. Put in a large bowl, and stir in the sugar and salt. Use your (clean) hands to stir in the melted butter.
+3. Put all but 1/4 cup (60 ml) of the graham cracker crumbs in the bottom of the springform pan. (Save the remaining 1/4 cup (60 ml) for if you happen to have any holes that need to be filled in, either while you are making the crust, or after the cake has cooked and you've unmolded it.) Gently press down on the crumbs using your fingers, until the crumbs are a nice even layer at the bottom of the pan, with maybe just a slight rise along the inside edges of the pan. Be careful as you do this, as not to tear the aluminum foil. Place in the oven for 10 minutes. Remove from the oven and let cool. Reduce the oven temperature to 325°F (165°C).
 
 ### Make the filling
 
@@ -118,8 +118,8 @@ Beautiful, classic cheesecake, tangy and sweet, with a velvety smooth and rich t
 
 ### Cook the cheesecake
 
-1. Place the foil-wrapped springform pan in a large, high-sided roasting pan. Prepare 2 quarts of boiling water. Pour the cream cheese filling into the springform pan, over the graham cracker bottom layer. Smooth the top with a rubber spatula. Place the roasting pan with the springform pan in it, in the oven, on the lower rack. Carefully pour the hot water into the roasting pan (without touching the hot oven), to create a water bath for the cheesecake, pouring until the water reaches halfway up the side of the springform pan, about 1 1/4 inches. (Alternatively you can add the water before putting the pan in the oven, whichever is easier for you.) Cook at 325°F for 1 1/2 hours.
-2. Turn off the heat of the oven. Crack open the oven door 1-inch, and let the cake cool in the oven, as the oven cools, for another hour. This gentle cooling will help prevent the cheesecake surface from cracking.
+1. Place the foil-wrapped springform pan in a large, high-sided roasting pan. Prepare 2 quarts (1.89 L) of boiling water. Pour the cream cheese filling into the springform pan, over the graham cracker bottom layer. Smooth the top with a rubber spatula. Place the roasting pan with the springform pan in it, in the oven, on the lower rack. Carefully pour the hot water into the roasting pan (without touching the hot oven), to create a water bath for the cheesecake, pouring until the water reaches halfway up the side of the springform pan, about 1 1/4 inches (3 cm). (Alternatively you can add the water before putting the pan in the oven, whichever is easier for you.) Cook at 325°F (165°C) for 1 1/2 hours.
+2. Turn off the heat of the oven. Crack open the oven door 1-inch (3 cm), and let the cake cool in the oven, as the oven cools, for another hour. This gentle cooling will help prevent the cheesecake surface from cracking.
 3. Cover the top of the cheesecake with foil, so that it doesn't actually touch the cheesecake. Chill in the refrigerator for a minimum of 4 hours, or overnight.
 
 ### Prepare sour cream topping

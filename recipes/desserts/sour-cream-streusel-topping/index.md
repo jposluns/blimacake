@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 ounces 62% Cacao Semisweet Chocolate"
-  - "½ cup brown sugar"
-  - "¼ cup granulated sugar"
-  - "1 teaspoon cinnamon"
-  - "1 cup toasted walnuts"
+  - "2 ounces (55 g) 62% Cacao Semisweet Chocolate"
+  - "½ cup (120 ml) brown sugar"
+  - "¼ cup (60 ml) granulated sugar"
+  - "1 teaspoon (5 ml) cinnamon"
+  - "1 cup (240 ml) toasted walnuts"
 steps:
-  - "Prepare the streusel mixture. Melt the 2 ounces of chocolate in the top of a double boiler or in a bowl placed over a pan of simmering water. Stir until melted. Mix in the chopped, toasted walnuts until coated. Add in the sugars and the cinnamon."
+  - "Prepare the streusel mixture. Melt the 2 ounces (55 g) of chocolate in the top of a double boiler or in a bowl placed over a pan of simmering water. Stir until melted. Mix in the chopped, toasted walnuts until coated. Add in the sugars and the cinnamon."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone streusel extracted (a \"fork\") from Sour Cream Streusel Coffee Cake; the streusel also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -39,12 +39,12 @@ verification:
 
 ## Ingredients
 
-- 2 ounces 62% Cacao Semisweet Chocolate
-- ½ cup brown sugar
-- ¼ cup granulated sugar
-- 1 teaspoon cinnamon
-- 1 cup toasted walnuts
+- 2 ounces (55 g) 62% Cacao Semisweet Chocolate
+- ½ cup (120 ml) brown sugar
+- ¼ cup (60 ml) granulated sugar
+- 1 teaspoon (5 ml) cinnamon
+- 1 cup (240 ml) toasted walnuts
 
 ## Method
 
-1. Prepare the streusel mixture. Melt the 2 ounces of chocolate in the top of a double boiler or in a bowl placed over a pan of simmering water. Stir until melted. Mix in the chopped, toasted walnuts until coated. Add in the sugars and the cinnamon.
+1. Prepare the streusel mixture. Melt the 2 ounces (55 g) of chocolate in the top of a double boiler or in a bowl placed over a pan of simmering water. Stir until melted. Mix in the chopped, toasted walnuts until coated. Add in the sugars and the cinnamon.

@@ -14,10 +14,10 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "3 egg yolks"
-  - "1/2 cup sugar"
+  - "1/2 cup (120 ml) sugar"
   - "zest from 1 lemon"
-  - "1/4 cup lemon juice"
-  - "1/4 cup butter"
+  - "1/4 cup (60 ml) lemon juice"
+  - "1/4 cup (60 ml) butter"
 steps:
   - "In a saucepan whisk together the egg yolks, sugar, lemon juice and lemon zest."
   - "Then on low-medium heat, cook the lemon mixture until it lightly boils then thickens. And make sure to stir it constantly. This step should only take about 5 – 8 minutes."
@@ -42,10 +42,10 @@ verification:
 ## Ingredients
 
 - 3 egg yolks
-- 1/2 cup sugar
+- 1/2 cup (120 ml) sugar
 - zest from 1 lemon
-- 1/4 cup lemon juice
-- 1/4 cup butter
+- 1/4 cup (60 ml) lemon juice
+- 1/4 cup (60 ml) butter
 
 ## Method
 

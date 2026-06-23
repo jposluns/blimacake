@@ -13,19 +13,19 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 pound unsalted butter"
-  - "1 1/2 pounds semisweet chocolate, chopped"
-  - "1 cup all-purpose flour"
-  - "1 tablespoon baking powder"
-  - "1 teaspoon salt"
+  - "1 pound (450 g) unsalted butter"
+  - "1 1/2 pounds (680 g) semisweet chocolate, chopped"
+  - "1 cup (240 ml) all-purpose flour"
+  - "1 tablespoon (15 ml) baking powder"
+  - "1 teaspoon (5 ml) salt"
   - "6 large eggs"
-  - "2 1/2 cups sugar"
-  - "2 tablespoons pure vanilla extract"
-  - "2 tablespoons strong-brewed espresso"
-  - "6 ounces semisweet chocolate chips (1 cup)"
-  - "1 cup walnut halves, lightly toasted and coarsely chopped (optional)"
+  - "2 1/2 cups (600 ml) sugar"
+  - "2 tablespoons (30 ml) pure vanilla extract"
+  - "2 tablespoons (30 ml) strong-brewed espresso"
+  - "6 ounces (170 g) semisweet chocolate chips (1 cup)"
+  - "1 cup (240 ml) walnut halves, lightly toasted and coarsely chopped (optional)"
 steps:
-  - "Preheat the oven to 350°. Spray a 9-by-13-inch glass or ceramic baking dish with cooking spray. In a double boiler, melt the butter with the chopped chocolate over low heat. In a small bowl, whisk the flour with the baking powder and salt."
+  - "Preheat the oven to 350° (175°C). Spray a 9-by-13-inch (33 cm) glass or ceramic baking dish with cooking spray. In a double boiler, melt the butter with the chopped chocolate over low heat. In a small bowl, whisk the flour with the baking powder and salt."
   - "In a large bowl, using a handheld mixer, beat the eggs with the sugar at medium-high speed until pale and thick, 4 minutes. Beat in the vanilla and espresso. Add the flour mixture and beat until just incorporated. Beat in the melted chocolate at medium speed. Using a spoon, stir in the chocolate chips and walnuts."
   - "Scrape the batter into the prepared baking dish. Bake in the center of the oven for about 1 hour, until the top is shiny and lightly cracked, the edges are set and the center is still a bit jiggly. Transfer the dish to a rack and let cool completely. Cut the brownie into 12 large rectangles and serve."
 images:
@@ -57,21 +57,21 @@ The only thing I did different..I changed the semisweet chocolate to Bittersweet
 
 ## Ingredients
 
-- 1 pound unsalted butter
-- 1 1/2 pounds semisweet chocolate, chopped
-- 1 cup all-purpose flour
-- 1 tablespoon baking powder
-- 1 teaspoon salt
+- 1 pound (450 g) unsalted butter
+- 1 1/2 pounds (680 g) semisweet chocolate, chopped
+- 1 cup (240 ml) all-purpose flour
+- 1 tablespoon (15 ml) baking powder
+- 1 teaspoon (5 ml) salt
 - 6 large eggs
-- 2 1/2 cups sugar
-- 2 tablespoons pure vanilla extract
-- 2 tablespoons strong-brewed espresso
-- 6 ounces semisweet chocolate chips (1 cup)
-- 1 cup walnut halves, lightly toasted and coarsely chopped (optional)
+- 2 1/2 cups (600 ml) sugar
+- 2 tablespoons (30 ml) pure vanilla extract
+- 2 tablespoons (30 ml) strong-brewed espresso
+- 6 ounces (170 g) semisweet chocolate chips (1 cup)
+- 1 cup (240 ml) walnut halves, lightly toasted and coarsely chopped (optional)
 
 ## Method
 
-1. Preheat the oven to 350°. Spray a 9-by-13-inch glass or ceramic baking dish with cooking spray. In a double boiler, melt the butter with the chopped chocolate over low heat. In a small bowl, whisk the flour with the baking powder and salt.
+1. Preheat the oven to 350° (175°C). Spray a 9-by-13-inch (33 cm) glass or ceramic baking dish with cooking spray. In a double boiler, melt the butter with the chopped chocolate over low heat. In a small bowl, whisk the flour with the baking powder and salt.
 2. In a large bowl, using a handheld mixer, beat the eggs with the sugar at medium-high speed until pale and thick, 4 minutes. Beat in the vanilla and espresso. Add the flour mixture and beat until just incorporated. Beat in the melted chocolate at medium speed. Using a spoon, stir in the chocolate chips and walnuts.
 3. Scrape the batter into the prepared baking dish. Bake in the center of the oven for about 1 hour, until the top is shiny and lightly cracked, the edges are set and the center is still a bit jiggly. Transfer the dish to a rack and let cool completely. Cut the brownie into 12 large rectangles and serve.
 

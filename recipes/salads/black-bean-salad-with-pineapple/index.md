@@ -14,19 +14,19 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "1 can black beans, drained,"
-  - "2 cups, steamed corn, or 1 can drained"
+  - "2 cups (480 ml), steamed corn, or 1 can drained"
   - "2 Roma tomatoes, diced"
-  - "1/4 cup diced red bell pepper"
-  - "1/4 cup diced red onion"
-  - "1/4 cup diced green onions"
-  - "1/4 cup diced pineapple"
-  - "1 tablespoon chopped cilantro leaves"
+  - "1/4 cup (60 ml) diced red bell pepper"
+  - "1/4 cup (60 ml) diced red onion"
+  - "1/4 cup (60 ml) diced green onions"
+  - "1/4 cup (60 ml) diced pineapple"
+  - "1 tablespoon (15 ml) chopped cilantro leaves"
   - "1 jalapeno, seeded and minced"
-  - "3 tablespoons sherry vinegar"
+  - "3 tablespoons (45 ml) sherry vinegar"
   - "Juice of 1/2 lime ( didnt have lime, used lemon)"
-  - "3 tablespoons honey"
-  - "1 tablespoons salt"
-  - "1/2 teaspoon black pepper"
+  - "3 tablespoons (45 ml) honey"
+  - "1 tablespoons (15 ml) salt"
+  - "1/2 teaspoon (2.5 ml) black pepper"
 steps:
   - "Mix all ingredients in a bowl and refrigerate for 1 hour"
 images:
@@ -55,19 +55,19 @@ very healthy and very yummy!
 ## Ingredients
 
 - 1 can black beans, drained,
-- 2 cups, steamed corn, or 1 can drained
+- 2 cups (480 ml), steamed corn, or 1 can drained
 - 2 Roma tomatoes, diced
-- 1/4 cup diced red bell pepper
-- 1/4 cup diced red onion
-- 1/4 cup diced green onions
-- 1/4 cup diced pineapple
-- 1 tablespoon chopped cilantro leaves
+- 1/4 cup (60 ml) diced red bell pepper
+- 1/4 cup (60 ml) diced red onion
+- 1/4 cup (60 ml) diced green onions
+- 1/4 cup (60 ml) diced pineapple
+- 1 tablespoon (15 ml) chopped cilantro leaves
 - 1 jalapeno, seeded and minced
-- 3 tablespoons sherry vinegar
+- 3 tablespoons (45 ml) sherry vinegar
 - Juice of 1/2 lime ( didnt have lime, used lemon)
-- 3 tablespoons honey
-- 1 tablespoons salt
-- 1/2 teaspoon black pepper
+- 3 tablespoons (45 ml) honey
+- 1 tablespoons (15 ml) salt
+- 1/2 teaspoon (2.5 ml) black pepper
 
 ## Method
 

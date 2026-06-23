@@ -13,12 +13,12 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup frozen orange juice concentrate, thawed"
-  - "1 Tbs. unsalted butter, melted"
-  - "2 Tbs. dark rum"
-  - "1 cup confectioners' sugar, divided"
+  - "1/2 cup (120 ml) frozen orange juice concentrate, thawed"
+  - "1 Tbs. (15 ml) unsalted butter, melted"
+  - "2 Tbs. (30 ml) dark rum"
+  - "1 cup (240 ml) confectioners' sugar, divided"
 steps:
-  - "To make the syrup and glaze -- While the cake bakes, whisk together in a small bowl the orange juice concentrate, butter, rum, and 1/2 cup of the confectioners' sugar. When the cake is done, set the pan on a rack to cool for 5 min. With a thin skewer, poke the cake all the way through to the bottom of the pan in about 100 places. Pour 1/3 cup of the syrup over the cake and let stand for 1 hour before removing the cake from the pan. (At this point you can wrap the cake in plastic and hold for up to 3 days at room temperature; in fact, the flavor only improves.) Cover the remaining syrup with plastic and store at room temperature."
+  - "To make the syrup and glaze -- While the cake bakes, whisk together in a small bowl the orange juice concentrate, butter, rum, and 1/2 cup (120 ml) of the confectioners' sugar. When the cake is done, set the pan on a rack to cool for 5 min. With a thin skewer, poke the cake all the way through to the bottom of the pan in about 100 places. Pour 1/3 cup (80 ml) of the syrup over the cake and let stand for 1 hour before removing the cake from the pan. (At this point you can wrap the cake in plastic and hold for up to 3 days at room temperature; in fact, the flavor only improves.) Cover the remaining syrup with plastic and store at room temperature."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone syrup & glaze extracted (a \"fork\") from Orange-Soaked Bundt Cake; the syrup & glaze also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -38,11 +38,11 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup frozen orange juice concentrate, thawed
-- 1 Tbs. unsalted butter, melted
-- 2 Tbs. dark rum
-- 1 cup confectioners' sugar, divided
+- 1/2 cup (120 ml) frozen orange juice concentrate, thawed
+- 1 Tbs. (15 ml) unsalted butter, melted
+- 2 Tbs. (30 ml) dark rum
+- 1 cup (240 ml) confectioners' sugar, divided
 
 ## Method
 
-1. To make the syrup and glaze -- While the cake bakes, whisk together in a small bowl the orange juice concentrate, butter, rum, and 1/2 cup of the confectioners' sugar. When the cake is done, set the pan on a rack to cool for 5 min. With a thin skewer, poke the cake all the way through to the bottom of the pan in about 100 places. Pour 1/3 cup of the syrup over the cake and let stand for 1 hour before removing the cake from the pan. (At this point you can wrap the cake in plastic and hold for up to 3 days at room temperature; in fact, the flavor only improves.) Cover the remaining syrup with plastic and store at room temperature.
+1. To make the syrup and glaze -- While the cake bakes, whisk together in a small bowl the orange juice concentrate, butter, rum, and 1/2 cup (120 ml) of the confectioners' sugar. When the cake is done, set the pan on a rack to cool for 5 min. With a thin skewer, poke the cake all the way through to the bottom of the pan in about 100 places. Pour 1/3 cup (80 ml) of the syrup over the cake and let stand for 1 hour before removing the cake from the pan. (At this point you can wrap the cake in plastic and hold for up to 3 days at room temperature; in fact, the flavor only improves.) Cover the remaining syrup with plastic and store at room temperature.

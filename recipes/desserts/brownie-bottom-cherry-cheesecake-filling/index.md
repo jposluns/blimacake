@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 8-ounce packages cream cheese, softened"
-  - "1 cup cherry preserves"
-  - "1⁄2 teaspoon almond extract"
+  - "2 8-ounce (225 g) packages cream cheese, softened"
+  - "1 cup (240 ml) cherry preserves"
+  - "1⁄2 teaspoon (2.5 ml) almond extract"
   - "2 large eggs, lightly beaten"
 steps:
   - "In a large bowl, beat cream cheese with an electric mixer on medium speed just until smooth. Add cherry preserves, almond extract, Beat on medium speed just until combined. Using a spatula or wooden spoon, stir in the remaining two lightly beaten eggs (do not overmix)."
@@ -38,9 +38,9 @@ verification:
 
 ## Ingredients
 
-- 2 8-ounce packages cream cheese, softened
-- 1 cup cherry preserves
-- 1⁄2 teaspoon almond extract
+- 2 8-ounce (225 g) packages cream cheese, softened
+- 1 cup (240 ml) cherry preserves
+- 1⁄2 teaspoon (2.5 ml) almond extract
 - 2 large eggs, lightly beaten
 
 ## Method

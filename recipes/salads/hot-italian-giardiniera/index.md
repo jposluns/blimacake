@@ -19,18 +19,18 @@ ingredients:
   - "1 celery stalk, diced"
   - "1 medium carrot, diced"
   - "1 small onion, chopped"
-  - "1/2 cup fresh cauliflower florets"
-  - "1/2 cup salt"
+  - "1/2 cup (120 ml) fresh cauliflower florets"
+  - "1/2 cup (120 ml) salt"
   - "water to cover"
   - "2 cloves garlic, finely chopped"
-  - "1 tablespoon dried oregano"
-  - "1 teaspoon red pepper flakes"
-  - "1/2 teaspoon black pepper"
+  - "1 tablespoon (15 ml) dried oregano"
+  - "1 teaspoon (5 ml) red pepper flakes"
+  - "1/2 teaspoon (2.5 ml) black pepper"
   - "1  jar pimento-stuffed"
   - "1 small jar of black olives or a mix of your favorites"
   - "green olives, chopped"
-  - "1 cup white vinegar"
-  - "1 cup veg oil"
+  - "1 cup (240 ml) white vinegar"
+  - "1 cup (240 ml) veg oil"
 steps:
   - "Place into a bowl the green and red peppers, jalapenos, celery, carrots, onion, and cauliflower. Stir in salt, and fill with enough cold water to cover. Place plastic wrap or aluminum foil over the bowl, and refrigerate overnight."
   - "The next day, drain salty water, and rinse vegetables. In a bowl, mix together garlic, oregano, red pepper flakes, black pepper, and olives. Pour in vinegar and oil, and mix well. Combine with vegetable mixture, cover, and refrigerate for 2 days before using"
@@ -63,18 +63,18 @@ verification:
 - 1 celery stalk, diced
 - 1 medium carrot, diced
 - 1 small onion, chopped
-- 1/2 cup fresh cauliflower florets
-- 1/2 cup salt
+- 1/2 cup (120 ml) fresh cauliflower florets
+- 1/2 cup (120 ml) salt
 - water to cover
 - 2 cloves garlic, finely chopped
-- 1 tablespoon dried oregano
-- 1 teaspoon red pepper flakes
-- 1/2 teaspoon black pepper
+- 1 tablespoon (15 ml) dried oregano
+- 1 teaspoon (5 ml) red pepper flakes
+- 1/2 teaspoon (2.5 ml) black pepper
 - 1  jar pimento-stuffed
 - 1 small jar of black olives or a mix of your favorites
 - green olives, chopped
-- 1 cup white vinegar
-- 1 cup veg oil
+- 1 cup (240 ml) white vinegar
+- 1 cup (240 ml) veg oil
 
 > Note: the olive ingredients above are garbled in the original post and have
 > been preserved exactly as published; see frontmatter `notes`.

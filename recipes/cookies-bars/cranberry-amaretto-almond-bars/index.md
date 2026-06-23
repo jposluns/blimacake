@@ -13,28 +13,28 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 sticks or 1 cup unsalted butter"
-  - "1 cup sugar"
-  - "1 tsp cinnamon"
-  - "1 tsp almond extract"
+  - "2 sticks (225 g) or 1 cup (240 ml) unsalted butter"
+  - "1 cup (240 ml) sugar"
+  - "1 tsp (5 ml) cinnamon"
+  - "1 tsp (5 ml) almond extract"
   - "1 x egg yolk"
-  - "1/4 cup Amaretto"
-  - "2 cups all purpose flour"
-  - "2 cups cranberries"
-  - "1/2 cup Amaretto"
-  - "1/2 cup sugar"
+  - "1/4 cup (60 ml) Amaretto"
+  - "2 cups (480 ml) all purpose flour"
+  - "2 cups (480 ml) cranberries"
+  - "1/2 cup (120 ml) Amaretto"
+  - "1/2 cup (120 ml) sugar"
   - "1 x juice of an orange"
-  - "1/2 cup dried cranberries"
-  - "3 tbsp Amaretto"
-  - "2 cups slivered almonds, slightly crushed"
-  - "1 cup flaked coconut"
-  - "1 tsp cinnamon"
-  - "1/2 cup brown sugar"
-  - "1 cup icing sugar"
-  - "1 tbsp boiling water"
-  - "1 tbsp lemon juice"
-  - "1 tbsp butter"
-  - "1/2 tsp almond extract"
+  - "1/2 cup (120 ml) dried cranberries"
+  - "3 tbsp (45 ml) Amaretto"
+  - "2 cups (480 ml) slivered almonds, slightly crushed"
+  - "1 cup (240 ml) flaked coconut"
+  - "1 tsp (5 ml) cinnamon"
+  - "1/2 cup (120 ml) brown sugar"
+  - "1 cup (240 ml) icing sugar"
+  - "1 tbsp (15 ml) boiling water"
+  - "1 tbsp (15 ml) lemon juice"
+  - "1 tbsp (15 ml) butter"
+  - "1/2 tsp (2.5 ml) almond extract"
 steps:
   - "Preheat oven to 325º F."
   - "Cream the butter in a large bowl with an electric mixer."
@@ -85,28 +85,28 @@ These pretty bars are the perfect combination of sweet and tart. The mixture of 
 
 ## Ingredients
 
-- 2 sticks or 1 cup unsalted butter
-- 1 cup sugar
-- 1 tsp cinnamon
-- 1 tsp almond extract
+- 2 sticks (225 g) or 1 cup (240 ml) unsalted butter
+- 1 cup (240 ml) sugar
+- 1 tsp (5 ml) cinnamon
+- 1 tsp (5 ml) almond extract
 - 1 x egg yolk
-- 1/4 cup Amaretto
-- 2 cups all purpose flour
-- 2 cups cranberries
-- 1/2 cup Amaretto
-- 1/2 cup sugar
+- 1/4 cup (60 ml) Amaretto
+- 2 cups (480 ml) all purpose flour
+- 2 cups (480 ml) cranberries
+- 1/2 cup (120 ml) Amaretto
+- 1/2 cup (120 ml) sugar
 - 1 x juice of an orange
-- 1/2 cup dried cranberries
-- 3 tbsp Amaretto
-- 2 cups slivered almonds, slightly crushed
-- 1 cup flaked coconut
-- 1 tsp cinnamon
-- 1/2 cup brown sugar
-- 1 cup icing sugar
-- 1 tbsp boiling water
-- 1 tbsp lemon juice
-- 1 tbsp butter
-- 1/2 tsp almond extract
+- 1/2 cup (120 ml) dried cranberries
+- 3 tbsp (45 ml) Amaretto
+- 2 cups (480 ml) slivered almonds, slightly crushed
+- 1 cup (240 ml) flaked coconut
+- 1 tsp (5 ml) cinnamon
+- 1/2 cup (120 ml) brown sugar
+- 1 cup (240 ml) icing sugar
+- 1 tbsp (15 ml) boiling water
+- 1 tbsp (15 ml) lemon juice
+- 1 tbsp (15 ml) butter
+- 1/2 tsp (2.5 ml) almond extract
 
 ## Method
 

@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 1/2 tablespoons oyster sauce"
-  - "1 1/2 teaspoons sesame oil"
-  - "1 teaspoon ginger juice mixed with 2 teaspoons Shao-Hsing wine, or sherry"
-  - "1 teaspoon dark soy sauce"
-  - "1 1/2 teaspoons sugar"
-  - "1/2 teaspoon salt"
-  - "1/8 teaspoon white pepper"
-  - "2 teaspoons cornstarch"
+  - "1 1/2 tablespoons (20 ml) oyster sauce"
+  - "1 1/2 teaspoons (7.5 ml) sesame oil"
+  - "1 teaspoon (5 ml) ginger juice mixed with 2 teaspoons (10 ml) Shao-Hsing wine, or sherry"
+  - "1 teaspoon (5 ml) dark soy sauce"
+  - "1 1/2 teaspoons (7.5 ml) sugar"
+  - "1/2 teaspoon (2.5 ml) salt"
+  - "1/8 teaspoon (0.5 ml) white pepper"
+  - "2 teaspoons (10 ml) cornstarch"
 steps:
   - "In a large bowl, mix marinade ingredients. Add beef, allow to rest at least 30 minutes."
 images: []
@@ -42,14 +42,14 @@ verification:
 
 ## Ingredients
 
-- 1 1/2 tablespoons oyster sauce
-- 1 1/2 teaspoons sesame oil
-- 1 teaspoon ginger juice mixed with 2 teaspoons Shao-Hsing wine, or sherry
-- 1 teaspoon dark soy sauce
-- 1 1/2 teaspoons sugar
-- 1/2 teaspoon salt
-- 1/8 teaspoon white pepper
-- 2 teaspoons cornstarch
+- 1 1/2 tablespoons (20 ml) oyster sauce
+- 1 1/2 teaspoons (7.5 ml) sesame oil
+- 1 teaspoon (5 ml) ginger juice mixed with 2 teaspoons (10 ml) Shao-Hsing wine, or sherry
+- 1 teaspoon (5 ml) dark soy sauce
+- 1 1/2 teaspoons (7.5 ml) sugar
+- 1/2 teaspoon (2.5 ml) salt
+- 1/8 teaspoon (0.5 ml) white pepper
+- 2 teaspoons (10 ml) cornstarch
 
 ## Method
 

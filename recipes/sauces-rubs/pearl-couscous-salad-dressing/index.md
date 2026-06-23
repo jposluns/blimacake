@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/4 cup Olive Oil"
-  - "1 tbsp Spicy Brown Mustard"
-  - "1 tbsp Dijon mustard"
-  - "2 tbsp Lemon's Juice"
-  - "2 tbsp Fresh orange juice"
-  - "2 tbsp Honey"
-  - "2 tbsp Apple Cider Vinegar"
-  - "1 tsp Garlic crushed"
+  - "1/4 cup (60 ml) Olive Oil"
+  - "1 tbsp (15 ml) Spicy Brown Mustard"
+  - "1 tbsp (15 ml) Dijon mustard"
+  - "2 tbsp (30 ml) Lemon's Juice"
+  - "2 tbsp (30 ml) Fresh orange juice"
+  - "2 tbsp (30 ml) Honey"
+  - "2 tbsp (30 ml) Apple Cider Vinegar"
+  - "1 tsp (5 ml) Garlic crushed"
   - "Salt & Pepper to taste"
 steps:
   - "Combine all the ingredients of the dressing. Shake or stir well. Save extras in an airtight container or jar in the fridge if there are any, Taste and adjust if needed."
@@ -43,14 +43,14 @@ verification:
 
 ## Ingredients
 
-- 1/4 cup Olive Oil
-- 1 tbsp Spicy Brown Mustard
-- 1 tbsp Dijon mustard
-- 2 tbsp Lemon's Juice
-- 2 tbsp Fresh orange juice
-- 2 tbsp Honey
-- 2 tbsp Apple Cider Vinegar
-- 1 tsp Garlic crushed
+- 1/4 cup (60 ml) Olive Oil
+- 1 tbsp (15 ml) Spicy Brown Mustard
+- 1 tbsp (15 ml) Dijon mustard
+- 2 tbsp (30 ml) Lemon's Juice
+- 2 tbsp (30 ml) Fresh orange juice
+- 2 tbsp (30 ml) Honey
+- 2 tbsp (30 ml) Apple Cider Vinegar
+- 1 tsp (5 ml) Garlic crushed
 - Salt & Pepper to taste
 
 ## Method

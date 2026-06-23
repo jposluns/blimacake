@@ -15,10 +15,10 @@ total_time: ""
 ingredients:
   - "Zest and juice of 1 lemon"
   - "6garlic cloves, crushed"
-  - "½cup extra-virgin olive oil"
-  - "1Tbsp. cracked black pepper"
-  - "1¼ tsp.  kosher salt"
-  - "2tsp. dried oregano"
+  - "½cup (120 ml) extra-virgin olive oil"
+  - "1Tbsp. (15 ml) cracked black pepper"
+  - "1¼ tsp. (6 ml)  kosher salt"
+  - "2tsp. (10 ml) dried oregano"
 steps:
   - "Whisk lemon zest and juice, garlic, oil, black pepper, salt, and oregano in a large bowl to combine. Add wings and toss to coat. Cover and chill at least 2 hours and up to 12 hours."
 images: []
@@ -42,10 +42,10 @@ verification:
 
 - Zest and juice of 1 lemon
 - 6garlic cloves, crushed
-- ½cup extra-virgin olive oil
-- 1Tbsp. cracked black pepper
-- 1¼ tsp.  kosher salt
-- 2tsp. dried oregano
+- ½cup (120 ml) extra-virgin olive oil
+- 1Tbsp. (15 ml) cracked black pepper
+- 1¼ tsp. (6 ml)  kosher salt
+- 2tsp. (10 ml) dried oregano
 
 ## Method
 

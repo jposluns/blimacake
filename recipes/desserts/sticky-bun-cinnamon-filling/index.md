@@ -13,10 +13,10 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup unsalted butter, room temperature"
-  - "1 cup brown sugar"
-  - "1 tbsp cinnamon"
-  - "1 cup pecans or walnuts"
+  - "1 cup (240 ml) unsalted butter, room temperature"
+  - "1 cup (240 ml) brown sugar"
+  - "1 tbsp (15 ml) cinnamon"
+  - "1 cup (240 ml) pecans or walnuts"
 steps:
   - "Combine butter, sugar and cinnamon . Chop pecans and add to mixture."
 images: []
@@ -38,10 +38,10 @@ verification:
 
 ## Ingredients
 
-- 1 cup unsalted butter, room temperature
-- 1 cup brown sugar
-- 1 tbsp cinnamon
-- 1 cup pecans or walnuts
+- 1 cup (240 ml) unsalted butter, room temperature
+- 1 cup (240 ml) brown sugar
+- 1 tbsp (15 ml) cinnamon
+- 1 cup (240 ml) pecans or walnuts
 
 ## Method
 

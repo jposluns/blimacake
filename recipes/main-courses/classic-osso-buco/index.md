@@ -14,9 +14,9 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "4 pounds (1.8 kg) veal shanks, cut in 1 1/2-inch ( 4 cm) slices"
-  - "1/4 cup (30 g/1 oz) flour"
+  - "1/4 cup (30 g/1 oz (30 g)) flour"
   - "salt and pepper"
-  - "4 tablespoons olive oil"
+  - "4 tablespoons (60 ml) olive oil"
   - "2 onions, chopped"
   - "1 carrot, chopped"
   - "1/2 bottle (375 ml) dry white wine"
@@ -28,7 +28,7 @@ ingredients:
   - "bunch of flat-leaf parsley"
   - "grated zest of 2 lemons"
 steps:
-  - "Heat the oven to 350°F (176°F/Gas 4). Put the flour on a plate, add generous amounts of salt and pepper, and coat the veal slices, with flour, patting to remove the excess. Heat the oil in a sauté pan or frying pan big enough for all the veal slices to touch the bottom. Add half the slices and brown them over quite high heat, 2 to 3 minutes. Turn them, brown the other side and remove them to a plate. Brown the remaining slices and remove them also."
+  - "Heat the oven to 350°F (175°C) (176°F (80°C)/Gas 4). Put the flour on a plate, add generous amounts of salt and pepper, and coat the veal slices, with flour, patting to remove the excess. Heat the oil in a sauté pan or frying pan big enough for all the veal slices to touch the bottom. Add half the slices and brown them over quite high heat, 2 to 3 minutes. Turn them, brown the other side and remove them to a plate. Brown the remaining slices and remove them also."
   - "Lower the heat to medium, add the onion and carrot and sauté until golden, 5 to 7 minutes. Pour in the wine and boil until reduced by half, stirring to dissolve the pan juices. Stir in the tomatoes, garlic, lemon zest, stock, salt, and pepper. Immerse the veal slices in this sauce — the liquid should come at least halfway up the sides. Cover the pan and bring it to a boil."
   - "Braise the shanks in the oven until the meat is very tender and falling from the bone, 1 1/2 to 2 hours. Stir from time to time, gently turning the slices, and if the pan seems dry, add more stock. At the end of cooking, taste and adjust seasoning of the sauce. Osso buco can be cooked ahead and stored up to 3 days in the refrigerator, or frozen. Keep it in the pan ready to be reheated on top of the stove."
   - "For the gremolata, chop the garlic; pull parsley leaves from the stems, and chop the leaves together with the garlic. Stir in the grated lemon zest and pile the gremolata in a bowl. It can be served separately from the osso buco, for guests to help themselves, or sprinkled on the dish just before it goes to the table"
@@ -52,9 +52,9 @@ verification:
 ## Ingredients
 
 - 4 pounds (1.8 kg) veal shanks, cut in 1 1/2-inch ( 4 cm) slices
-- 1/4 cup (30 g/1 oz) flour
+- 1/4 cup (30 g/1 oz (30 g)) flour
 - salt and pepper
-- 4 tablespoons olive oil
+- 4 tablespoons (60 ml) olive oil
 - 2 onions, chopped
 - 1 carrot, chopped
 - 1/2 bottle (375 ml) dry white wine
@@ -68,7 +68,7 @@ verification:
 
 ## Method
 
-1. Heat the oven to 350°F (176°F/Gas 4). Put the flour on a plate, add generous amounts of salt and pepper, and coat the veal slices, with flour, patting to remove the excess. Heat the oil in a sauté pan or frying pan big enough for all the veal slices to touch the bottom. Add half the slices and brown them over quite high heat, 2 to 3 minutes. Turn them, brown the other side and remove them to a plate. Brown the remaining slices and remove them also.
+1. Heat the oven to 350°F (175°C) (176°F (80°C)/Gas 4). Put the flour on a plate, add generous amounts of salt and pepper, and coat the veal slices, with flour, patting to remove the excess. Heat the oil in a sauté pan or frying pan big enough for all the veal slices to touch the bottom. Add half the slices and brown them over quite high heat, 2 to 3 minutes. Turn them, brown the other side and remove them to a plate. Brown the remaining slices and remove them also.
 2. Lower the heat to medium, add the onion and carrot and sauté until golden, 5 to 7 minutes. Pour in the wine and boil until reduced by half, stirring to dissolve the pan juices. Stir in the tomatoes, garlic, lemon zest, stock, salt, and pepper. Immerse the veal slices in this sauce — the liquid should come at least halfway up the sides. Cover the pan and bring it to a boil.
 3. Braise the shanks in the oven until the meat is very tender and falling from the bone, 1 1/2 to 2 hours. Stir from time to time, gently turning the slices, and if the pan seems dry, add more stock. At the end of cooking, taste and adjust seasoning of the sauce. Osso buco can be cooked ahead and stored up to 3 days in the refrigerator, or frozen. Keep it in the pan ready to be reheated on top of the stove.
 4. For the gremolata, chop the garlic; pull parsley leaves from the stems, and chop the leaves together with the garlic. Stir in the grated lemon zest and pile the gremolata in a bowl. It can be served separately from the osso buco, for guests to help themselves, or sprinkled on the dish just before it goes to the table

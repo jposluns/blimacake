@@ -14,15 +14,15 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "8 tbsp. (1 stick) unsalted butter (room temperature)"
-  - "3/4 cup sugar"
+  - "3/4 cup (180 ml) sugar"
   - "7 large eggs, separated"
-  - "8 ounces semisweet chocolate, melted and cooled"
+  - "8 ounces (225 g) semisweet chocolate, melted and cooled"
   - "Pinch salt"
-  - "1/4 cup seedless raspberry preserves"
-  - "1 cup whipping cream"
-  - "3 tbsp. sugar"
+  - "1/4 cup (60 ml) seedless raspberry preserves"
+  - "1 cup (240 ml) whipping cream"
+  - "3 tbsp. (45 ml) sugar"
 steps:
-  - "Set rack at middle level of oven; preheat to 350°F."
+  - "Set rack at middle level of oven; preheat to 350°F (175°C)."
   - "Beat butter and sugar until light, with a hand mixer at medium speed, or in a heavy-duty mixer using paddle attachment, about 3 to 5 minutes."
   - "Add yolks one at a time, beating until smooth after each addition. Beat in chocolate."
   - "In a clean, dry bowl, beat egg whites with salt until soft peaks form. Stir about a third of whites into batter, then, using a rubber spatula, gently fold in remaining whites."
@@ -52,17 +52,17 @@ One 9-inch springform pan, buttered; line bottom with a disk of parchment paper
 ## Ingredients
 
 - 8 tbsp. (1 stick) unsalted butter (room temperature)
-- 3/4 cup sugar
+- 3/4 cup (180 ml) sugar
 - 7 large eggs, separated
-- 8 ounces semisweet chocolate, melted and cooled
+- 8 ounces (225 g) semisweet chocolate, melted and cooled
 - Pinch salt
-- 1/4 cup seedless raspberry preserves
-- 1 cup whipping cream
-- 3 tbsp. sugar
+- 1/4 cup (60 ml) seedless raspberry preserves
+- 1 cup (240 ml) whipping cream
+- 3 tbsp. (45 ml) sugar
 
 ## Method
 
-1. Set rack at middle level of oven; preheat to 350°F.
+1. Set rack at middle level of oven; preheat to 350°F (175°C).
 2. Beat butter and sugar until light, with a hand mixer at medium speed, or in a heavy-duty mixer using paddle attachment, about 3 to 5 minutes.
 3. Add yolks one at a time, beating until smooth after each addition. Beat in chocolate.
 4. In a clean, dry bowl, beat egg whites with salt until soft peaks form. Stir about a third of whites into batter, then, using a rubber spatula, gently fold in remaining whites.

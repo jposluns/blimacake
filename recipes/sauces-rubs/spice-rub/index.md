@@ -13,14 +13,14 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "8 tablespoons paprika"
-  - "3 tablespoons cayenne"
-  - "5 tablespoons freshly ground black pepper"
-  - "6 tablespoons garlic powder"
-  - "3 tablespoons onion powder"
-  - "6 tablespoons salt"
-  - "2 1/2 tablespoons dried oregano"
-  - "2 1/2 tablespoons dried thyme"
+  - "8 tablespoons (120 ml) paprika"
+  - "3 tablespoons (45 ml) cayenne"
+  - "5 tablespoons (75 ml) freshly ground black pepper"
+  - "6 tablespoons (90 ml) garlic powder"
+  - "3 tablespoons (45 ml) onion powder"
+  - "6 tablespoons (90 ml) salt"
+  - "2 1/2 tablespoons (40 ml) dried oregano"
+  - "2 1/2 tablespoons (40 ml) dried thyme"
 steps:
   - "Combine all the ingredients in a mixing bowl. Blend well."
   - "Can be stored in an airtight container in your spice cabinet for up to 3 months."
@@ -41,14 +41,14 @@ verification:
 
 ## Ingredients
 
-- 8 tablespoons paprika
-- 3 tablespoons cayenne
-- 5 tablespoons freshly ground black pepper
-- 6 tablespoons garlic powder
-- 3 tablespoons onion powder
-- 6 tablespoons salt
-- 2 1/2 tablespoons dried oregano
-- 2 1/2 tablespoons dried thyme
+- 8 tablespoons (120 ml) paprika
+- 3 tablespoons (45 ml) cayenne
+- 5 tablespoons (75 ml) freshly ground black pepper
+- 6 tablespoons (90 ml) garlic powder
+- 3 tablespoons (45 ml) onion powder
+- 6 tablespoons (90 ml) salt
+- 2 1/2 tablespoons (40 ml) dried oregano
+- 2 1/2 tablespoons (40 ml) dried thyme
 
 ## Method
 

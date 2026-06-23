@@ -13,23 +13,23 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 c dry lentils, preferably green or yellow"
-  - "2 c water"
-  - "1 c dry bulgur"
-  - "1 c boiling water"
-  - "1/4 c olive oil"
-  - "1/4 c lemon juice"
+  - "1 c (240 ml) dry lentils, preferably green or yellow"
+  - "2 c (480 ml) water"
+  - "1 c (240 ml) dry bulgur"
+  - "1 c (240 ml) boiling water"
+  - "1/4 c (60 ml) olive oil"
+  - "1/4 c (60 ml) lemon juice"
   - "2 cloves garlic, crushed"
   - "1 t salt"
   - "2 T mint, chopped"
   - "2-3T dill, chopped"
   - "fresh black pepper to taste"
-  - "1/4 c parsley, chopped"
+  - "1/4 c (60 ml) parsley, chopped"
   - "3 green onions finely chopped"
   - "1 bell pepper, diced"
   - "1/2 english cucumber scrape out the seeds (makes the salad watery)  finely chopped"
-  - "1/2 c crumbled feta cheese ( add just before serving )"
-  - "1/2 c  black olives"
+  - "1/2 c (120 ml) crumbled feta cheese ( add just before serving )"
+  - "1/2 c (120 ml)  black olives"
   - "1 tomato, diced"
 steps:
   - "Wash lentils. Place in a medium-sized saucepan, cover with water, and bring just to the boiling point. Turn the heat down, partially cover, and allow to simmer without stirring for 20 minutes or until tender but not mushy. Drain well, and then transfer to a large bowl."
@@ -61,23 +61,23 @@ This salad is even better the longer it sits in the fridge.
 
 ## Ingredients
 
-- 1 c dry lentils, preferably green or yellow
-- 2 c water
-- 1 c dry bulgur
-- 1 c boiling water
-- 1/4 c olive oil
-- 1/4 c lemon juice
+- 1 c (240 ml) dry lentils, preferably green or yellow
+- 2 c (480 ml) water
+- 1 c (240 ml) dry bulgur
+- 1 c (240 ml) boiling water
+- 1/4 c (60 ml) olive oil
+- 1/4 c (60 ml) lemon juice
 - 2 cloves garlic, crushed
 - 1 t salt
 - 2 T mint, chopped
 - 2-3T dill, chopped
 - fresh black pepper to taste
-- 1/4 c parsley, chopped
+- 1/4 c (60 ml) parsley, chopped
 - 3 green onions finely chopped
 - 1 bell pepper, diced
 - 1/2 english cucumber scrape out the seeds (makes the salad watery)  finely chopped
-- 1/2 c crumbled feta cheese ( add just before serving )
-- 1/2 c  black olives
+- 1/2 c (120 ml) crumbled feta cheese ( add just before serving )
+- 1/2 c (120 ml)  black olives
 - 1 tomato, diced
 
 ## Method

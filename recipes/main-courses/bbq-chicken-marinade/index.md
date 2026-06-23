@@ -13,16 +13,16 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 c. BBQ sauce"
-  - "1/4 c. neutral oil, such as canola or vegetable, plus more for the grill"
+  - "1 c. (240 ml) BBQ sauce"
+  - "1/4 c. (60 ml) neutral oil, such as canola or vegetable, plus more for the grill"
   - "2 cloves garlic, grated or minced"
-  - "1 tbsp. soy sauce"
-  - "1 tsp. smoked paprika"
+  - "1 tbsp. (15 ml) soy sauce"
+  - "1 tsp. (5 ml) smoked paprika"
   - "Kosher salt"
   - "Freshly ground black pepper"
-  - "3 lb. bone-in, skin-on chicken pieces"
+  - "3 lb. (1.36 kg) bone-in, skin-on chicken pieces"
 steps:
-  - "In a large bowl, whisk BBQ sauce, oil, garlic, soy sauce, smoked paprika, 2 teaspoons salt, and ½ teaspoon pepper. Reserve ¼ cup of the sauce in a small bowl; cover and refrigerate until ready to grill. Add chicken to the large bowl and toss to coat. Cover and refrigerate for at least 2 hours, or up to overnight."
+  - "In a large bowl, whisk BBQ sauce, oil, garlic, soy sauce, smoked paprika, 2 teaspoons (10 ml) salt, and ½ teaspoon (2.5 ml) pepper. Reserve ¼ cup (60 ml) of the sauce in a small bowl; cover and refrigerate until ready to grill. Add chicken to the large bowl and toss to coat. Cover and refrigerate for at least 2 hours, or up to overnight."
   - "Preheat grill to medium high for 3 minutes, and clean and grease the grates with oil. Add chicken, skin side-down, and grill, flipping often and basting with the reserved BBQ sauce, until a thermometer inserted into the thickest part reads 165º, about 20 minutes total. Serve immediately."
 images:
   - file: "images/bbq-chicken-marinade-01.avif"
@@ -47,16 +47,16 @@ verification:
 
 ## Ingredients
 
-- 1 c. BBQ sauce
-- 1/4 c. neutral oil, such as canola or vegetable, plus more for the grill
+- 1 c. (240 ml) BBQ sauce
+- 1/4 c. (60 ml) neutral oil, such as canola or vegetable, plus more for the grill
 - 2 cloves garlic, grated or minced
-- 1 tbsp. soy sauce
-- 1 tsp. smoked paprika
+- 1 tbsp. (15 ml) soy sauce
+- 1 tsp. (5 ml) smoked paprika
 - Kosher salt
 - Freshly ground black pepper
-- 3 lb. bone-in, skin-on chicken pieces
+- 3 lb. (1.36 kg) bone-in, skin-on chicken pieces
 
 ## Method
 
-1. In a large bowl, whisk BBQ sauce, oil, garlic, soy sauce, smoked paprika, 2 teaspoons salt, and ½ teaspoon pepper. Reserve ¼ cup of the sauce in a small bowl; cover and refrigerate until ready to grill. Add chicken to the large bowl and toss to coat. Cover and refrigerate for at least 2 hours, or up to overnight.
+1. In a large bowl, whisk BBQ sauce, oil, garlic, soy sauce, smoked paprika, 2 teaspoons (10 ml) salt, and ½ teaspoon (2.5 ml) pepper. Reserve ¼ cup (60 ml) of the sauce in a small bowl; cover and refrigerate until ready to grill. Add chicken to the large bowl and toss to coat. Cover and refrigerate for at least 2 hours, or up to overnight.
 2. Preheat grill to medium high for 3 minutes, and clean and grease the grates with oil. Add chicken, skin side-down, and grill, flipping often and basting with the reserved BBQ sauce, until a thermometer inserted into the thickest part reads 165º, about 20 minutes total. Serve immediately.

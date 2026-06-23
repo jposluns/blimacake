@@ -13,18 +13,18 @@ prep_time: ""
 cook_time: "35 to 40 minutes"
 total_time: ""
 ingredients:
-  - "8 ounces  best-quality bittersweet chocolate, coarsely chopped"
-  - "1/2 cup  unsalted butter, at room temperature and cut into 1-tablespoon pieces"
+  - "8 ounces (225 g)  best-quality bittersweet chocolate, coarsely chopped"
+  - "1/2 cup (120 ml)  unsalted butter, at room temperature and cut into 1-tablespoon (15 ml) pieces"
   - "6 large eggs"
-  - "1 cup  sugar"
-  - "2 tablespoons cognac or Grand Marnier (optional)"
-  - "Finely grated zest of 1 orange (about 1 tablespoon; optional)"
-  - "1 1/2 cups  heavy cream, very cold"
-  - "3 tablespoons confectioners’ sugar"
-  - "1 teaspoon pure vanilla extract"
+  - "1 cup (240 ml)  sugar"
+  - "2 tablespoons (30 ml) cognac or Grand Marnier (optional)"
+  - "Finely grated zest of 1 orange (about 1 tablespoon (15 ml); optional)"
+  - "1 1/2 cups (360 ml)  heavy cream, very cold"
+  - "3 tablespoons (45 ml) confectioners’ sugar"
+  - "1 teaspoon (5 ml) pure vanilla extract"
   - "Unsweetened cocoa powder and/or bittersweet chocolate shavings, for topping"
 steps:
-  - "To make the cake, heat the oven to 350°F , with a rack in the center. Line the bottom of an 8-inch (20cm) springform pan with parchment paper. (Do not butter the pan and parchment.)"
+  - "To make the cake, heat the oven to 350°F (175°C) , with a rack in the center. Line the bottom of an 8-inch (20cm) springform pan with parchment paper. (Do not butter the pan and parchment.)"
   - "Melt the chocolate in a heatproof bowl set over but not touching gently simmering water in a saucepan. You can whisk it occasionally to help it along. When it’s melted, remove the bowl from the heat and whisk in the butter until smooth."
   - "In two small bowls, separate 4 of the eggs. In a large bowl, whisk 2 whole eggs and the 4 egg yolks with 1/2 cup (100g) of the sugar just until combined. Slowly whisk in the warm chocolate mixture. Whisk in the Cognac and the orange zest. Using a handheld mixer in a separate bowl, beat the 4 egg whites until foamy, about 2 minutes. Gradually add the remaining 1/2 cup (100g) sugar and beat until beautifully glossy, soft peaks form that hold their shape but aren’t quite stiff, about 5 minutes more. Very gently fold about a quarter of the beaten egg whites into the chocolate mixture to lighten it, then gently fold in the remaining whites. Scrape the batter into the pan and smooth the top."
   - "Set the pan on a rimmed baking sheet and bake until the top is puffed and cracked and the center is no longer wobbly, 35 to 40 minutes. Be careful not to bake the cake beyond this point."
@@ -60,23 +60,23 @@ Richard Sax
 
 ### Cake
 
-- 8 ounces  best-quality bittersweet chocolate, coarsely chopped
-- 1/2 cup  unsalted butter, at room temperature and cut into 1-tablespoon pieces
+- 8 ounces (225 g)  best-quality bittersweet chocolate, coarsely chopped
+- 1/2 cup (120 ml)  unsalted butter, at room temperature and cut into 1-tablespoon (15 ml) pieces
 - 6 large eggs
-- 1 cup  sugar
-- 2 tablespoons cognac or Grand Marnier (optional)
-- Finely grated zest of 1 orange (about 1 tablespoon; optional)
+- 1 cup (240 ml)  sugar
+- 2 tablespoons (30 ml) cognac or Grand Marnier (optional)
+- Finely grated zest of 1 orange (about 1 tablespoon (15 ml); optional)
 
 ### Whipped Cream
 
-- 1 1/2 cups  heavy cream, very cold
-- 3 tablespoons confectioners’ sugar
-- 1 teaspoon pure vanilla extract
+- 1 1/2 cups (360 ml)  heavy cream, very cold
+- 3 tablespoons (45 ml) confectioners’ sugar
+- 1 teaspoon (5 ml) pure vanilla extract
 - Unsweetened cocoa powder and/or bittersweet chocolate shavings, for topping
 
 ## Directions
 
-1. To make the cake, heat the oven to 350°F , with a rack in the center. Line the bottom of an 8-inch (20cm) springform pan with parchment paper. (Do not butter the pan and parchment.)
+1. To make the cake, heat the oven to 350°F (175°C) , with a rack in the center. Line the bottom of an 8-inch (20cm) springform pan with parchment paper. (Do not butter the pan and parchment.)
 2. Melt the chocolate in a heatproof bowl set over but not touching gently simmering water in a saucepan. You can whisk it occasionally to help it along. When it’s melted, remove the bowl from the heat and whisk in the butter until smooth.
 3. In two small bowls, separate 4 of the eggs. In a large bowl, whisk 2 whole eggs and the 4 egg yolks with 1/2 cup (100g) of the sugar just until combined. Slowly whisk in the warm chocolate mixture. Whisk in the Cognac and the orange zest. Using a handheld mixer in a separate bowl, beat the 4 egg whites until foamy, about 2 minutes. Gradually add the remaining 1/2 cup (100g) sugar and beat until beautifully glossy, soft peaks form that hold their shape but aren’t quite stiff, about 5 minutes more. Very gently fold about a quarter of the beaten egg whites into the chocolate mixture to lighten it, then gently fold in the remaining whites. Scrape the batter into the pan and smooth the top.
 4. Set the pan on a rimmed baking sheet and bake until the top is puffed and cracked and the center is no longer wobbly, 35 to 40 minutes. Be careful not to bake the cake beyond this point.

@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 tablespoons vegetable oil"
+  - "2 tablespoons (30 ml) vegetable oil"
   - "1 medium onion, finely minced"
-  - "1 28-ounce can tomato pureed"
-  - "1/3 cup raisins or currants"
-  - "1/3–½ cup dark brown sugar"
+  - "1 28-ounce (790 g) can tomato pureed"
+  - "1/3 cup (80 ml) raisins or currants"
+  - "1/3–½ cup (80–120 ml) dark brown sugar"
   - "the juice of 1½–2 lemons"
-  - "1 teaspoon salt"
+  - "1 teaspoon (5 ml) salt"
 steps:
   - "To prepare the sauce, in a small saucepan, heat the oil over medium heat and sauté the onion until beginning to brown, about 10 minutes. Add the tomato puree, brown sugar lemon salt and raisins. Bring to a simmer and simmer 5 minutes."
 images: []
@@ -41,13 +41,13 @@ verification:
 
 ## Ingredients
 
-- 2 tablespoons vegetable oil
+- 2 tablespoons (30 ml) vegetable oil
 - 1 medium onion, finely minced
-- 1 28-ounce can tomato pureed
-- 1/3 cup raisins or currants
-- 1/3–½ cup dark brown sugar
+- 1 28-ounce (790 g) can tomato pureed
+- 1/3 cup (80 ml) raisins or currants
+- 1/3–½ cup (80–120 ml) dark brown sugar
 - the juice of 1½–2 lemons
-- 1 teaspoon salt
+- 1 teaspoon (5 ml) salt
 
 ## Method
 

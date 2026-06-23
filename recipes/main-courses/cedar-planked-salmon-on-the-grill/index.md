@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1whole salmon fillet, 18 inches long (about 2-1/2 pounds)"
-  - "1tablespoon lemon zest (zest of 1 lemon)"
+  - "1whole salmon fillet, 18 inches (46 cm) long (about 2-1/2 pounds (910–225 g))"
+  - "1tablespoon (15 ml) lemon zest (zest of 1 lemon)"
   - "3sprigs fresh dill, snipped"
   - "Salt and pepper"
   - "Lemon wedges"
 steps:
-  - "Immerse an untreated, 20-inch cedar plank suitable for cooking use in water; soak at least 1 hour or up to 1 day. Place salmon fillet, skin side down, on soaked plank. Sprinkle with lemon zest, dill, salt, and pepper."
+  - "Immerse an untreated, 20-inch (51 cm) cedar plank suitable for cooking use in water; soak at least 1 hour or up to 1 day. Place salmon fillet, skin side down, on soaked plank. Sprinkle with lemon zest, dill, salt, and pepper."
   - "Place planked salmon in center of cooking grate. Grill 25 to 30 minutes or until salmon is opaque in center and flesh flakes easily with a fork. Garnish with lemon wedges."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
@@ -38,15 +38,15 @@ verification:
 
 ## Ingredients
 
-- 1whole salmon fillet, 18 inches long (about 2-1/2 pounds)
-- 1tablespoon lemon zest (zest of 1 lemon)
+- 1whole salmon fillet, 18 inches (46 cm) long (about 2-1/2 pounds (910–225 g))
+- 1tablespoon (15 ml) lemon zest (zest of 1 lemon)
 - 3sprigs fresh dill, snipped
 - Salt and pepper
 - Lemon wedges
 
 ## Method
 
-1. Immerse an untreated, 20-inch cedar plank suitable for cooking use in water; soak at least 1 hour or up to 1 day. Place salmon fillet, skin side down, on soaked plank. Sprinkle with lemon zest, dill, salt, and pepper.
+1. Immerse an untreated, 20-inch (51 cm) cedar plank suitable for cooking use in water; soak at least 1 hour or up to 1 day. Place salmon fillet, skin side down, on soaked plank. Sprinkle with lemon zest, dill, salt, and pepper.
 2. Place planked salmon in center of cooking grate. Grill 25 to 30 minutes or until salmon is opaque in center and flesh flakes easily with a fork. Garnish with lemon wedges.
 
 Note: Make sure the plank you choose is virgin cedar. Buy one specially made for food preparation, usually sold in cookware stores

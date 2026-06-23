@@ -13,20 +13,20 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2/3 cup unsalted butter, room temperature"
-  - "1 cup dark brown sugar, packed"
+  - "2/3 cup (160 ml) unsalted butter, room temperature"
+  - "1 cup (240 ml) dark brown sugar, packed"
   - "1 egg"
-  - "1 tbsp vanilla"
-  - "1 tbsp fancy molasses"
-  - "1 cup all purpose flour"
-  - "1/2 tsp baking powder"
-  - "1/2 tsp salt"
-  - "1/2 tsp baking soda"
-  - "1/2 tsp cinnamon"
-  - "1 1/2 cup oats"
-  - "1 cup raisins"
+  - "1 tbsp (15 ml) vanilla"
+  - "1 tbsp (15 ml) fancy molasses"
+  - "1 cup (240 ml) all purpose flour"
+  - "1/2 tsp (2.5 ml) baking powder"
+  - "1/2 tsp (2.5 ml) salt"
+  - "1/2 tsp (2.5 ml) baking soda"
+  - "1/2 tsp (2.5 ml) cinnamon"
+  - "1 1/2 cup (360 ml) oats"
+  - "1 cup (240 ml) raisins"
 steps:
-  - "Preheat oven to 375° F. Cream together butter and brown sugar until smooth. Add egg and blend. Stir in vanilla and molasses. In a separate bowl, combine flour, baking powder, salt, baking soda and spices. Add to butter mixture and mix in. Add oats and raisins and stir just until oats are coated with cookie batter. Drop tablespoonfuls onto a greased or parchment-lined baking sheet and bake for 7 to 9 minutes, until cookies start to brown around the edges and loose their shine."
+  - "Preheat oven to 375° F (190°C). Cream together butter and brown sugar until smooth. Add egg and blend. Stir in vanilla and molasses. In a separate bowl, combine flour, baking powder, salt, baking soda and spices. Add to butter mixture and mix in. Add oats and raisins and stir just until oats are coated with cookie batter. Drop tablespoonfuls onto a greased or parchment-lined baking sheet and bake for 7 to 9 minutes, until cookies start to brown around the edges and loose their shine."
   - "Cookies will keep up to a week in an airtight container."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
@@ -45,22 +45,22 @@ verification:
 
 ## Ingredients
 
-- 2/3 cup unsalted butter, room temperature
-- 1 cup dark brown sugar, packed
+- 2/3 cup (160 ml) unsalted butter, room temperature
+- 1 cup (240 ml) dark brown sugar, packed
 - 1 egg
-- 1 tbsp vanilla
-- 1 tbsp fancy molasses
-- 1 cup all purpose flour
-- 1/2 tsp baking powder
-- 1/2 tsp salt
-- 1/2 tsp baking soda
-- 1/2 tsp cinnamon
-- 1 1/2 cup oats
-- 1 cup raisins
+- 1 tbsp (15 ml) vanilla
+- 1 tbsp (15 ml) fancy molasses
+- 1 cup (240 ml) all purpose flour
+- 1/2 tsp (2.5 ml) baking powder
+- 1/2 tsp (2.5 ml) salt
+- 1/2 tsp (2.5 ml) baking soda
+- 1/2 tsp (2.5 ml) cinnamon
+- 1 1/2 cup (360 ml) oats
+- 1 cup (240 ml) raisins
 
 ## Method
 
-1. Preheat oven to 375° F. Cream together butter and brown sugar until smooth. Add egg and blend. Stir in vanilla and molasses. In a separate bowl, combine flour, baking powder, salt, baking soda and spices. Add to butter mixture and mix in. Add oats and raisins and stir just until oats are coated with cookie batter. Drop tablespoonfuls onto a greased or parchment-lined baking sheet and bake for 7 to 9 minutes, until cookies start to brown around the edges and loose their shine.
+1. Preheat oven to 375° F (190°C). Cream together butter and brown sugar until smooth. Add egg and blend. Stir in vanilla and molasses. In a separate bowl, combine flour, baking powder, salt, baking soda and spices. Add to butter mixture and mix in. Add oats and raisins and stir just until oats are coated with cookie batter. Drop tablespoonfuls onto a greased or parchment-lined baking sheet and bake for 7 to 9 minutes, until cookies start to brown around the edges and loose their shine.
 2. Cookies will keep up to a week in an airtight container.
 
 VARIATION: OATMEAL COOKIE ICE CREAM SANDWICHES: You will need 6 cups maple walnut ice cream and 1 1/2 cups of walnut crumbs, toasted. For sandwiches, press a small scoop of ice cream between 2 cookies. Roll edges of ice cream in walnut crumbs and chill until ready to serve. Yield: 1 dozen sandwich cookies

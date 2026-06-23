@@ -13,20 +13,20 @@ prep_time: ""
 cook_time: "45 to 55 minutes"
 total_time: ""
 ingredients:
-  - "1 cup Pistachios, raw, unsalted"
-  - "1 cup flour"
-  - "1 tsp baking soda"
-  - "1/2 tsp salt"
+  - "1 cup (240 ml) Pistachios, raw, unsalted"
+  - "1 cup (240 ml) flour"
+  - "1 tsp (5 ml) baking soda"
+  - "1/2 tsp (2.5 ml) salt"
   - "6 Eggs separated, and at room temperature"
-  - "1 1/4 cup Sugar"
-  - "3/4 cup Yogurt"
-  - "1/2 cup Extra-virgin olive oil"
+  - "1 1/4 cup (300 ml) Sugar"
+  - "3/4 cup (180 ml) Yogurt"
+  - "1/2 cup (120 ml) Extra-virgin olive oil"
 steps:
-  - "Preheat oven to 300 degrees."
+  - "Preheat oven to 300 degrees (150°C)."
   - "Toast pistachios in the oven until crisp but not brown, about 15 minutes. When cool enough to handle, rub pistachios between your hands or towels to remove the outer skins, then grind them finely in food processor. Add the flour, soda, and salt, and process briefly."
-  - "Butter and flour a 10-inch springform pan. Increase oven temperature to 350 degrees."
-  - "In a mixer, beat the egg yolks with 1/2 cup of the sugar until pale yellow and thick ribbons form. Mix in the yogurt, then the olive oil. With a spatula, fold in the reserved flour mixture."
-  - "Beat the egg whites to soft peaks, add remaining 3/4 cup sugar and beat to stiff peaks. Fold egg whites into the batter. Pour batter into prepared pan and bake 45 to 55 minutes, or until done. Cool on a rack, remove from pan and serve with drained yogurt, honey and chopped pistachios."
+  - "Butter and flour a 10-inch (25 cm) springform pan. Increase oven temperature to 350 degrees (175°C)."
+  - "In a mixer, beat the egg yolks with 1/2 cup (120 ml) of the sugar until pale yellow and thick ribbons form. Mix in the yogurt, then the olive oil. With a spatula, fold in the reserved flour mixture."
+  - "Beat the egg whites to soft peaks, add remaining 3/4 cup (180 ml) sugar and beat to stiff peaks. Fold egg whites into the batter. Pour batter into prepared pan and bake 45 to 55 minutes, or until done. Cool on a rack, remove from pan and serve with drained yogurt, honey and chopped pistachios."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The first ingredient's quantity wrapped across lines in the source; rejoined. The author's serving suggestions and closing remark are preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -44,22 +44,22 @@ verification:
 
 ## Ingredients
 
-- 1 cup Pistachios, raw, unsalted
-- 1 cup flour
-- 1 tsp baking soda
-- 1/2 tsp salt
+- 1 cup (240 ml) Pistachios, raw, unsalted
+- 1 cup (240 ml) flour
+- 1 tsp (5 ml) baking soda
+- 1/2 tsp (2.5 ml) salt
 - 6 Eggs separated, and at room temperature
-- 1 1/4 cup Sugar
-- 3/4 cup Yogurt
-- 1/2 cup Extra-virgin olive oil
+- 1 1/4 cup (300 ml) Sugar
+- 3/4 cup (180 ml) Yogurt
+- 1/2 cup (120 ml) Extra-virgin olive oil
 
 ## Method
 
-1. Preheat oven to 300 degrees.
+1. Preheat oven to 300 degrees (150°C).
 2. Toast pistachios in the oven until crisp but not brown, about 15 minutes. When cool enough to handle, rub pistachios between your hands or towels to remove the outer skins, then grind them finely in food processor. Add the flour, soda, and salt, and process briefly.
-3. Butter and flour a 10-inch springform pan. Increase oven temperature to 350 degrees.
-4. In a mixer, beat the egg yolks with 1/2 cup of the sugar until pale yellow and thick ribbons form. Mix in the yogurt, then the olive oil. With a spatula, fold in the reserved flour mixture.
-5. Beat the egg whites to soft peaks, add remaining 3/4 cup sugar and beat to stiff peaks. Fold egg whites into the batter. Pour batter into prepared pan and bake 45 to 55 minutes, or until done. Cool on a rack, remove from pan and serve with drained yogurt, honey and chopped pistachios.
+3. Butter and flour a 10-inch (25 cm) springform pan. Increase oven temperature to 350 degrees (175°C).
+4. In a mixer, beat the egg yolks with 1/2 cup (120 ml) of the sugar until pale yellow and thick ribbons form. Mix in the yogurt, then the olive oil. With a spatula, fold in the reserved flour mixture.
+5. Beat the egg whites to soft peaks, add remaining 3/4 cup (180 ml) sugar and beat to stiff peaks. Fold egg whites into the batter. Pour batter into prepared pan and bake 45 to 55 minutes, or until done. Cool on a rack, remove from pan and serve with drained yogurt, honey and chopped pistachios.
 
 serve with whipped cream and fruit.
 

@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 cups cranberries"
-  - "1/2 cup Amaretto"
-  - "1/2 cup sugar"
+  - "2 cups (480 ml) cranberries"
+  - "1/2 cup (120 ml) Amaretto"
+  - "1/2 cup (120 ml) sugar"
   - "1 x juice of an orange"
 steps:
   - "Place cranberries, Amaretto, sugar and orange juice into a medium saucepan and turn burner on to medium high heat."
@@ -40,9 +40,9 @@ verification:
 
 ## Ingredients
 
-- 2 cups cranberries
-- 1/2 cup Amaretto
-- 1/2 cup sugar
+- 2 cups (480 ml) cranberries
+- 1/2 cup (120 ml) Amaretto
+- 1/2 cup (120 ml) sugar
 - 1 x juice of an orange
 
 ## Method

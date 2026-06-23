@@ -14,14 +14,14 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "2 small garlic cloves, minced"
-  - "1 teaspoon anchovy paste = 2 anchovies minced."
-  - "2 tablespoons freshly squeezed lemon juice, from one lemon"
-  - "1 teaspoon Dijon mustard"
-  - "1 teaspoon Worcestershire sauce"
-  - "1 cup mayonnaise, best quality"
-  - "½ cup freshly grated Parmigiano-Reggiano"
-  - "¼ teaspoon salt"
-  - "¼ teaspoon freshly ground black pepper"
+  - "1 teaspoon (5 ml) anchovy paste = 2 anchovies minced."
+  - "2 tablespoons (30 ml) freshly squeezed lemon juice, from one lemon"
+  - "1 teaspoon (5 ml) Dijon mustard"
+  - "1 teaspoon (5 ml) Worcestershire sauce"
+  - "1 cup (240 ml) mayonnaise, best quality"
+  - "½ cup (120 ml) freshly grated Parmigiano-Reggiano"
+  - "¼ teaspoon (1 ml) salt"
+  - "¼ teaspoon (1 ml) freshly ground black pepper"
 steps:
   - "In a medium bowl, whisk together the garlic, anchovy paste, lemon juice, Dijon mustard and Worcestershire sauce. Add the mayonnaise, Parmigiano-Reggiano, salt and pepper and whisk until well combined. Taste and adjust to your liking. The dressing will keep well in the fridge for about a week."
 images:
@@ -48,14 +48,14 @@ verification:
 ## Ingredients
 
 - 2 small garlic cloves, minced
-- 1 teaspoon anchovy paste = 2 anchovies minced.
-- 2 tablespoons freshly squeezed lemon juice, from one lemon
-- 1 teaspoon Dijon mustard
-- 1 teaspoon Worcestershire sauce
-- 1 cup mayonnaise, best quality
-- ½ cup freshly grated Parmigiano-Reggiano
-- ¼ teaspoon salt
-- ¼ teaspoon freshly ground black pepper
+- 1 teaspoon (5 ml) anchovy paste = 2 anchovies minced.
+- 2 tablespoons (30 ml) freshly squeezed lemon juice, from one lemon
+- 1 teaspoon (5 ml) Dijon mustard
+- 1 teaspoon (5 ml) Worcestershire sauce
+- 1 cup (240 ml) mayonnaise, best quality
+- ½ cup (120 ml) freshly grated Parmigiano-Reggiano
+- ¼ teaspoon (1 ml) salt
+- ¼ teaspoon (1 ml) freshly ground black pepper
 
 ## Method
 

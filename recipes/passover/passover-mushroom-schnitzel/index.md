@@ -13,27 +13,27 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "3 tablespoons olive oil"
-  - "1 cup scallions, minced,including some green tops"
-  - "1 cup onions, minced"
-  - "1 1/2 lbs mushrooms, finely chopped"
-  - "1 teaspoon garlic powder, to taste"
-  - "1 tablespoon parsley, minced"
+  - "3 tablespoons (45 ml) olive oil"
+  - "1 cup (240 ml) scallions, minced,including some green tops"
+  - "1 cup (240 ml) onions, minced"
+  - "1 1/2 lbs (680 g) mushrooms, finely chopped"
+  - "1 teaspoon (5 ml) garlic powder, to taste"
+  - "1 tablespoon (15 ml) parsley, minced"
   - "2 eggs, lightly beaten"
-  - "1/3 cup matzo meal"
+  - "1/3 cup (80 ml) matzo meal"
   - "salt and pepper, to taste"
 steps:
-  - "Heat 1 tbs oil in a heavy nonstick skillet over medium heat."
+  - "Heat 1 tbs (15 ml) oil in a heavy nonstick skillet over medium heat."
   - "Fry scallions and onions 3-4 minutes until soft."
   - "Add mushrooms and garlic."
   - "Sauté over medium high heat 10-15 minutes, until liquid has evaporated."
   - "Transfer to a mixing bowl and let cool."
   - "Stir in parsley and eggs."
   - "Gradually add matzo meal until mixture has enough body to hold together during frying."
-  - "Add another 1-2 tablespoons matzo meal if necessary."
+  - "Add another 1-2 tablespoons (15–30 ml) matzo meal if necessary."
   - "Season with salt and pepper to taste."
-  - "Heat 2 tbs oil in a heavy nonstick skillet over medium high heat."
-  - "Form each schnitzel by placing 1 heaping tbs of the mushroom mixture in the hot oil and press with back of a wooden spoon to a 3 inch diameter."
+  - "Heat 2 tbs (30 ml) oil in a heavy nonstick skillet over medium high heat."
+  - "Form each schnitzel by placing 1 heaping tbs of the mushroom mixture in the hot oil and press with back of a wooden spoon to a 3 inch (8 cm) diameter."
   - "Fry 3-4 minutes per side until lightly browned."
   - "Drain on paper towels"
 images: []
@@ -53,28 +53,28 @@ verification:
 
 ## Ingredients
 
-- 3 tablespoons olive oil
-- 1 cup scallions, minced,including some green tops
-- 1 cup onions, minced
-- 1 1/2 lbs mushrooms, finely chopped
-- 1 teaspoon garlic powder, to taste
-- 1 tablespoon parsley, minced
+- 3 tablespoons (45 ml) olive oil
+- 1 cup (240 ml) scallions, minced,including some green tops
+- 1 cup (240 ml) onions, minced
+- 1 1/2 lbs (680 g) mushrooms, finely chopped
+- 1 teaspoon (5 ml) garlic powder, to taste
+- 1 tablespoon (15 ml) parsley, minced
 - 2 eggs, lightly beaten
-- 1/3 cup matzo meal
+- 1/3 cup (80 ml) matzo meal
 - salt and pepper, to taste
 
 ## Method
 
-1. Heat 1 tbs oil in a heavy nonstick skillet over medium heat.
+1. Heat 1 tbs (15 ml) oil in a heavy nonstick skillet over medium heat.
 2. Fry scallions and onions 3-4 minutes until soft.
 3. Add mushrooms and garlic.
 4. Sauté over medium high heat 10-15 minutes, until liquid has evaporated.
 5. Transfer to a mixing bowl and let cool.
 6. Stir in parsley and eggs.
 7. Gradually add matzo meal until mixture has enough body to hold together during frying.
-8. Add another 1-2 tablespoons matzo meal if necessary.
+8. Add another 1-2 tablespoons (15–30 ml) matzo meal if necessary.
 9. Season with salt and pepper to taste.
-10. Heat 2 tbs oil in a heavy nonstick skillet over medium high heat.
-11. Form each schnitzel by placing 1 heaping tbs of the mushroom mixture in the hot oil and press with back of a wooden spoon to a 3 inch diameter.
+10. Heat 2 tbs (30 ml) oil in a heavy nonstick skillet over medium high heat.
+11. Form each schnitzel by placing 1 heaping tbs of the mushroom mixture in the hot oil and press with back of a wooden spoon to a 3 inch (8 cm) diameter.
 12. Fry 3-4 minutes per side until lightly browned.
 13. Drain on paper towels

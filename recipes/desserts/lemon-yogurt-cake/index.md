@@ -13,22 +13,22 @@ prep_time: ""
 cook_time: "about 50 minutes"
 total_time: ""
 ingredients:
-  - "1 1/2 cups all-purpose flour"
-  - "2 teaspoons baking powder"
-  - "1/2 teaspoon salt"
-  - "1 cup plain milk yogurt"
-  - "1 1/3 cups sugar, divided"
+  - "1 1/2 cups (360 ml) all-purpose flour"
+  - "2 teaspoons (10 ml) baking powder"
+  - "1/2 teaspoon (2.5 ml) salt"
+  - "1 cup (240 ml) plain milk yogurt"
+  - "1 1/3 cups (320 ml) sugar, divided"
   - "3 extra-large eggs"
-  - "2 teaspoons grated lemon zest (2 lemons)"
-  - "1/2 teaspoon pure vanilla extract"
-  - "1/2 cup vegetable oil"
-  - "1/3 cup freshly squeezed lemon juice"
-  - "1 cup confectioners' sugar"
-  - "2 tablespoons freshly squeezed lemon juice"
+  - "2 teaspoons (10 ml) grated lemon zest (2 lemons)"
+  - "1/2 teaspoon (2.5 ml) pure vanilla extract"
+  - "1/2 cup (120 ml) vegetable oil"
+  - "1/3 cup (80 ml) freshly squeezed lemon juice"
+  - "1 cup (240 ml) confectioners' sugar"
+  - "2 tablespoons (30 ml) freshly squeezed lemon juice"
 steps:
-  - "Preheat the oven to 350 degrees F. Grease an 9 by 5 by 2 1/2-inch loaf pan. Grease and flour the pan."
-  - "Sift together the flour, baking powder, and salt into 1 bowl. In another bowl, whisk together the yogurt, 1 cup sugar, the eggs, the oil ,lemon zest, and vanilla. add the dry ingredients into the wet ingredients. . Pour the batter into the prepared pan and bake for about 50 minutes, or until a cake tester placed in the center of the loaf comes out clean."
-  - "Meanwhile, cook the 1/3 cup lemon juice and remaining 1/3 cup sugar in a small pan until the sugar dissolves and the mixture is clear. Set aside."
+  - "Preheat the oven to 350 degrees F (175°C). Grease an 9 by 5 by 2 1/2-inch (23x13x6 cm) loaf pan. Grease and flour the pan."
+  - "Sift together the flour, baking powder, and salt into 1 bowl. In another bowl, whisk together the yogurt, 1 cup (240 ml) sugar, the eggs, the oil ,lemon zest, and vanilla. add the dry ingredients into the wet ingredients. . Pour the batter into the prepared pan and bake for about 50 minutes, or until a cake tester placed in the center of the loaf comes out clean."
+  - "Meanwhile, cook the 1/3 cup (80 ml) lemon juice and remaining 1/3 cup (80 ml) sugar in a small pan until the sugar dissolves and the mixture is clear. Set aside."
   - "When the cake is done, allow it to cool in the pan for 10 minutes. Carefully place on a baking rack over a sheet pan. While the cake is still warm, pour the lemon-sugar mixture over the cake and allow it to soak in. Cool."
   - "For the glaze, combine the confectioners' sugar and lemon juice and pour over the cake."
 images: []
@@ -50,27 +50,27 @@ verification:
 
 ## Ingredients
 
-- 1 1/2 cups all-purpose flour
-- 2 teaspoons baking powder
-- 1/2 teaspoon salt
-- 1 cup plain milk yogurt
-- 1 1/3 cups sugar, divided
+- 1 1/2 cups (360 ml) all-purpose flour
+- 2 teaspoons (10 ml) baking powder
+- 1/2 teaspoon (2.5 ml) salt
+- 1 cup (240 ml) plain milk yogurt
+- 1 1/3 cups (320 ml) sugar, divided
 - 3 extra-large eggs
-- 2 teaspoons grated lemon zest (2 lemons)
-- 1/2 teaspoon pure vanilla extract
-- 1/2 cup vegetable oil
-- 1/3 cup freshly squeezed lemon juice
+- 2 teaspoons (10 ml) grated lemon zest (2 lemons)
+- 1/2 teaspoon (2.5 ml) pure vanilla extract
+- 1/2 cup (120 ml) vegetable oil
+- 1/3 cup (80 ml) freshly squeezed lemon juice
 
 ### For the glaze
 
-- 1 cup confectioners' sugar
-- 2 tablespoons freshly squeezed lemon juice
+- 1 cup (240 ml) confectioners' sugar
+- 2 tablespoons (30 ml) freshly squeezed lemon juice
 
 ## Method
 
-1. Preheat the oven to 350 degrees F. Grease an 9 by 5 by 2 1/2-inch loaf pan. Grease and flour the pan.
-2. Sift together the flour, baking powder, and salt into 1 bowl. In another bowl, whisk together the yogurt, 1 cup sugar, the eggs, the oil ,lemon zest, and vanilla. add the dry ingredients into the wet ingredients. . Pour the batter into the prepared pan and bake for about 50 minutes, or until a cake tester placed in the center of the loaf comes out clean.
-3. Meanwhile, cook the 1/3 cup lemon juice and remaining 1/3 cup sugar in a small pan until the sugar dissolves and the mixture is clear. Set aside.
+1. Preheat the oven to 350 degrees F (175°C). Grease an 9 by 5 by 2 1/2-inch (23x13x6 cm) loaf pan. Grease and flour the pan.
+2. Sift together the flour, baking powder, and salt into 1 bowl. In another bowl, whisk together the yogurt, 1 cup (240 ml) sugar, the eggs, the oil ,lemon zest, and vanilla. add the dry ingredients into the wet ingredients. . Pour the batter into the prepared pan and bake for about 50 minutes, or until a cake tester placed in the center of the loaf comes out clean.
+3. Meanwhile, cook the 1/3 cup (80 ml) lemon juice and remaining 1/3 cup (80 ml) sugar in a small pan until the sugar dissolves and the mixture is clear. Set aside.
 4. When the cake is done, allow it to cool in the pan for 10 minutes. Carefully place on a baking rack over a sheet pan. While the cake is still warm, pour the lemon-sugar mixture over the cake and allow it to soak in. Cool.
 5. For the glaze, combine the confectioners' sugar and lemon juice and pour over the cake.
 

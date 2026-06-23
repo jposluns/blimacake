@@ -16,9 +16,9 @@ ingredients:
   - "3 medium-size ripe Hass avocados, halved, pitted and cut into medium size chunks"
   - "2 ripe Mango,  peeled and cut into medium size pieces"
   - "1 apple, unpeeled,  peeled if desired, cored and cut in small dice"
-  - "1/2 cup or more to taste freshly squeezed lime juice or lemon juice"
-  - "1/2 cup chopped fresh flat leaf parsley"
-  - "2 tablespoons chopped fresh mint"
+  - "1/2 cup (120 ml) or more to taste freshly squeezed lime juice or lemon juice"
+  - "1/2 cup (120 ml) chopped fresh flat leaf parsley"
+  - "2 tablespoons (30 ml) chopped fresh mint"
   - "2 green onion, diced small"
   - "Salt to taste"
 steps:
@@ -49,9 +49,9 @@ verification:
 - 3 medium-size ripe Hass avocados, halved, pitted and cut into medium size chunks
 - 2 ripe Mango,  peeled and cut into medium size pieces
 - 1 apple, unpeeled,  peeled if desired, cored and cut in small dice
-- 1/2 cup or more to taste freshly squeezed lime juice or lemon juice
-- 1/2 cup chopped fresh flat leaf parsley
-- 2 tablespoons chopped fresh mint
+- 1/2 cup (120 ml) or more to taste freshly squeezed lime juice or lemon juice
+- 1/2 cup (120 ml) chopped fresh flat leaf parsley
+- 2 tablespoons (30 ml) chopped fresh mint
 - 2 green onion, diced small
 - Salt to taste
 

@@ -13,19 +13,19 @@ prep_time: ""
 cook_time: "45 minutes"
 total_time: ""
 ingredients:
-  - "1 1/2 cups all-purpose flour"
-  - "1/2 teaspoon salt"
-  - "2 teaspoons baking powder"
+  - "1 1/2 cups (360 ml) all-purpose flour"
+  - "1/2 teaspoon (2.5 ml) salt"
+  - "2 teaspoons (10 ml) baking powder"
   - "1 heaping cup of plain, lowfat yogurt"
-  - "1 cup sugar"
+  - "1 cup (240 ml) sugar"
   - "3 eggs"
-  - "1 teaspoon vanilla"
+  - "1 teaspoon (5 ml) vanilla"
   - "Zest of 1 lemon"
-  - "1/2 cup Canola oil"
-  - "1/2 cup prepared orange marmalade"
-  - "1/4 cup yogurt"
+  - "1/2 cup (120 ml) Canola oil"
+  - "1/2 cup (120 ml) prepared orange marmalade"
+  - "1/4 cup (60 ml) yogurt"
 steps:
-  - "Preheat oven to 350 degrees. Spray loaf pan with nonstick baking spray Sift together flour, baking powder, and salt. Set aside. In a separate bowl, mix together yogurt, sugar, eggs, vanilla, lemon zest, and canola oil until just combined. Pour over dry ingredients and mix until just combined; do not overbeat. Pour into loaf pan and bake for 45 minutes. Remove and allow to cool slightly. Remove from pan. While cake is cooling, pour marmalade into pan. Heat until melted, stirring occasionally. Add yogurt to pan and turn off heat. Stir to combine, then pour slowly over the top of the cake, allowing icing to pool around the sides."
+  - "Preheat oven to 350 degrees (175°C). Spray loaf pan with nonstick baking spray Sift together flour, baking powder, and salt. Set aside. In a separate bowl, mix together yogurt, sugar, eggs, vanilla, lemon zest, and canola oil until just combined. Pour over dry ingredients and mix until just combined; do not overbeat. Pour into loaf pan and bake for 45 minutes. Remove and allow to cool slightly. Remove from pan. While cake is cooling, pour marmalade into pan. Heat until melted, stirring occasionally. Add yogurt to pan and turn off heat. Stir to combine, then pour slowly over the top of the cake, allowing icing to pool around the sides."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. No image in source."
 license: "CC-BY-4.0"
@@ -43,18 +43,18 @@ verification:
 
 ## Ingredients
 
-- 1 1/2 cups all-purpose flour
-- 1/2 teaspoon salt
-- 2 teaspoons baking powder
+- 1 1/2 cups (360 ml) all-purpose flour
+- 1/2 teaspoon (2.5 ml) salt
+- 2 teaspoons (10 ml) baking powder
 - 1 heaping cup of plain, lowfat yogurt
-- 1 cup sugar
+- 1 cup (240 ml) sugar
 - 3 eggs
-- 1 teaspoon vanilla
+- 1 teaspoon (5 ml) vanilla
 - Zest of 1 lemon
-- 1/2 cup Canola oil
-- 1/2 cup prepared orange marmalade
-- 1/4 cup yogurt
+- 1/2 cup (120 ml) Canola oil
+- 1/2 cup (120 ml) prepared orange marmalade
+- 1/4 cup (60 ml) yogurt
 
 ## Method
 
-1. Preheat oven to 350 degrees. Spray loaf pan with nonstick baking spray Sift together flour, baking powder, and salt. Set aside. In a separate bowl, mix together yogurt, sugar, eggs, vanilla, lemon zest, and canola oil until just combined. Pour over dry ingredients and mix until just combined; do not overbeat. Pour into loaf pan and bake for 45 minutes. Remove and allow to cool slightly. Remove from pan. While cake is cooling, pour marmalade into pan. Heat until melted, stirring occasionally. Add yogurt to pan and turn off heat. Stir to combine, then pour slowly over the top of the cake, allowing icing to pool around the sides.
+1. Preheat oven to 350 degrees (175°C). Spray loaf pan with nonstick baking spray Sift together flour, baking powder, and salt. Set aside. In a separate bowl, mix together yogurt, sugar, eggs, vanilla, lemon zest, and canola oil until just combined. Pour over dry ingredients and mix until just combined; do not overbeat. Pour into loaf pan and bake for 45 minutes. Remove and allow to cool slightly. Remove from pan. While cake is cooling, pour marmalade into pan. Heat until melted, stirring occasionally. Add yogurt to pan and turn off heat. Stir to combine, then pour slowly over the top of the cake, allowing icing to pool around the sides.

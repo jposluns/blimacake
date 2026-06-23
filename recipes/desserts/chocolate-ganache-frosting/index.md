@@ -13,13 +13,13 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 pound fine-quality semisweet chocolate such as Callebaut"
-  - "1 cup heavy cream"
-  - "2 tablespoons sugar"
-  - "2 tablespoons light corn syrup"
-  - "1/2 stick (1/4 cup) unsalted butter"
+  - "1 pound (450 g) fine-quality semisweet chocolate such as Callebaut"
+  - "1 cup (240 ml) heavy cream"
+  - "2 tablespoons (30 ml) sugar"
+  - "2 tablespoons (30 ml) light corn syrup"
+  - "1/2 stick (1/4 cup (960 ml)) unsalted butter"
 steps:
-  - "Make frosting: Finely chop chocolate. In a 1 1/2- to 2-quart saucepan bring cream, sugar, and corn syrup to a boil over moderately low heat, whisking until sugar is dissolved. Remove pan from heat and add chocolate, whisking until chocolate is melted. Cut butter into pieces and add to frosting, whisking until smooth."
+  - "Make frosting: Finely chop chocolate. In a 1 1/2- to 2-quart (1.89 L) saucepan bring cream, sugar, and corn syrup to a boil over moderately low heat, whisking until sugar is dissolved. Remove pan from heat and add chocolate, whisking until chocolate is melted. Cut butter into pieces and add to frosting, whisking until smooth."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone frosting extracted (a \"fork\") from Double Chocolate Layer Cake; the frosting also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -39,12 +39,12 @@ verification:
 
 ## Ingredients
 
-- 1 pound fine-quality semisweet chocolate such as Callebaut
-- 1 cup heavy cream
-- 2 tablespoons sugar
-- 2 tablespoons light corn syrup
-- 1/2 stick (1/4 cup) unsalted butter
+- 1 pound (450 g) fine-quality semisweet chocolate such as Callebaut
+- 1 cup (240 ml) heavy cream
+- 2 tablespoons (30 ml) sugar
+- 2 tablespoons (30 ml) light corn syrup
+- 1/2 stick (1/4 cup (960 ml)) unsalted butter
 
 ## Method
 
-1. Make frosting: Finely chop chocolate. In a 1 1/2- to 2-quart saucepan bring cream, sugar, and corn syrup to a boil over moderately low heat, whisking until sugar is dissolved. Remove pan from heat and add chocolate, whisking until chocolate is melted. Cut butter into pieces and add to frosting, whisking until smooth.
+1. Make frosting: Finely chop chocolate. In a 1 1/2- to 2-quart (1.89 L) saucepan bring cream, sugar, and corn syrup to a boil over moderately low heat, whisking until sugar is dissolved. Remove pan from heat and add chocolate, whisking until chocolate is melted. Cut butter into pieces and add to frosting, whisking until smooth.

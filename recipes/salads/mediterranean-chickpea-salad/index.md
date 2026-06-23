@@ -13,22 +13,22 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "½ c. extra-virgin olive oil"
-  - "¼ c. white-wine vinegar"
-  - "1 tbsp. fresh lemon juice"
-  - "1 tbsp. chopped fresh parsley"
-  - "¼ tsp. crushed red pepper flakes"
-  - "1/2 teasp kosher salt"
-  - "1/4 teasp freshly ground black pepper"
+  - "½ c. (120 ml) extra-virgin olive oil"
+  - "¼ c. (60 ml) white-wine vinegar"
+  - "1 tbsp. (15 ml) fresh lemon juice"
+  - "1 tbsp. (15 ml) chopped fresh parsley"
+  - "¼ tsp. (1 ml) crushed red pepper flakes"
+  - "1/2 teasp (2.5 ml) kosher salt"
+  - "1/4 teasp (1 ml) freshly ground black pepper"
   - "2 (15-oz.) cans drained, rinsed chickpeas"
   - "1 chopped medium cucumber"
   - "1 chopped red bell pepper"
   - "½ thinly sliced red onion"
-  - "½ c. chopped Kalamata olives"
-  - "½ c. crumbled feta"
+  - "½ c. (120 ml) chopped Kalamata olives"
+  - "½ c. (120 ml) crumbled feta"
 steps:
-  - "In a jar, combine ½ c. extra-virgin olive oil, ¼ c. white-wine vinegar, 1 tbsp. fresh lemon juice, 1 tbsp. chopped fresh parsley, and ¼ tsp. crushed red pepper flakes. Seal jar and shake to combine; season with 1/2 teasp kosher salt and 1/4 teasp freshly ground black pepper."
-  - "In a large bowl, toss 2 (15-oz.) cans drained, rinsed chickpeas, 1 chopped medium cucumber, 1 chopped red bell pepper, ½ thinly sliced red onion, ½ c. chopped Kalamata olives, and ½ c. crumbled feta; season with salt and black pepper."
+  - "In a jar, combine ½ c. (120 ml) extra-virgin olive oil, ¼ c. (60 ml) white-wine vinegar, 1 tbsp. (15 ml) fresh lemon juice, 1 tbsp. (15 ml) chopped fresh parsley, and ¼ tsp. (1 ml) crushed red pepper flakes. Seal jar and shake to combine; season with 1/2 teasp (2.5 ml) kosher salt and 1/4 teasp (1 ml) freshly ground black pepper."
+  - "In a large bowl, toss 2 (15-oz.) cans drained, rinsed chickpeas, 1 chopped medium cucumber, 1 chopped red bell pepper, ½ thinly sliced red onion, ½ c. (120 ml) chopped Kalamata olives, and ½ c. (120 ml) crumbled feta; season with salt and black pepper."
   - "Pour vinaigrette over salad and toss to combine."
 images:
   - file: "images/mediterranean-chickpea-salad-01.jpg"
@@ -53,22 +53,22 @@ verification:
 
 ## Ingredients
 
-- ½ c. extra-virgin olive oil
-- ¼ c. white-wine vinegar
-- 1 tbsp. fresh lemon juice
-- 1 tbsp. chopped fresh parsley
-- ¼ tsp. crushed red pepper flakes
-- 1/2 teasp kosher salt
-- 1/4 teasp freshly ground black pepper
+- ½ c. (120 ml) extra-virgin olive oil
+- ¼ c. (60 ml) white-wine vinegar
+- 1 tbsp. (15 ml) fresh lemon juice
+- 1 tbsp. (15 ml) chopped fresh parsley
+- ¼ tsp. (1 ml) crushed red pepper flakes
+- 1/2 teasp (2.5 ml) kosher salt
+- 1/4 teasp (1 ml) freshly ground black pepper
 - 2 (15-oz.) cans drained, rinsed chickpeas
 - 1 chopped medium cucumber
 - 1 chopped red bell pepper
 - ½ thinly sliced red onion
-- ½ c. chopped Kalamata olives
-- ½ c. crumbled feta
+- ½ c. (120 ml) chopped Kalamata olives
+- ½ c. (120 ml) crumbled feta
 
 ## Method
 
-1. In a jar, combine ½ c. extra-virgin olive oil, ¼ c. white-wine vinegar, 1 tbsp. fresh lemon juice, 1 tbsp. chopped fresh parsley, and ¼ tsp. crushed red pepper flakes. Seal jar and shake to combine; season with 1/2 teasp kosher salt and 1/4 teasp freshly ground black pepper.
-2. In a large bowl, toss 2 (15-oz.) cans drained, rinsed chickpeas, 1 chopped medium cucumber, 1 chopped red bell pepper, ½ thinly sliced red onion, ½ c. chopped Kalamata olives, and ½ c. crumbled feta; season with salt and black pepper.
+1. In a jar, combine ½ c. (120 ml) extra-virgin olive oil, ¼ c. (60 ml) white-wine vinegar, 1 tbsp. (15 ml) fresh lemon juice, 1 tbsp. (15 ml) chopped fresh parsley, and ¼ tsp. (1 ml) crushed red pepper flakes. Seal jar and shake to combine; season with 1/2 teasp (2.5 ml) kosher salt and 1/4 teasp (1 ml) freshly ground black pepper.
+2. In a large bowl, toss 2 (15-oz.) cans drained, rinsed chickpeas, 1 chopped medium cucumber, 1 chopped red bell pepper, ½ thinly sliced red onion, ½ c. (120 ml) chopped Kalamata olives, and ½ c. (120 ml) crumbled feta; season with salt and black pepper.
 3. Pour vinaigrette over salad and toss to combine.

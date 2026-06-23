@@ -13,26 +13,26 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 tablespoon olive or canola oil"
+  - "1 tablespoon (15 ml) olive or canola oil"
   - "1 or 2  onions, chopped ( I use 1, if you love onion use 2 )"
   - "2 green & or red peppers, chopped"
   - "3 cloves garlic, crushed"
-  - "2 cups mushrooms, sliced"
-  - "1 can 19 oz red kidney beans, drained & rinsed"
-  - "1 can 19 oz chick peas, drained & rinsed"
-  - "1/2 cup uncooked bulgur"
-  - "28 oz can stewed tomatoes"
-  - "1 cup bottled salsa ( mild or medium)"
-  - "1/2 cup water"
-  - "2 tsp salt"
-  - "½ tsp pepper"
-  - "1 teaspoon chili pepper or more to taste"
-  - "1 tsp basil"
-  - "½ tsp oregano"
-  - "¼ tsp cayenne"
-  - "1 tbsp cocoa ( baking cocoa, unsweetened)"
-  - "1 tsp sugar"
-  - "½ tsp ground cumin"
+  - "2 cups (480 ml) mushrooms, sliced"
+  - "1 can 19 oz (540 g) red kidney beans, drained & rinsed"
+  - "1 can 19 oz (540 g) chick peas, drained & rinsed"
+  - "1/2 cup (120 ml) uncooked bulgur"
+  - "28 oz (790 g) can stewed tomatoes"
+  - "1 cup (240 ml) bottled salsa ( mild or medium)"
+  - "1/2 cup (120 ml) water"
+  - "2 tsp (10 ml) salt"
+  - "½ tsp (2.5 ml) pepper"
+  - "1 teaspoon (5 ml) chili pepper or more to taste"
+  - "1 tsp (5 ml) basil"
+  - "½ tsp (2.5 ml) oregano"
+  - "¼ tsp (1 ml) cayenne"
+  - "1 tbsp (15 ml) cocoa ( baking cocoa, unsweetened)"
+  - "1 tsp (5 ml) sugar"
+  - "½ tsp (2.5 ml) ground cumin"
 steps:
   - "Heat oil in a large pot. Saute onions, pepper and garlic for 5 minutes on medium heat. Add mushrooms and sauté 5 minutes longer. Add remaining ingredients, bring to a boil and simmer, covered for 25 to 30 minutes."
   - "if desired , add 1 can drained corn niblets."
@@ -55,26 +55,26 @@ verification:
 
 ## Ingredients
 
-- 1 tablespoon olive or canola oil
+- 1 tablespoon (15 ml) olive or canola oil
 - 1 or 2  onions, chopped ( I use 1, if you love onion use 2 )
 - 2 green & or red peppers, chopped
 - 3 cloves garlic, crushed
-- 2 cups mushrooms, sliced
-- 1 can 19 oz red kidney beans, drained & rinsed
-- 1 can 19 oz chick peas, drained & rinsed
-- 1/2 cup uncooked bulgur
-- 28 oz can stewed tomatoes
-- 1 cup bottled salsa ( mild or medium)
-- 1/2 cup water
-- 2 tsp salt
-- ½ tsp pepper
-- 1 teaspoon chili pepper or more to taste
-- 1 tsp basil
-- ½ tsp oregano
-- ¼ tsp cayenne
-- 1 tbsp cocoa ( baking cocoa, unsweetened)
-- 1 tsp sugar
-- ½ tsp ground cumin
+- 2 cups (480 ml) mushrooms, sliced
+- 1 can 19 oz (540 g) red kidney beans, drained & rinsed
+- 1 can 19 oz (540 g) chick peas, drained & rinsed
+- 1/2 cup (120 ml) uncooked bulgur
+- 28 oz (790 g) can stewed tomatoes
+- 1 cup (240 ml) bottled salsa ( mild or medium)
+- 1/2 cup (120 ml) water
+- 2 tsp (10 ml) salt
+- ½ tsp (2.5 ml) pepper
+- 1 teaspoon (5 ml) chili pepper or more to taste
+- 1 tsp (5 ml) basil
+- ½ tsp (2.5 ml) oregano
+- ¼ tsp (1 ml) cayenne
+- 1 tbsp (15 ml) cocoa ( baking cocoa, unsweetened)
+- 1 tsp (5 ml) sugar
+- ½ tsp (2.5 ml) ground cumin
 
 ## Method
 

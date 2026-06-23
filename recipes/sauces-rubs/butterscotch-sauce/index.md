@@ -13,18 +13,18 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "8 tbsp. unsalted butter"
-  - "2 tbsp. light corn syrup"
-  - "3⁄4 cup granulated sugar"
-  - "1⁄4 cup light brown sugar"
-  - "1⁄3 cup heavy cream"
-  - "1 tsp. dark rum"
-  - "1 tsp. vanilla extract"
-  - "1⁄2 tsp. fine salt"
-  - "1⁄2 tsp. fresh lemon juice"
+  - "8 tbsp. (120 ml) unsalted butter"
+  - "2 tbsp. (30 ml) light corn syrup"
+  - "3⁄4 cup (180 ml) granulated sugar"
+  - "1⁄4 cup (60 ml) light brown sugar"
+  - "1⁄3 cup (80 ml) heavy cream"
+  - "1 tsp. (5 ml) dark rum"
+  - "1 tsp. (5 ml) vanilla extract"
+  - "1⁄2 tsp. (2.5 ml) fine salt"
+  - "1⁄2 tsp. (2.5 ml) fresh lemon juice"
 steps:
-  - "Heat butter, corn syrup, and 1⁄4 cup water in a medium saucepan over medium-low heat, stirring constantly, until butter has melted."
-  - "Stir in granulated sugar and brown sugar; scrape down sides of pan with a rubber spatula. Bring mixture to a boil over medium heat, without stirring. Cook until light brown and a candy thermometer inserted in sauce reads 245°, 6–8 minutes."
+  - "Heat butter, corn syrup, and 1⁄4 cup (60 ml) water in a medium saucepan over medium-low heat, stirring constantly, until butter has melted."
+  - "Stir in granulated sugar and brown sugar; scrape down sides of pan with a rubber spatula. Bring mixture to a boil over medium heat, without stirring. Cook until light brown and a candy thermometer inserted in sauce reads 245° (120°C), 6–8 minutes."
   - "Remove from heat; carefully add heavy cream, rum, vanilla extract, salt, and lemon juice; stir to combine. Let sauce cool to room temperature. Serve over ice cream"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
@@ -45,18 +45,18 @@ Cooking butter with sugar causes milk solids to caramelize, giving butterscotch 
 
 ## Ingredients
 
-- 8 tbsp. unsalted butter
-- 2 tbsp. light corn syrup
-- 3⁄4 cup granulated sugar
-- 1⁄4 cup light brown sugar
-- 1⁄3 cup heavy cream
-- 1 tsp. dark rum
-- 1 tsp. vanilla extract
-- 1⁄2 tsp. fine salt
-- 1⁄2 tsp. fresh lemon juice
+- 8 tbsp. (120 ml) unsalted butter
+- 2 tbsp. (30 ml) light corn syrup
+- 3⁄4 cup (180 ml) granulated sugar
+- 1⁄4 cup (60 ml) light brown sugar
+- 1⁄3 cup (80 ml) heavy cream
+- 1 tsp. (5 ml) dark rum
+- 1 tsp. (5 ml) vanilla extract
+- 1⁄2 tsp. (2.5 ml) fine salt
+- 1⁄2 tsp. (2.5 ml) fresh lemon juice
 
 ## Method
 
-1. Heat butter, corn syrup, and 1⁄4 cup water in a medium saucepan over medium-low heat, stirring constantly, until butter has melted.
-2. Stir in granulated sugar and brown sugar; scrape down sides of pan with a rubber spatula. Bring mixture to a boil over medium heat, without stirring. Cook until light brown and a candy thermometer inserted in sauce reads 245°, 6–8 minutes.
+1. Heat butter, corn syrup, and 1⁄4 cup (60 ml) water in a medium saucepan over medium-low heat, stirring constantly, until butter has melted.
+2. Stir in granulated sugar and brown sugar; scrape down sides of pan with a rubber spatula. Bring mixture to a boil over medium heat, without stirring. Cook until light brown and a candy thermometer inserted in sauce reads 245° (120°C), 6–8 minutes.
 3. Remove from heat; carefully add heavy cream, rum, vanilla extract, salt, and lemon juice; stir to combine. Let sauce cool to room temperature. Serve over ice cream

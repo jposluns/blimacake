@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 cups chilled heavy whipping cream"
-  - "3/4 cup sugar"
-  - "3 8-ounce containers chilled mascarpone cheese*"
+  - "2 cups (480 ml) chilled heavy whipping cream"
+  - "3/4 cup (180 ml) sugar"
+  - "3 8-ounce (225 g) containers chilled mascarpone cheese*"
 steps:
   - "For filling and frosting: Beat whipping cream and sugar in large bowl until peaks form. Add mascarpone to lemon curd in medium bowl; whisk until blended. Fold whipped cream into lemon-mascarpone mixture."
 images: []
@@ -37,9 +37,9 @@ verification:
 
 ## Ingredients
 
-- 2 cups chilled heavy whipping cream
-- 3/4 cup sugar
-- 3 8-ounce containers chilled mascarpone cheese*
+- 2 cups (480 ml) chilled heavy whipping cream
+- 3/4 cup (180 ml) sugar
+- 3 8-ounce (225 g) containers chilled mascarpone cheese*
 
 ## Method
 

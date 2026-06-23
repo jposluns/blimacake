@@ -13,18 +13,18 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1 cup dark brown sugar"
-  - "1 1/2 cup ketchup"
-  - "1/2 c vinegar"
-  - "1/2 cup unsulfured molasses"
-  - "1/4 cup tomato paste"
-  - "2 tablespoons hot sauce"
-  - "2 tablespoons liquid smoke"
-  - "1 tablespoon onion powder"
-  - "1 tablespoon garlic powder"
-  - "1 tablespoon Worcestershire sauce"
-  - "1 1/2 teaspoons yellow mustard"
-  - "1 1/2 teaspoons pure ancho chile powder"
+  - "1 cup (240 ml) dark brown sugar"
+  - "1 1/2 cup (360 ml) ketchup"
+  - "1/2 c (120 ml) vinegar"
+  - "1/2 cup (120 ml) unsulfured molasses"
+  - "1/4 cup (60 ml) tomato paste"
+  - "2 tablespoons (30 ml) hot sauce"
+  - "2 tablespoons (30 ml) liquid smoke"
+  - "1 tablespoon (15 ml) onion powder"
+  - "1 tablespoon (15 ml) garlic powder"
+  - "1 tablespoon (15 ml) Worcestershire sauce"
+  - "1 1/2 teaspoons (7.5 ml) yellow mustard"
+  - "1 1/2 teaspoons (7.5 ml) pure ancho chile powder"
 steps:
   - "In a medium saucepan, combine all of the ingredients and bring to a boil. Simmer over very low heat, stirring frequently, until thick and glossy, about 15 minutes."
 images: []
@@ -46,18 +46,18 @@ verification:
 
 ## Ingredients
 
-- 1 cup dark brown sugar
-- 1 1/2 cup ketchup
-- 1/2 c vinegar
-- 1/2 cup unsulfured molasses
-- 1/4 cup tomato paste
-- 2 tablespoons hot sauce
-- 2 tablespoons liquid smoke
-- 1 tablespoon onion powder
-- 1 tablespoon garlic powder
-- 1 tablespoon Worcestershire sauce
-- 1 1/2 teaspoons yellow mustard
-- 1 1/2 teaspoons pure ancho chile powder
+- 1 cup (240 ml) dark brown sugar
+- 1 1/2 cup (360 ml) ketchup
+- 1/2 c (120 ml) vinegar
+- 1/2 cup (120 ml) unsulfured molasses
+- 1/4 cup (60 ml) tomato paste
+- 2 tablespoons (30 ml) hot sauce
+- 2 tablespoons (30 ml) liquid smoke
+- 1 tablespoon (15 ml) onion powder
+- 1 tablespoon (15 ml) garlic powder
+- 1 tablespoon (15 ml) Worcestershire sauce
+- 1 1/2 teaspoons (7.5 ml) yellow mustard
+- 1 1/2 teaspoons (7.5 ml) pure ancho chile powder
 
 ## Method
 

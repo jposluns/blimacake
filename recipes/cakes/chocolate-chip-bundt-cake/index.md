@@ -13,16 +13,16 @@ prep_time: ""
 cook_time: "50 to 60 min"
 total_time: ""
 ingredients:
-  - "19 oz pkg, chocolate cake mix"
+  - "19 oz (540 g) pkg, chocolate cake mix"
   - "1pkg (4 serving size) instant chocolate pudding"
-  - "1 cup sour cream or plain yogurt"
+  - "1 cup (240 ml) sour cream or plain yogurt"
   - "3 eggs"
-  - "1/2 cup veg oil"
-  - "1/2 cup cold water"
-  - "6 oz pkg chocolate chips"
+  - "1/2 cup (120 ml) veg oil"
+  - "1/2 cup (120 ml) cold water"
+  - "6 oz (170 g) pkg chocolate chips"
 steps:
   - "In your Processor steel knife, combine all ingredients except chocolate chips, process for 2 min, stop machine once to scrape down batter, sprinkle chocolate chips over batter and process with 2 or 3 quick on/ off turns, just to mix the chips"
-  - "pour batter into a greased 12 cup bundt pan and bake at 325 deg, for 50 to 60 min."
+  - "pour batter into a greased 12 cup (2.88 L) bundt pan and bake at 325 deg (165°C), for 50 to 60 min."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The author's closing remarks are preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -40,13 +40,13 @@ verification:
 
 ## Ingredients
 
-- 19 oz pkg, chocolate cake mix
+- 19 oz (540 g) pkg, chocolate cake mix
 - 1pkg (4 serving size) instant chocolate pudding
-- 1 cup sour cream or plain yogurt
+- 1 cup (240 ml) sour cream or plain yogurt
 - 3 eggs
-- 1/2 cup veg oil
-- 1/2 cup cold water
-- 6 oz pkg chocolate chips
+- 1/2 cup (120 ml) veg oil
+- 1/2 cup (120 ml) cold water
+- 6 oz (170 g) pkg chocolate chips
 
 ## Procedure
 

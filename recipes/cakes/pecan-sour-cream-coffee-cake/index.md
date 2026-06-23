@@ -13,28 +13,28 @@ prep_time: ""
 cook_time: "55-65 minutes"
 total_time: ""
 ingredients:
-  - "1/2 cup pecans, toasted and cooled - then finely ground"
-  - "3 tablespoons dark brown sugar"
-  - "1 tablespoon flour"
-  - "1 teaspoon cinnamon"
-  - "16 tablespoons unsalted butter, very soft"
+  - "1/2 cup (120 ml) pecans, toasted and cooled - then finely ground"
+  - "3 tablespoons (45 ml) dark brown sugar"
+  - "1 tablespoon (15 ml) flour"
+  - "1 teaspoon (5 ml) cinnamon"
+  - "16 tablespoons (240 ml) unsalted butter, very soft"
   - "6 large eggs"
-  - "1 3/4 cups sour cream ( I used 2 % plain yogurt)"
-  - "1/4 cup pure maple syrup"
-  - "1 1/2 tablespoons vanilla extract"
-  - "2 cups all-purpose flour"
-  - "1 cup whole wheat flour"
-  - "1/2 cup pecans, toasted and cooled - then finely ground"
-  - "1 1/4 cups granulated sugar"
-  - "1 1/2 tablespoons baking powder"
-  - "1 1/4 teaspoons baking soda"
-  - "1 teaspoon salt"
+  - "1 3/4 cups (420 ml) sour cream ( I used 2 % plain yogurt)"
+  - "1/4 cup (60 ml) pure maple syrup"
+  - "1 1/2 tablespoons (20 ml) vanilla extract"
+  - "2 cups (480 ml) all-purpose flour"
+  - "1 cup (240 ml) whole wheat flour"
+  - "1/2 cup (120 ml) pecans, toasted and cooled - then finely ground"
+  - "1 1/4 cups (300 ml) granulated sugar"
+  - "1 1/2 tablespoons (20 ml) baking powder"
+  - "1 1/4 teaspoons (6 ml) baking soda"
+  - "1 teaspoon (5 ml) salt"
 steps:
   - "Preheat oven to 350"
   - "For the streusel - In a small bowl, mix together ground pecans, sugar, flour and cinnamon."
   - "For the batter - In a medium bowl, whisk together eggs, sour cream, maple syrup and vanilla."
   - "In a large mixing bowl, whisk together flours, ground pecans, sugar, baking powder, baking soda and salt. Add all the soft butter by tablespoons and then add half of the egg mixture. On low speed, beat mixture just until it starts to combine. Add the rest of the egg mixture, scrape the bowl, and then beat about 2 minutes on medium speed - the batter should be light and kind of fluffy."
-  - "Spray a 12 cup tube pan with cooking spray that has flour added (like Bakers Joy or Pam with Flour). Add about 5 cups of the cake batter and smooth the top. Scatter the streusel on top and then scoop and spread the remaining batter on top. Save a little streusel for the top of the cake"
+  - "Spray a 12 cup (2.88 L) tube pan with cooking spray that has flour added (like Bakers Joy or Pam with Flour). Add about 5 cups (1.2 L) of the cake batter and smooth the top. Scatter the streusel on top and then scoop and spread the remaining batter on top. Save a little streusel for the top of the cake"
   - "Bake for 55-65 minutes, until a wooden pick inserted into the center comes out with a few moist crumbs attached. Remove from the oven and cool on a wire rack for 10-15 minutes - then invert on a wire rack to cool completely."
 images:
   - file: "images/pecan-sour-cream-coffee-cake-01.jpg"
@@ -69,25 +69,25 @@ Pecan Sour Cream Coffee Cake (Adapted from Cooks Country)
 
 ### For the streusel
 
-- 1/2 cup pecans, toasted and cooled - then finely ground
-- 3 tablespoons dark brown sugar
-- 1 tablespoon flour
-- 1 teaspoon cinnamon
+- 1/2 cup (120 ml) pecans, toasted and cooled - then finely ground
+- 3 tablespoons (45 ml) dark brown sugar
+- 1 tablespoon (15 ml) flour
+- 1 teaspoon (5 ml) cinnamon
 
 ### Cake batter
 
-- 16 tablespoons unsalted butter, very soft
+- 16 tablespoons (240 ml) unsalted butter, very soft
 - 6 large eggs
-- 1 3/4 cups sour cream ( I used 2 % plain yogurt)
-- 1/4 cup pure maple syrup
-- 1 1/2 tablespoons vanilla extract
-- 2 cups all-purpose flour
-- 1 cup whole wheat flour
-- 1/2 cup pecans, toasted and cooled - then finely ground
-- 1 1/4 cups granulated sugar
-- 1 1/2 tablespoons baking powder
-- 1 1/4 teaspoons baking soda
-- 1 teaspoon salt
+- 1 3/4 cups (420 ml) sour cream ( I used 2 % plain yogurt)
+- 1/4 cup (60 ml) pure maple syrup
+- 1 1/2 tablespoons (20 ml) vanilla extract
+- 2 cups (480 ml) all-purpose flour
+- 1 cup (240 ml) whole wheat flour
+- 1/2 cup (120 ml) pecans, toasted and cooled - then finely ground
+- 1 1/4 cups (300 ml) granulated sugar
+- 1 1/2 tablespoons (20 ml) baking powder
+- 1 1/4 teaspoons (6 ml) baking soda
+- 1 teaspoon (5 ml) salt
 
 ## Method
 
@@ -95,5 +95,5 @@ Pecan Sour Cream Coffee Cake (Adapted from Cooks Country)
 2. For the streusel - In a small bowl, mix together ground pecans, sugar, flour and cinnamon.
 3. For the batter - In a medium bowl, whisk together eggs, sour cream, maple syrup and vanilla.
 4. In a large mixing bowl, whisk together flours, ground pecans, sugar, baking powder, baking soda and salt. Add all the soft butter by tablespoons and then add half of the egg mixture. On low speed, beat mixture just until it starts to combine. Add the rest of the egg mixture, scrape the bowl, and then beat about 2 minutes on medium speed - the batter should be light and kind of fluffy.
-5. Spray a 12 cup tube pan with cooking spray that has flour added (like Bakers Joy or Pam with Flour). Add about 5 cups of the cake batter and smooth the top. Scatter the streusel on top and then scoop and spread the remaining batter on top. Save a little streusel for the top of the cake
+5. Spray a 12 cup (2.88 L) tube pan with cooking spray that has flour added (like Bakers Joy or Pam with Flour). Add about 5 cups (1.2 L) of the cake batter and smooth the top. Scatter the streusel on top and then scoop and spread the remaining batter on top. Save a little streusel for the top of the cake
 6. Bake for 55-65 minutes, until a wooden pick inserted into the center comes out with a few moist crumbs attached. Remove from the oven and cool on a wire rack for 10-15 minutes - then invert on a wire rack to cool completely.

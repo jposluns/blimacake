@@ -13,26 +13,26 @@ prep_time: ""
 cook_time: ""
 total_time: "Under 60 minutes"
 ingredients:
-  - "8 ounces cream cheese, room temp"
-  - "1/3 cup sugar"
+  - "8 ounces (225 g) cream cheese, room temp"
+  - "1/3 cup (80 ml) sugar"
   - "1 large egg"
   - "dash salt"
   - "1 small bag milk chocolate chips"
-  - "2/3 cup cocoa"
-  - "3 cups flour"
-  - "2 cups sugar"
-  - "2 teaspoons baking soda"
-  - "1/2 teaspoon salt"
-  - "2 cups water"
-  - "2/3 cup oil"
-  - "2 tablespoons vinegar"
-  - "2 teaspoons vanilla"
+  - "2/3 cup (160 ml) cocoa"
+  - "3 cups (720 ml) flour"
+  - "2 cups (480 ml) sugar"
+  - "2 teaspoons (10 ml) baking soda"
+  - "1/2 teaspoon (2.5 ml) salt"
+  - "2 cups (480 ml) water"
+  - "2/3 cup (160 ml) oil"
+  - "2 tablespoons (30 ml) vinegar"
+  - "2 teaspoons (10 ml) vanilla"
 steps:
-  - "Preheat oven to 350 degrees."
+  - "Preheat oven to 350 degrees (175°C)."
   - "Cream the sugar and cream cheese. Mix in the egg and salt. Now stir in chocolate chips. Set the filling aside."
   - "Sift together flour, sugar, cocoa, baking soda, and salt. Next add water, oil, vinegar and vanilla. Mix well."
   - "Fill cupcake liners a little more than half full with chocolate batter. Drop about a generous teaspoon of cream cheese mixture on the top of each in the middle."
-  - "Bake in a 350 degree oven for approximately 20 minutes. About 10 minutes into baking, sprinkle some extra chocolate chips on top of each cupcake."
+  - "Bake in a 350 degree (175°C) oven for approximately 20 minutes. About 10 minutes into baking, sprinkle some extra chocolate chips on top of each cupcake."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as Filling and Cake Batter; source also states \"Makes: 36\"."
 license: "CC-BY-4.0"
@@ -52,25 +52,25 @@ verification:
 
 ## Ingredients
 
-- 8 ounces cream cheese, room temp
-- 1/3 cup sugar
+- 8 ounces (225 g) cream cheese, room temp
+- 1/3 cup (80 ml) sugar
 - 1 large egg
 - dash salt
 - 1 small bag milk chocolate chips
-- 2/3 cup cocoa
-- 3 cups flour
-- 2 cups sugar
-- 2 teaspoons baking soda
-- 1/2 teaspoon salt
-- 2 cups water
-- 2/3 cup oil
-- 2 tablespoons vinegar
-- 2 teaspoons vanilla
+- 2/3 cup (160 ml) cocoa
+- 3 cups (720 ml) flour
+- 2 cups (480 ml) sugar
+- 2 teaspoons (10 ml) baking soda
+- 1/2 teaspoon (2.5 ml) salt
+- 2 cups (480 ml) water
+- 2/3 cup (160 ml) oil
+- 2 tablespoons (30 ml) vinegar
+- 2 teaspoons (10 ml) vanilla
 
 ## Method
 
-1. Preheat oven to 350 degrees.
+1. Preheat oven to 350 degrees (175°C).
 2. Cream the sugar and cream cheese. Mix in the egg and salt. Now stir in chocolate chips. Set the filling aside.
 3. Sift together flour, sugar, cocoa, baking soda, and salt. Next add water, oil, vinegar and vanilla. Mix well.
 4. Fill cupcake liners a little more than half full with chocolate batter. Drop about a generous teaspoon of cream cheese mixture on the top of each in the middle.
-5. Bake in a 350 degree oven for approximately 20 minutes. About 10 minutes into baking, sprinkle some extra chocolate chips on top of each cupcake.
+5. Bake in a 350 degree (175°C) oven for approximately 20 minutes. About 10 minutes into baking, sprinkle some extra chocolate chips on top of each cupcake.
