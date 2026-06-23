@@ -2,7 +2,7 @@
 title: "Prune Cake"
 slug: "prune-cake"
 author: "Blima Posluns"
-categories: ["Breakfast & Brunch"]
+categories: ["Cakes"]
 tags: []
 source_url: "https://blimacake.com/prune-cake/"
 wp_guid: "https://blimacake.com/?p=2715"

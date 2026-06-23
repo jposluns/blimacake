@@ -2,7 +2,7 @@
 title: "Blueberry Muffins"
 slug: "blueberry-muffins"
 author: "Blima Posluns"
-categories: ["Breakfast & Brunch"]
+categories: ["Muffins"]
 tags: []
 source_url: "https://blimacake.com/blueberry-muffins/"
 wp_guid: "https://blimacake.com/?p=4202"

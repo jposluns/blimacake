@@ -2,7 +2,7 @@
 title: "Blueberry Ricotta Breakfast Cake"
 slug: "blueberry-ricotta-breakfast-cake"
 author: "Blima Posluns"
-categories: ["Breakfast & Brunch"]
+categories: ["Cakes"]
 tags: []
 source_url: "https://blimacake.com/blueberry-ricotta-breakfast-cake/"
 wp_guid: "https://blimacake.com/?p=4550"
