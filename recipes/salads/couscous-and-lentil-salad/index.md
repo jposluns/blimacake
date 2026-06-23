@@ -1,0 +1,76 @@
+---
+title: "Couscous and Lentil Salad"
+slug: "couscous-and-lentil-salad"
+author: "Blima Posluns"
+categories: ["Salads"]
+tags: []
+source_url: "https://blimacake.com/couscous-and-lentil-salad/"
+wp_guid: "https://blimacake.com/?p=2405"
+original_date: "2015-01-09"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 cup brown lentils"
+  - "3 tablespoons  lemon juice"
+  - "1 1/4 cups water"
+  - "1 cup couscous I used israeli couscous,"
+  - "1/2 teaspoons salt"
+  - "1/4 cup olive oil"
+  - "1 large garlic clove, minced and mashed to a paste with 1/4 teaspoon salt"
+  - "1/2 cup finely chopped fresh parsley"
+  - "2 cups vine-ripened cherry tomatoes, halved"
+  - "1 cup cucumber small dice"
+  - "1 green onion small dice"
+  - "1/2 cup sliced olives"
+steps:
+  - "In a small saucepan simmer lentils in water to cover by 2 inches until tender but not falling apart, 15 to 20 minutes, and drain well. Transfer hot lentils to a bowl and stir in 1 tablespoon lemon juice and salt and pepper to taste. Cool lentils completely, stirring occasionally."
+  - "In a saucepan bring water to a boil and add couscous and salt. Remove pan from heat and let couscous stand, covered, 5 minutes. Fluff couscous with a fork and transfer to a large bowl. Stir in 1 tablespoon oil and cool completely, stirring occasionally."
+  - "If using Israeli couscous, follow instructions on package."
+  - "In a small bowl whisk together garlic paste, remaining 2 tablespoons lemon juice, remaining 3 tablespoons oil, and salt and pepper to taste. Stir lentils and dressing into couscous. Chill salad, covered, at least 3 hours and up to 24."
+  - "Just before serving, stir in remaining ingredients and season with salt and pepper"
+images:
+  - file: "images/couscous-and-lentil-salad-01.jpg"
+    alt: "IMG_4479"
+    caption: ""
+    source_url: "https://www.flickr.com/photos/8542000@N02/16214819896"
+notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Couscous and Lentil Salad
+
+![IMG_4479](images/couscous-and-lentil-salad-01.jpg)
+
+## Ingredients
+
+- 1 cup brown lentils
+- 3 tablespoons  lemon juice
+- 1 1/4 cups water
+- 1 cup couscous I used israeli couscous,
+- 1/2 teaspoons salt
+- 1/4 cup olive oil
+- 1 large garlic clove, minced and mashed to a paste with 1/4 teaspoon salt
+- 1/2 cup finely chopped fresh parsley
+- 2 cups vine-ripened cherry tomatoes, halved
+- 1 cup cucumber small dice
+- 1 green onion small dice
+- 1/2 cup sliced olives
+
+## Method
+
+1. In a small saucepan simmer lentils in water to cover by 2 inches until tender but not falling apart, 15 to 20 minutes, and drain well. Transfer hot lentils to a bowl and stir in 1 tablespoon lemon juice and salt and pepper to taste. Cool lentils completely, stirring occasionally.
+2. In a saucepan bring water to a boil and add couscous and salt. Remove pan from heat and let couscous stand, covered, 5 minutes. Fluff couscous with a fork and transfer to a large bowl. Stir in 1 tablespoon oil and cool completely, stirring occasionally.
+3. If using Israeli couscous, follow instructions on package.
+4. In a small bowl whisk together garlic paste, remaining 2 tablespoons lemon juice, remaining 3 tablespoons oil, and salt and pepper to taste. Stir lentils and dressing into couscous. Chill salad, covered, at least 3 hours and up to 24.
+5. Just before serving, stir in remaining ingredients and season with salt and pepper

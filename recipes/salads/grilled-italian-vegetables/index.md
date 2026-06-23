@@ -1,0 +1,64 @@
+---
+title: "Grilled Italian Vegetables"
+slug: "grilled-italian-vegetables"
+author: "Blima Posluns"
+categories: ["Salads"]
+tags: []
+source_url: "https://blimacake.com/grilled-italian-vegetables/"
+wp_guid: "https://blimacake.com/?p=2771"
+original_date: "2017-08-27"
+imported_date: "2026-06-23"
+yield: "SERVES 6"
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "½ cup olive oil"
+  - "3 medium cloves garlic, minced"
+  - "1/2 teaspoon dried oregano"
+  - "1/2 teaspoon dried basil"
+  - "Salt and ground black pepper"
+  - "2 large red onions, peeled and cut into 1/2-inch thick slices"
+  - "3 medium zucchini, ends removed, sliced lengthwise into 1/2-inch thick strips,"
+  - "3 small eggplants, ends removed, sliced lengthwise into 1/2-inch-thick strips,"
+  - "1 large red bell pepper, cored, seeded and cut into large wedges"
+steps:
+  - "Light grill fire. Combine oil, garlic, thyme, and salt and pepper to taste in small bowl. Place vegetables on platter; brush both sides with flavored oil."
+  - "Place vegetable grid over medium-hot fire and heat several minutes. Place sliced onions on grid. Arrange as many vegetables as possible on open parts of grill. (Grill remaining vegetables in batches as openings are available.)"
+  - "Grill uncovered, turning onions frequently but other vegetables just once, until everything is marked with dark stripes, 5 to 6 minutes for onions and 8 to 10 minutes for zucchini, eggplant, and pepper."
+  - "As each vegetable looks done, transfer to large platter.  Serve hot, warm, or at room temperature. (Vegetables can be covered and kept at room temperature for several hours.)"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/XWjzsn) that is not an embedded image; not archived."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Grilled Italian Vegetables
+
+These vegetables are fine warm or at room temperature, so grill them before the main course.
+
+## Ingredients
+
+- ½ cup olive oil
+- 3 medium cloves garlic, minced
+- 1/2 teaspoon dried oregano
+- 1/2 teaspoon dried basil
+- Salt and ground black pepper
+- 2 large red onions, peeled and cut into 1/2-inch thick slices
+- 3 medium zucchini, ends removed, sliced lengthwise into 1/2-inch thick strips,
+- 3 small eggplants, ends removed, sliced lengthwise into 1/2-inch-thick strips,
+- 1 large red bell pepper, cored, seeded and cut into large wedges
+
+## Method
+
+1. Light grill fire. Combine oil, garlic, thyme, and salt and pepper to taste in small bowl. Place vegetables on platter; brush both sides with flavored oil.
+2. Place vegetable grid over medium-hot fire and heat several minutes. Place sliced onions on grid. Arrange as many vegetables as possible on open parts of grill. (Grill remaining vegetables in batches as openings are available.)
+3. Grill uncovered, turning onions frequently but other vegetables just once, until everything is marked with dark stripes, 5 to 6 minutes for onions and 8 to 10 minutes for zucchini, eggplant, and pepper.
+4. As each vegetable looks done, transfer to large platter.  Serve hot, warm, or at room temperature. (Vegetables can be covered and kept at room temperature for several hours.)

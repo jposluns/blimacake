@@ -1,0 +1,82 @@
+---
+title: "Pearl Couscous Salad"
+slug: "pearl-couscous-salad"
+author: "Blima Posluns"
+categories: ["Salads"]
+tags: []
+source_url: "https://blimacake.com/pearl-couscous-salad/"
+wp_guid: "https://blimacake.com/?p=4632"
+original_date: "2023-11-02"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/4 cup Olive Oil"
+  - "1 tbsp Spicy Brown Mustard"
+  - "1 tbsp Dijon mustard"
+  - "2 tbsp Lemon's Juice"
+  - "2 tbsp Fresh orange juice"
+  - "2 tbsp Honey"
+  - "2 tbsp Apple Cider Vinegar"
+  - "1 tsp Garlic crushed"
+  - "Salt & Pepper to taste"
+  - "1 1/2 cups Pearl Couscous cooked"
+  - "1/3 cup Dried Cranberries"
+  - "1/3 cup Pecans toasted"
+  - "1/4 Red onion thinly sliced"
+  - "2 cups baby spinach chopped"
+  - "1 small Butternut Squash Pan  roasted ( 425 for 30 minutes)"
+steps:
+  - "Combine all the ingredients of the dressing. Shake or stir well. Save extras in an airtight container or jar in the fridge if there are any, Taste and adjust if needed."
+  - "Toss the spinach first in a spoon of dressing. Then, add the rest of the salad ingredients with about a 1/3 cup of dressing. How much dressing is up to you! Enjoy this salad cold. It is a great make-ahead meal prep salad to keep in the fridge."
+images:
+  - file: "images/pearl-couscous-salad-01.webp"
+    alt: "Pearl Couscous Salad"
+    caption: ""
+    source_url: "https://blimacake.com/wp-content/uploads/2023/11/IMG_5437-150x150-1.webp"
+notes: "Imported from the WXR export and quote-verified against source. Image is a WordPress upload (descriptive alt supplied for accessibility; source had none). Ingredient groupings: Dressing; Couscous Salad."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Pearl Couscous Salad
+
+This is the perfect Fall salad to go with your meals! Think cranberries, squash, and pecans with pearl couscous. It is absolutely delicious.
+
+![Pearl Couscous Salad](images/pearl-couscous-salad-01.webp)
+
+*The dressing used here is also available as a standalone recipe: [Pearl Couscous Salad Dressing](../../sauces-rubs/pearl-couscous-salad-dressing/index.md).*
+
+## Ingredients
+
+- 1/4 cup Olive Oil
+- 1 tbsp Spicy Brown Mustard
+- 1 tbsp Dijon mustard
+- 2 tbsp Lemon's Juice
+- 2 tbsp Fresh orange juice
+- 2 tbsp Honey
+- 2 tbsp Apple Cider Vinegar
+- 1 tsp Garlic crushed
+- Salt & Pepper to taste
+- 1 1/2 cups Pearl Couscous cooked
+- 1/3 cup Dried Cranberries
+- 1/3 cup Pecans toasted
+- 1/4 Red onion thinly sliced
+- 2 cups baby spinach chopped
+- 1 small Butternut Squash Pan  roasted ( 425 for 30 minutes)
+
+## Method
+
+1. Combine all the ingredients of the dressing. Shake or stir well. Save extras in an airtight container or jar in the fridge if there are any, Taste and adjust if needed.
+2. Toss the spinach first in a spoon of dressing. Then, add the rest of the salad ingredients with about a 1/3 cup of dressing. How much dressing is up to you! Enjoy this salad cold. It is a great make-ahead meal prep salad to keep in the fridge.
+
+To make this gluten-free, substitute the couscous with quinoa.

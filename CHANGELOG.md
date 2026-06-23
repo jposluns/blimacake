@@ -12,6 +12,17 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Salads category imported (25 recipes) + 9 component forks.** Imported the 25
+  remaining Salads posts (`recipes/salads/`) from the WXR export, quote-verified
+  verbatim, with their already-downloaded images. Applied the fork rule during
+  import: extracted 9 accompanying dressings/vinaigrettes/marinade/pesto into
+  standalone `recipes/sauces-rubs/` recipes (quinoa-spinach, barley-grape lemon,
+  honey-lime-cumin, mirin-sesame-lime, pearl-couscous, portobello caesar, arugula-
+  mushroom dressings; super-coleslaw hot marinade; and the Spinach Pesto sub-recipe,
+  a multi-recipe split), each kept inline in its parent salad and cross-linked both
+  ways. Simple integrated dressings (3-ingredient whisks, store-bought pesto) left
+  inline-only. All ingredients/steps machine-verified verbatim against the source.
+
 - **Components as standalone recipes (smaller imported categories).** Extracted 9
   accompanying components from the Pies, Seafood, and Desserts categories: a
   blueberry sauce and a sweetened whipped cream (blueberry-ice-cream-pie), two

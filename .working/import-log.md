@@ -380,3 +380,32 @@ challah's integral apple filling), Muffins and Drinks (batters/blends), and the
 primary fillings/crusts of pies, tarts, crisps, cobbler, mousse, and tiramisu
 (main body, per the carve-out). The peach-crisp "vanilla cream"/"ice cream"
 serving-suggestion mismatch is a pre-existing minor source quirk left as-is.
+
+## Salads category (25 recipes) + 9 component forks — 2026-06-23
+
+Imported the 25 remaining Salads posts (2 were already done) deterministically
+from the WXR via the generalized importer (`.working/import-tools/gen_import.py`),
+hand-authored data file `.working/import-data/salads-recipes.txt`, every
+ingredient/step/headnote/tail/yield machine-verified a verbatim substring of the
+source post. Images that were already downloaded (Flickr + WordPress uploads) were
+attached; `arugulaand-caramelized-mushroom-salad` is text-only (its source image
+is third-party/Serious Eats, not archived). `mediterranean-chickpea-salad` gives
+quantities inline in its steps (no separate ingredient list); the ingredient list
+was reconstructed verbatim from those step quantities (noted in the recipe).
+
+Applied the fork rule during import — extracted 9 components into
+`recipes/sauces-rubs/`, each kept inline in its parent salad and cross-linked
+(`.working/import-data/forks-salads-components.txt`): `spinach-pesto` (a
+multi-recipe split: the salad references "1 recipe pesto (following)"),
+`quinoa-spinach-salad-dressing`, `barley-grape-salad-lemon-dressing`,
+`chopped-mexican-salad-vinaigrette`, `rice-noodle-salad-vinaigrette`,
+`pearl-couscous-salad-dressing`, `caesar-salad-portobello-dressing`,
+`arugula-mushroom-salad-dressing`, `super-coleslaw-marinade`. Left inline-only
+(no clean separable component): integrated 3-ingredient whisk dressings
+(tomato-feta, couscous-lentil, bulgur-lentil, roasted-tomato, quinoa-tabbouleh),
+the store-bought pesto in avocado-pesto-pasta, and grilled-italian's brush-on
+flavoured oil. The standalone dressing posts (italian-salad-dressing,
+homemade-caesar-salad-dressing, salad-dressing, hot-honey-vinaigrette) are their
+own recipes, not forks. Slug note: the H1 of `2413` ("Barley, Roasted Butternut
+& Grape Salad.") drops the trailing period to satisfy MD026; the frontmatter
+`title` keeps it verbatim (same convention as `monicas-cheesecake`).

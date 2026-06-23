@@ -1,0 +1,50 @@
+---
+title: "Super Coleslaw Hot Marinade"
+slug: "super-coleslaw-marinade"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/super-coleslaw/"
+wp_guid: "https://blimacake.com/?p=4717"
+original_date: "2024-08-30"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 cup white vinegar"
+  - "1/2 cup sugar"
+  - "3/4 cup oil"
+  - "1 tsp. salt"
+  - "1/4 tsp. pepper"
+steps:
+  - "Combine ingredients for marinade in a saucepan or microsafe bowl. Heat until almost boiling (2 to 3 minutes on HIGH in the microwave), stirring occasionally. Pour hot marinade over coleslaw mixture and mix well. Refrigerate."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from Super Coleslaw; the marinade also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Super Coleslaw Hot Marinade
+
+*A marinade forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Super Coleslaw](../../salads/super-coleslaw/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1 cup white vinegar
+- 1/2 cup sugar
+- 3/4 cup oil
+- 1 tsp. salt
+- 1/4 tsp. pepper
+
+## Method
+
+1. Combine ingredients for marinade in a saucepan or microsafe bowl. Heat until almost boiling (2 to 3 minutes on HIGH in the microwave), stirring occasionally. Pour hot marinade over coleslaw mixture and mix well. Refrigerate.
