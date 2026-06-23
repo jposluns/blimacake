@@ -324,6 +324,11 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- Rewrote `.working/resume.md` as the current session handoff: import + curation
+  phase both complete (PRs #3–#30); the remaining work is owner-facing editorial
+  decisions on genuine source defects in `.working/review-todo.md`, not measurement
+  gaps. Stale Phase-1-import queue removed (preserved in git history).
+
 - CI gate scope (not weakened) to fit the archive's provenance model, both
   documented here per the gate-discipline rule:
   - `.lycheeignore`: the link checker no longer liveness-checks the archive's
