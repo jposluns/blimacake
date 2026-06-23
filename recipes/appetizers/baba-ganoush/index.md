@@ -1,0 +1,68 @@
+---
+title: "Baba Ganoush"
+slug: "baba-ganoush"
+author: "Blima Posluns"
+categories: ["Appetizers"]
+tags: []
+source_url: "https://blimacake.com/baba-ganoush/"
+wp_guid: "https://blimacake.com/?p=4544"
+original_date: "2023-03-28"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "3 medium Italian eggplants (about 2 pounds), pricked all over with a fork"
+  - "2 tablespoons  lemon juice from 1 lemon, plus more as desired"
+  - "3 medium cloves garlic, minced"
+  - "3 tablespoons tahini"
+  - "1/3 cup extra-virgin olive oil, plus more for serving"
+  - "1/4 cup chopped fresh parsley leaves"
+  - "Kosher salt"
+steps:
+  - "If Using a Grill (recommended): Preheat a gas or charcoal grill to medium heat and place eggplants directly over heat source. Cook, turning occasionally with tongs, until eggplants are completely tender and well charred on all sides, 30 to 40 minutes. Wrap with foil and let rest 15 minutes. Continue to step 3."
+  - "If Using the Broiler: Adjust rack to 6 inches below broiler element and preheat broiler to high. Place eggplants on a foil-lined rimmed baking sheet and prick all over with a fork. Broil, turning occasionally, until charred on all sides and completely tender, about 30 minutes (timing may vary depending on broiler strength). Eggplants should be very, very tender when cooked; if eggplant is not fully tender once skin is charred all over, switch oven to 425°F and roast until fully tender (a toothpick or skewer inserted near stem and bottom ends should not meet any resistance). Remove from oven and gather up foil, crimping it around eggplants to form a sealed package. Let eggplants rest for 15 minutes. Continue to step 3."
+  - "Open foil package. Working with one eggplant at a time, use a sharp slit each eggplant open lengthwise. Carefully scoop out soft flesh with a large spoon and transfer to a fine-mesh strainer set in a large bowl. Once all eggplant is scooped, pick out any stray bits of skin and blackened flesh and discard."
+  - "Transfer eggplant to a salad spinner, distributing it evenly around the perimeter. Spin gently until all excess moisture is extracted. Discard all drippings, wipe out large bowl, and return eggplant to bowl."
+  - "Add lemon juice and garlic to eggplant and stir vigorously with a fork until eggplant breaks down into a rough paste, about 1 1/2 minutes. Stirring constantly and vigorously, add tahini, followed by the olive oil in a thin, steady stream. The mixture should become pale and creamy. Stir in parsley and season to taste with salt, plus more lemon juice if desired."
+  - "Transfer to a serving bowl, drizzle with olive oil, and serve with warm pita bread or vegetables for dipping."
+images:
+  - file: "images/baba-ganoush-01.webp"
+    alt: "Baba Ganoush"
+    caption: ""
+    source_url: "https://blimacake.com/wp-content/uploads/2023/03/opt__aboutcom__coeus__resources__content_migration__serious_eats__seriouseats.com__recipes__images__2014__02__20140225-baba-ganoush-recipe-food-lab-vegan-primary-3-30d3fa6c920a4c3dafce66e140a35905.webp"
+notes: "Imported from the WXR export and quote-verified against source. Image is a WordPress upload (descriptive alt supplied for accessibility; source had none)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Baba Ganoush
+
+![Baba Ganoush](images/baba-ganoush-01.webp)
+
+## Ingredients
+
+- 3 medium Italian eggplants (about 2 pounds), pricked all over with a fork
+- 2 tablespoons  lemon juice from 1 lemon, plus more as desired
+- 3 medium cloves garlic, minced
+- 3 tablespoons tahini
+- 1/3 cup extra-virgin olive oil, plus more for serving
+- 1/4 cup chopped fresh parsley leaves
+- Kosher salt
+
+## Method
+
+1. If Using a Grill (recommended): Preheat a gas or charcoal grill to medium heat and place eggplants directly over heat source. Cook, turning occasionally with tongs, until eggplants are completely tender and well charred on all sides, 30 to 40 minutes. Wrap with foil and let rest 15 minutes. Continue to step 3.
+2. If Using the Broiler: Adjust rack to 6 inches below broiler element and preheat broiler to high. Place eggplants on a foil-lined rimmed baking sheet and prick all over with a fork. Broil, turning occasionally, until charred on all sides and completely tender, about 30 minutes (timing may vary depending on broiler strength). Eggplants should be very, very tender when cooked; if eggplant is not fully tender once skin is charred all over, switch oven to 425°F and roast until fully tender (a toothpick or skewer inserted near stem and bottom ends should not meet any resistance). Remove from oven and gather up foil, crimping it around eggplants to form a sealed package. Let eggplants rest for 15 minutes. Continue to step 3.
+3. Open foil package. Working with one eggplant at a time, use a sharp slit each eggplant open lengthwise. Carefully scoop out soft flesh with a large spoon and transfer to a fine-mesh strainer set in a large bowl. Once all eggplant is scooped, pick out any stray bits of skin and blackened flesh and discard.
+4. Transfer eggplant to a salad spinner, distributing it evenly around the perimeter. Spin gently until all excess moisture is extracted. Discard all drippings, wipe out large bowl, and return eggplant to bowl.
+5. Add lemon juice and garlic to eggplant and stir vigorously with a fork until eggplant breaks down into a rough paste, about 1 1/2 minutes. Stirring constantly and vigorously, add tahini, followed by the olive oil in a thin, steady stream. The mixture should become pale and creamy. Stir in parsley and season to taste with salt, plus more lemon juice if desired.
+6. Transfer to a serving bowl, drizzle with olive oil, and serve with warm pita bread or vegetables for dipping.

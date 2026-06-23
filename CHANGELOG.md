@@ -12,6 +12,19 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Appetizers category imported (19 recipes) + 7 component forks.** Imported the
+  19 remaining Appetizers posts (`recipes/appetizers/`) from the WXR export,
+  quote-verified verbatim, with their available images; added the `appetizers`
+  entry to `_meta/taxonomy.yml`. The Appetizers `salsa-verde` post (a basil-parsley
+  dipping sauce) is imported as `italian-salsa-verde` to avoid colliding with the
+  existing `salsa-verde` (a different salsa forked from a Main Course); its original
+  WP slug is preserved in `source_url`. Extracted 7 savory components → `recipes/
+  sauces-rubs/` (spicy chickpeas, two tomato/sweet-and-sour sauces, a stuffed-cabbage
+  sauce, two Greek-wings marinade/finishing sauces, a balsamic herb marinade), each
+  kept inline in its parent and cross-linked both ways. `pecan-meatballs` (The Chew)
+  and the Ottolenghi pepper salad carry `adapted` attributions. All ingredients/steps
+  machine-verified verbatim against the source.
+
 - **Passover category imported (21 recipes) + 5 component forks.** Imported all 21
   Passover posts (`recipes/passover/`) from the WXR export, quote-verified verbatim,
   with their available images; added the `passover` entry to `_meta/taxonomy.yml`.
