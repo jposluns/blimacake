@@ -4,6 +4,15 @@ Recipes are reference material people cook from. A wrong quantity, temperature,
 time, or yield is a real-world failure. **Fidelity to the source outranks
 everything else** — speed, style, tidiness, completeness.
 
+> **Phase note (2026-06-23):** the verbatim **import** is complete (see
+> [ADR 0002](../../docs/adr/0002-curation-phase.md)). The verbatim baseline is
+> preserved in the WXR export + git history + each recipe's `source_url`/`wp_guid`.
+> The project is now in a **curation phase**: a defined set of post-import edits
+> is sanctioned. Rules 1–5 below remain the discipline for any *new import*; the
+> discipline that now governs *edits to imported recipes* is in
+> [Curation discipline](#curation-discipline-post-import) at the end. The spirit
+> is unchanged: **never silently corrupt a cook-from value.**
+
 ## Rules
 
 1. **Import, don't transcribe from memory or from the rendered page.** Recipe
@@ -35,3 +44,31 @@ everything else** — speed, style, tidiness, completeness.
 The site will disappear. Once it does, there is no longer an authoritative
 source to check against — only this archive. Errors baked in now become
 permanent. Verify while the source still exists.
+
+## Curation discipline (post-import)
+
+Once a recipe is imported and verified, these edits are sanctioned (ADR 0002).
+They must be made by **re-runnable tools**, reviewed per category, and logged —
+never hand-typed recipe-by-recipe.
+
+1. **Dual-unit measurements.** Every measurement is shown in both metric and
+   imperial via `tools/add_measurements.py`. Conversions are **dimension-
+   preserving and exact**: volume → ml/L, weight → g/kg, °F → °C, inches → cm.
+   No volume→weight density estimation. The converter is idempotent (safe to
+   re-run; it never double-converts).
+
+2. **Correct only clear defects.** Unambiguous typos, glued words, and units
+   determinable from context may be corrected. Every change is logged in
+   `.working/hallucination-metrics.md` (and the CHANGELOG). A value that cannot
+   be determined from the recipe is **flagged, not invented** — Rule 3 (flag,
+   don't fix) still applies to anything ambiguous.
+
+3. **Tags are metadata, not content.** Tags come from the controlled vocabulary
+   in `_meta/tags.yml` and are schema-validated; they never alter recipe text.
+
+4. **Provenance is permanent.** Never remove or alter `source_url` / `wp_guid`.
+   The pre-edit verbatim text remains in git history and the WXR.
+
+5. **Log every content edit.** Measurement conversions, corrections, and
+   re-categorizations are recorded (CHANGELOG + the relevant `.working/` log) so
+   the curation trail stays auditable.
