@@ -50,6 +50,8 @@ Special people deserve special treats.
 
 ![april 27, 2011 004](images/chocolate-pecan-caramel-squares-01.jpg)
 
+*The caramel-pecan topping used here is also available as a standalone recipe: [Chocolate-Pecan Caramel Topping](../../desserts/chocolate-pecan-caramel-topping/index.md).*
+
 ## Ingredients
 
 - 2 cups all purpose flour

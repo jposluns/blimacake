@@ -48,6 +48,8 @@ very good and better the next day.
 
 If you cant find unsalted cashews, almonds work well with this recipe
 
+*The cream-cheese filling used here is also available as a standalone recipe: [Apple Butter Bars Cream-Cheese Filling](../../desserts/cream-cheese-apple-butter-oat-bars-filling/index.md).*
+
 ## Ingredients
 
 - 2 cups all-purpose flour

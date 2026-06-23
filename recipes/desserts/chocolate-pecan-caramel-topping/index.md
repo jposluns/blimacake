@@ -1,0 +1,50 @@
+---
+title: "Chocolate-Pecan Caramel Topping"
+slug: "chocolate-pecan-caramel-topping"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/chocolate-pecan-caramel-squares/"
+wp_guid: "https://blimacake.com/?p=1376"
+original_date: "2011-04-27"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2/3 cup sugar"
+  - "6 tablespoons heavy whipping cream"
+  - "1/4 cup honey"
+  - "3/4 cup plus 6 tablespoons chilled unsalted butter, cut into 1/2-inch cubes"
+  - "6 ounces pecans, coarsely chopped"
+steps:
+  - "Bring 6 tablespoons butter, 2/3 cup sugar, cream and honey to boil in heavy small saucepan, stirring until sugar dissolves and butter melts. Boil until about 8 minutes or until golden. Stir in nuts."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone caramel-pecan topping extracted (a \"fork\") from Chocolate Pecan Caramel Squares; the caramel-pecan topping also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Chocolate-Pecan Caramel Topping
+
+*A caramel-pecan topping forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Chocolate Pecan Caramel Squares](../../cookies-bars/chocolate-pecan-caramel-squares/index.md), where it is originally used.*
+
+## Ingredients
+
+- 2/3 cup sugar
+- 6 tablespoons heavy whipping cream
+- 1/4 cup honey
+- 3/4 cup plus 6 tablespoons chilled unsalted butter, cut into 1/2-inch cubes
+- 6 ounces pecans, coarsely chopped
+
+## Method
+
+1. Bring 6 tablespoons butter, 2/3 cup sugar, cream and honey to boil in heavy small saucepan, stirring until sugar dissolves and butter melts. Boil until about 8 minutes or until golden. Stir in nuts.

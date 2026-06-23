@@ -1,0 +1,48 @@
+---
+title: "Cherry Cheesecake Filling"
+slug: "brownie-bottom-cherry-cheesecake-filling"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/brownie-bottom-cherry-cheesecake-squares/"
+wp_guid: "https://blimacake.com/?p=2124"
+original_date: "2013-10-30"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2 8-ounce packages cream cheese, softened"
+  - "1 cup cherry preserves"
+  - "1⁄2 teaspoon almond extract"
+  - "2 large eggs, lightly beaten"
+steps:
+  - "In a large bowl, beat cream cheese with an electric mixer on medium speed just until smooth. Add cherry preserves, almond extract, Beat on medium speed just until combined. Using a spatula or wooden spoon, stir in the remaining two lightly beaten eggs (do not overmix)."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone cherry cheesecake filling extracted (a \"fork\") from Brownie Bottom Cherry Cheesecake Squares; the cherry cheesecake filling also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Cherry Cheesecake Filling
+
+*A cherry cheesecake filling forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Brownie Bottom Cherry Cheesecake Squares](../../cookies-bars/brownie-bottom-cherry-cheesecake-squares/index.md), where it is originally used.*
+
+## Ingredients
+
+- 2 8-ounce packages cream cheese, softened
+- 1 cup cherry preserves
+- 1⁄2 teaspoon almond extract
+- 2 large eggs, lightly beaten
+
+## Method
+
+1. In a large bowl, beat cream cheese with an electric mixer on medium speed just until smooth. Add cherry preserves, almond extract, Beat on medium speed just until combined. Using a spatula or wooden spoon, stir in the remaining two lightly beaten eggs (do not overmix).

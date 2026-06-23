@@ -336,3 +336,26 @@ Slug note: the lemon-layer-cake curd fork is `lemon-layer-cake-lemon-curd` to
 avoid colliding with the existing standalone `desserts/lemon-curd` recipe.
 Skipped as main-body (not accompaniments): tart/cheesecake/crumble primary
 fillings, kit-kat-cake (store-bought frosting), 2702 berries-only topping.
+
+## Component forks — Cookies & Bars (11 recipes) — 2026-06-23
+
+Extracted 11 accompanying components from the Cookies & Bars category into
+standalone recipes under `recipes/desserts/` (sweet → Desserts), each kept
+inline in its parent bar and cross-linked both ways. Components:
+`starbucks-black-bottom-cupcakes-cream-cheese-filling`,
+`creamy-lemon-squares-filling` (inherits Anna Olson `adapted` attribution),
+`fresh-raspberry-bars-lemon-cheesecake-custard`,
+`cream-cheese-apple-butter-oat-bars-filling`,
+`brownie-bottom-cherry-cheesecake-filling`, `peanut-butter-brownie-frosting`,
+`peanut-butter-brownie-ganache`, `chocolate-pecan-caramel-topping`, and the
+three cranberry-Amaretto bars components (`cranberry-amaretto-bars-filling`,
+`cranberry-amaretto-bars-almond-coconut-topping`,
+`cranberry-amaretto-bars-almond-sugar-glaze`). All ingredients/steps are
+verbatim subsets of the parent posts (machine-verified). Left inline-only as
+non-forkable: reserved-portion streusel/crumb toppings (raspberry-oat-squares,
+oatmeal-coconut-raspberry-bars, blueberry-streusel-bars, apple-caramel-streusel-
+squares — the topping is a reserved portion of the main dough, with no distinct
+ingredient list) and plain melt-and-drizzle chocolate coatings
+(chocolate-pecan-caramel-squares, brownie-bottom-cherry-cheesecake-squares).
+The pre-existing brownie-bottom butter/shortening source defect remains flagged
+in review-todo and preserved verbatim.

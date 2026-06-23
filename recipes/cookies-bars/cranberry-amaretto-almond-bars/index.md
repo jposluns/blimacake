@@ -77,6 +77,12 @@ FANTASTIC
 
 These pretty bars are the perfect combination of sweet and tart. The mixture of cranberries, amaretto and almonds are like good old friends sitting right on your palate. These babies will be gone from the sweet plate in no time.
 
+*The cranberry-Amaretto filling used here is also available as a standalone recipe: [Cranberry-Amaretto Filling](../../desserts/cranberry-amaretto-bars-filling/index.md).*
+
+*The almond-coconut topping used here is also available as a standalone recipe: [Almond-Coconut Topping (Cranberry-Amaretto Bars)](../../desserts/cranberry-amaretto-bars-almond-coconut-topping/index.md).*
+
+*The almond sugar glaze used here is also available as a standalone recipe: [Almond Sugar Glaze (Cranberry-Amaretto Bars)](../../desserts/cranberry-amaretto-bars-almond-sugar-glaze/index.md).*
+
 ## Ingredients
 
 - 2 sticks or 1 cup unsalted butter

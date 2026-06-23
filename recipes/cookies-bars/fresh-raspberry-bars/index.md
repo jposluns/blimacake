@@ -58,6 +58,8 @@ verification:
 
 ![salad and ch bars 001](images/fresh-raspberry-bars-01.jpg)
 
+*The lemon cheesecake custard used here is also available as a standalone recipe: [Fresh Raspberry Bar Lemon Cheesecake Custard](../../desserts/fresh-raspberry-bars-lemon-cheesecake-custard/index.md).*
+
 ## Ingredients
 
 - 1 cup unsalted butter (2 sticks) cut into 1-inch chunks

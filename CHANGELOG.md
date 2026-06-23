@@ -12,6 +12,18 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Dessert components as standalone recipes (Cookies & Bars).** Per the owner's
+  fork rule, extracted 11 components from the Cookies & Bars category into
+  standalone `recipes/desserts/` recipes — cream-cheese/cheesecake fillings, a
+  lemon cheesecake custard, a peanut butter frosting, a chocolate ganache, a
+  caramel-pecan topping, and the cranberry-Amaretto bars' filling, almond-coconut
+  topping, and almond sugar glaze — each kept inline in its parent bar and
+  cross-linked both ways. Reserved-portion streusel/crumb toppings (no distinct
+  ingredient list of their own) and plain melt-and-drizzle chocolate coatings
+  were left inline-only as non-forkable. The `creamy-lemon-squares` filling
+  inherits its parent's `adapted` (Anna Olson) attribution. All fork
+  ingredients/steps machine-verified verbatim against the source posts.
+
 - Session handoff: `.working/resume.md` (continuation guide) plus the import
   generators (`.working/import-tools/`) and authored data files
   (`.working/import-data/`), so a fresh session can resume the Phase 1 import.

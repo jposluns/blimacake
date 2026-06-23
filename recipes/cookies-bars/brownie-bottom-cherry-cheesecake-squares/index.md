@@ -52,6 +52,8 @@ verification:
 
 # Brownie Bottom Cherry Cheesecake Squares
 
+*The cherry cheesecake filling used here is also available as a standalone recipe: [Cherry Cheesecake Filling](../../desserts/brownie-bottom-cherry-cheesecake-filling/index.md).*
+
 ## Ingredients
 
 - 1 cup 60% Cacao Bittersweet Chocolate Baking Chips (divided) 3/4 cup and 1/4 cup for drizzle after cooled.

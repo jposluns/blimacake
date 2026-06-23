@@ -1,0 +1,173 @@
+@@starbucks-black-bottom-cupcakes-cream-cheese-filling
+.dir: desserts
+.catname: Desserts
+.title: Black-Bottom Cupcake Cream-Cheese Filling
+.source_of: starbucks-black-bottom-cupcakes
+.kind: cream-cheese filling
+.ings
+8 ounces cream cheese, room temp
+1/3 cup sugar
+1 large egg
+dash salt
+1 small bag milk chocolate chips
+.steps
+Cream the sugar and cream cheese. Mix in the egg and salt. Now stir in chocolate chips. Set the filling aside.
+
+@@creamy-lemon-squares-filling
+.dir: desserts
+.catname: Desserts
+.title: Creamy Lemon Squares Filling
+.source_of: creamy-lemon-squares
+.kind: lemon cream-cheese filling
+.rights: adapted|Anna Olson|Source headnote: "From one of my favorite chef's Anna Olsen".
+.ings
+½ pkg (4 oz) Kraft Philadelphia™ hard cream cheese, at room temperature . Brick
+1 ½ cups sugar
+¼ cup all-purpose flour
+2 tsp finely grated lemon zest
+½ tsp baking powder
+½ cup lemon juice
+4 eggs
+.steps
+In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1cup of sugar, the flour, lemon zest and baking powder and blend. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust.
+
+@@fresh-raspberry-bars-lemon-cheesecake-custard
+.dir: desserts
+.catname: Desserts
+.title: Fresh Raspberry Bar Lemon Cheesecake Custard
+.source_of: fresh-raspberry-bars
+.kind: lemon cheesecake custard
+.ings
+8-oz. pkg. cream cheese, softened
+1/2 cup granulated sugar
+1 Tbsp. unbleached all-purpose flour
+1 large egg
+1 large egg yolk
+1 Tbsp. finely shredded lemon peel (zest)
+2 Tbsp. freshly squeezed lemon juice
+1/2 tsp. pure vanilla
+.steps
+In a large bowl beat cream cheese with an electric mixer on medium to high speed for 30 seconds. Mix in granulated sugar and 1 tablespoon flour until blended. With mixer running, add egg, egg yolk, lemon zest, lemon juice, and vanilla. Beat until smooth.
+
+@@cream-cheese-apple-butter-oat-bars-filling
+.dir: desserts
+.catname: Desserts
+.title: Apple Butter Bars Cream-Cheese Filling
+.source_of: cream-cheese-apple-butter-oat-bars
+.kind: cream-cheese filling
+.ings
+16 ounces cream cheese, softened
+1 & 3/4 cup granulated sugar, divided into 1 cup and 3/4 cup
+2 large eggs
+1 tablespoon fresh lemon juice
+2 teaspoons vanilla extract
+.steps
+Beat cream cheese and 3/4 cup sugar at medium speed with an electric mixer. When mixture is creamy, add eggs, one at a time, beating well after each addition. Add lemon juice and vanilla extract. Beat until combined.
+
+@@brownie-bottom-cherry-cheesecake-filling
+.dir: desserts
+.catname: Desserts
+.title: Cherry Cheesecake Filling
+.source_of: brownie-bottom-cherry-cheesecake-squares
+.kind: cherry cheesecake filling
+.ings
+2 8-ounce packages cream cheese, softened
+1 cup cherry preserves
+1⁄2 teaspoon almond extract
+2 large eggs, lightly beaten
+.steps
+In a large bowl, beat cream cheese with an electric mixer on medium speed just until smooth. Add cherry preserves, almond extract, Beat on medium speed just until combined. Using a spatula or wooden spoon, stir in the remaining two lightly beaten eggs (do not overmix).
+
+@@peanut-butter-brownie-frosting
+.dir: desserts
+.catname: Desserts
+.title: Peanut Butter Frosting
+.source_of: peanutbutter-brownies
+.kind: peanut butter frosting
+.ings
+1 cup chunky peanut butter (do not use natural or old-fashioned)
+1/2 cup (1 stick) unsalted butter, divided, room temperature
+3/4 cup powdered sugar
+1/8 teaspoon salt
+1/8 teaspoon ground nutmeg
+1 tablespoon whole milk
+1 teaspoon vanilla extract
+.steps
+Using electric mixer, beat peanut butter and 1/4 cup butter in medium bowl to blend. Beat in powdered sugar, salt, and nutmeg, then milk and vanilla. Spread frosting over brownies.
+
+@@peanut-butter-brownie-ganache
+.dir: desserts
+.catname: Desserts
+.title: Chocolate Ganache (Peanut Butter Brownies)
+.source_of: peanutbutter-brownies
+.kind: chocolate ganache
+.ings
+7 ounces bittersweet or semisweet chocolate, chopped
+1/2 cup (1 stick) unsalted butter, divided, room temperature
+.steps
+Stir chocolate and 1/4 cup butter in heavy small saucepan over low heat until smooth. Drop ganache all over frosting; spread to cover. Chill until set, about 1 1/2 hours. Do ahead Can be made 1 day ahead. Cover and keep chilled.
+
+@@chocolate-pecan-caramel-topping
+.dir: desserts
+.catname: Desserts
+.title: Chocolate-Pecan Caramel Topping
+.source_of: chocolate-pecan-caramel-squares
+.kind: caramel-pecan topping
+.ings
+2/3 cup sugar
+6 tablespoons heavy whipping cream
+1/4 cup honey
+3/4 cup plus 6 tablespoons chilled unsalted butter, cut into 1/2-inch cubes
+6 ounces pecans, coarsely chopped
+.steps
+Bring 6 tablespoons butter, 2/3 cup sugar, cream and honey to boil in heavy small saucepan, stirring until sugar dissolves and butter melts. Boil until about 8 minutes or until golden. Stir in nuts.
+
+@@cranberry-amaretto-bars-filling
+.dir: desserts
+.catname: Desserts
+.title: Cranberry-Amaretto Filling
+.source_of: cranberry-amaretto-almond-bars
+.kind: cranberry-Amaretto filling
+.ings
+2 cups cranberries
+1/2 cup Amaretto
+1/2 cup sugar
+1 x juice of an orange
+.steps
+Place cranberries, Amaretto, sugar and orange juice into a medium saucepan and turn burner on to medium high heat.
+Bring to a boil and simmer on medium to low heat, stirring often for 15-20 minutes until the cranberries have broken down and the mixture has thickened.
+Let cool, then transfer to a bowl and cover with cling wrap. Set aside.
+
+@@cranberry-amaretto-bars-almond-coconut-topping
+.dir: desserts
+.catname: Desserts
+.title: Almond-Coconut Topping (Cranberry-Amaretto Bars)
+.source_of: cranberry-amaretto-almond-bars
+.kind: almond-coconut topping
+.ings
+1/2 cup dried cranberries
+3 tbsp Amaretto
+2 cups slivered almonds, slightly crushed
+1 cup flaked coconut
+1 tsp cinnamon
+1/2 cup brown sugar
+.steps
+Soak dried cranberries in a small bowl with Amaretto. Let stand for 15 minutes.
+In a medium sized bowl, thoroughly combine slivered almonds, flaked coconut, cinnamon and sugar.
+Combine the Amaretto-soaked dried cranberries with the almond coconut mixture. Let stand until the baked dough (above) is completely cool.
+
+@@cranberry-amaretto-bars-almond-sugar-glaze
+.dir: desserts
+.catname: Desserts
+.title: Almond Sugar Glaze (Cranberry-Amaretto Bars)
+.source_of: cranberry-amaretto-almond-bars
+.kind: almond sugar glaze
+.ings
+1 cup icing sugar
+1 tbsp boiling water
+1 tbsp lemon juice
+1 tbsp butter
+1/2 tsp almond extract
+.steps
+In a small bowl, combine sugar, boiling water, lemon juice, butter and almond extract.
+With electric mixer beat lightly until the mixture is completely smooth.

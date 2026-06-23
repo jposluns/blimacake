@@ -1,0 +1,54 @@
+---
+title: "Creamy Lemon Squares Filling"
+slug: "creamy-lemon-squares-filling"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/creamy-lemon-squares/"
+wp_guid: "https://blimacake.com/?p=1811"
+original_date: "2012-09-07"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "½ pkg (4 oz) Kraft Philadelphia™ hard cream cheese, at room temperature . Brick"
+  - "1 ½ cups sugar"
+  - "¼ cup all-purpose flour"
+  - "2 tsp finely grated lemon zest"
+  - "½ tsp baking powder"
+  - "½ cup lemon juice"
+  - "4 eggs"
+steps:
+  - "In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1cup of sugar, the flour, lemon zest and baking powder and blend. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone lemon cream-cheese filling extracted (a \"fork\") from Creamy Lemon Squares; the lemon cream-cheese filling also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "adapted"
+  source: "Anna Olson"
+  note: "Source headnote: \"From one of my favorite chef's Anna Olsen\"."
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Creamy Lemon Squares Filling
+
+*A lemon cream-cheese filling forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Creamy Lemon Squares](../../cookies-bars/creamy-lemon-squares/index.md), where it is originally used.*
+
+## Ingredients
+
+- ½ pkg (4 oz) Kraft Philadelphia™ hard cream cheese, at room temperature . Brick
+- 1 ½ cups sugar
+- ¼ cup all-purpose flour
+- 2 tsp finely grated lemon zest
+- ½ tsp baking powder
+- ½ cup lemon juice
+- 4 eggs
+
+## Method
+
+1. In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1cup of sugar, the flour, lemon zest and baking powder and blend. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust.
