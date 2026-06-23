@@ -42,8 +42,8 @@ Chelsea), books/reading. One folder per recipe: `recipes/<category>/<slug>/index
   **rub, sauce, salsa verde, gremolata, paste, frosting, filling, topping,
   streusel/crumb, ganache, curd, syrup, icing, whipped cream**, etc. becomes its
   **own standalone recipe** AND **also stays inline** in the parent recipe. The
-  standalone is a "fork": it notes its origin dish; the parent gets a line
-  *"The <kind> used here is also available as a standalone recipe: [Title](...)."*
+  standalone is a "fork": it notes its origin dish; the parent gets a line like
+  `*The <kind> used here is also available as a standalone recipe: [Title](relative-path)._*`
 
   - **Duplicates merged**: if the same component appears in 2+ dishes, make ONE
     shared recipe referenced by all (e.g. `honey-barbecue-glaze`, `smoky-spice-rub`).
