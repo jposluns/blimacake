@@ -12,6 +12,10 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- Session handoff: `.working/resume.md` (continuation guide) plus the import
+  generators (`.working/import-tools/`) and authored data files
+  (`.working/import-data/`), so a fresh session can resume the Phase 1 import.
+
 - **Dessert components as standalone recipes (Cakes).** Per the owner's expanded
   fork rule, extracted 52 cake components — frostings, glazes, fillings,
   streusels/crumb toppings, ganache, curds, syrups, sauces, icings, whipped
