@@ -20,7 +20,7 @@ ingredients:
   - "1 tsp. (5 ml) kosher salt"
   - "6 Tbsp. (90 ml) unsalted butter, melted"
   - "16 Tbsp (240 ml) unsalted butter at room temperature"
-  - "1½ C sugar"
+  - "1½ cups (360 ml) sugar"
   - "2 Tbsp. (30 ml) corn syrup"
   - "1 egg"
   - "¼ tsp. (1 ml) vanilla extract"
@@ -44,7 +44,7 @@ steps:
   - "Arrange the chilled dough at least 4 inches (10 cm) apart on parchment lined sheet pans. Bake for 18 minutes. The cookies will puff, crackle and spread. It's hard to tell when dark chocolate cookies are done. IF they still seem doughy in the center, give them 1 more minute but no more than that."
   - "Cool the cookies completely on the sheet pan before transferring to a storage container."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/PLAWXP) that is not an embedded image; not archived. Ingredient groupings: source groups ingredients as Chocolate Crumb and the cookies."
+notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/PLAWXP) that is not an embedded image; not archived. Ingredient groupings: source groups ingredients as Chocolate Crumb and the cookies. CURATION (ADR 0002): expanded the source's '1½ C sugar' to '1½ cups sugar' (the published Momofuku Milk Bar recipe specifies 1 1/2 cups; 'C' = cups)."
 license: "CC-BY-4.0"
 rights:
   status: "adapted"
@@ -69,7 +69,7 @@ Deep and dark chocolate cookies with a salty bite and crunchy chocolate crumbs.
 - 1 tsp. (5 ml) kosher salt
 - 6 Tbsp. (90 ml) unsalted butter, melted
 - 16 Tbsp (240 ml) unsalted butter at room temperature
-- 1½ C sugar
+- 1½ cups (360 ml) sugar
 - 2 Tbsp. (30 ml) corn syrup
 - 1 egg
 - ¼ tsp. (1 ml) vanilla extract

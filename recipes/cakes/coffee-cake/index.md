@@ -20,7 +20,7 @@ ingredients:
   - "1 cup (240 ml) toasted walnuts, processed to a fine flour"
   - "3 cups (720 ml) all-purpose flour"
   - "1 1/2 teaspoons (7.5 ml) baking powder"
-  - "1 1/2 baking soda"
+  - "1 1/2 teaspoons (7.5 ml) baking soda"
   - "1/2 teaspoon (2.5 ml) salt"
   - "3/4 cup (180 ml) unsalted butter, room temperature"
   - "2 teaspoons (10 ml) vanilla"
@@ -44,7 +44,7 @@ images:
     alt: "IMG_4374"
     caption: ""
     source_url: "https://www.flickr.com/photos/8542000@N02/15216733304"
-notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (filling; cake). SOURCE DEFECT flagged: '1 1/2 baking soda' is missing its unit (teaspoons) in the source — preserved verbatim and queued in review-todo. 'raisons' (sic) preserved. Source image fetched from Blima's Flickr."
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (filling; cake). CURATION (ADR 0002): '1 1/2 baking soda' was missing its unit in the source; filled to '1 1/2 teaspoons' from the adjacent '1 1/2 teaspoons baking powder' line (the standard leavening pair). 'raisons' (sic) preserved. Source image fetched from Blima's Flickr."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -74,7 +74,7 @@ verification:
 
 - 3 cups (720 ml) all-purpose flour
 - 1 1/2 teaspoons (7.5 ml) baking powder
-- 1 1/2 baking soda
+- 1 1/2 teaspoons (7.5 ml) baking soda
 - 1/2 teaspoon (2.5 ml) salt
 - 3/4 cup (180 ml) unsalted butter, room temperature
 - 2 teaspoons (10 ml) vanilla
