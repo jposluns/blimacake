@@ -56,6 +56,8 @@ verification:
 
 # Chocolate Swirl Coffee Cake
 
+*The streusel used here is also available as a standalone recipe: [Chocolate Streusel Filling and Topping](../../desserts/chocolate-streusel-filling-and-topping/index.md).*
+
 ## Ingredients
 
 ### Chocolate Streusel Filling and Topping

@@ -59,6 +59,8 @@ My niece Lisa will love this.
 
 from the  Epicurious website.
 
+*The frosting used here is also available as a standalone recipe: [Chocolate Ganache Frosting](../../desserts/chocolate-ganache-frosting/index.md).*
+
 ## Ingredients
 
 ### For cake layers

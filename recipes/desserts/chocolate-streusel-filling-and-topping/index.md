@@ -1,0 +1,54 @@
+---
+title: "Chocolate Streusel Filling and Topping"
+slug: "chocolate-streusel-filling-and-topping"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/chocolate-swirl-coffee-cake/"
+wp_guid: "https://blimacake.com/?p=1852"
+original_date: "2012-10-13"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/2 cup firmly packed light brown sugar"
+  - "1 cup pecans"
+  - "1 teaspoon ground cinnamon"
+  - "2 oz bitter sweet chocolate chopped or 1/4 cup chocolate chips"
+  - "1/4 cup  flour"
+  - "1/4 cup unsweetened cocoa powder"
+  - "4 tablespoons unsalted butter"
+steps:
+  - "Place sugar, pecans and cinnamon in food processor. Cover and pulse until nuts are coarsely chopped. Transfer 3/4 cup of mixture to small bowl and stir in chocolate for filling. To remaining mixture in food processor add flour, cocoa powder and butter and pulse until mixture is crumbly for topping."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone streusel extracted (a \"fork\") from Chocolate Swirl Coffee Cake; the streusel also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Chocolate Streusel Filling and Topping
+
+*A streusel forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Chocolate Swirl Coffee Cake](../../cakes/chocolate-swirl-coffee-cake/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1/2 cup firmly packed light brown sugar
+- 1 cup pecans
+- 1 teaspoon ground cinnamon
+- 2 oz bitter sweet chocolate chopped or 1/4 cup chocolate chips
+- 1/4 cup  flour
+- 1/4 cup unsweetened cocoa powder
+- 4 tablespoons unsalted butter
+
+## Method
+
+1. Place sugar, pecans and cinnamon in food processor. Cover and pulse until nuts are coarsely chopped. Transfer 3/4 cup of mixture to small bowl and stir in chocolate for filling. To remaining mixture in food processor add flour, cocoa powder and butter and pulse until mixture is crumbly for topping.

@@ -1,0 +1,50 @@
+---
+title: "Macerated Strawberry Filling"
+slug: "strawberry-cream-cake-filling"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/strawberry-cream-cake/"
+wp_guid: "https://blimacake.com/?p=3919"
+original_date: "2021-06-26"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2 pounds fresh strawberries medium or large, about 2 quarts, washed, dried, and stemmed"
+  - "4 to 6 tablespoons sugar"
+  - "2 tablespoons Kirsch ( optional)"
+  - "Pinch table salt"
+steps:
+  - "Halve 24 of best-looking berries and reserve. Quarter remaining berries; toss with 4 to 6 tablespoons sugar (depending on sweetness of berries) in medium bowl and let sit 1 hour, stirring occasionally. Strain juices from berries and reserve (you should have about 1/2 cup)."
+  - "In small saucepan over medium-high heat, simmer reserved juices and Kirsch until syrupy and reduced to about 3 tablespoons, 3 to 5 minutes."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone filling extracted (a \"fork\") from Strawberry Cream Cake; the filling also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "adapted"
+  source: "America's Test Kitchen"
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Macerated Strawberry Filling
+
+*A filling forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Strawberry Cream Cake](../../cakes/strawberry-cream-cake/index.md), where it is originally used.*
+
+## Ingredients
+
+- 2 pounds fresh strawberries medium or large, about 2 quarts, washed, dried, and stemmed
+- 4 to 6 tablespoons sugar
+- 2 tablespoons Kirsch ( optional)
+- Pinch table salt
+
+## Method
+
+1. Halve 24 of best-looking berries and reserve. Quarter remaining berries; toss with 4 to 6 tablespoons sugar (depending on sweetness of berries) in medium bowl and let sit 1 hour, stirring occasionally. Strain juices from berries and reserve (you should have about 1/2 cup).
+2. In small saucepan over medium-high heat, simmer reserved juices and Kirsch until syrupy and reduced to about 3 tablespoons, 3 to 5 minutes.

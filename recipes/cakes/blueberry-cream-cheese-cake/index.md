@@ -55,6 +55,10 @@ verification:
 
 This was just fabulous!
 
+*The filling used here is also available as a standalone recipe: [Cream Cheese Filling (Blueberry Cake)](../../desserts/blueberry-cake-cream-cheese-filling/index.md).*
+
+*The streusel used here is also available as a standalone recipe: [Streusel (Blueberry Cream Cheese Cake)](../../desserts/blueberry-cream-cheese-cake-streusel/index.md).*
+
 ## Ingredients
 
 ### Cake

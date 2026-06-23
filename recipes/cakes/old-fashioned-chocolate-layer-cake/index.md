@@ -58,6 +58,8 @@ This cake was on the cover of the “All-Time Best Recipes” Collector’s Edit
 Cook’s Illustrated Cookbook
 Serves 10 to 12
 
+*The frosting used here is also available as a standalone recipe: [Old-Fashioned Chocolate Frosting](../../desserts/old-fashioned-chocolate-frosting/index.md).*
+
 ## Ingredients
 
 ### Cake

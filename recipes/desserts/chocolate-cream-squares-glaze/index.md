@@ -1,0 +1,52 @@
+---
+title: "Chocolate Glaze (Chocolate Cream Squares)"
+slug: "chocolate-cream-squares-glaze"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/chocolate-cream-squares/"
+wp_guid: "https://blimacake.com/?p=2466"
+original_date: "2015-04-24"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 tablespoon butter"
+  - "1/4 cup granulated sugar"
+  - "1/3 cup water"
+  - "4 ounces bittersweet chocolate, cut into 1/2-inch pieces"
+  - "1 ounce unsweetened chocolate, finely chopped"
+  - "1 teaspoon pure vanilla extract"
+steps:
+  - "In a small saucepan, combine the shortening with the granulated sugar and water and bring to a simmer. Off the heat, add the bittersweet and unsweetened chocolate and let stand until melted, 2 minutes. Whisk in the vanilla. Let the glaze cool until slightly thickened, about 30 minutes."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone glaze extracted (a \"fork\") from Chocolate Cream Squares; the glaze also remains inline in the parent recipe(s). The method refers to \"the shortening\" while the ingredient list specifies \"1 tablespoon butter\"; preserved verbatim from the source."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Chocolate Glaze (Chocolate Cream Squares)
+
+*A glaze forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Chocolate Cream Squares](../../cakes/chocolate-cream-squares/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1 tablespoon butter
+- 1/4 cup granulated sugar
+- 1/3 cup water
+- 4 ounces bittersweet chocolate, cut into 1/2-inch pieces
+- 1 ounce unsweetened chocolate, finely chopped
+- 1 teaspoon pure vanilla extract
+
+## Method
+
+1. In a small saucepan, combine the shortening with the granulated sugar and water and bring to a simmer. Off the heat, add the bittersweet and unsweetened chocolate and let stand until melted, 2 minutes. Whisk in the vanilla. Let the glaze cool until slightly thickened, about 30 minutes.

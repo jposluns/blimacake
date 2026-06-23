@@ -58,6 +58,8 @@ verification:
 
 # Coffee Cake
 
+*The filling used here is also available as a standalone recipe: [Walnut-Raisin Filling (Coffee Cake)](../../desserts/coffee-cake-walnut-filling/index.md).*
+
 ## Ingredients
 
 ### filling

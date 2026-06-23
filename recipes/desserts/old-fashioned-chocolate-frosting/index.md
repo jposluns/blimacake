@@ -1,0 +1,56 @@
+---
+title: "Old-Fashioned Chocolate Frosting"
+slug: "old-fashioned-chocolate-frosting"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/old-fashioned-chocolate-layer-cake/"
+wp_guid: "https://blimacake.com/?p=2618"
+original_date: "2016-06-08"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 pound semisweet chocolate, chopped fine"
+  - "8 tablespoons unsalted butter"
+  - "1/3 cup (2 1/3 ounces) sugar"
+  - "2 tablespoons corn syrup"
+  - "2 teaspoons vanilla extract"
+  - "¼ teaspoon salt"
+  - "1¼ cups heavy cream"
+steps:
+  - "For the frosting:  Melt chocolate in heatproof bowl set over saucepan containing 1 inch of barely simmering water, stirring occasionally until smooth.  Remove from heat and set aside.  Meanwhile, melt butter in small saucepan over medium-low heat.  Increase heat to medium, add sugar, corn syrup, vanilla, and salt and stir with heatproof rubber spatula until sugar is dissolved, 4 to 5 minutes.  In bowl of sand mixer, combine melted chocolate, butter mixture, and cream and stir until thoroughly combined."
+  - "Place mixer bowl over ice bath and stir mixture constantly with rubber spatula until frosting is thick and just beginning to harden against bowl, 1 to 2 minutes (frosting should be 70 degrees).  Fit stand mixer with paddle and beat frosting on medium-high speed until frosting is light and fluffy, 1 to 2 minutes.  Using rubber spatula, stir until completely smooth."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone frosting extracted (a \"fork\") from Old-Fashioned Chocolate Layer Cake; the frosting also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "adapted"
+  source: "Cook's Illustrated Cookbook"
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Old-Fashioned Chocolate Frosting
+
+*A frosting forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Old-Fashioned Chocolate Layer Cake](../../cakes/old-fashioned-chocolate-layer-cake/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1 pound semisweet chocolate, chopped fine
+- 8 tablespoons unsalted butter
+- 1/3 cup (2 1/3 ounces) sugar
+- 2 tablespoons corn syrup
+- 2 teaspoons vanilla extract
+- ¼ teaspoon salt
+- 1¼ cups heavy cream
+
+## Method
+
+1. For the frosting:  Melt chocolate in heatproof bowl set over saucepan containing 1 inch of barely simmering water, stirring occasionally until smooth.  Remove from heat and set aside.  Meanwhile, melt butter in small saucepan over medium-low heat.  Increase heat to medium, add sugar, corn syrup, vanilla, and salt and stir with heatproof rubber spatula until sugar is dissolved, 4 to 5 minutes.  In bowl of sand mixer, combine melted chocolate, butter mixture, and cream and stir until thoroughly combined.
+2. Place mixer bowl over ice bath and stir mixture constantly with rubber spatula until frosting is thick and just beginning to harden against bowl, 1 to 2 minutes (frosting should be 70 degrees).  Fit stand mixer with paddle and beat frosting on medium-high speed until frosting is light and fluffy, 1 to 2 minutes.  Using rubber spatula, stir until completely smooth.

@@ -50,6 +50,8 @@ Very important to toss the berries with the 2 tablespoons of flour, this prevent
 
 Enjoy.
 
+*The glaze used here is also available as a standalone recipe: [Lemon Glaze (Blima's Berry Cake)](../../desserts/blimas-berry-cake-lemon-glaze/index.md).*
+
 ## Ingredients
 
 ### Cake

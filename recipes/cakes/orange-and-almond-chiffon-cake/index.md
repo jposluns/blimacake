@@ -58,6 +58,8 @@ verification:
 
 Yield: One 10-inch Tube Cake
 
+*The glaze used here is also available as a standalone recipe: [Orange Glaze (Chiffon Cake)](../../desserts/orange-glaze-chiffon/index.md).*
+
 ## Ingredients
 
 - 1 ¾ cups  blanched almond flour

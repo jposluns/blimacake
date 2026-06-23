@@ -61,6 +61,10 @@ verification:
 
 # Four Layer Chocolate Log
 
+*The ganache used here is also available as a standalone recipe: [Chocolate Ganache (Four-Layer Chocolate Log)](../../desserts/chocolate-log-ganache/index.md).*
+
+*The crunch used here is also available as a standalone recipe: [Pistachio Crunch](../../desserts/pistachio-crunch/index.md).*
+
 ## Ingredients
 
 ### Cake

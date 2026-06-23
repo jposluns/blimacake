@@ -1,0 +1,52 @@
+---
+title: "Caramelized Almond Topping"
+slug: "caramelized-almond-topping"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/caramelized-almond-cake/"
+wp_guid: "https://blimacake.com/?p=2689"
+original_date: "2017-01-04"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 1/2 cups  sliced almonds, lightly toasted"
+  - "8 tablespoons (4 ounces), unsalted butter, cubed, at room temperature"
+  - "2/3 cup, packed light brown sugar"
+  - "1/4 cup  whole milk"
+  - "1/2 teaspoon vanilla extract"
+  - "1/2 teaspoon salt"
+steps:
+  - "While the cake is baking, make the caramel-almond topping by melting the butter in the saucepan along with the brown sugar, milk, vanilla, and salt. Bring the mixture to a boil and cook for 2 minutes, or sooner, until it starts to thicken. Remove from heat and stir in the toasted almonds."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone topping extracted (a \"fork\") from Caramelized Almond Cake; the topping also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "adapted"
+  source: "David Lebovitz"
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Caramelized Almond Topping
+
+*A topping forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Caramelized Almond Cake](../../cakes/caramelized-almond-cake/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1 1/2 cups  sliced almonds, lightly toasted
+- 8 tablespoons (4 ounces), unsalted butter, cubed, at room temperature
+- 2/3 cup, packed light brown sugar
+- 1/4 cup  whole milk
+- 1/2 teaspoon vanilla extract
+- 1/2 teaspoon salt
+
+## Method
+
+1. While the cake is baking, make the caramel-almond topping by melting the butter in the saucepan along with the brown sugar, milk, vanilla, and salt. Bring the mixture to a boil and cook for 2 minutes, or sooner, until it starts to thicken. Remove from heat and stir in the toasted almonds.

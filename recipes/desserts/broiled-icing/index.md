@@ -1,0 +1,50 @@
+---
+title: "Broiled Coconut-Pecan Icing"
+slug: "broiled-icing"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/oatmeal-cake-with-broiled-icing/"
+wp_guid: "http://wordpress.blimacake.com/?p=153"
+original_date: "2011-03-06"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/4 cup packed light brown sugar"
+  - "3 tablespoons unsalted butter, melted and cooled"
+  - "3 tablespoons milk"
+  - "3/4 cup sweetened, shredded coconut"
+  - "3/4 cup chopped pecans"
+steps:
+  - "In a medium bowl, whisk brown sugar, melted butter, and milk together; stir in coconut and pecans. Spread mixture evenly over warm cake. Broil until topping is bubbling and golden, 2 to 5 minutes."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone icing extracted (a \"fork\") from Oatmeal Cake with Broiled Icing; the icing also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Broiled Coconut-Pecan Icing
+
+*A icing forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Oatmeal Cake with Broiled Icing](../../cakes/oatmeal-cake-with-broiled-icing/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1/4 cup packed light brown sugar
+- 3 tablespoons unsalted butter, melted and cooled
+- 3 tablespoons milk
+- 3/4 cup sweetened, shredded coconut
+- 3/4 cup chopped pecans
+
+## Method
+
+1. In a medium bowl, whisk brown sugar, melted butter, and milk together; stir in coconut and pecans. Spread mixture evenly over warm cake. Broil until topping is bubbling and golden, 2 to 5 minutes.

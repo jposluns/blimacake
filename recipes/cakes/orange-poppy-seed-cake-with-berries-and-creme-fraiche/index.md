@@ -52,6 +52,8 @@ verification:
 
 # ORANGE POPPY-SEED CAKE WITH BERRIES AND CREME FRAICHE
 
+*The syrup used here is also available as a standalone recipe: [Orange-Grand Marnier Syrup](../../desserts/orange-syrup-poppy-seed/index.md).*
+
 ## Ingredients
 
 ### For the cake

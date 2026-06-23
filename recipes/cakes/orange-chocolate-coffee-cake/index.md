@@ -59,6 +59,10 @@ NOTE: For convenience, this version makes two standard-size loaf cakes; you can 
 
 Makes two 4½-by-8-inch loaf cakes
 
+*The syrup used here is also available as a standalone recipe: [Orange Syrup (Macrina Coffee Cake)](../../desserts/orange-syrup-macrina/index.md).*
+
+*The glaze used here is also available as a standalone recipe: [Chocolate Glaze (Macrina Coffee Cake)](../../desserts/chocolate-glaze-macrina/index.md).*
+
 ## Ingredients
 
 ### For the batter

@@ -55,6 +55,10 @@ verification:
 
 # Blueberry Lemon Crumble Cake
 
+*The streusel used here is also available as a standalone recipe: [Streusel Topping (Blueberry Lemon Crumble Cake)](../../desserts/blueberry-lemon-crumble-streusel/index.md).*
+
+*The sauce used here is also available as a standalone recipe: [Blueberry Sauce](../../desserts/blueberry-sauce/index.md).*
+
 ## Ingredients
 
 ### Cake

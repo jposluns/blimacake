@@ -1,0 +1,50 @@
+---
+title: "Walnut-Raisin Filling (Coffee Cake)"
+slug: "coffee-cake-walnut-filling"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/coffee-cake/"
+wp_guid: "https://blimacake.com/?p=2377"
+original_date: "2014-11-20"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "3/4 cup dark brown sugar"
+  - "1 Tablespoon cinnamon"
+  - "1 Tablespoon cocoa"
+  - "3 Tablespoons raisons processed fine"
+  - "1 cup toasted walnuts, processed to a fine flour"
+steps:
+  - "To make the filling: Combine the brown sugar, cinnamon, and cocoa in a small bowl. Mix thoroughly. Stir in ground nuts and raisons. Set aside."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone filling extracted (a \"fork\") from Coffee Cake; the filling also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Walnut-Raisin Filling (Coffee Cake)
+
+*A filling forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Coffee Cake](../../cakes/coffee-cake/index.md), where it is originally used.*
+
+## Ingredients
+
+- 3/4 cup dark brown sugar
+- 1 Tablespoon cinnamon
+- 1 Tablespoon cocoa
+- 3 Tablespoons raisons processed fine
+- 1 cup toasted walnuts, processed to a fine flour
+
+## Method
+
+1. To make the filling: Combine the brown sugar, cinnamon, and cocoa in a small bowl. Mix thoroughly. Stir in ground nuts and raisons. Set aside.

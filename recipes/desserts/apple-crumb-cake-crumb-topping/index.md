@@ -1,0 +1,52 @@
+---
+title: "Apple Crumb Cake Crumb Topping"
+slug: "apple-crumb-cake-crumb-topping"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/apple-crumb-cake/"
+wp_guid: "https://blimacake.com/?p=4851"
+original_date: "2025-11-11"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/2 cup  unsalted butter, melted"
+  - "1/3 cup  light or dark brown sugar"
+  - "1/3 cup  granulated sugar"
+  - "1 teaspoon ground cinnamon"
+  - "1/4 teaspoon kosher salt"
+  - "1 1/3 cups all-purpose flour"
+steps:
+  - "Make crumbs: Whisk butter, sugars, cinnamon, and salt together until evenly mixed. Add flour and mix until it disappears. It’s going to be very thick; set it it aside."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone crumb topping extracted (a \"fork\") from Apple Crumb Cake; the crumb topping also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Apple Crumb Cake Crumb Topping
+
+*A crumb topping forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Apple Crumb Cake](../../cakes/apple-crumb-cake/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1/2 cup  unsalted butter, melted
+- 1/3 cup  light or dark brown sugar
+- 1/3 cup  granulated sugar
+- 1 teaspoon ground cinnamon
+- 1/4 teaspoon kosher salt
+- 1 1/3 cups all-purpose flour
+
+## Method
+
+1. Make crumbs: Whisk butter, sugars, cinnamon, and salt together until evenly mixed. Add flour and mix until it disappears. It’s going to be very thick; set it it aside.

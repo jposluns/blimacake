@@ -66,6 +66,10 @@ It is dense, rich, and light at the same time, and serves a small army. But watc
 
 Beautiful, classic cheesecake, tangy and sweet, with a velvety smooth and rich texture.
 
+*The topping used here is also available as a standalone recipe: [Sour Cream Topping (Cheesecake)](../../desserts/sour-cream-topping/index.md).*
+
+*The sauce used here is also available as a standalone recipe: [Raspberry Sauce](../../desserts/raspberry-sauce/index.md).*
+
 ## Ingredients
 
 ### Crust

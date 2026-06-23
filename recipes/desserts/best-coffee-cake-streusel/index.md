@@ -1,0 +1,50 @@
+---
+title: "Pecan-Chocolate Streusel"
+slug: "best-coffee-cake-streusel"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/best-coffee-cake/"
+wp_guid: "http://wordpress.blimacake.com/?p=329"
+original_date: "2011-03-06"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 cup (packed) golden brown sugar"
+  - "1 tablespoon ground cinnamon"
+  - "6 tablespoons (3/4 stick) chilled salted butter, diced"
+  - "1  cups coarsely chopped pecans"
+  - "1 cup  semisweet chocolate chips"
+steps:
+  - "For streusel: Whisk brown sugar and cinnamon in medium bowl to blend. Add butter and rub in with fingertips until mixture holds together in small, moist clumps. Mix in pecans and chocolate chips. (Can be made up to 3 days ahead. Cover and refrigerate.)"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone streusel extracted (a \"fork\") from Best Coffee Cake; the streusel also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Pecan-Chocolate Streusel
+
+*A streusel forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Best Coffee Cake](../../cakes/best-coffee-cake/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1 cup (packed) golden brown sugar
+- 1 tablespoon ground cinnamon
+- 6 tablespoons (3/4 stick) chilled salted butter, diced
+- 1  cups coarsely chopped pecans
+- 1 cup  semisweet chocolate chips
+
+## Method
+
+1. For streusel: Whisk brown sugar and cinnamon in medium bowl to blend. Add butter and rub in with fingertips until mixture holds together in small, moist clumps. Mix in pecans and chocolate chips. (Can be made up to 3 days ahead. Cover and refrigerate.)

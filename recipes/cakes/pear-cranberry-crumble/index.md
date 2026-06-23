@@ -51,6 +51,8 @@ Serves 8
 
 You could also make the crumble in individual ramekins; just check on it sooner, as it will likely cook more quickly in the ramekins.
 
+*The crumble topping used here is also available as a standalone recipe: [Oat Crumble Topping (Pear-Cranberry)](../../desserts/pear-cranberry-crumble-topping/index.md).*
+
 ## Ingredients
 
 ### For the crumble topping

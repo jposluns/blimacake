@@ -47,6 +47,8 @@ verification:
 
 # Apple Cake With Honey Sauce
 
+*The sauce used here is also available as a standalone recipe: [Honey Sauce (for Apple Cake)](../../desserts/honey-sauce/index.md).*
+
 ## Ingredients
 
 ### For the cake

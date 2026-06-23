@@ -49,6 +49,8 @@ verification:
 
 Prep: 30 min Baking 45 min
 
+*The topping used here is also available as a standalone recipe: [Pecan Crumb Topping (Cherry Coffee Cake)](../../desserts/cherry-coffee-cake-topping/index.md).*
+
 ## Ingredients
 
 ### Coffee Cake Ingredients

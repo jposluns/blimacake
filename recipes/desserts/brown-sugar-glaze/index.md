@@ -1,0 +1,52 @@
+---
+title: "Brown Sugar Glaze"
+slug: "brown-sugar-glaze"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/apple-spice-cake-with-brown-sugar-glaze/"
+wp_guid: "http://wordpress.blimacake.com/?p=236"
+original_date: "2011-03-06"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/2 cup (packed) golden brown sugar"
+  - "1/4 cup (1/2 stick) unsalted butter"
+  - "1/4 cup whipping cream"
+  - "1/2 teaspoon vanilla extract"
+  - "1/2 teaspoon fresh lemon juice"
+  - "1/4 teaspoon salt"
+steps:
+  - "Meanwhile, prepare glaze: Stir all ingredients in small nonstick skillet over medium-high heat until sugar dissolves and mixture comes to boil. Reduce heat to medium; whisk until glaze is smooth, about 1 minute. Remove from heat. Invert cake onto rack set over baking sheet. Using small skewer, pierce holes all over top of warm cake. Pour glaze over top, allowing it to be absorbed before adding more. Cool cake 30 minutes. Serve warm or at room temperature"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone glaze extracted (a \"fork\") from APPLE SPICE CAKE WITH BROWN SUGAR GLAZE; the glaze also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Brown Sugar Glaze
+
+*A glaze forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [APPLE SPICE CAKE WITH BROWN SUGAR GLAZE](../../cakes/apple-spice-cake-with-brown-sugar-glaze/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1/2 cup (packed) golden brown sugar
+- 1/4 cup (1/2 stick) unsalted butter
+- 1/4 cup whipping cream
+- 1/2 teaspoon vanilla extract
+- 1/2 teaspoon fresh lemon juice
+- 1/4 teaspoon salt
+
+## Method
+
+1. Meanwhile, prepare glaze: Stir all ingredients in small nonstick skillet over medium-high heat until sugar dissolves and mixture comes to boil. Reduce heat to medium; whisk until glaze is smooth, about 1 minute. Remove from heat. Invert cake onto rack set over baking sheet. Using small skewer, pierce holes all over top of warm cake. Pour glaze over top, allowing it to be absorbed before adding more. Cool cake 30 minutes. Serve warm or at room temperature

@@ -59,6 +59,8 @@ verification:
 
 # Light Cheesecake
 
+*The topping used here is also available as a standalone recipe: [Fresh Strawberry Topping](../../desserts/fresh-strawberry-topping/index.md).*
+
 ## Ingredients
 
 ### Crust Ingredients

@@ -49,6 +49,8 @@ verification:
 
 This cake is moist and delicious. You'll need a thin skewer to poke holes in the cake. Serve the cake garnished with slices of peeled oranges macerated with a little sugar and rum.
 
+*The syrup & glaze used here is also available as a standalone recipe: [Orange Syrup & Glaze (Bundt Cake)](../../desserts/orange-syrup-glaze-bundt/index.md).*
+
 ## Ingredients
 
 ### For the cake

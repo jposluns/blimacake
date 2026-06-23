@@ -57,6 +57,8 @@ verification:
 
 *Nothing says Summer like a delicious Strawberry Swiss Roll! This dessert is made with a light and fluffy sponge cake and filled with luscious whipped cream and fresh strawberries.*
 
+*The whipped cream used here is also available as a standalone recipe: [Vanilla Whipped Cream (Swiss Roll)](../../desserts/strawberry-swiss-roll-cream/index.md).*
+
 ## Ingredients
 
 ### Sponge cake

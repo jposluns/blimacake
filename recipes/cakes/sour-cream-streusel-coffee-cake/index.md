@@ -53,6 +53,8 @@ verification:
 
 This cake is scrumptious when it is warm from the oven. But it is equally delicious the next day, if there is any left. This is a classic sour cream coffee cake but we've added chocolate to make it even better.
 
+*The streusel used here is also available as a standalone recipe: [Chocolate-Walnut Streusel Topping](../../desserts/sour-cream-streusel-topping/index.md).*
+
 ## Ingredients
 
 - 1 cup (2 sticks) unsalted butter

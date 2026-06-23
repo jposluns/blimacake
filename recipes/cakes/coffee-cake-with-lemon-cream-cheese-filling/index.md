@@ -53,6 +53,10 @@ verification:
 
 Note: The Lemon-Cream Cheese Filling should be very soft before spooning over the batter. If it is not easily spreadable, warm gently in microwave on high power at 5-second intervals until soft and smooth. Be careful not to warm the filling too much or it will melt.
 
+*The topping used here is also available as a standalone recipe: [Lemon-Sugar Almond Topping](../../desserts/lemon-sugar-almond-topping/index.md).*
+
+*The filling used here is also available as a standalone recipe: [Lemon-Cream Cheese Filling](../../desserts/lemon-cream-cheese-filling/index.md).*
+
 ## Ingredients
 
 ### Lemon-Sugar Almond Topping

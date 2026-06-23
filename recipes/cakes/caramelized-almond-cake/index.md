@@ -59,6 +59,8 @@ DAVID LEBOVITZ
 
 You can use blanched or unblanched sliced almonds. Either will work fine. I toasted mine, which were a mix of the two, in the oven while I was putting together the cake batter. They'll take about 8 to 10 minutes 325ºF  stirring them once or twice during baking so they toast evenly.  The topping is quick to put together and should be done as the cake is baking. Ideally it should still be warm when you're ready to spread it over the cake and if it cools down, you can gently rewarm it before you spread. (The heat of the just-baked cake will help it spread, too.)
 
+*The topping used here is also available as a standalone recipe: [Caramelized Almond Topping](../../desserts/caramelized-almond-topping/index.md).*
+
 ## Ingredients
 
 ### For the cake

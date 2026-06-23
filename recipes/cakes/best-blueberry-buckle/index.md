@@ -65,6 +65,8 @@ it does not contain milk, does not get soggy, despite the 4 cups of blueberries 
 
 Despite the lengthy directions it takes about 10 minutes to put together.
 
+*The streusel used here is also available as a standalone recipe: [Streusel Topping (Blueberry Buckle)](../../desserts/blueberry-buckle-streusel/index.md).*
+
 ## Ingredients
 
 ### Streusel Topping

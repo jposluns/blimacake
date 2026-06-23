@@ -323,3 +323,16 @@ and any accompanying component, extracted the remaining Main Courses components:
 `baked-chicken-legs-spice-rub`. Each remains inline in its parent dish and is
 cross-linked. All ingredients/steps verbatim subsets of the parent posts.
 Main Courses is now fully forked under the expanded rule.
+
+## Component forks — Cakes (52 recipes) — 2026-06-23
+
+Extracted 52 accompanying components from the Cakes category into standalone
+recipes under `recipes/desserts/` (sweet components → Desserts category), each
+kept inline in its parent cake and cross-linked both ways. Components: frostings,
+glazes, fillings, streusels/crumb toppings, ganache, lemon curds, syrups, sauces,
+icings, whipped creams, caramel/nut toppings, pistachio crunch, mango swirl.
+All ingredients/steps are verbatim subsets of the parent posts (machine-verified).
+Slug note: the lemon-layer-cake curd fork is `lemon-layer-cake-lemon-curd` to
+avoid colliding with the existing standalone `desserts/lemon-curd` recipe.
+Skipped as main-body (not accompaniments): tart/cheesecake/crumble primary
+fillings, kit-kat-cake (store-bought frosting), 2702 berries-only topping.

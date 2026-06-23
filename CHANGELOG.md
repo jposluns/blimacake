@@ -12,6 +12,15 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Dessert components as standalone recipes (Cakes).** Per the owner's expanded
+  fork rule, extracted 52 cake components — frostings, glazes, fillings,
+  streusels/crumb toppings, ganache, curds, syrups, sauces, icings, whipped
+  creams — into `recipes/desserts/` (a "fork" each), kept inline in the parent
+  cake and cross-linked both ways. Adapted attributions inherited (Rose Levy
+  Beranbaum, David Lebovitz, Richard Sax, Epicurious, ATK, Cook's Illustrated,
+  Macrina, Dorie Greenspan, A Pretty Life). All fork ingredients/steps
+  machine-verified verbatim against the source posts.
+
 - **Accompanying components as standalone recipes (Main Courses, round 2).** Per
   the owner's expanded rule (rubs, sauces, salsa verde, and any accompanying
   component), extracted 12 more forks into `recipes/sauces-rubs/` — spice rubs,
