@@ -1,0 +1,119 @@
+@@spicy-chickpeas
+.dir: sauces-rubs
+.catname: Sauces & Rubs
+.title: Spicy Chickpeas
+.source_of: hummous-chick-pea-spread
+.kind: topping
+.ings
+1/4 cup extra-virgin olive oil
+1/4 cup minced  onion
+4 garlic cloves, minced
+1 jalapeño—halved lengthwise, seeded and thinly sliced crosswise( optional)
+One 14-ounce can chickpeas, rinsed and drained
+Chili peppers, as little or as much as you like
+1 teaspoon ground cumin
+Kosher salt
+.steps
+In a medium skillet, heat the olive oil until shimmering. Add the onion, garlic and jalapeño and cook over moderate heat, stirring occasionally, until the vegetables are softened and golden, about 8 minutes. Add the chickpeas, chili pepper, cumin,  and cook, stirring occasionally, until the spices are fragrant and the chickpeas are golden , about 10 minutes. Season with salt and fresh parsley.
+
+@@pecan-meatballs-tomato-sauce
+.dir: sauces-rubs
+.catname: Sauces & Rubs
+.title: Tomato Sauce (Pecan Meatballs)
+.source_of: pecan-meatballs
+.kind: tomato sauce
+.rights: adapted|The Chew|Source notes: "From The Chew".
+.ings
+1 medium yellow onion (minced)
+1 clove garlic (minced)
+1/4 cup olive oil
+1 can crushed tomatoes (28 ounces)
+kosher salt and black pepper
+1 bunch fresh basil (torn)
+.steps
+For the Tomato Sauce: in a medium Dutch oven over medium high heat, add olive oil, onions and garlic, cook until soft and translucent, about 3 minutes. Add the crushed tomatoes, and season with salt and pepper. Simmer for 15-20 minutes.
+
+@@sweet-and-sour-sauce
+.dir: sauces-rubs
+.catname: Sauces & Rubs
+.title: Sweet and Sour Sauce (Meatballs)
+.source_of: sweet-and-sour-meatballs
+.kind: sauce
+.ings
+2 tbsp. canola oil
+1 medium yellow onion, minced
+1 15-oz. can tomato sauce
+the juice of 1 lemon (about 2 tbsp.)
+¼ cup firmly packed dark brown sugar
+Kosher salt and freshly ground black pepper, to taste
+.steps
+Prepare the sauce: In a large Dutch oven, heat the oil, then sauté the minced onion over medium heat until tender and golden, 8 to 10 minutes. Add the tomato sauce, and rinse out the can with ½ cup water to loosen any sauce that remains, adding that liquid to the pan. stir in the lemon juice and brown sugar. Bring to a simmer, uncovered, over medium heat. Remove from the heat and set aside.
+
+@@stuffed-cabbage-sauce
+.dir: sauces-rubs
+.catname: Sauces & Rubs
+.title: Sweet-and-Sour Tomato Sauce (Stuffed Cabbage)
+.source_of: stuffed-cabbage
+.kind: sauce
+.ings
+2 tablespoons vegetable oil
+1 medium onion, finely minced
+1 28-ounce can tomato pureed
+1/3 cup raisins or currants
+1/3–½ cup dark brown sugar
+the juice of 1½–2 lemons
+1 teaspoon salt
+.steps
+To prepare the sauce, in a small saucepan, heat the oil over medium heat and sauté the onion until beginning to brown, about 10 minutes. Add the tomato puree, brown sugar lemon salt and raisins. Bring to a simmer and simmer 5 minutes.
+
+@@greek-wings-marinade
+.dir: sauces-rubs
+.catname: Sauces & Rubs
+.title: Greek Lemon-Oregano Marinade (Greek Wings)
+.source_of: greek-wings
+.kind: marinade
+.ings
+Zest and juice of 1 lemon
+6garlic cloves, crushed
+½cup extra-virgin olive oil
+1Tbsp. cracked black pepper
+1¼ tsp.  kosher salt
+2tsp. dried oregano
+.steps
+Whisk lemon zest and juice, garlic, oil, black pepper, salt, and oregano in a large bowl to combine. Add wings and toss to coat. Cover and chill at least 2 hours and up to 12 hours.
+
+@@greek-wings-sauce
+.dir: sauces-rubs
+.catname: Sauces & Rubs
+.title: Lemon-Feta Finishing Sauce (Greek Wings)
+.source_of: greek-wings
+.kind: sauce
+.ings
+½ cup extra-virgin olive oil
+3Tbsp. fresh lemon juice
+1small garlic clove, finely grated
+½tsp. cayenne pepper
+½tsp. cracked black pepperKosher salt
+¼cup chopped parsley
+3oz. feta, crumbled
+.steps
+Whisk oil, lemon juice, garlic, cayenne, and black pepper in a small bowl; season dressing with salt.
+To serve, stir parsley into dressing. Arrange wings on a platter, drizzle dressing over, and scatter feta on top. Garnish with Lemon if desired.
+
+@@marinated-tomatoes-marinade
+.dir: sauces-rubs
+.catname: Sauces & Rubs
+.title: Balsamic Herb Marinade (Marinated Tomatoes)
+.source_of: perfect-marinated-tomatoes-with-mozzarella
+.kind: marinade
+.ings
+1/3 cup olive oil
+2 tablespoons balsamic vinegar
+1 tablespoon honey
+2 tablespoons finely chopped  red onion or 1 green onion
+1 large clove  garlic finely minced or crushed
+1 tablespoon minced fresh parsley plus additional for garnish
+1 tablespoon minced fresh basil  or 1/2 teaspoon dried plus additional for garnish
+1/2 teaspoon salt, 1/4 ground pepper or to taste
+.steps
+In a jar, combine oil, balsamic, honey, onion, garlic, parsley, basil, salt, and pepper. Close the lid and shake vigorously to emulsify and pour over the tomatoes in the dish.

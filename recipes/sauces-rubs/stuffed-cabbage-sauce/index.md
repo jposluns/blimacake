@@ -1,0 +1,54 @@
+---
+title: "Sweet-and-Sour Tomato Sauce (Stuffed Cabbage)"
+slug: "stuffed-cabbage-sauce"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/stuffed-cabbage/"
+wp_guid: "https://blimacake.com/?p=3953"
+original_date: "2021-09-29"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2 tablespoons vegetable oil"
+  - "1 medium onion, finely minced"
+  - "1 28-ounce can tomato pureed"
+  - "1/3 cup raisins or currants"
+  - "1/3–½ cup dark brown sugar"
+  - "the juice of 1½–2 lemons"
+  - "1 teaspoon salt"
+steps:
+  - "To prepare the sauce, in a small saucepan, heat the oil over medium heat and sauté the onion until beginning to brown, about 10 minutes. Add the tomato puree, brown sugar lemon salt and raisins. Bring to a simmer and simmer 5 minutes."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from Stuffed Cabbage; the sauce also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Sweet-and-Sour Tomato Sauce (Stuffed Cabbage)
+
+*A sauce forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Stuffed Cabbage](../../appetizers/stuffed-cabbage/index.md), where it is originally used.*
+
+## Ingredients
+
+- 2 tablespoons vegetable oil
+- 1 medium onion, finely minced
+- 1 28-ounce can tomato pureed
+- 1/3 cup raisins or currants
+- 1/3–½ cup dark brown sugar
+- the juice of 1½–2 lemons
+- 1 teaspoon salt
+
+## Method
+
+1. To prepare the sauce, in a small saucepan, heat the oil over medium heat and sauté the onion until beginning to brown, about 10 minutes. Add the tomato puree, brown sugar lemon salt and raisins. Bring to a simmer and simmer 5 minutes.

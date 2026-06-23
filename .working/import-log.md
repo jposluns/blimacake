@@ -434,3 +434,32 @@ private-use glyph (U+F0B0); extended `clean()` in both generators to decode it t
 "°" (same class as the existing `Â°`→`°` fix), so "350°F" verifies verbatim and
 renders correctly. Source defect flagged in review-todo (`½ granulated sugar`,
 missing unit).
+
+## Appetizers category (19 recipes) + 7 component forks — 2026-06-23
+
+Imported the 19 remaining Appetizers posts (1 of the 20, `salsa-verde`, collided
+by slug with an existing fork) via `gen_import.py` (data file
+`.working/import-data/appetizers-recipes.txt`), every ingredient/step/headnote/
+tail/yield machine-verified verbatim. Added `appetizers` to `_meta/taxonomy.yml`.
+
+Slug collision handled: the Appetizers `salsa-verde` post (p=32, a basil-parsley-
+cornichon Italian dipping sauce) is a DIFFERENT recipe from the existing
+`recipes/sauces-rubs/salsa-verde` (a parsley-mint-caper salsa forked from
+grilled-lamb). Imported as `italian-salsa-verde` (from its headnote, "Italy's
+quintessential dipping sauce"); the original WP slug `salsa-verde` is preserved
+in `source_url` and noted in the recipe.
+
+Text-only (image not archived): moms-pickled-salmon, sweet-and-sour-meatballs,
+stuffed-cabbage. Attributions from source: pecan-meatballs → adapted (The Chew);
+yotam-ottolenghis-grilled-pepper-salad → adapted (Yotam Ottolenghi).
+
+Component forks (7; data file `.working/import-data/forks-appetizers-components.txt`),
+all savory → Sauces & Rubs, each kept inline in its parent and cross-linked:
+`spicy-chickpeas` (hummus topping), `pecan-meatballs-tomato-sauce` (The Chew),
+`sweet-and-sour-sauce`, `stuffed-cabbage-sauce`, `greek-wings-marinade`,
+`greek-wings-sauce`, `marinated-tomatoes-marinade`. Not forked: dips/spreads that
+are themselves the recipe (baba ganoush, muhammara, guacamole, bread dipping oil),
+the pizza dough, pickling brine (cooking medium), and store-bought/for-serving
+items (hummus, applesauce). Source defect flagged in review-todo (Ottolenghi
+salad: truncated "¾ tsp" ingredient and an "urfa chilli" referenced in the method
+but not fully listed).

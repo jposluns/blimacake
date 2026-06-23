@@ -1,0 +1,96 @@
+---
+title: "PECAN MEATBALLS"
+slug: "pecan-meatballs"
+author: "Blima Posluns"
+categories: ["Appetizers"]
+tags: []
+source_url: "https://blimacake.com/pecan-meatballs/"
+wp_guid: "https://blimacake.com/?p=2656"
+original_date: "2016-08-30"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 clove garlic (minced)"
+  - "1 medium yellow onion (minced)"
+  - "1/4 cup olive oil"
+  - "2 cups pecan meal"
+  - "1 1/2 cups breadcrumbs"
+  - "1 tablespoon dried oregano"
+  - "1/2 bunch flat parsley (chopped)"
+  - "1 cup mozzarella (shredded)"
+  - "1/2 cup parmesan cheese (grated)"
+  - "4 large eggs"
+  - "1/2 teaspoon hot pepper flakes"
+  - "salt and pepper (to taste)"
+  - "1 medium yellow onion (minced)"
+  - "1 clove garlic (minced)"
+  - "1/4 cup olive oil"
+  - "1 can crushed tomatoes (28 ounces)"
+  - "kosher salt and black pepper"
+  - "1 bunch fresh basil (torn)"
+  - "1 pound spaghetti"
+steps:
+  - "For the Meatballs: preheat oven to 400ºF. Line a baking sheet with parchment paper."
+  - "In a medium sauté pan over medium-high heat, add olive oil, onion and garlic, cook until soft and translucent., about 3 minutes. Remove from heat and set aside."
+  - "In a large bowl, add onions, garlic, pecan meal, bread crumbs, dried oregano, flat leaf parsley, mozzarella, parmesan, eggs, hot pepper flakes, salt and pepper. Using your hands mix to combine. Form into golf ball sized balls and place on parchment lined baking sheet. Bake in oven for 20-25 minutes. Remove from oven and transfer to cooked tomato sauce, let simmer for 5-10 minutes."
+  - "For the Tomato Sauce: in a medium Dutch oven over medium high heat, add olive oil, onions and garlic, cook until soft and translucent, about 3 minutes. Add the crushed tomatoes, and season with salt and pepper. Simmer for 15-20 minutes."
+  - "Bring a large pot of salted water to a boil. Add the spaghetti, cook according to package directions. Drain pasta and serve with pecan meatballs and tomato sauce."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/LEkELW) that is not an embedded image; not archived. Ingredient groupings: Pecan Meatballs; Tomato Sauce."
+license: "CC-BY-4.0"
+rights:
+  status: "adapted"
+  source: "The Chew"
+  note: "Source notes: \"From The Chew\"."
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# PECAN MEATBALLS
+
+*The tomato sauce used here is also available as a standalone recipe: [Tomato Sauce (Pecan Meatballs)](../../sauces-rubs/pecan-meatballs-tomato-sauce/index.md).*
+
+## Ingredients
+
+- 1 clove garlic (minced)
+- 1 medium yellow onion (minced)
+- 1/4 cup olive oil
+- 2 cups pecan meal
+- 1 1/2 cups breadcrumbs
+- 1 tablespoon dried oregano
+- 1/2 bunch flat parsley (chopped)
+- 1 cup mozzarella (shredded)
+- 1/2 cup parmesan cheese (grated)
+- 4 large eggs
+- 1/2 teaspoon hot pepper flakes
+- salt and pepper (to taste)
+- 1 medium yellow onion (minced)
+- 1 clove garlic (minced)
+- 1/4 cup olive oil
+- 1 can crushed tomatoes (28 ounces)
+- kosher salt and black pepper
+- 1 bunch fresh basil (torn)
+- 1 pound spaghetti
+
+## Method
+
+1. For the Meatballs: preheat oven to 400ºF. Line a baking sheet with parchment paper.
+2. In a medium sauté pan over medium-high heat, add olive oil, onion and garlic, cook until soft and translucent., about 3 minutes. Remove from heat and set aside.
+3. In a large bowl, add onions, garlic, pecan meal, bread crumbs, dried oregano, flat leaf parsley, mozzarella, parmesan, eggs, hot pepper flakes, salt and pepper. Using your hands mix to combine. Form into golf ball sized balls and place on parchment lined baking sheet. Bake in oven for 20-25 minutes. Remove from oven and transfer to cooked tomato sauce, let simmer for 5-10 minutes.
+4. For the Tomato Sauce: in a medium Dutch oven over medium high heat, add olive oil, onions and garlic, cook until soft and translucent, about 3 minutes. Add the crushed tomatoes, and season with salt and pepper. Simmer for 15-20 minutes.
+5. Bring a large pot of salted water to a boil. Add the spaghetti, cook according to package directions. Drain pasta and serve with pecan meatballs and tomato sauce.
+
+Tips:
+
+- After making the pecan meatballs, freeze the extra until ready to use!
+
+- Instead of pecan meal, use almond meal!
+
+I used my own vegetable pasta sauce that was already made.
+
+I love these and you don't miss the meat.

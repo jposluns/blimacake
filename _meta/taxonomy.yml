@@ -19,6 +19,9 @@
 # Desserts, Soups, Breakfast & Brunch, Breads, Pies, Muffins, Seafood, Drinks)
 # are added as recipes in each are imported in the full run.
 categories:
+  appetizers:
+    label: "Appetizers"
+    wp_categories: ["Appetizers"]
   breads:
     label: "Breads"
     wp_categories: ["Breads"]
