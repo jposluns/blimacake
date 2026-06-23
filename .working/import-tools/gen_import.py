@@ -25,7 +25,7 @@ def clean(raw):
     s=re.sub(r'</p>|</li>|</ul>|</ol>|<hr[^>]*>','\n',s,flags=re.I)
     s=re.sub(r'<[^>]+>','',s)
     s=html.unescape(s); s=fixmoji(s)
-    s=s.replace('\xa0',' ').replace('Â°','°').replace('Â','')
+    s=s.replace('\xa0',' ').replace('Â°','°').replace('','°').replace('Â','')
     return s
 def blob_of(raw): return re.sub(r'\s+',' ',clean(raw)).strip()
 def nz(x): return re.sub(r'\s+',' ',x).strip()

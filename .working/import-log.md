@@ -409,3 +409,28 @@ homemade-caesar-salad-dressing, salad-dressing, hot-honey-vinaigrette) are their
 own recipes, not forks. Slug note: the H1 of `2413` ("Barley, Roasted Butternut
 & Grape Salad.") drops the trailing period to satisfy MD026; the frontmatter
 `title` keeps it verbatim (same convention as `monicas-cheesecake`).
+
+## Passover category (21 recipes) + 5 component forks — 2026-06-23
+
+Imported all 21 Passover posts via `gen_import.py` (data file
+`.working/import-data/passover-recipes.txt`), every ingredient/step/headnote/
+tail/yield machine-verified a verbatim substring of the source. Added `passover`
+to `_meta/taxonomy.yml`. Stored images attached for the 6 posts that had them;
+the rest are text-only (source had no archived image). Attributions from source
+headnotes: `strawberry-mousse` → adapted (Family Circle); `schmaltz-and-gribenes`
+→ adapted (The Second Ave Deli).
+
+Component forks (5; data file `.working/import-data/forks-passover-components.txt`),
+each kept inline in its parent and cross-linked: `chocolate-idiot-cake-glaze`,
+`passover-pecan-bars-filling`, `easy-flourless-chocolate-cake-whipped-cream`,
+`flourless-chocolate-cake-glaze` → Desserts; `roast-chicken-passover-marinade`
+→ Sauces & Rubs. Not forked: kugel/cookie/cake main bodies, the marble cake's two
+batters, the linzer/coconut tart crusts and the mango-mousse tart's primary
+mousse filling (per the carve-out), and plain melt-and-drizzle chocolate (the
+flourless cake's milk-chocolate drizzle, the easy-flourless raspberry-preserve).
+
+Encoding fix: `flourless-chocolate-cake` encodes its degree sign as a Symbol-font
+private-use glyph (U+F0B0); extended `clean()` in both generators to decode it to
+"°" (same class as the existing `Â°`→`°` fix), so "350°F" verifies verbatim and
+renders correctly. Source defect flagged in review-todo (`½ granulated sugar`,
+missing unit).

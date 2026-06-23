@@ -12,6 +12,18 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Passover category imported (21 recipes) + 5 component forks.** Imported all 21
+  Passover posts (`recipes/passover/`) from the WXR export, quote-verified verbatim,
+  with their available images; added the `passover` entry to `_meta/taxonomy.yml`.
+  Extracted 5 accompanying components, kept inline in their parent and cross-linked
+  both ways: an espresso chocolate glaze (chocolate-idiot-cake), a maple-pecan-coconut
+  filling (passover-pecan-bars), two whipped-cream/glaze toppings (easy-flourless and
+  flourless chocolate cakes) → `recipes/desserts/`; and a vinegar-paprika marinade
+  (roast-chicken-with-vegetables) → `recipes/sauces-rubs/`. `strawberry-mousse`
+  (Family Circle) and `schmaltz-and-gribenes` (The Second Ave Deli) carry `adapted`
+  attributions from their source headnotes. All ingredients/steps machine-verified
+  verbatim against the source.
+
 - **Salads category imported (25 recipes) + 9 component forks.** Imported the 25
   remaining Salads posts (`recipes/salads/`) from the WXR export, quote-verified
   verbatim, with their already-downloaded images. Applied the fork rule during

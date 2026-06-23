@@ -34,6 +34,9 @@ categories:
   muffins:
     label: "Muffins"
     wp_categories: ["Muffins"]
+  passover:
+    label: "Passover"
+    wp_categories: ["Passover"]
   pies:
     label: "Pies"
     wp_categories: ["Pies"]
