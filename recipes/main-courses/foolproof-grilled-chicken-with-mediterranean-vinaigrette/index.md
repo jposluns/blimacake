@@ -15,7 +15,7 @@ total_time: ""
 ingredients:
   - "4 cups (960 ml) cold water"
   - "2 tablespoons (30 ml) sugar"
-  - "2 tablesdpoons kosher salt"
+  - "2 tablespoons (30 ml) kosher salt"
   - "8 chicken legs an thighs with skin and bones"
   - "1/2 teaspoon (2.5 ml) cayene pepper, black pepper, and your favorite herbs."
 steps:
@@ -27,7 +27,7 @@ steps:
   - "•Chicken can be brined 1 day ahead. Remove from brine, pat dry, and chill, covered."
   - "•If you aren't able to grill, brined chicken can be roasted, starting with skin sides up, in 2 lightly oiled shallow baking pans in upper and lower thirds of a 500°F (260°C) oven, switching position of pans and turning chicken over halfway through roasting, until skin is crisp and chicken is cooked through, 30 to 40 minutes total."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. "
+notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): corrected the misspelled unit '2 tablesdpoons kosher salt' to '2 tablespoons'."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -47,7 +47,7 @@ For the very best results, we brine the chicken before it goes on the grill; sea
 
 - 4 cups (960 ml) cold water
 - 2 tablespoons (30 ml) sugar
-- 2 tablesdpoons kosher salt
+- 2 tablespoons (30 ml) kosher salt
 - 8 chicken legs an thighs with skin and bones
 - 1/2 teaspoon (2.5 ml) cayene pepper, black pepper, and your favorite herbs.
 

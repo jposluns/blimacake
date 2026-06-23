@@ -15,15 +15,15 @@ total_time: ""
 ingredients:
   - "2 cups (480 ml) all-purpose flour"
   - "1 1/2 cups (360 ml) sugar"
-  - "1 1/2 kosher salt"
-  - "1/2  baking soda"
-  - "1/2 baking powder"
-  - "1 1/3 extra-virgin olive oil"
-  - "1 1/4 whole milk"
+  - "1 1/2 teaspoons (7.5 ml) kosher salt"
+  - "1/2 teaspoon (2.5 ml) baking soda"
+  - "1/2 teaspoon (2.5 ml) baking powder"
+  - "1 1/3 cups (320 ml) extra-virgin olive oil"
+  - "1 1/4 cups (300 ml) whole milk"
   - "3  eggs"
-  - "1 1/2 grated orange zest"
-  - "1/4 fresh orange juice"
-  - "1/4 Grand Marnier"
+  - "1 1/2 tablespoons (20 ml) grated orange zest"
+  - "1/4 cup (60 ml) fresh orange juice"
+  - "1/4 cup (60 ml) Grand Marnier"
 steps:
   - "Heat the oven to 350° F (175°C). Oil, butter, or spray a 9-inch (23 cm) cake pan that is at least 2 inches (5 cm) deep with cooking spray and line the bottom with parchment paper."
   - "In a bowl, whisk the flour, sugar, salt, baking soda and powder. In another bowl, whisk the olive oil, milk, eggs, orange zest and juice and Grand Marnier. Add the dry ingredients; whisk until just combined."
@@ -34,7 +34,7 @@ images:
     alt: "IMG_4516"
     caption: ""
     source_url: "https://www.flickr.com/photos/8542000@N02/16297812498"
-notes: "Imported from the WXR export and quote-verified against source. SOURCE DEFECT preserved & flagged: several ingredient lines are missing their units in the source (e.g. '1 1/2 kosher salt', '1/2  baking soda', '1/2 baking powder', '1 1/3 extra-virgin olive oil', '1 1/4 whole milk', '1 1/2 grated orange zest', '1/4 fresh orange juice', '1/4 Grand Marnier'). Preserved verbatim — NOT guessed — and queued in .working/review-todo.md for owner correction. Recipe credited to Maialino Restaurant (New York City). Source image fetched from Blima's Flickr."
+notes: "Imported from the WXR export and quote-verified against source. Recipe credited to Maialino Restaurant (New York City). CURATION (ADR 0002): the source omitted units on eight ingredient lines; they were filled from the published Maialino original (Food52 recipe #26709), whose method text matches this recipe word-for-word — kosher salt, baking soda and baking powder in teaspoons; olive oil, whole milk, orange juice and Grand Marnier in cups; orange zest in tablespoons. The sugar quantity (1 1/2 cups here vs 1 3/4 cups in the published version) was left as written in the source. Source image fetched from Blima's Flickr."
 license: "CC-BY-4.0"
 rights:
   status: "adapted"
@@ -56,15 +56,15 @@ Makes a 9-inch round cake
 
 - 2 cups (480 ml) all-purpose flour
 - 1 1/2 cups (360 ml) sugar
-- 1 1/2 kosher salt
-- 1/2  baking soda
-- 1/2 baking powder
-- 1 1/3 extra-virgin olive oil
-- 1 1/4 whole milk
+- 1 1/2 teaspoons (7.5 ml) kosher salt
+- 1/2 teaspoon (2.5 ml) baking soda
+- 1/2 teaspoon (2.5 ml) baking powder
+- 1 1/3 cups (320 ml) extra-virgin olive oil
+- 1 1/4 cups (300 ml) whole milk
 - 3  eggs
-- 1 1/2 grated orange zest
-- 1/4 fresh orange juice
-- 1/4 Grand Marnier
+- 1 1/2 tablespoons (20 ml) grated orange zest
+- 1/4 cup (60 ml) fresh orange juice
+- 1/4 cup (60 ml) Grand Marnier
 
 > **Note:** Several quantities above are missing their units in the original
 > source (e.g. salt, baking soda/powder, olive oil, milk, zest, juice, Grand

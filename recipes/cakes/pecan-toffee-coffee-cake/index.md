@@ -13,7 +13,7 @@ prep_time: ""
 cook_time: "50 to 65 minutes"
 total_time: ""
 ingredients:
-  - "1/2 tightly packed light brown sugar"
+  - "1/2 cup (120 ml) tightly packed light brown sugar"
   - "2 tablespoons (30 ml) granulated sugar"
   - "1 teaspoon (5 ml) instant espresso powder"
   - "1 1/2 tablespoons (20 ml) unsweetened cocoa powder, sifted"
@@ -43,7 +43,7 @@ images:
     alt: "cake and cauliflower 001"
     caption: ""
     source_url: "http://www.flickr.com/photos/8542000@N02/6253337629/"
-notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Filling; Cake Batter); quantity/unit lines split in the source were rejoined. SOURCE DEFECT flagged: '1/2 tightly packed light brown sugar' is missing its unit (cup) — preserved verbatim and queued in review-todo. The author's note about omitting the confectioners' sugar is preserved in the body. Source image fetched from Blima's Flickr."
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Filling; Cake Batter); quantity/unit lines split in the source were rejoined. CURATION (ADR 0002): '1/2 tightly packed light brown sugar' was missing its unit; filled to '1/2 cup' from the recipe's other brown-sugar line, '1 cup tightly packed light brown sugar' (same ingredient and descriptor). The author's note about omitting the confectioners' sugar is preserved in the body. Source image fetched from Blima's Flickr."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -64,7 +64,7 @@ coffee cake is fabulous!
 
 ### Filling
 
-- 1/2 tightly packed light brown sugar
+- 1/2 cup (120 ml) tightly packed light brown sugar
 - 2 tablespoons (30 ml) granulated sugar
 - 1 teaspoon (5 ml) instant espresso powder
 - 1 1/2 tablespoons (20 ml) unsweetened cocoa powder, sifted

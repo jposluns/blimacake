@@ -17,8 +17,8 @@ ingredients:
   - "1 teaspoon (5 ml) baking soda"
   - "1 teaspoon (5 ml) salt"
   - "1 teaspoon (5 ml) of instant espresso powder (made for baking)"
-  - "3/4 white sugar"
-  - "3/4 brown sugar"
+  - "3/4 cup (180 ml) white sugar"
+  - "3/4 cup (180 ml) brown sugar"
   - "2 large eggs"
   - "3 teaspoons (15 ml) of good Vanilla"
   - "2 cups (480 ml) of chocolate chips"
@@ -29,7 +29,7 @@ steps:
   - "1cup (240 ml) of butter beat until smooth add"
   - "gently fold in the wet ingredients with the dry ingredients. Preheat oven to 375 degrees (190°C). Using a cookie scoop, or ¼ measuring cup scoop onto a cookie sheet. Bake for 10 mins for chewy cookies. Cool on the cookie sheet first for 2 mins than move to cooling rack"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: dropped transition header \"Then:\". The source interleaves ingredients with instructions and is informally written; partitioned for the archive with all text preserved verbatim (the butter and pecans appear inside instruction lines)."
+notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: dropped transition header \"Then:\". The source interleaves ingredients with instructions and is informally written; partitioned for the archive with all text preserved verbatim (the butter and pecans appear inside instruction lines). CURATION (ADR 0002): the source's '3/4 white sugar' and '3/4 brown sugar' were missing their unit; filled to '3/4 cup' each — the recipe's base (2 1/4 cups flour, 1 tsp baking soda, 1 tsp salt, 2 eggs) is the canonical Nestlé Toll House cookie, which uses 3/4 cup of each sugar."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -49,8 +49,8 @@ verification:
 - 1 teaspoon (5 ml) baking soda
 - 1 teaspoon (5 ml) salt
 - 1 teaspoon (5 ml) of instant espresso powder (made for baking)
-- 3/4 white sugar
-- 3/4 brown sugar
+- 3/4 cup (180 ml) white sugar
+- 3/4 cup (180 ml) brown sugar
 - 2 large eggs
 - 3 teaspoons (15 ml) of good Vanilla
 - 2 cups (480 ml) of chocolate chips

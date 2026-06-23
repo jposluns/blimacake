@@ -343,6 +343,23 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **Filled missing measurement units from original sources (curation phase).** For
+  ingredients that had a quantity but no unit, took each unit from the recipe's
+  **published original** or unambiguous **recipe-internal** evidence — never guessed
+  (the owner's "cross-reference, don't guess" decision). Sourced: `olive-oil-cake-2`
+  (8 lines, from Maialino's published recipe, whose method text matches verbatim),
+  `momofuku-milk-bar-chocolate-chocolate-cookies` (`1½ C`→`1½ cups`),
+  `espresso-pecan-chocolate-chip-cookies` (`¾ cup` each sugar, the canonical Toll
+  House base). Recipe-internal: `pecan-toffee-coffee-cake` (a duplicate brown-sugar
+  line), `coffee-cake` (the adjacent baking-powder line), `bulgur-and-lentil-salad`
+  (`1 t`→`1 tsp`, the recipe's own abbreviation style). Plus a unit typo in
+  `foolproof-grilled-chicken` (`tablesdpoons`→`tablespoons`). Ingredients with no
+  confirmable source and no internal anchor (`flourless-chocolate-cake`'s
+  `½ granulated sugar`, Lori's mousse graham crumbs, a risotto's white wine) stay
+  flagged in `.working/review-todo.md`. Applied via `tools/fix_measurement_defects.py`
+  (now scoped to ingredient/step lines so it never touches prose notes) +
+  `tools/add_measurements.py`; both idempotent.
+
 - **Corrected clear measurement defects + widened the converter (curation phase).**
   Added `tools/fix_measurement_defects.py` (explicit allowlist, idempotent) and
   corrected three unambiguous source unit defects: `teasoons`→`teaspoons`
