@@ -1,8 +1,39 @@
 # Session resume — Blima Cake recipe archive (Phase 1 import)
 
-**Last session ended:** 2026-06-23. Paused for token refresh.
+**Last session ended:** 2026-06-23.
 **Read this first, then `CLAUDE.md`+`.claude/rules/`.** This file is the
 authoritative handoff for continuing the Phase 1 import.
+
+---
+
+## ✅ PHASE 1 IMPORT COMPLETE (2026-06-23)
+
+**All 16 recipe categories are imported and merged to `main`.** The historical
+queue below (sections 3–4) is kept for provenance but is now fully done.
+
+- **487 recipes** (`find recipes -name index.md`, excludes `_TEMPLATE`). All four
+  CI gates green (Frontmatter & images, Markdown lint, Link check, Secret scan);
+  `validate_frontmatter` + `check_images` report 0 errors / 0 missing / 0 orphans.
+- Per-category: cakes 88, sauces-rubs 65 (12 own posts + 53 forks), cookies-bars 56,
+  main-courses 54, salads 27, passover 21, appetizers 20, side-dishes 18, soups 14,
+  desserts 89 (originals + dessert-component forks), breakfast-brunch 11, breads 9,
+  pies 8, muffins 3, drinks 3, seafood 1.
+- This session imported (PRs #12–#20): Cookies & Bars component forks (#12), smaller-
+  category component forks (#13), then the remaining category imports — Salads (#14),
+  Passover (#15), Appetizers (#16), Side Dishes (#17), Soups (#18), Sauces & Rubs (#19),
+  Breakfast & Brunch (#20) — each with its accompanying component forks. Taxonomy
+  entries added for main… (already), passover, appetizers, side-dishes, soups,
+  breakfast-brunch. New reusable importer: `.working/import-tools/gen_import.py`.
+
+**What remains (owner-facing, NOT blocking):**
+
+- **Owner review of flagged source defects** in `.working/review-todo.md` (missing
+  units, incomplete methods, a missing-ingredient reference, etc.). All preserved
+  verbatim, never guessed.
+- Every recipe's `verification.verified_by` is `"… ; pending owner review"` — an
+  owner pass can flip these once spot-checked.
+- Optional later phases (per CLAUDE.md): the static-site phase (Phase 3) and any
+  re-verification once the owner reviews defects.
 
 ---
 
