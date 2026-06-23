@@ -1,0 +1,68 @@
+---
+title: "Mom’s Granola"
+slug: "moms-granola"
+author: "Blima Posluns"
+categories: ["Breakfast & Brunch"]
+tags: []
+source_url: "https://blimacake.com/mom%e2%80%99s-granola/"
+wp_guid: "http://wordpress.blimacake.com/?p=1033"
+original_date: "2011-03-06"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "3 cups large flake oatmeal, (not quick cooking)"
+  - "¼ cup chopped pecans"
+  - "¼ cup slivered almonds"
+  - "¼ cup sunflower seeds"
+  - "¼ cup dried cranberries"
+  - "¼ cup pumpkin seeds"
+  - "¼ cup raisins or currents"
+  - "¼ cup coconut"
+  - "½ teaspoon cinnamon (optional)"
+  - "½ cup honey or maple syrup"
+  - "¼ cup vegetable oil."
+steps:
+  - "Combine all ingredients except dried fruit, oil and honey in a large bowl"
+  - "Heat honey and oil together till warm, Not hot and pour over mixture, mix well, spread on a parchment lined cookie sheet and bake @ 325 deg until toasted, 15 – 20 min depending on your oven. Stir every 10 min,  when done add the dried fruit."
+images:
+  - file: "images/moms-granola-01.jpg"
+    alt: "Granola"
+    caption: ""
+    source_url: "https://www.flickr.com/photos/8542000@N02/8616405969"
+notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr. Imported under the slug `moms-granola`; the original WordPress slug URL-encodes a curly apostrophe (`mom%e2%80%99s-granola`) and is preserved in `source_url`."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Mom’s Granola
+
+![Granola](images/moms-granola-01.jpg)
+
+## Ingredients
+
+- 3 cups large flake oatmeal, (not quick cooking)
+- ¼ cup chopped pecans
+- ¼ cup slivered almonds
+- ¼ cup sunflower seeds
+- ¼ cup dried cranberries
+- ¼ cup pumpkin seeds
+- ¼ cup raisins or currents
+- ¼ cup coconut
+- ½ teaspoon cinnamon (optional)
+- ½ cup honey or maple syrup
+- ¼ cup vegetable oil.
+
+## Method
+
+1. Combine all ingredients except dried fruit, oil and honey in a large bowl
+2. Heat honey and oil together till warm, Not hot and pour over mixture, mix well, spread on a parchment lined cookie sheet and bake @ 325 deg until toasted, 15 – 20 min depending on your oven. Stir every 10 min,  when done add the dried fruit.

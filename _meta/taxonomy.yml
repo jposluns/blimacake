@@ -25,6 +25,9 @@ categories:
   breads:
     label: "Breads"
     wp_categories: ["Breads"]
+  breakfast-brunch:
+    label: "Breakfast & Brunch"
+    wp_categories: ["Breakfast & Brunch"]
   cakes:
     label: "Cakes"
     wp_categories: ["Cakes"]

@@ -1,0 +1,48 @@
+---
+title: "Cinnamon-Pecan Sticky Bun Filling"
+slug: "sticky-bun-cinnamon-filling"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/sticky-cinnamon-buns/"
+wp_guid: "https://blimacake.com/?p=2219"
+original_date: "2014-02-16"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 cup unsalted butter, room temperature"
+  - "1 cup brown sugar"
+  - "1 tbsp cinnamon"
+  - "1 cup pecans or walnuts"
+steps:
+  - "Combine butter, sugar and cinnamon . Chop pecans and add to mixture."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone filling extracted (a \"fork\") from Sticky Cinnamon Buns; the filling also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Cinnamon-Pecan Sticky Bun Filling
+
+*A filling forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Sticky Cinnamon Buns](../../breakfast-brunch/sticky-cinnamon-buns/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1 cup unsalted butter, room temperature
+- 1 cup brown sugar
+- 1 tbsp cinnamon
+- 1 cup pecans or walnuts
+
+## Method
+
+1. Combine butter, sugar and cinnamon . Chop pecans and add to mixture.

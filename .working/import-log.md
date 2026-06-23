@@ -511,3 +511,25 @@ No further component forks — these recipes ARE sauces/rubs. Attribution from s
 better-bbq-sauce-than-yours-2 → adapted (Bobby Flay). Verbatim notes: butterscotch
 sauce retains its U+2044 fraction-slash glyphs and "245°"; minor source quirks
 preserved ("1/2cup", "cayene", "soya sauce").
+
+## Breakfast & Brunch category (11 recipes) + 1 component fork — 2026-06-23
+
+Imported all 11 Breakfast & Brunch posts via `gen_import.py` (data file
+`.working/import-data/breakfast-brunch-recipes.txt`), every ingredient/step/
+headnote/tail/yield machine-verified verbatim. Added `breakfast-brunch` to
+`_meta/taxonomy.yml`. **This completes Phase 1: all 16 recipe categories imported.**
+
+Slug normalization: the `mom's granola` post's WordPress slug URL-encodes a curly
+apostrophe (`mom%e2%80%99s-granola`); imported under the clean ASCII slug
+`moms-granola` (per the archive slug convention), its stored Flickr image dir/file
+renamed to match and its `_meta/media-map.csv` row updated; original WP slug kept in
+`source_url`. Attributions from source: blueberry-ricotta-breakfast-cake → adapted
+(Ina Garten); blueberry-muffins → adapted (Joanne Chang / Flour Bakery).
+
+Component fork (1; data file `.working/import-data/forks-breakfast-brunch-components.txt`):
+`sticky-bun-cinnamon-filling` → Desserts, kept inline in sticky-cinnamon-buns and
+cross-linked. Not forked: pancake/loaf/muffin/cake bodies, jams/jellies (the recipe
+itself), the lemon-sugar soak (made from divided main ingredients), and the prune
+puree (trivial 2-ingredient blend, kept inline). Source defects flagged in
+review-todo (prune-cake: Honey Glaze ingredients with no method; a step references
+"cinnamon" not in the ingredient list).
