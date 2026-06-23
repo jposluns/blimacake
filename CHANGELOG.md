@@ -12,6 +12,16 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Browsing indexes for the recipe archive.** Generated a top-level
+  `recipes/README.md` (all 16 categories with counts + a preview thumbnail) and a
+  `README.md` inside each category (every recipe as a title link + thumbnail). In
+  Desserts and Sauces & Rubs, component "forks" are annotated inline with a link to
+  the dish they were extracted from. Added a reusable generator
+  [`tools/gen_readmes.py`](tools/gen_readmes.py) that builds all of these from recipe
+  frontmatter (re-run after adding recipes), a "Browse the recipes" pointer in the
+  root `README.md`, and the missing `cookies-bars` / `main-courses` labels to
+  `_meta/taxonomy.yml`.
+
 - Marked Phase 1 import complete in `.working/resume.md` (all 16 categories imported;
   487 recipes; remaining work is owner review of flagged source defects).
 

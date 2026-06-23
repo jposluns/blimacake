@@ -39,6 +39,13 @@ A recipe is authored as Markdown with YAML frontmatter aligned to
 [`recipes/_TEMPLATE/index.md`](recipes/_TEMPLATE/index.md) and the schema at
 [`_meta/recipe.schema.json`](_meta/recipe.schema.json).
 
+## Browse the recipes
+
+Start at the **[recipe index](recipes/README.md)** for a category-by-category
+guide, or jump straight into a category — each has its own README listing every
+recipe with a thumbnail. The index files are generated from recipe frontmatter by
+[`tools/gen_readmes.py`](tools/gen_readmes.py); re-run it after adding recipes.
+
 ## How recipes get here (provenance, not transcription)
 
 Recipes are **not** retyped by hand or by an AI. They are imported from a native

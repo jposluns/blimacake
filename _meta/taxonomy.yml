@@ -31,12 +31,18 @@ categories:
   cakes:
     label: "Cakes"
     wp_categories: ["Cakes"]
+  cookies-bars:
+    label: "Cookies & Bars"
+    wp_categories: ["Cookies & Bars"]
   desserts:
     label: "Desserts"
     wp_categories: ["Desserts"]
   drinks:
     label: "Drinks"
     wp_categories: ["Drinks"]
+  main-courses:
+    label: "Main Courses"
+    wp_categories: ["Main Courses"]
   muffins:
     label: "Muffins"
     wp_categories: ["Muffins"]
