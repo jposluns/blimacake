@@ -59,6 +59,10 @@ verification:
 
 # Mango Swirl Cheesecake
 
+*The filling used here is also available as a standalone recipe: [Mango Fruit Filling](../../desserts/mango-fruit-filling/index.md).*
+
+*The swirl used here is also available as a standalone recipe: [Mango Swirl](../../desserts/mango-swirl/index.md).*
+
 ## Ingredients
 
 ### Crust

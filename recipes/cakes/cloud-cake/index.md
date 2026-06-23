@@ -54,6 +54,8 @@ verification:
 
 Richard Sax
 
+*The whipped cream used here is also available as a standalone recipe: [Whipped Cream (Cloud Cake)](../../desserts/cloud-cake-whipped-cream/index.md).*
+
 ## Ingredients
 
 ### Cake

@@ -63,6 +63,10 @@ verification:
 
 This super-rich dessert contains chocolate whipped cream between layers of bittersweet chocolate cake topped with a fudgy chocolate glaze. It's best made one day ahead and refrigerated overnight.
 
+*The filling used here is also available as a standalone recipe: [Chocolate Cream Filling](../../desserts/chocolate-cream-filling/index.md).*
+
+*The glaze used here is also available as a standalone recipe: [Chocolate Glaze (Chocolate Cream Squares)](../../desserts/chocolate-cream-squares-glaze/index.md).*
+
 ## Ingredients
 
 ### CAKE

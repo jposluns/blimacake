@@ -53,6 +53,8 @@ verification:
 
 # Berry Buttermilk Cake
 
+*The crumb topping used here is also available as a standalone recipe: [Crumb Topping (Berry Buttermilk Cake)](../../desserts/berry-buttermilk-crumb-topping/index.md).*
+
 ## Ingredients
 
 ### For the crumb topping

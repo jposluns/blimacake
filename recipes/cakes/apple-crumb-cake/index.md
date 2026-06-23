@@ -60,6 +60,8 @@ verification:
 
 # Apple Crumb Cake
 
+*The crumb topping used here is also available as a standalone recipe: [Apple Crumb Cake Crumb Topping](../../desserts/apple-crumb-cake-crumb-topping/index.md).*
+
 ## Ingredients
 
 ### PREPARE THE APPLES

@@ -48,6 +48,10 @@ verification:
 
 My mom has been making this cake for years.
 
+*The filling used here is also available as a standalone recipe: [Cinnamon-Cocoa Ripple Filling](../../desserts/chocolate-ripple-filling/index.md).*
+
+*The glaze used here is also available as a standalone recipe: [Orange Glaze (Chocolate Ripple Cake)](../../desserts/chocolate-ripple-orange-glaze/index.md).*
+
 ## Ingredients
 
 - 3 eggs

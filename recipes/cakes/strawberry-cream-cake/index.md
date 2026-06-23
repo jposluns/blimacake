@@ -67,6 +67,10 @@ verification:
 
 Every summer I anxiously await the arrival of locally grown sweet, red strawberries. Think of a simple sponge cake, sweet strawberries and a whipped cream frosting. This cake will be an annual tradition because it’s not difficult to make, it looks beautiful– best of all, it’s incredibly delicious!
 
+*The filling used here is also available as a standalone recipe: [Macerated Strawberry Filling](../../desserts/strawberry-cream-cake-filling/index.md).*
+
+*The frosting used here is also available as a standalone recipe: [Whipped Cream Frosting](../../desserts/whipped-cream-frosting/index.md).*
+
 ## Ingredients
 
 ### CAKE

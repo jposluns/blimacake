@@ -52,6 +52,8 @@ Delicious warm from the oven and moist enough to be enjoyed at room temperature 
 
 Note: When you are chopping the dates, dust them with a bit of flour to prevent them from sticking to the knife.
 
+*The topping used here is also available as a standalone recipe: [Caramel Topping (Date Cake)](../../desserts/date-cake-caramel-topping/index.md).*
+
 ## Ingredients
 
 ### For the cake

@@ -56,6 +56,8 @@ verification:
 
 This moist cake keeps beautifully for a day or two after you make it.
 
+*The glaze used here is also available as a standalone recipe: [Brown Sugar Glaze](../../desserts/brown-sugar-glaze/index.md).*
+
 ## Ingredients
 
 ### Cake

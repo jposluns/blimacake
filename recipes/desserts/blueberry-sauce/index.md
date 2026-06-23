@@ -1,0 +1,50 @@
+---
+title: "Blueberry Sauce"
+slug: "blueberry-sauce"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/blueberry-lemon-crumble-cake/"
+wp_guid: "http://wordpress.blimacake.com/?p=304"
+original_date: "2011-03-06"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2 cups blueberries"
+  - "1/2 cup granulated sugar"
+  - "1 tablespoon cornstarch"
+  - "1/2 vanilla bean, seeded"
+  - "2 teaspoons lemon juice"
+steps:
+  - "Sauce: In a saucepan over medium low heat add blueberries, sugar mixed with cornstarch, vanilla bean seeds and lemon juice. Heat to a boil, stirring occasionally. Cool completely. Serve with cake, over ice cream"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from Blueberry Lemon Crumble Cake; the sauce also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Blueberry Sauce
+
+*A sauce forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Blueberry Lemon Crumble Cake](../../cakes/blueberry-lemon-crumble-cake/index.md), where it is originally used.*
+
+## Ingredients
+
+- 2 cups blueberries
+- 1/2 cup granulated sugar
+- 1 tablespoon cornstarch
+- 1/2 vanilla bean, seeded
+- 2 teaspoons lemon juice
+
+## Method
+
+1. Sauce: In a saucepan over medium low heat add blueberries, sugar mixed with cornstarch, vanilla bean seeds and lemon juice. Heat to a boil, stirring occasionally. Cool completely. Serve with cake, over ice cream

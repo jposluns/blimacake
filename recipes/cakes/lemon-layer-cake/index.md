@@ -55,6 +55,12 @@ LEMON LAYER CAKE WITH LEMON CURD AND MASCARPONE
 
 You'll need a pastry bag fitted with a 1/4-inch star tip to create the decorative rosettes.
 
+*The curd used here is also available as a standalone recipe: [Lemon Curd (Lemon Layer Cake)](../../desserts/lemon-layer-cake-lemon-curd/index.md).*
+
+*The syrup used here is also available as a standalone recipe: [Lemon Syrup (Lemon Layer Cake)](../../desserts/lemon-layer-cake-syrup/index.md).*
+
+*The filling and frosting used here is also available as a standalone recipe: [Lemon-Mascarpone Filling and Frosting](../../desserts/lemon-mascarpone-filling/index.md).*
+
 ## Ingredients
 
 ### Lemon curd

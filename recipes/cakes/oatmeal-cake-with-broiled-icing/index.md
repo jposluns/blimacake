@@ -52,6 +52,8 @@ verification:
 
 # Oatmeal Cake with Broiled Icing
 
+*The icing used here is also available as a standalone recipe: [Broiled Coconut-Pecan Icing](../../desserts/broiled-icing/index.md).*
+
 ## Ingredients
 
 ### For the Cake

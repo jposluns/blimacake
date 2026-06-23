@@ -48,6 +48,8 @@ verification:
 
 # Cranberry-Orange Coffee Cake
 
+*The glaze used here is also available as a standalone recipe: [Orange Glaze (Cranberry-Orange Coffee Cake)](../../desserts/cranberry-orange-glaze/index.md).*
+
 ## Ingredients
 
 ### Cake

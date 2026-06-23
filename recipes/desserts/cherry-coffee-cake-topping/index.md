@@ -1,0 +1,50 @@
+---
+title: "Pecan Crumb Topping (Cherry Coffee Cake)"
+slug: "cherry-coffee-cake-topping"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/cherry-coffee-cake/"
+wp_guid: "http://wordpress.blimacake.com/?p=252"
+original_date: "2011-03-06"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1/4 cup all-purpose flour"
+  - "1/4 cup sugar"
+  - "1/4 cup chopped pecans"
+  - "1 teaspoon ground cinnamon"
+  - "3 tablespoons Butter"
+steps:
+  - "Stir together 1/4 cup flour, 1/4 cup sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone topping extracted (a \"fork\") from CHERRY COFFEE CAKE; the topping also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Pecan Crumb Topping (Cherry Coffee Cake)
+
+*A topping forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [CHERRY COFFEE CAKE](../../cakes/cherry-coffee-cake/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1/4 cup all-purpose flour
+- 1/4 cup sugar
+- 1/4 cup chopped pecans
+- 1 teaspoon ground cinnamon
+- 3 tablespoons Butter
+
+## Method
+
+1. Stir together 1/4 cup flour, 1/4 cup sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown.
