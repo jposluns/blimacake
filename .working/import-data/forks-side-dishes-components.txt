@@ -1,0 +1,27 @@
+@@toasted-couscous-balsamic-vinaigrette
+.dir: sauces-rubs
+.catname: Sauces & Rubs
+.title: Balsamic-Dijon Vinaigrette (Toasted Israeli Couscous)
+.source_of: toasted-israeli-couscous-with-roasted-vegetables
+.kind: vinaigrette
+.ings
+1/4 cup balsamic vinegar
+1 teaspoon Dijon mustard
+1 cloves garlic, coarsely chopped
+1/2 cup olive oil
+Salt and freshly ground pepper
+.steps
+In a small bowl, whisk together the vinegar, mustard and garlic, slowly add the olive oil and whisk until combined. Season with salt and pepper.
+
+@@rice-pilaf-raisin-almond-topping
+.dir: sauces-rubs
+.catname: Sauces & Rubs
+.title: Buttered Raisin & Almond Topping (Rice Pilaf)
+.source_of: rice-pilaf-with-raisins-and-almonds
+.kind: topping
+.ings
+5-6 tablespoons butter
+½ cup coarsely chopped almonds
+½ cup coarsely chopped golden or black raisins
+.steps
+Meanwhile, in a sauté pan over medium heat, melt remaining 1 or 2 tablespoons butter. Add the almonds and stir often until golden, about 5 minutes. Add the raisins and stir until they puff, about 2 minutes. Remove from heat.

@@ -12,6 +12,15 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Side Dishes category imported (18 recipes) + 2 component forks.** Imported all
+  18 Side Dishes posts (`recipes/side-dishes/`) from the WXR export, quote-verified
+  verbatim, with their available images; added the `side-dishes` entry to
+  `_meta/taxonomy.yml`. Extracted 2 components → `recipes/sauces-rubs/` (a
+  balsamic-Dijon vinaigrette from the toasted-couscous dish, and a buttered
+  raisin-almond topping from the rice pilaf), each kept inline in its parent and
+  cross-linked both ways. Integral finishing butters and pickling brines were left
+  inline-only. All ingredients/steps machine-verified verbatim against the source.
+
 - **Appetizers category imported (19 recipes) + 7 component forks.** Imported the
   19 remaining Appetizers posts (`recipes/appetizers/`) from the WXR export,
   quote-verified verbatim, with their available images; added the `appetizers`

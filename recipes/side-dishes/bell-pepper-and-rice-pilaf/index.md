@@ -1,0 +1,54 @@
+---
+title: "BELL PEPPER AND RICE PILAF"
+slug: "bell-pepper-and-rice-pilaf"
+author: "Blima Posluns"
+categories: ["Side Dishes"]
+tags: []
+source_url: "https://blimacake.com/bell-pepper-and-rice-pilaf/"
+wp_guid: "http://wordpress.blimacake.com/?p=393"
+original_date: "2011-03-06"
+imported_date: "2026-06-23"
+yield: "Serves 8 to 10"
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "4 tablespoons) butter"
+  - "1 large red onion, chopped"
+  - "1 large red bell pepper, seeded, chopped"
+  - "1 large yellow bell pepper, seeded, chopped"
+  - "2 cups long-grain white rice"
+  - "4 cups canned low-salt chicken broth"
+  - "1/2 cup chopped fresh cilantro"
+  - "1 cup toasted pecans."
+steps:
+  - "Melt butter in heavy large pot over medium heat. Add onion and bell peppers and sauté until tender, about 12 minutes. Add rice, stir 1 minute. Add broth and bring to boil, stirring occasionally. Cover pot. Reduce heat to medium-low and simmer until rice si tender and broth is absorbed, about 25 minutes. Season pilaf to taste with salt and pepper. Sprinkle with cilantro and pecans serve."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. "
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# BELL PEPPER AND RICE PILAF
+
+## Ingredients
+
+- 4 tablespoons) butter
+- 1 large red onion, chopped
+- 1 large red bell pepper, seeded, chopped
+- 1 large yellow bell pepper, seeded, chopped
+- 2 cups long-grain white rice
+- 4 cups canned low-salt chicken broth
+- 1/2 cup chopped fresh cilantro
+- 1 cup toasted pecans.
+
+## Method
+
+1. Melt butter in heavy large pot over medium heat. Add onion and bell peppers and sauté until tender, about 12 minutes. Add rice, stir 1 minute. Add broth and bring to boil, stirring occasionally. Cover pot. Reduce heat to medium-low and simmer until rice si tender and broth is absorbed, about 25 minutes. Season pilaf to taste with salt and pepper. Sprinkle with cilantro and pecans serve.

@@ -463,3 +463,22 @@ the pizza dough, pickling brine (cooking medium), and store-bought/for-serving
 items (hummus, applesauce). Source defect flagged in review-todo (Ottolenghi
 salad: truncated "¾ tsp" ingredient and an "urfa chilli" referenced in the method
 but not fully listed).
+
+## Side Dishes category (18 recipes) + 2 component forks — 2026-06-23
+
+Imported all 18 Side Dishes posts via `gen_import.py` (data file
+`.working/import-data/side-dishes-recipes.txt`), every ingredient/step/headnote/
+tail/yield machine-verified verbatim. Added `side-dishes` to `_meta/taxonomy.yml`.
+`mushroom-barley-risotto` and `mushroom-risotto-2` are distinct recipes (barley vs
+rice), both retained. Wrapped multi-line source steps (cauliflower-cheese-pie) were
+re-joined into single steps (whitespace-normalized, content verbatim). A hard tab
+inside one barley-and-vegetable step (source artifact) was stripped to satisfy
+MD010 — incidental whitespace only, content unchanged and still verbatim.
+
+Component forks (2; data file `.working/import-data/forks-side-dishes-components.txt`),
+→ Sauces & Rubs, each kept inline in its parent and cross-linked:
+`toasted-couscous-balsamic-vinaigrette`, `rice-pilaf-raisin-almond-topping`. Not
+forked: integral finishing butters mixed into the dish (roasted-potatoes garlic-herb
+butter), pickling brines/marinades that are the dish's own medium (bbq-red-peppers,
+the stuffed-pepper simmer liquid), and risotto/pilaf bodies. Minor source typos
+preserved verbatim (e.g. bell-pepper-and-rice-pilaf "rice si tender").

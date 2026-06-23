@@ -52,6 +52,9 @@ categories:
   seafood:
     label: "Seafood"
     wp_categories: ["Seafood"]
+  side-dishes:
+    label: "Side Dishes"
+    wp_categories: ["Side Dishes"]
 
 # Categories deliberately EXCLUDED from the archive (out of scope):
 excluded:
