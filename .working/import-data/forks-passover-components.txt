@@ -1,0 +1,75 @@
+@@chocolate-idiot-cake-glaze
+.dir: desserts
+.catname: Desserts
+.title: Espresso Chocolate Glaze (Chocolate Idiot Cake)
+.source_of: chocolate-idiot-cake
+.kind: glaze
+.ings
+1⁄4 cup heavy cream
+1 tsp. instant espresso powder
+4 oz. semisweet chocolate, chopped
+Pinch of salt
+.steps
+Meanwhile, make the glaze: In a small saucepan over medium heat, combine the cream and espresso powder and heat, stirring, just until the powder is dissolved and bubbles start to appear around the pan edges. Add the chocolate and salt, remove from the heat and stir just until the chocolate is melted. Let cool to room temperature.
+
+@@roast-chicken-passover-marinade
+.dir: sauces-rubs
+.catname: Sauces & Rubs
+.title: Passover Vinegar-Paprika Marinade
+.source_of: roast-chicken-with-vegetables
+.kind: marinade
+.ings
+1/4 cup kosher-for-Passover vinegar
+1 teaspoon sweet paprika
+1/4 teaspoon hot pepper flakes
+1 head garlic, cloves peeled and crushed
+2 teaspoons chopped fresh oregano (I used 1 teaspoon dried)
+1/2 cup kosher-for-Passover vegetable or olive oil
+Salt and freshly ground black pepper to taste ( 1 teaspoon kosher salt & 1/2 teaspoon black pepper)
+.steps
+Combine vinegar, paprika, hot pepper flakes, crushed garlic and oregano in a small bowl. Whisk in oil. Season to taste with salt and pepper.
+
+@@passover-pecan-bars-filling
+.dir: desserts
+.catname: Desserts
+.title: Maple-Pecan-Coconut Filling (Passover Pecan Bars)
+.source_of: passover-pecan-bars
+.kind: filling
+.ings
+1 1/3 cups packed brown sugar
+1/2 cup maple syrup
+2 tablespoons unsalted butter, melted
+1 tablespoon vanilla extract
+1 teaspoon fresh lemon juice
+1/8 teaspoon salt
+3 large eggs
+1/2 cup flaked sweetened coconut ( or chocolate chips, or both)
+1/2 cup finely chopped pecans
+.steps
+To prepare the filling, combine 1 1/3 cups brown sugar and next 7 ingredients (brown sugar through 3 large eggs) in medium bowl, stirring well with a whisk. Stir in coconut and pecans. Pour over the prepared crust. Bake at 350° for 30 minutes or until set. Cool to room temperature. Cover and chill at least 1 hour. Cut into bars
+
+@@easy-flourless-chocolate-cake-whipped-cream
+.dir: desserts
+.catname: Desserts
+.title: Whipped Cream Topping (Easy Flourless Chocolate Cake)
+.source_of: easy-flourless-chocolate-cake
+.kind: whipped cream
+.ings
+1 cup whipping cream
+3 tbsp. sugar
+.steps
+Whip cream with sugar until soft peaks form. Spread over top of cake, covering preserves, shortly before serving.
+
+@@flourless-chocolate-cake-glaze
+.dir: desserts
+.catname: Desserts
+.title: Chocolate Glaze (Flourless Chocolate Cake)
+.source_of: flourless-chocolate-cake
+.kind: glaze
+.ings
+3 ounces bittersweet chocolate, coarsely chopped
+1/3 cup heavy cream
+½ teaspoon vanilla extract
+.steps
+Place the chocolate in the bowl of a food processor and process just until finely ground.
+Place the cream in a small saucepan and bring to a boil. Remove from heat and add the chocolate to the pan. Stir until the chocolate is completely melted and the mixture is smooth. Stir in the vanilla extract. Transfer the glaze to a small bowl. Cover the surface of the glaze with a piece of plastic wrap and let it cool for about 10 minutes before using.
