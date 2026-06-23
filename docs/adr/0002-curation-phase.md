@@ -1,3 +1,4 @@
+<!-- meta: title="ADR 0002 — Curation phase: sanctioned post-import edits" | type="adr" | archive="blimacake" -->
 # ADR 0002 — Curation phase: sanctioned post-import edits
 
 - **Status:** Accepted

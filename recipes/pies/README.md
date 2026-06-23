@@ -1,3 +1,4 @@
+<!-- meta: title="Pies" | type="recipe-category-index" | archive="blimacake" -->
 # Pies
 
 8 recipes in the **Pies** category of the [Blima Cake recipe archive](../README.md).

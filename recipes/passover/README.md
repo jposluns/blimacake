@@ -1,3 +1,4 @@
+<!-- meta: title="Passover" | type="recipe-category-index" | archive="blimacake" -->
 # Passover
 
 21 recipes in the **Passover** category of the [Blima Cake recipe archive](../README.md).

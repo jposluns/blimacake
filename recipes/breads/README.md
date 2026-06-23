@@ -1,3 +1,4 @@
+<!-- meta: title="Breads" | type="recipe-category-index" | archive="blimacake" -->
 # Breads
 
 9 recipes in the **Breads** category of the [Blima Cake recipe archive](../README.md).

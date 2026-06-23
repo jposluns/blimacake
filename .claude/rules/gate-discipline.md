@@ -1,3 +1,4 @@
+<!-- meta: title="Gate discipline" | type="rule-module" | archive="blimacake" -->
 # Gate discipline
 
 Gates (CI checks, validators, schema) exist to catch real problems. Never

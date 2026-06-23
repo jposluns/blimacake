@@ -1,3 +1,4 @@
+<!-- meta: title="Recipes" | type="recipe-index" | archive="blimacake" -->
 # Recipes
 
 The Blima Cake recipe archive: **487 recipes** across **16 categories**, imported verbatim from [blimacake.com](https://blimacake.com) and stored as portable Markdown. Browse a category below, search [by tag](tags.md), or see the [repository overview](../README.md).

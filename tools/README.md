@@ -1,3 +1,4 @@
+<!-- meta: title="Tools" | type="readme" | archive="blimacake" -->
 # Tools
 
 Deterministic tooling for building and validating the archive. Install

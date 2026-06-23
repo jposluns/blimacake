@@ -1,3 +1,4 @@
+<!-- meta: title="Session resume — Blima Cake recipe archive (Phase 1 import)" | type="working-log" | archive="blimacake" -->
 # Session resume — Blima Cake recipe archive (Phase 1 import)
 
 **Last session ended:** 2026-06-23.

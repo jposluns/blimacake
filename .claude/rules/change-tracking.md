@@ -1,3 +1,4 @@
+<!-- meta: title="Change tracking" | type="rule-module" | archive="blimacake" -->
 # Change tracking
 
 Every change carries a record. There is no skip path.

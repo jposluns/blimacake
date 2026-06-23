@@ -1,3 +1,4 @@
+<!-- meta: title="Appetizers" | type="recipe-category-index" | archive="blimacake" -->
 # Appetizers
 
 20 recipes in the **Appetizers** category of the [Blima Cake recipe archive](../README.md).

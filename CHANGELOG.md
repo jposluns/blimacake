@@ -1,3 +1,4 @@
+<!-- meta: title="Changelog" | type="changelog" | archive="blimacake" -->
 # Changelog
 
 All notable changes to this archive are recorded here. The format is based on
@@ -11,6 +12,17 @@ Recipe imports are logged both here (summary) and in
 ## [Unreleased]
 
 ### Added
+
+- **Light metadata on every non-recipe doc (curation phase).** Added an invisible
+  HTML-comment metadata block — `<!-- meta: title="…" | type="…" | archive="blimacake" -->`
+  — to the top of every documentation file (READMEs, CHANGELOG, ADRs, rule modules,
+  governance, working logs, the recipe index pages). It renders cleanly (invisibly)
+  on GitHub yet is grep-searchable, giving the repo a consistent, machine-readable
+  doc layer alongside recipe `tags`. Authored docs are stamped by the idempotent
+  `tools/add_doc_metadata.py` (which skips files that carry their own YAML
+  frontmatter, e.g. GitHub issue templates); the generated recipe index pages get
+  their block from `tools/gen_readmes.py` / `tools/tag_recipes.py`. Recipe pages keep
+  their structured YAML frontmatter and are untouched.
 
 - **Controlled tags on every recipe + a tag index (curation phase).** Added a
   controlled tag vocabulary (`_meta/tags.yml`, faceted: course / ingredient /

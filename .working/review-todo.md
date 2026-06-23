@@ -1,3 +1,4 @@
+<!-- meta: title="Review TODO — source-defect corrections deferred" | type="working-log" | archive="blimacake" -->
 # Review TODO — source-defect corrections deferred
 
 Items here are genuine defects in the **source** (confirmed present on both the

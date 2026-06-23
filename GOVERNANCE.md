@@ -1,3 +1,4 @@
+<!-- meta: title="Governance" | type="governance" | archive="blimacake" -->
 # Governance
 
 This archive favours strong guard rails and a formal, auditable process over

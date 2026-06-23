@@ -1,3 +1,4 @@
+<!-- meta: title="Soups" | type="recipe-category-index" | archive="blimacake" -->
 # Soups
 
 14 recipes in the **Soups** category of the [Blima Cake recipe archive](../README.md).

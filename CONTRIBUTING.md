@@ -1,3 +1,4 @@
+<!-- meta: title="Contributing" | type="contributing" | archive="blimacake" -->
 # Contributing
 
 Thank you for helping preserve these recipes accurately. This is an archive, so

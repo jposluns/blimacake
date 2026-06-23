@@ -1,3 +1,4 @@
+<!-- meta: title="Cakes" | type="recipe-category-index" | archive="blimacake" -->
 # Cakes
 
 91 recipes in the **Cakes** category of the [Blima Cake recipe archive](../README.md).

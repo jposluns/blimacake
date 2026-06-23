@@ -1,3 +1,4 @@
+<!-- meta: title="`.claude/rules/` — rule modules" | type="rules-index" | archive="blimacake" -->
 # `.claude/rules/` — rule modules
 
 These modules govern AI-assisted work in this repository. `CLAUDE.md` (repo

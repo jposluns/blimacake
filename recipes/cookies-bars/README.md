@@ -1,3 +1,4 @@
+<!-- meta: title="Cookies & Bars" | type="recipe-category-index" | archive="blimacake" -->
 # Cookies & Bars
 
 56 recipes in the **Cookies & Bars** category of the [Blima Cake recipe archive](../README.md).

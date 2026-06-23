@@ -100,6 +100,7 @@ def main():
         grand_total += len(recs)
 
         lines = [
+            f'<!-- meta: title="{label}" | type="recipe-category-index" | archive="blimacake" -->',
             f"# {label}",
             "",
             f"{len(recs)} recipe{'s' if len(recs) != 1 else ''} in the "
@@ -128,6 +129,7 @@ def main():
 
     # top-level index
     top = [
+        '<!-- meta: title="Recipes" | type="recipe-index" | archive="blimacake" -->',
         "# Recipes",
         "",
         f"The Blima Cake recipe archive: **{grand_total} recipes** across "

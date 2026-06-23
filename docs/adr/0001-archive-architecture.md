@@ -1,3 +1,4 @@
+<!-- meta: title="ADR 0001 — Archive architecture" | type="adr" | archive="blimacake" -->
 # ADR 0001 — Archive architecture
 
 - **Status:** Accepted
