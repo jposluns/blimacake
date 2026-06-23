@@ -3,7 +3,7 @@ title: "Chocolate Fudge Frosting"
 slug: "chocolate-fudge-frosting"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["chocolate", "dessert", "vanilla"]
 source_url: "https://blimacake.com/1476/"
 wp_guid: "https://blimacake.com/?p=1476"
 original_date: "2011-07-12"

@@ -1,0 +1,89 @@
+# Controlled tag vocabulary for recipe `tags:` (curation phase, ADR 0002).
+#
+# Tags are lowercase-hyphenated keywords for searchability. They are assigned
+# deterministically by `tools/tag_recipes.py` from evidence in each recipe
+# (its category, title, and ingredients) — never invented. The validator
+# (`tools/validate_frontmatter.py`) accepts only tags listed here, so this file
+# is the single source of truth; add a tag here before using it.
+#
+# Grouped by facet for humans; the validator flattens all groups.
+
+course:
+  - appetizer
+  - bar
+  - bread
+  - breakfast
+  - cake
+  - condiment
+  - cookie
+  - dessert
+  - dressing
+  - drink
+  - frosting
+  - glaze
+  - main-course
+  - marinade
+  - muffin
+  - pie
+  - rub
+  - salad
+  - sauce
+  - seafood
+  - side-dish
+  - soup
+  - topping
+
+ingredient:
+  - almond
+  - apple
+  - avocado
+  - banana
+  - barley
+  - bean
+  - beef
+  - blueberry
+  - butternut-squash
+  - caramel
+  - cheese
+  - cherry
+  - chicken
+  - chickpea
+  - chocolate
+  - cinnamon
+  - coconut
+  - coffee
+  - cranberry
+  - cream-cheese
+  - garlic
+  - ginger
+  - honey
+  - lemon
+  - lentil
+  - lime
+  - mango
+  - maple
+  - mushroom
+  - oats
+  - orange
+  - peach
+  - peanut
+  - pecan
+  - pumpkin
+  - quinoa
+  - raspberry
+  - rice
+  - salmon
+  - strawberry
+  - tomato
+  - vanilla
+  - walnut
+
+occasion:
+  - passover
+
+technique:
+  - baked
+  - frozen
+  - grilled
+  - no-cook
+  - roasted

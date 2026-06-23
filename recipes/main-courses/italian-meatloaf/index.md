@@ -3,7 +3,7 @@ title: "Italian Meatloaf"
 slug: "italian-meatloaf"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["baked", "beef", "garlic", "main-course"]
 source_url: "https://blimacake.com/italian-meatloaf/"
 wp_guid: "http://wordpress.blimacake.com/?p=679"
 original_date: "2011-03-06"

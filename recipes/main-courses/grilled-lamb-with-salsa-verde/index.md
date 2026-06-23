@@ -3,7 +3,7 @@ title: "Grilled Lamb with Salsa Verde"
 slug: "grilled-lamb-with-salsa-verde"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["garlic", "grilled", "lemon", "main-course"]
 source_url: "https://blimacake.com/grilled-lamb-with-salsa-verde/"
 wp_guid: "https://blimacake.com/?p=4559"
 original_date: "2023-04-11"

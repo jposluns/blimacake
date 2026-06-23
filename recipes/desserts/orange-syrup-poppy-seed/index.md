@@ -3,7 +3,7 @@ title: "Orange-Grand Marnier Syrup"
 slug: "orange-syrup-poppy-seed"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "orange"]
 source_url: "https://blimacake.com/orange-poppy-seed-cake-with-berries-and-creme-fraiche/"
 wp_guid: "http://wordpress.blimacake.com/?p=373"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "HERB PESTO"
 slug: "herb-pesto"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["cheese", "garlic", "sauce"]
 source_url: "https://blimacake.com/herb-pesto/"
 wp_guid: "http://wordpress.blimacake.com/?p=1008"
 original_date: "2011-03-06"

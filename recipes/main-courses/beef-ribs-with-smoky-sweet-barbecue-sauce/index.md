@@ -3,7 +3,7 @@ title: "Beef Ribs with Smoky-Sweet Barbecue Sauce"
 slug: "beef-ribs-with-smoky-sweet-barbecue-sauce"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["beef", "garlic", "grilled", "main-course", "tomato"]
 source_url: "https://blimacake.com/beef-ribs-with-smoky-sweet-barbecue-sauce/"
 wp_guid: "https://blimacake.com/?p=2338"
 original_date: "2014-09-09"

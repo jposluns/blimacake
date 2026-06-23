@@ -3,7 +3,7 @@ title: "Heart Shaped Giant Cookie"
 slug: "heart-shaped-cookie"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cookie", "dessert", "vanilla"]
 source_url: "https://blimacake.com/heart-shaped-cookie/"
 wp_guid: "https://blimacake.com/?p=2698"
 original_date: "2017-02-11"

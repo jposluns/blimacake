@@ -3,7 +3,7 @@ title: "Beef Stew / Shepards Pie"
 slug: "beef-stew-shepards-pie"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["baked", "beef", "garlic", "honey", "main-course", "roasted", "tomato"]
 source_url: "https://blimacake.com/beef-stew-shepards-pie/"
 wp_guid: "http://wordpress.blimacake.com/?p=527"
 original_date: "2011-03-06"

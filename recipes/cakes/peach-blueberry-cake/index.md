@@ -3,7 +3,7 @@ title: "Peach Blueberry Cake"
 slug: "peach-blueberry-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "blueberry", "cake", "dessert", "lemon", "peach", "vanilla"]
 source_url: "https://blimacake.com/peach-blueberry-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=259"
 original_date: "2011-03-06"

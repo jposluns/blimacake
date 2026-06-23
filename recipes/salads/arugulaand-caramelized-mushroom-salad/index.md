@@ -3,7 +3,7 @@ title: "Arugula and Caramelized Mushroom Salad"
 slug: "arugulaand-caramelized-mushroom-salad"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["caramel", "cheese", "honey", "lemon", "mushroom", "salad"]
 source_url: "https://blimacake.com/arugulaand-caramelized-mushroom-salad/"
 wp_guid: "https://blimacake.com/?p=3403"
 original_date: "2019-04-20"

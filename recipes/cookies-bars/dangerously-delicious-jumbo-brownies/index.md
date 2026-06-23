@@ -3,7 +3,7 @@ title: "Dangerously Delicious Jumbo Brownies"
 slug: "dangerously-delicious-jumbo-brownies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "coffee", "cookie", "dessert", "vanilla", "walnut"]
 source_url: "https://blimacake.com/dangerously-delicious-jumbo-brownies/"
 wp_guid: "https://blimacake.com/?p=2011"
 original_date: "2013-04-05"

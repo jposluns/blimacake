@@ -3,7 +3,7 @@ title: "Frozen Key Lime Pie"
 slug: "frozen-key-lime-pie"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["baked", "dessert", "frozen", "lime", "vanilla"]
 source_url: "https://blimacake.com/frozen-key-lime-pie/"
 wp_guid: "https://blimacake.com/?p=3439"
 original_date: "2019-07-18"

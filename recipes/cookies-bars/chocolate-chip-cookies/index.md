@@ -3,7 +3,7 @@ title: "Chocolate Chip Cookies"
 slug: "chocolate-chip-cookies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cookie", "dessert", "vanilla"]
 source_url: "https://blimacake.com/chocolate-chip-cookies/"
 wp_guid: "https://blimacake.com/?p=4539"
 original_date: "2023-03-25"

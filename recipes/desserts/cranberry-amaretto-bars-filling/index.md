@@ -3,7 +3,7 @@ title: "Cranberry-Amaretto Filling"
 slug: "cranberry-amaretto-bars-filling"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cranberry", "dessert", "orange"]
 source_url: "https://blimacake.com/cranberry-amaretto-almond-bars/"
 wp_guid: "http://wordpress.blimacake.com/?p=642"
 original_date: "2011-03-06"

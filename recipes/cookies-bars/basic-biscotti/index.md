@@ -3,7 +3,7 @@ title: "Basic Biscotti"
 slug: "basic-biscotti"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "chocolate", "cookie", "cranberry", "dessert", "vanilla"]
 source_url: "https://blimacake.com/almond-and-cranberry-biscotti/"
 wp_guid: "https://blimacake.com/?p=2281"
 original_date: "2014-05-23"

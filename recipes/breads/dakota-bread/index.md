@@ -3,7 +3,7 @@ title: "Dakota Bread"
 slug: "dakota-bread"
 author: "Blima Posluns"
 categories: ["Breads"]
-tags: []
+tags: ["baked", "bread", "honey", "pumpkin"]
 source_url: "https://blimacake.com/dakota-bread/"
 wp_guid: "https://blimacake.com/?p=2370"
 original_date: "2014-11-03"

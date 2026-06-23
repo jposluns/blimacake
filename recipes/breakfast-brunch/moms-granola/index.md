@@ -3,7 +3,7 @@ title: "Mom’s Granola"
 slug: "moms-granola"
 author: "Blima Posluns"
 categories: ["Breakfast & Brunch"]
-tags: []
+tags: ["almond", "baked", "breakfast", "cinnamon", "coconut", "cranberry", "honey", "maple", "oats", "pecan", "pumpkin"]
 source_url: "https://blimacake.com/mom%e2%80%99s-granola/"
 wp_guid: "http://wordpress.blimacake.com/?p=1033"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Lemon-Feta Finishing Sauce (Greek Wings)"
 slug: "greek-wings-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "lemon", "sauce"]
 source_url: "https://blimacake.com/greek-wings/"
 wp_guid: "https://blimacake.com/?p=3885"
 original_date: "2021-02-23"

@@ -3,7 +3,7 @@ title: "Lemon Curd"
 slug: "lemon-curd"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "lemon"]
 source_url: "https://blimacake.com/lemon-curd/"
 wp_guid: "https://blimacake.com/?p=4910"
 original_date: "2026-03-29"

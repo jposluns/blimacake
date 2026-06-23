@@ -3,7 +3,7 @@ title: "Brown Sugar Glaze"
 slug: "brown-sugar-glaze"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "lemon", "vanilla"]
 source_url: "https://blimacake.com/apple-spice-cake-with-brown-sugar-glaze/"
 wp_guid: "http://wordpress.blimacake.com/?p=236"
 original_date: "2011-03-06"

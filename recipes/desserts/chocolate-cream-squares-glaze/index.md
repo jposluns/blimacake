@@ -3,7 +3,7 @@ title: "Chocolate Glaze (Chocolate Cream Squares)"
 slug: "chocolate-cream-squares-glaze"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["chocolate", "dessert", "vanilla"]
 source_url: "https://blimacake.com/chocolate-cream-squares/"
 wp_guid: "https://blimacake.com/?p=2466"
 original_date: "2015-04-24"

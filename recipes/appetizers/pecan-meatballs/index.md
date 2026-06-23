@@ -3,7 +3,7 @@ title: "PECAN MEATBALLS"
 slug: "pecan-meatballs"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "baked", "cheese", "garlic", "pecan", "tomato"]
 source_url: "https://blimacake.com/pecan-meatballs/"
 wp_guid: "https://blimacake.com/?p=2656"
 original_date: "2016-08-30"

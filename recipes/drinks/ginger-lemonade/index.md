@@ -3,7 +3,7 @@ title: "Ginger Lemonade"
 slug: "ginger-lemonade"
 author: "Blima Posluns"
 categories: ["Drinks"]
-tags: []
+tags: ["drink", "ginger", "lemon"]
 source_url: "https://blimacake.com/ginger-lemonade/"
 wp_guid: "https://blimacake.com/?p=2461"
 original_date: "2015-04-20"

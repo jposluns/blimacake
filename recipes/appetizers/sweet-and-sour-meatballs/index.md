@@ -3,7 +3,7 @@ title: "Sweet and Sour Meatballs"
 slug: "sweet-and-sour-meatballs"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "beef", "lemon", "rice", "tomato"]
 source_url: "https://blimacake.com/sweet-and-sour-meatballs/"
 wp_guid: "https://blimacake.com/?p=3472"
 original_date: "2019-10-24"

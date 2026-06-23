@@ -3,7 +3,7 @@ title: "BEST BROWNIE RECIPE"
 slug: "best-brownie-recipe"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cookie", "dessert", "vanilla"]
 source_url: "https://blimacake.com/best-brownie-recipe/"
 wp_guid: "http://wordpress.blimacake.com/?p=692"
 original_date: "2011-03-06"

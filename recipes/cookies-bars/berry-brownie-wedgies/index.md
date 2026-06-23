@@ -3,7 +3,7 @@ title: "Berry Brownie Wedgies"
 slug: "berry-brownie-wedgies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "blueberry", "cheese", "chocolate", "cookie", "cream-cheese", "dessert", "raspberry", "strawberry", "vanilla"]
 source_url: "https://blimacake.com/berry-brownie-wedgies/"
 wp_guid: "http://wordpress.blimacake.com/?p=556"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Streusel (Blueberry Cream Cheese Cake)"
 slug: "blueberry-cream-cheese-cake-streusel"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["blueberry", "cheese", "cinnamon", "cream-cheese", "dessert"]
 source_url: "https://blimacake.com/blueberry-cream-cheese-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=177"
 original_date: "2011-03-06"

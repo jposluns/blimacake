@@ -3,7 +3,7 @@ title: "Leek and Potato Soup"
 slug: "leek-and-potato-soup"
 author: "Blima Posluns"
 categories: ["Soups"]
-tags: []
+tags: ["chicken", "soup"]
 source_url: "https://blimacake.com/leek-and-potato-soup/"
 wp_guid: "https://blimacake.com/?p=2591"
 original_date: "2016-04-28"

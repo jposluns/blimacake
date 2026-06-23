@@ -3,7 +3,7 @@ title: "Raspberry Cheesecake Biscotti"
 slug: "raspberry-cheesecake-biscotti"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "cheese", "cookie", "cream-cheese", "dessert", "lemon", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/raspberry-cheesecake-biscotti/"
 wp_guid: "http://wordpress.blimacake.com/?p=576"
 original_date: "2011-03-06"

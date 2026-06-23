@@ -3,7 +3,7 @@ title: "Szechuan Peanut Butter Sauce"
 slug: "szechuan-peanut-butter-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["condiment", "garlic", "peanut", "rice"]
 source_url: "https://blimacake.com/szechuan-peanut-butter-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=1259"
 original_date: "2011-03-13"

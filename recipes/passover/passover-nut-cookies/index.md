@@ -3,7 +3,7 @@ title: "Passover Nut Cookies"
 slug: "passover-nut-cookies"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["almond", "baked", "cinnamon", "dessert", "honey", "orange", "passover", "pecan", "walnut"]
 source_url: "https://blimacake.com/passover-nut-cookies/"
 wp_guid: "http://wordpress.blimacake.com/?p=1091"
 original_date: "2011-03-06"

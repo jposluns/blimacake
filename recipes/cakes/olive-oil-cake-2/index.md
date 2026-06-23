@@ -3,7 +3,7 @@ title: "Olive Oil Cake"
 slug: "olive-oil-cake-2"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "dessert", "orange"]
 source_url: "https://blimacake.com/olive-oil-cake-2/"
 wp_guid: "https://blimacake.com/?p=2443"
 original_date: "2015-02-09"

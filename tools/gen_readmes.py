@@ -133,7 +133,7 @@ def main():
         f"The Blima Cake recipe archive: **{grand_total} recipes** across "
         f"**{len(cat_rows)} categories**, imported verbatim from "
         "[blimacake.com](https://blimacake.com) and stored as portable Markdown. "
-        "Browse a category below, or see the "
+        "Browse a category below, search [by tag](tags.md), or see the "
         "[repository overview](../README.md).",
         "",
         "| Category | Recipes | Preview |",

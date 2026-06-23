@@ -3,7 +3,7 @@ title: "Passover Vinegar-Paprika Marinade"
 slug: "roast-chicken-passover-marinade"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "marinade"]
 source_url: "https://blimacake.com/roast-chicken-with-vegetables/"
 wp_guid: "http://wordpress.blimacake.com/?p=1036"
 original_date: "2011-03-06"

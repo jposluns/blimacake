@@ -3,7 +3,7 @@ title: "Espresso Chocolate Glaze (Chocolate Idiot Cake)"
 slug: "chocolate-idiot-cake-glaze"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["chocolate", "coffee", "dessert"]
 source_url: "https://blimacake.com/chocolate-idiot-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=1025"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "SOUR CHERRY VODKA (Vishnyovka)"
 slug: "sour-cherry-vodka-vishnyovka"
 author: "Blima Posluns"
 categories: ["Drinks"]
-tags: []
+tags: ["cherry", "drink"]
 source_url: "https://blimacake.com/sour-cherry-vodka-vishnyovka/"
 wp_guid: "http://wordpress.blimacake.com/?p=877"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Plum Torte"
 slug: "plum-torte"
 author: "Blima Posluns"
 categories: ["Pies"]
-tags: []
+tags: ["baked", "cinnamon", "dessert", "pie", "vanilla"]
 source_url: "https://blimacake.com/plum-torte/"
 wp_guid: "https://blimacake.com/?p=2325"
 original_date: "2014-08-14"

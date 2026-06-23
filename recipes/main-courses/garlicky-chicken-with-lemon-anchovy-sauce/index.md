@@ -3,7 +3,7 @@ title: "Garlicky Chicken With Lemon-Anchovy Sauce"
 slug: "garlicky-chicken-with-lemon-anchovy-sauce"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "lemon", "main-course"]
 source_url: "https://blimacake.com/garlicky-chicken-with-lemon-anchovy-sauce/"
 wp_guid: "https://blimacake.com/?p=4906"
 original_date: "2026-03-27"

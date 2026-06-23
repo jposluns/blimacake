@@ -3,7 +3,7 @@ title: "Roasted Tomato Salad"
 slug: "roasted-tomato-salad"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["almond", "baked", "cheese", "cherry", "lemon", "orange", "roasted", "salad", "tomato"]
 source_url: "https://blimacake.com/roasted-tomato-salad/"
 wp_guid: "https://blimacake.com/?p=1792"
 original_date: "2012-08-01"

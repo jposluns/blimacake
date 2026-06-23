@@ -3,7 +3,7 @@ title: "Gingerbread Biscotti"
 slug: "gingerbread-biscotti"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "cinnamon", "cookie", "dessert", "ginger", "orange", "pecan"]
 source_url: "https://blimacake.com/gingerbread-biscotti/"
 wp_guid: "https://blimacake.com/?p=2826"
 original_date: "2018-05-02"

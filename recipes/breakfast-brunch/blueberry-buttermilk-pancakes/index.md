@@ -3,7 +3,7 @@ title: "Blueberry Buttermilk Pancakes"
 slug: "blueberry-buttermilk-pancakes"
 author: "Blima Posluns"
 categories: ["Breakfast & Brunch"]
-tags: []
+tags: ["blueberry", "breakfast"]
 source_url: "https://blimacake.com/blueberry-buttermilk-pancakes/"
 wp_guid: "http://wordpress.blimacake.com/?p=1019"
 original_date: "2011-03-06"

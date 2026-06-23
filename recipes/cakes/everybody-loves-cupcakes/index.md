@@ -3,7 +3,7 @@ title: "Everybody Loves Cupcakes"
 slug: "everybody-loves-cupcakes"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "dessert", "vanilla"]
 source_url: "https://blimacake.com/everybody-loves-cupcakes/"
 wp_guid: "http://wordpress.blimacake.com/?p=214"
 original_date: "2011-03-06"

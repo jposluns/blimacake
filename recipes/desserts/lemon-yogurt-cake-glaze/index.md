@@ -3,7 +3,7 @@ title: "Lemon Glaze (Lemon Yogurt Cake)"
 slug: "lemon-yogurt-cake-glaze"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "lemon"]
 source_url: "https://blimacake.com/lemon-yogurt-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=777"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Sweet and Spicy Asian Glaze"
 slug: "sweet-and-spicy-asian-glaze"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "ginger", "glaze", "orange", "rice"]
 source_url: "https://blimacake.com/sweet-and-spicy-asian-drumsticks/"
 wp_guid: "http://wordpress.blimacake.com/?p=596"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Roasted Potatoes"
 slug: "roasted-potatoes"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["garlic", "lemon", "roasted", "side-dish"]
 source_url: "https://blimacake.com/roasted-potatoes/"
 wp_guid: "https://blimacake.com/?p=2769"
 original_date: "2017-08-27"

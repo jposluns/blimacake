@@ -3,7 +3,7 @@ title: "Balsamic-Dijon Vinaigrette (Toasted Israeli Couscous)"
 slug: "toasted-couscous-balsamic-vinaigrette"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["dressing", "garlic"]
 source_url: "https://blimacake.com/toasted-israeli-couscous-with-roasted-vegetables/"
 wp_guid: "http://wordpress.blimacake.com/?p=419"
 original_date: "2011-03-06"

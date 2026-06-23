@@ -3,7 +3,7 @@ title: "Spicy Chickpeas"
 slug: "spicy-chickpeas"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["chickpea", "garlic", "sauce"]
 source_url: "https://blimacake.com/hummous-chick-pea-spread/"
 wp_guid: "http://wordpress.blimacake.com/?p=58"
 original_date: "2011-03-06"

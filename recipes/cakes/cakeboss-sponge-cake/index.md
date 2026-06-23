@@ -3,7 +3,7 @@ title: "CakeBoss Sponge Cake"
 slug: "cakeboss-sponge-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "cheese", "cream-cheese", "dessert", "lemon", "vanilla"]
 source_url: "https://blimacake.com/cakeboss-sponge-cake/"
 wp_guid: "https://blimacake.com/?p=1555"
 original_date: "2011-09-29"

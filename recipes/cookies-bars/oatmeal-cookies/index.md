@@ -3,7 +3,7 @@ title: "Oatmeal Cookies"
 slug: "oatmeal-cookies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "cinnamon", "cookie", "dessert", "oats", "vanilla"]
 source_url: "https://blimacake.com/oatmeal-cookies/"
 wp_guid: "http://wordpress.blimacake.com/?p=615"
 original_date: "2011-03-06"

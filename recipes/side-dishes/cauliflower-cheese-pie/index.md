@@ -3,7 +3,7 @@ title: "Cauliflower Cheese Pie"
 slug: "cauliflower-cheese-pie"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["baked", "cheese", "garlic", "side-dish"]
 source_url: "https://blimacake.com/cauliflower-cheese-pie/"
 wp_guid: "http://wordpress.blimacake.com/?p=440"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Honey Spice Cake"
 slug: "honey-spice-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "cinnamon", "dessert", "ginger", "honey"]
 source_url: "https://blimacake.com/honey-spice-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=148"
 original_date: "2011-03-06"

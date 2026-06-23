@@ -3,7 +3,7 @@ title: "CHOCOLATE AND MIXED NUT TART IN COOKIE CRUST"
 slug: "chocolate-and-mixed-nut-tart-in-cookie-crust"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["almond", "baked", "cake", "chocolate", "dessert", "pecan", "vanilla", "walnut"]
 source_url: "https://blimacake.com/chocolate-and-mixed-nut-tart-in-cookie-crust/"
 wp_guid: "http://wordpress.blimacake.com/?p=298"
 original_date: "2011-03-06"

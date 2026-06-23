@@ -3,7 +3,7 @@ title: "MEDITERRANEAN CHICKPEA SALAD"
 slug: "mediterranean-chickpea-salad"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["chickpea", "lemon", "salad"]
 source_url: "https://blimacake.com/mediterranean-chickpea-salad/"
 wp_guid: "https://blimacake.com/?p=4589"
 original_date: "2023-07-01"

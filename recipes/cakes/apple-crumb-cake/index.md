@@ -3,7 +3,7 @@ title: "Apple Crumb Cake"
 slug: "apple-crumb-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["apple", "baked", "cake", "cinnamon", "dessert", "lemon", "vanilla"]
 source_url: "https://blimacake.com/apple-crumb-cake/"
 wp_guid: "https://blimacake.com/?p=4851"
 original_date: "2025-11-11"

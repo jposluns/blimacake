@@ -3,7 +3,7 @@ title: "Warm Clam Salad (Potato Soup)"
 slug: "warm-clam-salad"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "sauce"]
 source_url: "https://blimacake.com/potato-soup-with-warm-clam-salad/"
 wp_guid: "https://blimacake.com/?p=1649"
 original_date: "2012-02-12"

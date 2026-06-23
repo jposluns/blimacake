@@ -3,7 +3,7 @@ title: "Banana Chocolate Walnut Cake"
 slug: "banana-chocolate-walnut-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "banana", "cake", "chocolate", "cinnamon", "dessert", "vanilla", "walnut"]
 source_url: "https://blimacake.com/banana-chocolate-walnut-cake/"
 wp_guid: "https://blimacake.com/?p=3487"
 original_date: "2020-01-09"

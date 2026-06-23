@@ -3,7 +3,7 @@ title: "Roasted Balsamic-Glazed Chicken"
 slug: "roasted-balsamic-glazed-chicken"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["baked", "chicken", "garlic", "lemon", "main-course"]
 source_url: "https://blimacake.com/roasted-balsamic-glazed-chicken/"
 wp_guid: "http://wordpress.blimacake.com/?p=685"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Lemon-Cream Cheese Filling"
 slug: "lemon-cream-cheese-filling"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cheese", "cream-cheese", "dessert", "lemon"]
 source_url: "https://blimacake.com/coffee-cake-with-lemon-cream-cheese-filling/"
 wp_guid: "http://wordpress.blimacake.com/?p=165"
 original_date: "2011-03-06"

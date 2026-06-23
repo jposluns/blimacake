@@ -3,7 +3,7 @@ title: "Grilled Honey Chicken"
 slug: "2185"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "grilled", "honey", "main-course"]
 source_url: "https://blimacake.com/2185/"
 wp_guid: "https://blimacake.com/?p=2185"
 original_date: "2014-01-11"

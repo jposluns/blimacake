@@ -3,7 +3,7 @@ title: "Apple Cake With Honey Sauce"
 slug: "apple-cake-with-honey-sauce"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["apple", "baked", "cake", "cinnamon", "dessert", "honey", "orange", "vanilla"]
 source_url: "https://blimacake.com/apple-cake-with-honey-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=192"
 original_date: "2011-03-06"

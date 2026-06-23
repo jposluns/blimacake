@@ -3,7 +3,7 @@ title: "Olive bread"
 slug: "olive-bread"
 author: "Blima Posluns"
 categories: ["Breads"]
-tags: []
+tags: ["baked", "bread", "garlic"]
 source_url: "https://blimacake.com/olive-bread/"
 wp_guid: "https://blimacake.com/?p=4789"
 original_date: "2025-06-13"

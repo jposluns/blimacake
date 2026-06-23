@@ -3,7 +3,7 @@ title: "Vegetarian Bulgur Chili"
 slug: "vegetarian-bulgur-chili"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["bean", "chickpea", "chocolate", "garlic", "mushroom", "side-dish", "tomato"]
 source_url: "https://blimacake.com/vegetarian-bulgur-chili/"
 wp_guid: "http://wordpress.blimacake.com/?p=479"
 original_date: "2011-03-06"

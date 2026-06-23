@@ -3,7 +3,7 @@ title: "Greek Lemon-Oregano Marinade (Greek Wings)"
 slug: "greek-wings-marinade"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "lemon", "marinade"]
 source_url: "https://blimacake.com/greek-wings/"
 wp_guid: "https://blimacake.com/?p=3885"
 original_date: "2021-02-23"

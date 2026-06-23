@@ -3,7 +3,7 @@ title: "Sour Cream Streusel Coffee Cake"
 slug: "sour-cream-streusel-coffee-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "cinnamon", "coffee", "dessert", "vanilla", "walnut"]
 source_url: "https://blimacake.com/sour-cream-streusel-coffee-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=239"
 original_date: "2011-03-06"

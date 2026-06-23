@@ -3,7 +3,7 @@ title: "Chipotle Maple BBQ Sauce"
 slug: "chipotle-maple-bbq-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["apple", "garlic", "lemon", "maple", "sauce", "tomato"]
 source_url: "https://blimacake.com/chipotle-maple-bbq-sauce/"
 wp_guid: "https://blimacake.com/?p=1433"
 original_date: "2011-06-11"

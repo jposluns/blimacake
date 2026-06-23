@@ -3,7 +3,7 @@ title: "LEMON-BLUEBERRY YOGURT LOAF"
 slug: "lemon-blueberry-yogurt-loaf"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "blueberry", "cake", "dessert", "lemon", "vanilla"]
 source_url: "https://blimacake.com/lemon-blueberry-yogurt-loaf/"
 wp_guid: "https://blimacake.com/?p=3935"
 original_date: "2021-07-23"

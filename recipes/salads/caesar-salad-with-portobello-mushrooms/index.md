@@ -3,7 +3,7 @@ title: "Caesar Salad with Portobello Mushrooms"
 slug: "caesar-salad-with-portobello-mushrooms"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["cheese", "garlic", "lemon", "mushroom", "salad"]
 source_url: "https://blimacake.com/caesar-salad-with-portobello-mushrooms/"
 wp_guid: "https://blimacake.com/?p=2753"
 original_date: "2017-06-18"

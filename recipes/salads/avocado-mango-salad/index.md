@@ -3,7 +3,7 @@ title: "Avocado & Mango Salad"
 slug: "avocado-mango-salad"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["apple", "avocado", "lemon", "lime", "mango", "salad"]
 source_url: "https://blimacake.com/avocado-mango-salad/"
 wp_guid: "https://blimacake.com/?p=2272"
 original_date: "2014-05-11"

@@ -3,7 +3,7 @@ title: "Raspberry Oat Squares"
 slug: "raspberry-oat-squares"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "cookie", "dessert", "lemon", "oats", "pecan", "raspberry"]
 source_url: "https://blimacake.com/raspberry-oat-squares/"
 wp_guid: "https://blimacake.com/?p=1385"
 original_date: "2011-05-04"

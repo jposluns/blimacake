@@ -3,7 +3,7 @@ title: "Orange Syrup & Glaze (Bundt Cake)"
 slug: "orange-syrup-glaze-bundt"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["baked", "dessert", "orange"]
 source_url: "https://blimacake.com/orange-soaked-bundt-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=288"
 original_date: "2011-03-06"

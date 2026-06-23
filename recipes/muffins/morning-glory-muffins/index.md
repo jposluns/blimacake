@@ -3,7 +3,7 @@ title: "Morning Glory Muffins"
 slug: "morning-glory-muffins"
 author: "Blima Posluns"
 categories: ["Muffins"]
-tags: []
+tags: ["apple", "baked", "cinnamon", "muffin", "vanilla"]
 source_url: "https://blimacake.com/morning-glory-muffins/"
 wp_guid: "http://wordpress.blimacake.com/?p=334"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Caramel-Topped Cheesecakes, Oat-Pecan Crust"
 slug: "caramel-topped-cheesecakes-oat-pecan-crust"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "caramel", "cheese", "cream-cheese", "dessert", "oats", "pecan", "vanilla"]
 source_url: "https://blimacake.com/caramelae%e2%80%9ctopped-cheesecakes-oatae%e2%80%9cpecan-crust/"
 wp_guid: "http://wordpress.blimacake.com/?p=227"
 original_date: "2011-03-06"

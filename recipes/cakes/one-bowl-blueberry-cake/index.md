@@ -3,7 +3,7 @@ title: "One Bowl Blueberry Cake"
 slug: "one-bowl-blueberry-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "blueberry", "cake", "dessert", "orange", "vanilla"]
 source_url: "https://blimacake.com/one-bowl-blueberry-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=249"
 original_date: "2011-03-06"

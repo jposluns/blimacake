@@ -3,7 +3,7 @@ title: "Pecan Sour Cream Coffee Cake"
 slug: "pecan-sour-cream-coffee-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "cinnamon", "coffee", "dessert", "maple", "pecan", "vanilla"]
 source_url: "https://blimacake.com/pecan-sour-cream-coffee-cake/"
 wp_guid: "https://blimacake.com/?p=1423"
 original_date: "2011-06-02"

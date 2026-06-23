@@ -3,7 +3,7 @@ title: "Vegetable Lentil Soup"
 slug: "vegetable-lentil-soup"
 author: "Blima Posluns"
 categories: ["Soups"]
-tags: []
+tags: ["chicken", "garlic", "lentil", "soup"]
 source_url: "https://blimacake.com/vegetable-lentil-soup/"
 wp_guid: "https://blimacake.com/?p=2763"
 original_date: "2017-08-12"

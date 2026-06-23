@@ -3,7 +3,7 @@ title: "Honey-Crisp Oven-Fried Chicken"
 slug: "honey-crisp-oven-fried-chicken"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["baked", "chicken", "garlic", "honey", "main-course"]
 source_url: "https://blimacake.com/honey-crisp-oven-fried-chicken/"
 wp_guid: "https://blimacake.com/?p=1817"
 original_date: "2012-09-08"

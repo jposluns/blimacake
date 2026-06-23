@@ -3,7 +3,7 @@ title: "Cherry Pie Filling"
 slug: "cherry-pie-filling"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["almond", "cherry", "frozen", "sauce", "vanilla"]
 source_url: "https://blimacake.com/perfect-cheesecake/"
 wp_guid: "https://blimacake.com/?p=2521"
 original_date: "2015-10-18"

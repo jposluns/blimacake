@@ -3,7 +3,7 @@ title: "Honey-Barbequed Fish Marinade (Chinese Style)"
 slug: "honey-barbequed-fish-marinade"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "ginger", "honey", "lime", "marinade"]
 source_url: "https://blimacake.com/honey-barbequed-fish-chinese-style/"
 wp_guid: "http://wordpress.blimacake.com/?p=501"
 original_date: "2011-03-06"

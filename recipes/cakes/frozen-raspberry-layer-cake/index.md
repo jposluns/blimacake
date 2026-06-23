@@ -3,7 +3,7 @@ title: "Frozen Raspberry Layer Cake"
 slug: "frozen-raspberry-layer-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["cake", "dessert", "frozen", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/frozen-raspberry-layer-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=308"
 original_date: "2011-03-06"

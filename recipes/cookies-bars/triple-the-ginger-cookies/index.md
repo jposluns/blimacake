@@ -3,7 +3,7 @@ title: "Triple the Ginger Cookies"
 slug: "triple-the-ginger-cookies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "cookie", "dessert", "ginger"]
 source_url: "https://blimacake.com/triple-the-ginger-cookies/"
 wp_guid: "https://blimacake.com/?p=2705"
 original_date: "2017-02-17"

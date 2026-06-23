@@ -3,7 +3,7 @@ title: "Passover Fruitcake"
 slug: "passover-fruitcake"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["almond", "baked", "dessert", "passover", "vanilla", "walnut"]
 source_url: "https://blimacake.com/passover-fruitcake/"
 wp_guid: "http://wordpress.blimacake.com/?p=1043"
 original_date: "2011-03-06"

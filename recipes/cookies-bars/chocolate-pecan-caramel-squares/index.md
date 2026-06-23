@@ -3,7 +3,7 @@ title: "Chocolate Pecan Caramel Squares"
 slug: "chocolate-pecan-caramel-squares"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "caramel", "chocolate", "cookie", "dessert", "honey", "pecan"]
 source_url: "https://blimacake.com/chocolate-pecan-caramel-squares/"
 wp_guid: "https://blimacake.com/?p=1376"
 original_date: "2011-04-27"

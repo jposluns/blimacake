@@ -3,7 +3,7 @@ title: "Triple Chocolate Biscotti/Mandelbrot"
 slug: "triple-chocolate-biscottimandelbrot"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "chocolate", "cookie", "dessert"]
 source_url: "https://blimacake.com/triple-chocolate-biscottimandelbrot/"
 wp_guid: "https://blimacake.com/?p=2717"
 original_date: "2017-03-02"

@@ -3,7 +3,7 @@ title: "Apple Caramel Streusel Squares"
 slug: "apple-caramel-streusel-squares"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["apple", "baked", "bar", "caramel", "cinnamon", "cookie", "dessert", "lemon", "oats", "vanilla", "walnut"]
 source_url: "https://blimacake.com/apple-caramel-streusel-squares/"
 wp_guid: "https://blimacake.com/?p=2332"
 original_date: "2014-09-02"

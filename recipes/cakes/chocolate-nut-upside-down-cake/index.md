@@ -3,7 +3,7 @@ title: "Chocolate Nut Upside-Down Cake"
 slug: "chocolate-nut-upside-down-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "dessert", "vanilla"]
 source_url: "https://blimacake.com/chocolate-nut-upside-down-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=218"
 original_date: "2011-03-06"

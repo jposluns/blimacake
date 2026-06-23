@@ -3,7 +3,7 @@ title: "Yogurt-Marmalade Cake"
 slug: "yogurt-marmalade-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "dessert", "lemon", "orange", "vanilla"]
 source_url: "https://blimacake.com/yogurt-marmalade-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=169"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Berry Buckle"
 slug: "berry-buckle"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "blueberry", "cake", "dessert", "lemon", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/berry-buckle/"
 wp_guid: "https://blimacake.com/?p=2634"
 original_date: "2016-07-15"

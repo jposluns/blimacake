@@ -3,7 +3,7 @@ title: "Magic Dust"
 slug: "magic-dust"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "grilled", "rub"]
 source_url: "https://blimacake.com/magic-dust/"
 wp_guid: "http://wordpress.blimacake.com/?p=994"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Caesar Dressing (Portobello Caesar Salad)"
 slug: "caesar-salad-portobello-dressing"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["dressing", "garlic", "lemon"]
 source_url: "https://blimacake.com/caesar-salad-with-portobello-mushrooms/"
 wp_guid: "https://blimacake.com/?p=2753"
 original_date: "2017-06-18"

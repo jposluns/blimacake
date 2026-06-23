@@ -3,7 +3,7 @@ title: "Orange and Almond Chiffon Cake"
 slug: "orange-and-almond-chiffon-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["almond", "baked", "cake", "dessert", "orange", "strawberry", "vanilla"]
 source_url: "https://blimacake.com/orange-and-almond-chiffon-cake/"
 wp_guid: "https://blimacake.com/?p=4684"
 original_date: "2024-04-22"

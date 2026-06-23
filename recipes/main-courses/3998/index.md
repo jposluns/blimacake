@@ -3,7 +3,7 @@ title: "Pasta with White Clam Sauce"
 slug: "3998"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["garlic", "main-course"]
 source_url: "https://blimacake.com/3998/"
 wp_guid: "https://blimacake.com/?p=3998"
 original_date: "2022-02-28"

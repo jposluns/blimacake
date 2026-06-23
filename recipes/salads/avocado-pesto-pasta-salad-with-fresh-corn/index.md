@@ -3,7 +3,7 @@ title: "Avocado-Pesto Pasta Salad with Fresh Corn"
 slug: "avocado-pesto-pasta-salad-with-fresh-corn"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["avocado", "salad"]
 source_url: "https://blimacake.com/avocado-pesto-pasta-salad-with-fresh-corn/"
 wp_guid: "https://blimacake.com/?p=2751"
 original_date: "2017-06-18"

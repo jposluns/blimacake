@@ -3,7 +3,7 @@ title: "Peach & Blueberry Crisp Pecan Crumble Topping"
 slug: "peach-and-blueberry-crisp-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["blueberry", "cinnamon", "dessert", "oats", "peach", "pecan"]
 source_url: "https://blimacake.com/peach-and-blueberry-crisp/"
 wp_guid: "https://blimacake.com/?p=2327"
 original_date: "2014-08-15"

@@ -3,7 +3,7 @@ title: "Smoky Spice Rub (for Chicken)"
 slug: "smoky-spice-rub"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["chicken", "garlic", "rub"]
 source_url: "https://blimacake.com/honey-barbecued-chicken/"
 wp_guid: "https://blimacake.com/?p=1756"
 original_date: "2012-07-01"

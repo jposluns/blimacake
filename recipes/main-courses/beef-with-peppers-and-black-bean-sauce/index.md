@@ -3,7 +3,7 @@ title: "Beef with Peppers and Black Bean Sauce"
 slug: "beef-with-peppers-and-black-bean-sauce"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["bean", "beef", "chicken", "garlic", "ginger", "main-course", "orange", "peanut"]
 source_url: "https://blimacake.com/beef-with-peppers-and-black-bean-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=574"
 original_date: "2011-03-06"

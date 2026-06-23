@@ -3,7 +3,7 @@ title: "Perfect Summer Peach Cake"
 slug: "perfect-summer-peach-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["almond", "baked", "cake", "dessert", "lemon", "peach", "vanilla"]
 source_url: "https://blimacake.com/perfect-summer-peach-cake/"
 wp_guid: "https://blimacake.com/?p=1530"
 original_date: "2011-08-28"

@@ -3,7 +3,7 @@ title: "Chocolate Ripple Orange Cake"
 slug: "chocolate-ripple-orange-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "cinnamon", "dessert", "orange"]
 source_url: "https://blimacake.com/chocolate-ripple-orange-cake/"
 wp_guid: "https://blimacake.com/?p=2121"
 original_date: "2013-10-27"

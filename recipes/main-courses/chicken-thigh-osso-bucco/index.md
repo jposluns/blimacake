@@ -3,7 +3,7 @@ title: "Chicken Thigh Osso Bucco"
 slug: "chicken-thigh-osso-bucco"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "main-course", "tomato"]
 source_url: "https://blimacake.com/chicken-thigh-osso-bucco/"
 wp_guid: "https://blimacake.com/?p=1563"
 original_date: "2011-10-13"

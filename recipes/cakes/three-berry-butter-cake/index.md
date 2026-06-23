@@ -3,7 +3,7 @@ title: "THREE BERRY BUTTER CAKE"
 slug: "three-berry-butter-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "blueberry", "cake", "dessert", "lemon", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/three-berry-butter-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=272"
 original_date: "2011-03-06"

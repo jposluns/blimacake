@@ -3,7 +3,7 @@ title: "Emeril's Essence (Creole Seasoning)"
 slug: "emerils-essence-creole-seasoning"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "sauce"]
 source_url: "https://blimacake.com/brisket/"
 wp_guid: "http://wordpress.blimacake.com/?p=787"
 original_date: "2011-03-06"

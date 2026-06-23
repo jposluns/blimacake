@@ -3,7 +3,7 @@ title: "Blueberry Streusel Bars with Lemon-Cream Filling"
 slug: "blueberry-streusel-bars-with-lemon-cream-filling"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "blueberry", "cookie", "dessert", "lemon", "oats"]
 source_url: "https://blimacake.com/blueberry-streusel-bars-with-lemon-cream-filling/"
 wp_guid: "https://blimacake.com/?p=2039"
 original_date: "2013-06-12"

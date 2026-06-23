@@ -3,7 +3,7 @@ title: "Fresh Raspberry Bars"
 slug: "fresh-raspberry-bars"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "cheese", "cookie", "cream-cheese", "dessert", "lemon", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/fresh-raspberry-bars/"
 wp_guid: "https://blimacake.com/?p=1461"
 original_date: "2011-06-29"

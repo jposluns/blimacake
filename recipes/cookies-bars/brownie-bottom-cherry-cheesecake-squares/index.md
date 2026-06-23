@@ -3,7 +3,7 @@ title: "Brownie Bottom Cherry Cheesecake Squares"
 slug: "brownie-bottom-cherry-cheesecake-squares"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "cheese", "cherry", "chocolate", "cookie", "cream-cheese", "dessert", "frozen", "vanilla"]
 source_url: "https://blimacake.com/brownie-bottom-cherry-cheesecake-squares/"
 wp_guid: "https://blimacake.com/?p=2124"
 original_date: "2013-10-30"

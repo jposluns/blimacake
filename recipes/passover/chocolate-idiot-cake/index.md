@@ -3,7 +3,7 @@ title: "Chocolate Idiot Cake"
 slug: "chocolate-idiot-cake"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["baked", "chocolate", "coffee", "dessert", "passover", "roasted"]
 source_url: "https://blimacake.com/chocolate-idiot-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=1025"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Greek Garlic Chicken Marinade"
 slug: "greek-garlic-chicken-marinade"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["chicken", "garlic", "lemon", "marinade"]
 source_url: "https://blimacake.com/greek-garlic-chicken/"
 wp_guid: "http://wordpress.blimacake.com/?p=746"
 original_date: "2011-03-06"

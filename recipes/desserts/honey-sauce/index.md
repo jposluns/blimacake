@@ -3,7 +3,7 @@ title: "Honey Sauce (for Apple Cake)"
 slug: "honey-sauce"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["apple", "dessert", "honey"]
 source_url: "https://blimacake.com/apple-cake-with-honey-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=192"
 original_date: "2011-03-06"

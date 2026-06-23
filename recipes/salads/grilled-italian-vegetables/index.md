@@ -3,7 +3,7 @@ title: "Grilled Italian Vegetables"
 slug: "grilled-italian-vegetables"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["garlic", "grilled", "salad"]
 source_url: "https://blimacake.com/grilled-italian-vegetables/"
 wp_guid: "https://blimacake.com/?p=2771"
 original_date: "2017-08-27"

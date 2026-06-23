@@ -3,7 +3,7 @@ title: "Rice Pilaf with Vegetables"
 slug: "rice-pilaf-with-vegetables"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["almond", "chicken", "garlic", "rice", "side-dish"]
 source_url: "https://blimacake.com/rice-pilaf-with-vegetables/"
 wp_guid: "https://blimacake.com/?p=2126"
 original_date: "2013-11-01"

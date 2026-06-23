@@ -3,7 +3,7 @@ title: "Balsamic Herb Marinade (Marinated Tomatoes)"
 slug: "marinated-tomatoes-marinade"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "honey", "marinade", "tomato"]
 source_url: "https://blimacake.com/perfect-marinated-tomatoes-with-mozzarella/"
 wp_guid: "https://blimacake.com/?p=4750"
 original_date: "2025-01-20"

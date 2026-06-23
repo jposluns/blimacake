@@ -3,7 +3,7 @@ title: "Spinach-and-Sausage-Stuffed Peppers"
 slug: "spinach-and-sausage-stuffed-peppers"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["cheese", "chicken", "side-dish", "tomato"]
 source_url: "https://blimacake.com/spinach-and-sausage-stuffed-peppers/"
 wp_guid: "http://wordpress.blimacake.com/?p=351"
 original_date: "2011-03-06"

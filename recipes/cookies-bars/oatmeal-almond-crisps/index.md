@@ -3,7 +3,7 @@ title: "Oatmeal-Almond Crisps"
 slug: "oatmeal-almond-crisps"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "cookie", "dessert", "oats", "vanilla"]
 source_url: "https://blimacake.com/oatmeal-almond-crisps/"
 wp_guid: "http://wordpress.blimacake.com/?p=580"
 original_date: "2011-03-06"

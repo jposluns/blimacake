@@ -3,7 +3,7 @@ title: "Black Bean Salad"
 slug: "black-bean-salad"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["bean", "cherry", "garlic", "lemon", "pumpkin", "salad", "tomato"]
 source_url: "https://blimacake.com/black-bean-salad/"
 wp_guid: "http://wordpress.blimacake.com/?p=179"
 original_date: "2011-03-06"

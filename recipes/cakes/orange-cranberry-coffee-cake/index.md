@@ -3,7 +3,7 @@ title: "Orange Cranberry Coffee Cake"
 slug: "orange-cranberry-coffee-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["almond", "baked", "cake", "coffee", "cranberry", "dessert", "orange"]
 source_url: "https://blimacake.com/orange-cranberry-coffee-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=132"
 original_date: "2011-03-06"

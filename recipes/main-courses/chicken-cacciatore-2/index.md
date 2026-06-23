@@ -3,7 +3,7 @@ title: "Chicken Cacciatore"
 slug: "chicken-cacciatore-2"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "main-course", "tomato"]
 source_url: "https://blimacake.com/chicken-cacciatore-2/"
 wp_guid: "http://wordpress.blimacake.com/?p=712"
 original_date: "2011-03-06"

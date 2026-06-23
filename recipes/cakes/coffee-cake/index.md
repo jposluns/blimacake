@@ -3,7 +3,7 @@ title: "Coffee Cake"
 slug: "coffee-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "cinnamon", "coffee", "dessert", "vanilla", "walnut"]
 source_url: "https://blimacake.com/coffee-cake/"
 wp_guid: "https://blimacake.com/?p=2377"
 original_date: "2014-11-20"

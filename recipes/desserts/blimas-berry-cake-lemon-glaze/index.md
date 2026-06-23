@@ -3,7 +3,7 @@ title: "Lemon Glaze (Blima's Berry Cake)"
 slug: "blimas-berry-cake-lemon-glaze"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "lemon"]
 source_url: "https://blimacake.com/blimas-berry-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=294"
 original_date: "2011-03-06"

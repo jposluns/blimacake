@@ -3,7 +3,7 @@ title: "Peach and Blueberry Crisp"
 slug: "peach-and-blueberry-crisp"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["baked", "blueberry", "cinnamon", "dessert", "lemon", "oats", "peach", "pecan", "vanilla"]
 source_url: "https://blimacake.com/peach-and-blueberry-crisp/"
 wp_guid: "https://blimacake.com/?p=2327"
 original_date: "2014-08-15"

@@ -3,7 +3,7 @@ title: "APPLE SPICE CAKE WITH BROWN SUGAR GLAZE"
 slug: "apple-spice-cake-with-brown-sugar-glaze"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["apple", "baked", "cake", "cinnamon", "dessert", "lemon", "vanilla"]
 source_url: "https://blimacake.com/apple-spice-cake-with-brown-sugar-glaze/"
 wp_guid: "http://wordpress.blimacake.com/?p=236"
 original_date: "2011-03-06"

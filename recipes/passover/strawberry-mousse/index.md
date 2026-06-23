@@ -3,7 +3,7 @@ title: "Strawberry Mousse"
 slug: "strawberry-mousse"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["dessert", "frozen", "passover", "strawberry"]
 source_url: "https://blimacake.com/strawberry-mousse/"
 wp_guid: "https://blimacake.com/?p=2188"
 original_date: "2014-01-15"

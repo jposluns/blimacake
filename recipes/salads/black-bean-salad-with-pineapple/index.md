@@ -3,7 +3,7 @@ title: "Black Bean Salad with Pineapple"
 slug: "black-bean-salad-with-pineapple"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["bean", "honey", "lemon", "lime", "salad", "tomato"]
 source_url: "https://blimacake.com/black-bean-salad-with-pineapple/"
 wp_guid: "http://wordpress.blimacake.com/?p=131"
 original_date: "2011-03-06"

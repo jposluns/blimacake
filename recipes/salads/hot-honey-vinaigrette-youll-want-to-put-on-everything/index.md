@@ -3,7 +3,7 @@ title: "Hot Honey Vinaigrette You'll Want to Put on Everything"
 slug: "hot-honey-vinaigrette-youll-want-to-put-on-everything"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["garlic", "honey", "salad"]
 source_url: "https://blimacake.com/hot-honey-vinaigrette-youll-want-to-put-on-everything/"
 wp_guid: "https://blimacake.com/?p=4858"
 original_date: "2025-11-24"

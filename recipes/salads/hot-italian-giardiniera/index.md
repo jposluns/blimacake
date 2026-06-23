@@ -3,7 +3,7 @@ title: "Hot Italian Giardiniera"
 slug: "hot-italian-giardiniera"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["garlic", "salad"]
 source_url: "https://blimacake.com/hot-italian-giardiniera/"
 wp_guid: "http://wordpress.blimacake.com/?p=116"
 original_date: "2011-03-06"

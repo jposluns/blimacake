@@ -3,7 +3,7 @@ title: "Corn Risotto"
 slug: "corn-risotto"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["cheese", "garlic", "lemon", "main-course", "rice"]
 source_url: "https://blimacake.com/corn-risotto/"
 wp_guid: "https://blimacake.com/?p=4812"
 original_date: "2025-08-12"

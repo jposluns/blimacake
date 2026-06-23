@@ -3,7 +3,7 @@ title: "Split Pea and Lentil Soup"
 slug: "split-pea-and-lentil-soup"
 author: "Blima Posluns"
 categories: ["Soups"]
-tags: []
+tags: ["garlic", "lentil", "soup", "tomato"]
 source_url: "https://blimacake.com/split-pea-and-lentil-soup/"
 wp_guid: "https://blimacake.com/?p=2330"
 original_date: "2014-08-28"

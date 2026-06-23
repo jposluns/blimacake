@@ -3,7 +3,7 @@ title: "Apple Pie Cake"
 slug: "apple-pie-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["apple", "baked", "cake", "cinnamon", "dessert", "vanilla"]
 source_url: "https://blimacake.com/apple-pie-cake/"
 wp_guid: "https://blimacake.com/?p=2359"
 original_date: "2014-10-11"

@@ -3,7 +3,7 @@ title: "Orange Glaze (Cranberry-Orange Coffee Cake)"
 slug: "cranberry-orange-glaze"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["coffee", "cranberry", "dessert", "orange"]
 source_url: "https://blimacake.com/cranberry-orange-coffee-cake/"
 wp_guid: "https://blimacake.com/?p=2572"
 original_date: "2016-01-22"

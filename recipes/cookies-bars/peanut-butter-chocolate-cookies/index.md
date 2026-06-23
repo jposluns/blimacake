@@ -3,7 +3,7 @@ title: "Peanut Butter Chocolate Cookies"
 slug: "peanut-butter-chocolate-cookies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cookie", "dessert", "peanut", "vanilla"]
 source_url: "https://blimacake.com/peanut-butter-chocolate-cookies/"
 wp_guid: "http://wordpress.blimacake.com/?p=619"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Baked Chicken legs"
 slug: "baked-chicken-legs"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "main-course"]
 source_url: "https://blimacake.com/baked-chicken-legs/"
 wp_guid: "https://blimacake.com/?p=4637"
 original_date: "2023-11-10"

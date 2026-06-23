@@ -3,7 +3,7 @@ title: "The Very Best Lemon Squares"
 slug: "the-very-best-lemon-squares"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["baked", "dessert", "lemon"]
 source_url: "https://blimacake.com/the-very-best-lemon-squares/"
 wp_guid: "http://wordpress.blimacake.com/?p=793"
 original_date: "2011-03-06"

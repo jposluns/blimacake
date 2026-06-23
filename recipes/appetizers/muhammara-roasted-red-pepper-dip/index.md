@@ -3,7 +3,7 @@ title: "Muhammara (Roasted Red Pepper Dip)"
 slug: "muhammara-roasted-red-pepper-dip"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "garlic", "roasted", "tomato", "walnut"]
 source_url: "https://blimacake.com/muhammara-roasted-red-pepper-dip/"
 wp_guid: "https://blimacake.com/?p=4772"
 original_date: "2025-03-05"

@@ -3,7 +3,7 @@ title: "Flourless Chocolate & Vanilla Marble Cake"
 slug: "flourless-chocolate-vanilla-marble-cake"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["baked", "cheese", "chocolate", "coffee", "cream-cheese", "dessert", "frozen", "passover", "vanilla"]
 source_url: "https://blimacake.com/flourless-chocolate-vanilla-marble-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=1119"
 original_date: "2011-03-06"

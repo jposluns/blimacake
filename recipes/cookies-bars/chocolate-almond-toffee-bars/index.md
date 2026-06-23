@@ -3,7 +3,7 @@ title: "chocolate almond toffee bars"
 slug: "chocolate-almond-toffee-bars"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "chocolate", "cookie", "dessert", "oats"]
 source_url: "https://blimacake.com/chocolate-almond-toffee-bars/"
 wp_guid: "https://blimacake.com/?p=2525"
 original_date: "2015-10-26"

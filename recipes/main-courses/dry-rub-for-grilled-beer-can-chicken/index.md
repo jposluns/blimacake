@@ -3,7 +3,7 @@ title: "Dry Rub For Grilled Beer Can Chicken"
 slug: "dry-rub-for-grilled-beer-can-chicken"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "grilled", "main-course"]
 source_url: "https://blimacake.com/dry-rub-for-grilled-beer-can-chicken/"
 wp_guid: "http://wordpress.blimacake.com/?p=489"
 original_date: "2011-03-06"

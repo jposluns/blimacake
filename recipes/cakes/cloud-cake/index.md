@@ -3,7 +3,7 @@ title: "Cloud Cake"
 slug: "cloud-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "dessert", "orange", "vanilla"]
 source_url: "https://blimacake.com/cloud-cake/"
 wp_guid: "https://blimacake.com/?p=4555"
 original_date: "2023-04-06"

@@ -3,7 +3,7 @@ title: "Peanut Butter Frosting"
 slug: "peanut-butter-brownie-frosting"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "peanut", "vanilla"]
 source_url: "https://blimacake.com/peanutbutter-brownies/"
 wp_guid: "http://wordpress.blimacake.com/?p=599"
 original_date: "2011-03-06"

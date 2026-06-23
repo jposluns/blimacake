@@ -3,7 +3,7 @@ title: "Linda's Favorite Banana Cake"
 slug: "1476"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "banana", "cake", "chocolate", "cinnamon", "dessert", "vanilla"]
 source_url: "https://blimacake.com/1476/"
 wp_guid: "https://blimacake.com/?p=1476"
 original_date: "2011-07-12"

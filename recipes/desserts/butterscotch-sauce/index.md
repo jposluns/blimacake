@@ -3,7 +3,7 @@ title: "butterscotch sauce"
 slug: "butterscotch-sauce"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "lemon", "vanilla"]
 source_url: "https://blimacake.com/butterscotch-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=881"
 original_date: "2011-03-06"

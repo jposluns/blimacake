@@ -3,7 +3,7 @@ title: "Fresh Mango with Mango Mousse and Coconut Crust"
 slug: "fresh-fruit-tart-with-mango-mousse-and-coconut-crust"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["baked", "cheese", "coconut", "cream-cheese", "dessert", "lemon", "mango", "passover", "vanilla"]
 source_url: "https://blimacake.com/fresh-fruit-tart-with-mango-mousse-and-coconut-crust/"
 wp_guid: "https://blimacake.com/?p=1700"
 original_date: "2012-04-07"

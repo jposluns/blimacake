@@ -3,7 +3,7 @@ title: "Broiled Coconut-Pecan Icing"
 slug: "broiled-icing"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["coconut", "dessert", "pecan"]
 source_url: "https://blimacake.com/oatmeal-cake-with-broiled-icing/"
 wp_guid: "http://wordpress.blimacake.com/?p=153"
 original_date: "2011-03-06"

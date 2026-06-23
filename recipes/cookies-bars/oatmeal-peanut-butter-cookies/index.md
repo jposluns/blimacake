@@ -3,7 +3,7 @@ title: "Oatmeal Peanut Butter Cookies"
 slug: "oatmeal-peanut-butter-cookies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cookie", "dessert", "oats", "peanut", "pecan", "vanilla"]
 source_url: "https://blimacake.com/oatmeal-peanut-butter-cookies/"
 wp_guid: "http://wordpress.blimacake.com/?p=547"
 original_date: "2011-03-06"

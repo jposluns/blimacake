@@ -3,7 +3,7 @@ title: "Oat Crumble Topping (Pear-Cranberry)"
 slug: "pear-cranberry-crumble-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cranberry", "dessert", "oats"]
 source_url: "https://blimacake.com/pear-cranberry-crumble/"
 wp_guid: "http://wordpress.blimacake.com/?p=225"
 original_date: "2011-03-06"

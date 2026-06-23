@@ -3,7 +3,7 @@ title: "POTATO KUGEL"
 slug: "potato-kugel"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["baked", "passover"]
 source_url: "https://blimacake.com/potato-kugel/"
 wp_guid: "http://wordpress.blimacake.com/?p=1055"
 original_date: "2011-03-06"

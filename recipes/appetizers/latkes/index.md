@@ -3,7 +3,7 @@ title: "Latkes"
 slug: "latkes"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "apple"]
 source_url: "https://blimacake.com/latkes/"
 wp_guid: "https://blimacake.com/?p=3961"
 original_date: "2021-12-05"

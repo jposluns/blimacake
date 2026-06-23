@@ -3,7 +3,7 @@ title: "Short Rib and Barley Soup"
 slug: "short-rib-and-barley-soup"
 author: "Blima Posluns"
 categories: ["Soups"]
-tags: []
+tags: ["barley", "beef", "chicken", "garlic", "mushroom", "soup", "tomato"]
 source_url: "https://blimacake.com/short-rib-and-barley-soup/"
 wp_guid: "https://blimacake.com/?p=2796"
 original_date: "2018-01-23"

@@ -3,7 +3,7 @@ title: "Quinoa & Spinach Salad Dressing"
 slug: "quinoa-spinach-salad-dressing"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["dressing", "maple", "orange", "quinoa"]
 source_url: "https://blimacake.com/quinoa-spinach-salad/"
 wp_guid: "https://blimacake.com/?p=1685"
 original_date: "2012-03-16"

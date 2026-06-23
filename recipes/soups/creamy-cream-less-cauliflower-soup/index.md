@@ -3,7 +3,7 @@ title: "Creamy Cream-less Cauliflower Soup"
 slug: "creamy-cream-less-cauliflower-soup"
 author: "Blima Posluns"
 categories: ["Soups"]
-tags: []
+tags: ["soup"]
 source_url: "https://blimacake.com/creamy-cream-less-cauliflower-soup/"
 wp_guid: "https://blimacake.com/?p=2373"
 original_date: "2014-11-14"

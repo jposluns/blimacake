@@ -3,7 +3,7 @@ title: "Blueberry Lemon Crumble Cake"
 slug: "blueberry-lemon-crumble-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "bean", "blueberry", "cake", "cinnamon", "dessert", "frozen", "lemon", "vanilla"]
 source_url: "https://blimacake.com/blueberry-lemon-crumble-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=304"
 original_date: "2011-03-06"

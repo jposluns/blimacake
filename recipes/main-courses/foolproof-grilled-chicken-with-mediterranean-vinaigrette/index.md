@@ -3,7 +3,7 @@ title: "Foolproof Grilled Chicken with Mediterranean vinaigrette"
 slug: "foolproof-grilled-chicken-with-mediterranean-vinaigrette"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "grilled", "main-course", "roasted"]
 source_url: "https://blimacake.com/foolproof-grilled-chicken-with-mediterranean-vinaigrette/"
 wp_guid: "http://wordpress.blimacake.com/?p=536"
 original_date: "2011-03-06"

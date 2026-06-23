@@ -3,7 +3,7 @@ title: "Apple Muffins"
 slug: "apple-muffins-2"
 author: "Blima Posluns"
 categories: ["Muffins"]
-tags: []
+tags: ["apple", "baked", "cinnamon", "muffin", "vanilla"]
 source_url: "https://blimacake.com/apple-muffins-2/"
 wp_guid: "https://blimacake.com/?p=2516"
 original_date: "2015-10-09"

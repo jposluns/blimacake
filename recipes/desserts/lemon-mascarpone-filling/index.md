@@ -3,7 +3,7 @@ title: "Lemon-Mascarpone Filling and Frosting"
 slug: "lemon-mascarpone-filling"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cheese", "dessert", "lemon"]
 source_url: "https://blimacake.com/lemon-layer-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=324"
 original_date: "2011-03-06"

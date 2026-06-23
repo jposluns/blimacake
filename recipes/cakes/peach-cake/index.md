@@ -3,7 +3,7 @@ title: "Peach Cake"
 slug: "peach-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "cinnamon", "dessert", "orange", "peach", "pecan", "vanilla"]
 source_url: "https://blimacake.com/peach-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=263"
 original_date: "2011-03-06"

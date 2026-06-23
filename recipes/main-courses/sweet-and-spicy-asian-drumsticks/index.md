@@ -3,7 +3,7 @@ title: "Sweet and Spicy Asian Drumsticks"
 slug: "sweet-and-spicy-asian-drumsticks"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "ginger", "main-course", "orange", "rice"]
 source_url: "https://blimacake.com/sweet-and-spicy-asian-drumsticks/"
 wp_guid: "http://wordpress.blimacake.com/?p=596"
 original_date: "2011-03-06"

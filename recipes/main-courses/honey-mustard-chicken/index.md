@@ -3,7 +3,7 @@ title: "Honey Mustard Chicken"
 slug: "honey-mustard-chicken"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "honey", "main-course", "roasted"]
 source_url: "https://blimacake.com/honey-mustard-chicken/"
 wp_guid: "http://wordpress.blimacake.com/?p=578"
 original_date: "2011-03-06"

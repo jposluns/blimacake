@@ -3,7 +3,7 @@ title: "Lemon-Dijon-Honey Dressing (Arugula & Mushroom Salad)"
 slug: "arugula-mushroom-salad-dressing"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["dressing", "honey", "lemon", "mushroom"]
 source_url: "https://blimacake.com/arugulaand-caramelized-mushroom-salad/"
 wp_guid: "https://blimacake.com/?p=3403"
 original_date: "2019-04-20"

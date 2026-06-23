@@ -3,7 +3,7 @@ title: "Lemon Pudding Cake"
 slug: "lemon-pudding-cake-2"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "dessert", "lemon"]
 source_url: "https://blimacake.com/lemon-pudding-cake-2/"
 wp_guid: "https://blimacake.com/?p=2463"
 original_date: "2015-04-20"

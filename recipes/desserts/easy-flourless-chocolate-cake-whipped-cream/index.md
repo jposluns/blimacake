@@ -3,7 +3,7 @@ title: "Whipped Cream Topping (Easy Flourless Chocolate Cake)"
 slug: "easy-flourless-chocolate-cake-whipped-cream"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["chocolate", "dessert"]
 source_url: "https://blimacake.com/easy-flourless-chocolate-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=1106"
 original_date: "2011-03-06"

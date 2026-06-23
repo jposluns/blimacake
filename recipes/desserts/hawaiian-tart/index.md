@@ -3,7 +3,7 @@ title: "Hawaiian Tart"
 slug: "hawaiian-tart"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["baked", "cheese", "coconut", "dessert", "lime", "mango", "vanilla"]
 source_url: "https://blimacake.com/hawaiian-tart/"
 wp_guid: "http://wordpress.blimacake.com/?p=838"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Flourless Chocolate Cake"
 slug: "flourless-chocolate-cake"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["baked", "chocolate", "dessert", "passover", "roasted", "vanilla"]
 source_url: "https://blimacake.com/flourless-chocolate-cake/"
 wp_guid: "https://blimacake.com/?p=1986"
 original_date: "2013-03-04"

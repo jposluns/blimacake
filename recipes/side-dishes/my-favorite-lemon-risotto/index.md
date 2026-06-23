@@ -3,7 +3,7 @@ title: "MY FAVORITE LEMON RISOTTO"
 slug: "my-favorite-lemon-risotto"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["cheese", "chicken", "lemon", "rice", "side-dish"]
 source_url: "https://blimacake.com/my-favorite-lemon-risotto/"
 wp_guid: "http://wordpress.blimacake.com/?p=459"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Bubby Goldie's Tzimmes (short rib & carrot stew)"
 slug: "bubby-goldies-tzimmes-short-rib-carrot-stew"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["baked", "beef", "honey", "lemon", "main-course", "roasted"]
 source_url: "https://blimacake.com/bubby-goldies-tzimmes-short-rib-carrot-stew/"
 wp_guid: "http://wordpress.blimacake.com/?p=708"
 original_date: "2011-03-06"

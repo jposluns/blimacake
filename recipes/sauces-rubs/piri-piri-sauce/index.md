@@ -3,7 +3,7 @@ title: "Piri Piri Sauce"
 slug: "piri-piri-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "sauce"]
 source_url: "https://blimacake.com/piri-piri-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=876"
 original_date: "2011-03-06"

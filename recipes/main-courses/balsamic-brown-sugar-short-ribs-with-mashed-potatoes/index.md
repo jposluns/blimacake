@@ -3,7 +3,7 @@ title: "Balsamic-Brown Sugar Short Ribs With Mashed Potatoes"
 slug: "balsamic-brown-sugar-short-ribs-with-mashed-potatoes"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["beef", "garlic", "main-course", "orange"]
 source_url: "https://blimacake.com/balsamic-brown-sugar-short-ribs-with-mashed-potatoes/"
 wp_guid: "https://blimacake.com/?p=2665"
 original_date: "2016-11-26"

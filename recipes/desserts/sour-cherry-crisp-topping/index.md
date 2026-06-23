@@ -3,7 +3,7 @@ title: "Sour Cherry Crisp Crumble Topping"
 slug: "sour-cherry-crisp-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["cherry", "cinnamon", "dessert", "ginger", "oats", "pecan", "walnut"]
 source_url: "https://blimacake.com/sour-cherry-crisp/"
 wp_guid: "http://wordpress.blimacake.com/?p=408"
 original_date: "2011-03-06"

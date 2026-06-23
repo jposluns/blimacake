@@ -3,7 +3,7 @@ title: "Strawberry Mousse Cake ( Jeff's Pink Cake)"
 slug: "strawberry-mousse-cake-jeffs-pink-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["cake", "dessert", "strawberry"]
 source_url: "https://blimacake.com/strawberry-mousse-cake-jeffs-pink-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=145"
 original_date: "2011-03-06"

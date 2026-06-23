@@ -3,7 +3,7 @@ title: "Bulgur and Lentil Salad with fresh Herbs"
 slug: "bulgur-and-lentil-salad-with-fresh-herbs"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["cheese", "garlic", "lemon", "lentil", "salad", "tomato"]
 source_url: "https://blimacake.com/bulgur-and-lentil-salad-with-fresh-herbs/"
 wp_guid: "https://blimacake.com/?p=2353"
 original_date: "2014-10-08"

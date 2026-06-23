@@ -3,7 +3,7 @@ title: "Wild Mushroom and Shallot Sauce"
 slug: "wild-mushroom-and-shallot-sauce"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["beef", "mushroom", "sauce"]
 source_url: "https://blimacake.com/pan-seared-beef-tenderloin-with-wild-mushroom-and-shallot-sa/"
 wp_guid: "http://wordpress.blimacake.com/?p=634"
 original_date: "2011-03-06"

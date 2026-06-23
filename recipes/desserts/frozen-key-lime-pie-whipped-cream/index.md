@@ -3,7 +3,7 @@ title: "Whipped Cream Topping (Frozen Key Lime Pie)"
 slug: "frozen-key-lime-pie-whipped-cream"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "frozen", "lime", "vanilla"]
 source_url: "https://blimacake.com/frozen-key-lime-pie/"
 wp_guid: "https://blimacake.com/?p=3439"
 original_date: "2019-07-18"

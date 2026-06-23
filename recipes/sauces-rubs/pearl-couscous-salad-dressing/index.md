@@ -3,7 +3,7 @@ title: "Pearl Couscous Salad Dressing"
 slug: "pearl-couscous-salad-dressing"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["apple", "dressing", "garlic", "honey", "lemon", "orange"]
 source_url: "https://blimacake.com/pearl-couscous-salad/"
 wp_guid: "https://blimacake.com/?p=4632"
 original_date: "2023-11-02"

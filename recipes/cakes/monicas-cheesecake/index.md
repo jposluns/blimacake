@@ -3,7 +3,7 @@ title: "Monica's Cheesecake."
 slug: "monicas-cheesecake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "cheese", "cream-cheese", "dessert", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/monicas-cheesecake/"
 wp_guid: "http://wordpress.blimacake.com/?p=320"
 original_date: "2011-03-06"

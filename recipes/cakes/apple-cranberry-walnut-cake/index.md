@@ -3,7 +3,7 @@ title: "Apple Cranberry & Walnut Cake"
 slug: "apple-cranberry-walnut-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["apple", "baked", "cake", "cinnamon", "cranberry", "dessert", "vanilla", "walnut"]
 source_url: "https://blimacake.com/apple-cranberry-walnut-cake/"
 wp_guid: "https://blimacake.com/?p=1602"
 original_date: "2011-12-10"

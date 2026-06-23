@@ -3,7 +3,7 @@ title: "FLOURLESS LEMON-ALMOND CAKE"
 slug: "flourless-lemon-almond-cake"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["almond", "baked", "cinnamon", "dessert", "lemon", "passover"]
 source_url: "https://blimacake.com/flourless-lemon-almond-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=1115"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Caramel Topping (Date Cake)"
 slug: "date-cake-caramel-topping"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["caramel", "dessert"]
 source_url: "https://blimacake.com/date-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=242"
 original_date: "2011-03-06"

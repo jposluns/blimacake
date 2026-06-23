@@ -3,7 +3,7 @@ title: "Gremolata (for Osso Buco)"
 slug: "gremolata"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "lemon", "sauce"]
 source_url: "https://blimacake.com/classic-osso-buco/"
 wp_guid: "http://wordpress.blimacake.com/?p=775"
 original_date: "2011-03-06"

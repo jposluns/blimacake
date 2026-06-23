@@ -3,7 +3,7 @@ title: "CheeseCake"
 slug: "2702"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "cheese", "cream-cheese", "dessert", "frozen", "vanilla"]
 source_url: "https://blimacake.com/2702/"
 wp_guid: "https://blimacake.com/?p=2702"
 original_date: "2017-02-16"

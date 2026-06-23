@@ -3,7 +3,7 @@ title: "Bread Dipping Oil"
 slug: "bread-dipping-oil"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "garlic", "tomato"]
 source_url: "https://blimacake.com/bread-dipping-oil/"
 wp_guid: "http://wordpress.blimacake.com/?p=50"
 original_date: "2011-03-06"

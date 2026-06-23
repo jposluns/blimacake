@@ -3,7 +3,7 @@ title: "Grilled Cheese Croutons (Tomato Soup)"
 slug: "grilled-cheese-croutons"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["cheese", "grilled", "tomato", "topping"]
 source_url: "https://blimacake.com/tomato-soup-with-grilled-cheese-croutons/"
 wp_guid: "https://blimacake.com/?p=1960"
 original_date: "2013-02-07"

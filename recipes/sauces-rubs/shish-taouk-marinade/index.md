@@ -3,7 +3,7 @@ title: "Shish Taouk Marinade"
 slug: "shish-taouk-marinade"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "lemon", "marinade"]
 source_url: "https://blimacake.com/shish-tawook-grilled-chicken/"
 wp_guid: "http://wordpress.blimacake.com/?p=532"
 original_date: "2011-03-06"

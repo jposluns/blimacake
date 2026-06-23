@@ -3,7 +3,7 @@ title: "Perfect Marinated Tomatoes with Mozzarella"
 slug: "perfect-marinated-tomatoes-with-mozzarella"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "cheese", "garlic", "honey", "tomato"]
 source_url: "https://blimacake.com/perfect-marinated-tomatoes-with-mozzarella/"
 wp_guid: "https://blimacake.com/?p=4750"
 original_date: "2025-01-20"

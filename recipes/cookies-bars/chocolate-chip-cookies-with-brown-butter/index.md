@@ -3,7 +3,7 @@ title: "Chocolate Chip Cookies with Brown Butter"
 slug: "chocolate-chip-cookies-with-brown-butter"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cookie", "dessert", "pecan", "vanilla", "walnut"]
 source_url: "https://blimacake.com/chocolate-chip-cookies-with-brown-butter/"
 wp_guid: "https://blimacake.com/?p=2341"
 original_date: "2014-09-12"

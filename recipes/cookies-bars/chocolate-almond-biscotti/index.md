@@ -3,7 +3,7 @@ title: "Chocolate Almond Biscotti"
 slug: "chocolate-almond-biscotti"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "chocolate", "cookie", "dessert", "vanilla"]
 source_url: "https://blimacake.com/chocolate-almond-biscotti/"
 wp_guid: "https://blimacake.com/?p=2529"
 original_date: "2015-10-28"

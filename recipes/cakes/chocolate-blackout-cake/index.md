@@ -3,7 +3,7 @@ title: "Chocolate Blackout Cake"
 slug: "chocolate-blackout-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "coffee", "dessert", "vanilla"]
 source_url: "https://blimacake.com/chocolate-blackout-cake/"
 wp_guid: "https://blimacake.com/?p=2344"
 original_date: "2014-09-25"

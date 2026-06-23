@@ -3,7 +3,7 @@ title: "Super Coleslaw"
 slug: "super-coleslaw"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["garlic", "salad"]
 source_url: "https://blimacake.com/super-coleslaw/"
 wp_guid: "https://blimacake.com/?p=4717"
 original_date: "2024-08-30"

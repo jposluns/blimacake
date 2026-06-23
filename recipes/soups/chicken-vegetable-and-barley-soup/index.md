@@ -3,7 +3,7 @@ title: "Chicken Vegetable and Barley Soup"
 slug: "chicken-vegetable-and-barley-soup"
 author: "Blima Posluns"
 categories: ["Soups"]
-tags: []
+tags: ["barley", "chicken", "soup"]
 source_url: "https://blimacake.com/chicken-vegetable-and-barley-soup/"
 wp_guid: "https://blimacake.com/?p=2128"
 original_date: "2013-11-02"

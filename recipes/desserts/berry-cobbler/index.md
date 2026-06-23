@@ -3,7 +3,7 @@ title: "Berry Cobbler"
 slug: "berry-cobbler"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["baked", "blueberry", "dessert", "peach", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/berry-cobbler/"
 wp_guid: "https://blimacake.com/?p=2386"
 original_date: "2014-12-09"

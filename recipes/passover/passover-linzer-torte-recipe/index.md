@@ -3,7 +3,7 @@ title: "Passover Linzer Torte recipe"
 slug: "passover-linzer-torte-recipe"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["almond", "baked", "cinnamon", "dessert", "lemon", "passover", "raspberry"]
 source_url: "https://blimacake.com/passover-linzer-torte-recipe/"
 wp_guid: "http://wordpress.blimacake.com/?p=1131"
 original_date: "2011-03-06"

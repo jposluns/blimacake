@@ -3,7 +3,7 @@ title: "Chocolate Glaze (Macrina Coffee Cake)"
 slug: "chocolate-glaze-macrina"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["chocolate", "coffee", "dessert"]
 source_url: "https://blimacake.com/orange-chocolate-coffee-cake/"
 wp_guid: "https://blimacake.com/?p=2812"
 original_date: "2018-03-09"

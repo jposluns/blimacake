@@ -3,7 +3,7 @@ title: "Pepper-crusted Maple-glazed Salmon"
 slug: "pepper-crusted-maple-glazed-salmon"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["baked", "grilled", "main-course", "maple", "peanut", "salmon"]
 source_url: "https://blimacake.com/pepper-crusted-maple-glazed-salmon/"
 wp_guid: "http://wordpress.blimacake.com/?p=844"
 original_date: "2011-03-06"

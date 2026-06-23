@@ -3,7 +3,7 @@ title: "Raspberry Crumb Coffee Cake with Vermont Maple Frosting"
 slug: "raspberry-crumb-coffee-cake-with-vermont-maple-frosting"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "cinnamon", "coffee", "dessert", "lemon", "maple", "raspberry", "vanilla"]
 source_url: "https://blimacake.com/raspberry-crumb-coffee-cake-with-vermont-maple-frosting/"
 wp_guid: "http://wordpress.blimacake.com/?p=141"
 original_date: "2011-03-06"

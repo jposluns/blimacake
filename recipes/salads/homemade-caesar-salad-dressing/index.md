@@ -3,7 +3,7 @@ title: "Homemade Caesar Salad Dressing"
 slug: "homemade-caesar-salad-dressing"
 author: "Blima Posluns"
 categories: ["Salads"]
-tags: []
+tags: ["garlic", "lemon", "salad"]
 source_url: "https://blimacake.com/homemade-caesar-salad-dressing/"
 wp_guid: "https://blimacake.com/?p=4649"
 original_date: "2023-12-26"

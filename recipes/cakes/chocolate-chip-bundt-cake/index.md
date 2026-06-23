@@ -3,7 +3,7 @@ title: "Chocolate Chip Bundt Cake"
 slug: "chocolate-chip-bundt-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "dessert"]
 source_url: "https://blimacake.com/chocolate-chip-bundt-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=335"
 original_date: "2011-03-06"

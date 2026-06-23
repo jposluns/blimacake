@@ -3,7 +3,7 @@ title: "Ancho Chile-Honey Glaze"
 slug: "ancho-chile-honey-glaze"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["glaze", "honey"]
 source_url: "https://blimacake.com/ancho-chile-honey-glazed-salmon/"
 wp_guid: "https://blimacake.com/?p=1552"
 original_date: "2011-09-26"

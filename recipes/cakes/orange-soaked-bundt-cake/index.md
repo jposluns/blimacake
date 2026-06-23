@@ -3,7 +3,7 @@ title: "Orange-Soaked Bundt Cake"
 slug: "orange-soaked-bundt-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "dessert", "lemon", "orange", "vanilla"]
 source_url: "https://blimacake.com/orange-soaked-bundt-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=288"
 original_date: "2011-03-06"

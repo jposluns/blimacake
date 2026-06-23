@@ -3,7 +3,7 @@ title: "Potato Kugel with Fried Shallots"
 slug: "potato-kugel-with-fried-shallots"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["baked", "passover"]
 source_url: "https://blimacake.com/potato-kugel-with-fried-shallots/"
 wp_guid: "http://wordpress.blimacake.com/?p=1080"
 original_date: "2011-03-06"

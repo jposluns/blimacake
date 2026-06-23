@@ -3,7 +3,7 @@ title: "Sticky Glazed Chicken Thighs in Butter Lettuce"
 slug: "sticky-glazed-chicken-thighs-in-butter-lettuce"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "grilled", "main-course", "orange"]
 source_url: "https://blimacake.com/sticky-glazed-chicken-thighs-in-butter-lettuce/"
 wp_guid: "https://blimacake.com/?p=4829"
 original_date: "2025-09-08"

@@ -3,7 +3,7 @@ title: "Peanutbutter Brownies"
 slug: "peanutbutter-brownies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["baked", "bar", "chocolate", "cookie", "dessert", "peanut", "vanilla"]
 source_url: "https://blimacake.com/peanutbutter-brownies/"
 wp_guid: "http://wordpress.blimacake.com/?p=599"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Cooked Red Pepper & Tomato Salad"
 slug: "2851"
 author: "Blima Posluns"
 categories: ["Appetizers"]
-tags: []
+tags: ["appetizer", "garlic", "tomato"]
 source_url: "https://blimacake.com/2851/"
 wp_guid: "https://blimacake.com/?p=2851"
 original_date: "2018-08-28"

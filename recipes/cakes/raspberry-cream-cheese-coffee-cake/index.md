@@ -3,7 +3,7 @@ title: "Raspberry Cream Cheese Coffee Cake"
 slug: "raspberry-cream-cheese-coffee-cake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["almond", "baked", "cake", "cheese", "coffee", "cream-cheese", "dessert", "raspberry"]
 source_url: "https://blimacake.com/raspberry-cream-cheese-coffee-cake/"
 wp_guid: "http://wordpress.blimacake.com/?p=231"
 original_date: "2011-03-06"

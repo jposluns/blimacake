@@ -3,7 +3,7 @@ title: "Baked Chicken Legs Spice Rub"
 slug: "baked-chicken-legs-spice-rub"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["chicken", "garlic", "rub"]
 source_url: "https://blimacake.com/baked-chicken-legs/"
 wp_guid: "https://blimacake.com/?p=4637"
 original_date: "2023-11-10"

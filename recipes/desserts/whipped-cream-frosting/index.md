@@ -3,7 +3,7 @@ title: "Whipped Cream Frosting"
 slug: "whipped-cream-frosting"
 author: "Blima Posluns"
 categories: ["Desserts"]
-tags: []
+tags: ["dessert", "vanilla"]
 source_url: "https://blimacake.com/strawberry-cream-cake/"
 wp_guid: "https://blimacake.com/?p=3919"
 original_date: "2021-06-26"

@@ -3,7 +3,7 @@ title: "Honey Mustard Glaze"
 slug: "honey-mustard-glaze"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["glaze", "honey"]
 source_url: "https://blimacake.com/honey-mustard-chicken/"
 wp_guid: "http://wordpress.blimacake.com/?p=578"
 original_date: "2011-03-06"

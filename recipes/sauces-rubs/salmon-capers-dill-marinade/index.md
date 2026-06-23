@@ -3,7 +3,7 @@ title: "Caper & Dill Marinade"
 slug: "salmon-capers-dill-marinade"
 author: "Blima Posluns"
 categories: ["Sauces & Rubs"]
-tags: []
+tags: ["garlic", "lemon", "marinade"]
 source_url: "https://blimacake.com/salmon-with-capers-and-dill/"
 wp_guid: "https://blimacake.com/?p=2749"
 original_date: "2017-06-18"

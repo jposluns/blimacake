@@ -3,7 +3,7 @@ title: "LEMON MERINGUE Cookies for Passover"
 slug: "lemon-meringue-cookies-for-passover"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["baked", "dessert", "lemon", "passover"]
 source_url: "https://blimacake.com/lemon-meringue-cookies-for-passover/"
 wp_guid: "http://wordpress.blimacake.com/?p=1100"
 original_date: "2011-03-06"

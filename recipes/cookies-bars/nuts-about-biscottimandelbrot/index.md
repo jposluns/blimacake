@@ -3,7 +3,7 @@ title: "Nuts About Biscotti/Mandelbrot"
 slug: "nuts-about-biscottimandelbrot"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: []
+tags: ["almond", "baked", "bar", "cookie", "dessert", "lemon", "pecan", "vanilla", "walnut"]
 source_url: "https://blimacake.com/nuts-about-biscottimandelbrot/"
 wp_guid: "http://wordpress.blimacake.com/?p=540"
 original_date: "2011-03-06"

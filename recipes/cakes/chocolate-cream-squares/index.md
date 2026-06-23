@@ -3,7 +3,7 @@ title: "Chocolate Cream Squares"
 slug: "chocolate-cream-squares"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "coffee", "dessert", "frozen", "vanilla"]
 source_url: "https://blimacake.com/chocolate-cream-squares/"
 wp_guid: "https://blimacake.com/?p=2466"
 original_date: "2015-04-24"

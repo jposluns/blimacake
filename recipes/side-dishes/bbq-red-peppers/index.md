@@ -3,7 +3,7 @@ title: "BBQ RED PEPPERS"
 slug: "bbq-red-peppers"
 author: "Blima Posluns"
 categories: ["Side Dishes"]
-tags: []
+tags: ["honey", "side-dish"]
 source_url: "https://blimacake.com/bbq-red-peppers/"
 wp_guid: "http://wordpress.blimacake.com/?p=484"
 original_date: "2011-03-06"

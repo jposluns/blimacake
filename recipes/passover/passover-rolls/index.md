@@ -3,7 +3,7 @@ title: "Passover Rolls"
 slug: "passover-rolls"
 author: "Blima Posluns"
 categories: ["Passover"]
-tags: []
+tags: ["baked", "frozen", "passover"]
 source_url: "https://blimacake.com/passover-rolls/"
 wp_guid: "https://blimacake.com/?p=2243"
 original_date: "2014-04-05"

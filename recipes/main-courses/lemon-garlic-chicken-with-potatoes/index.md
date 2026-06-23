@@ -3,7 +3,7 @@ title: "Lemon Garlic Chicken with Potatoes"
 slug: "lemon-garlic-chicken-with-potatoes"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "lemon", "main-course", "roasted"]
 source_url: "https://blimacake.com/lemon-garlic-chicken-with-potatoes/"
 wp_guid: "https://blimacake.com/?p=1956"
 original_date: "2013-02-04"

@@ -3,7 +3,7 @@ title: "Coffee Cake with Lemon Cream Cheese Filling"
 slug: "coffee-cake-with-lemon-cream-cheese-filling"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["almond", "baked", "cake", "cheese", "coffee", "cream-cheese", "dessert", "lemon", "vanilla"]
 source_url: "https://blimacake.com/coffee-cake-with-lemon-cream-cheese-filling/"
 wp_guid: "http://wordpress.blimacake.com/?p=165"
 original_date: "2011-03-06"

@@ -3,7 +3,7 @@ title: "Chocolate Nut Sour Cream Coffeecake"
 slug: "chocolate-nut-sour-cream-coffeecake"
 author: "Blima Posluns"
 categories: ["Cakes"]
-tags: []
+tags: ["baked", "cake", "chocolate", "cinnamon", "coffee", "dessert", "orange", "vanilla", "walnut"]
 source_url: "https://blimacake.com/chocolate-nut-sour-cream-coffeecake/"
 wp_guid: "http://wordpress.blimacake.com/?p=186"
 original_date: "2011-03-06"

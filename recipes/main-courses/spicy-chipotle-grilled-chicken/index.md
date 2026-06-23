@@ -3,7 +3,7 @@ title: "SPICY CHIPOTLE GRILLED CHICKEN"
 slug: "spicy-chipotle-grilled-chicken"
 author: "Blima Posluns"
 categories: ["Main Courses"]
-tags: []
+tags: ["chicken", "garlic", "grilled", "main-course"]
 source_url: "https://blimacake.com/spicy-chipotle-grilled-chicken/"
 wp_guid: "http://wordpress.blimacake.com/?p=647"
 original_date: "2011-03-06"

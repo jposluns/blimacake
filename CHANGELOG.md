@@ -12,6 +12,17 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Controlled tags on every recipe + a tag index (curation phase).** Added a
+  controlled tag vocabulary (`_meta/tags.yml`, faceted: course / ingredient /
+  technique / occasion) and a deterministic, idempotent tagger
+  (`tools/tag_recipes.py`) that assigns tags from evidence in each recipe — its
+  category, title, ingredients, and steps — never invented. All 487 recipes now
+  carry `tags` (70 distinct tags in use). Generates `recipes/tags.md`, a
+  searchable index grouped by facet, linked from `recipes/README.md`. The
+  frontmatter validator (`tools/validate_frontmatter.py`) now rejects any tag
+  not in the vocabulary, so the vocabulary file is the single source of truth.
+  Re-running the tagger is a no-op.
+
 - **Re-categorized borderline recipes (curation phase).** Moved recipes filed under
   a less-fitting category to their natural home: `butterscotch-sauce` → Desserts;
   `prune-cake`, `blueberry-ricotta-breakfast-cake`, `lemon-blueberry-yogurt-loaf` →
