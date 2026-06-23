@@ -482,3 +482,20 @@ forked: integral finishing butters mixed into the dish (roasted-potatoes garlic-
 butter), pickling brines/marinades that are the dish's own medium (bbq-red-peppers,
 the stuffed-pepper simmer liquid), and risotto/pilaf bodies. Minor source typos
 preserved verbatim (e.g. bell-pepper-and-rice-pilaf "rice si tender").
+
+## Soups category (14 recipes) + 2 component forks — 2026-06-23
+
+Imported all 14 Soups posts via `gen_import.py` (data file
+`.working/import-data/soups-recipes.txt`), every ingredient/step/headnote/tail/
+yield machine-verified verbatim. Added `soups` to `_meta/taxonomy.yml`. Attributions
+from source headnotes: potato-soup-with-warm-clam-salad → adapted (Michael
+Chiarello); tomato-soup-with-grilled-cheese-croutons → adapted (Barefoot Contessa);
+creamy-cream-less-cauliflower-soup → adapted (America's Test Kitchen).
+
+Component forks (2; data file `.working/import-data/forks-soups-components.txt`),
+→ Sauces & Rubs, each kept inline in its parent and cross-linked:
+`warm-clam-salad` (Chiarello), `grilled-cheese-croutons` (Barefoot Contessa). Not
+forked: soup bodies/purées, store-bought marinara (vegetable-soup), and the
+cauliflower soup's browned-floret garnish (made from the soup's own reserved
+florets/butter — integral). Minor source typos preserved verbatim (e.g. short-rib
+"soy sace", split-pea-and-lentil "waster").

@@ -55,6 +55,9 @@ categories:
   side-dishes:
     label: "Side Dishes"
     wp_categories: ["Side Dishes"]
+  soups:
+    label: "Soups"
+    wp_categories: ["Soups"]
 
 # Categories deliberately EXCLUDED from the archive (out of scope):
 excluded:
