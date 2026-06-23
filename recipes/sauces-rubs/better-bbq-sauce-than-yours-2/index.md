@@ -1,0 +1,68 @@
+---
+title: "Better BBQ Sauce Than Yours # 2"
+slug: "better-bbq-sauce-than-yours-2"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/better-bbq-sauce-than-yours-2/"
+wp_guid: "https://blimacake.com/?p=1712"
+original_date: "2012-04-24"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 1/4 cups ketchup"
+  - "2 tablespoons ancho chile powder"
+  - "2 tablespoons honey"
+  - "2 tablespoons molasses"
+  - "2 tablespoons dark brown sugar"
+  - "1 heaping tablespoon Dijon mustard"
+  - "1 tablespoon paprika"
+  - "1 tablespoon red wine vinegar"
+  - "1 tablespoon Worcestershire sauce"
+  - "1/4 teaspoon chile de arbol or cayenne powder"
+  - "1 canned chipotle chile in adobo, chopped"
+  - "2 cups dry red wine, such as pinot noir, reduced to about 1 cup"
+  - "Salt and freshly ground pepper"
+steps:
+  - "For the sauce: Combine the ketchup, 1 cup water, ancho chile powder, honey, molasses, sugar, mustard, paprika, vinegar, Worcestershire sauce and chile de arbol and simmer until thickened, about 30 minutes, stirring occasionally. Stir in the reduced wine. Season with salt and pepper. Pour into a bowl and allow to cool at room temperature. (The sauce will keep for 1 week in the refrigerator stored in a tightly sealed container.)"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. "
+license: "CC-BY-4.0"
+rights:
+  status: "adapted"
+  source: "Bobby Flay"
+  note: "Source notes: \"Bobby Flay does it again.\""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Better BBQ Sauce Than Yours # 2
+
+Red Wine Barbecue Sauce:
+
+Bobby Flay does it again.
+
+## Ingredients
+
+- 1 1/4 cups ketchup
+- 2 tablespoons ancho chile powder
+- 2 tablespoons honey
+- 2 tablespoons molasses
+- 2 tablespoons dark brown sugar
+- 1 heaping tablespoon Dijon mustard
+- 1 tablespoon paprika
+- 1 tablespoon red wine vinegar
+- 1 tablespoon Worcestershire sauce
+- 1/4 teaspoon chile de arbol or cayenne powder
+- 1 canned chipotle chile in adobo, chopped
+- 2 cups dry red wine, such as pinot noir, reduced to about 1 cup
+- Salt and freshly ground pepper
+
+## Method
+
+1. For the sauce: Combine the ketchup, 1 cup water, ancho chile powder, honey, molasses, sugar, mustard, paprika, vinegar, Worcestershire sauce and chile de arbol and simmer until thickened, about 30 minutes, stirring occasionally. Stir in the reduced wine. Season with salt and pepper. Pour into a bowl and allow to cool at room temperature. (The sauce will keep for 1 week in the refrigerator stored in a tightly sealed container.)

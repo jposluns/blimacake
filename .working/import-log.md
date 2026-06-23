@@ -499,3 +499,15 @@ forked: soup bodies/purées, store-bought marinara (vegetable-soup), and the
 cauliflower soup's browned-floret garnish (made from the soup's own reserved
 florets/butter — integral). Minor source typos preserved verbatim (e.g. short-rib
 "soy sace", split-pea-and-lentil "waster").
+
+## Sauces & Rubs category (12 recipes) — 2026-06-23
+
+Imported the 12 actual Sauces & Rubs category posts via `gen_import.py` (data file
+`.working/import-data/sauces-rubs-recipes.txt`), every ingredient/step/headnote/
+tail/yield machine-verified verbatim. (`recipes/sauces-rubs/` previously held only
+the glaze/rub/sauce *forks* extracted from other categories; these 12 are the
+category's own standalone posts.) `sauces-rubs` was already in `_meta/taxonomy.yml`.
+No further component forks — these recipes ARE sauces/rubs. Attribution from source:
+better-bbq-sauce-than-yours-2 → adapted (Bobby Flay). Verbatim notes: butterscotch
+sauce retains its U+2044 fraction-slash glyphs and "245°"; minor source quirks
+preserved ("1/2cup", "cayene", "soya sauce").

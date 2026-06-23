@@ -1,0 +1,66 @@
+---
+title: "Better BBQ Sauce than Yours"
+slug: "better-bbq-sauce-than-yours"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/better-bbq-sauce-than-yours/"
+wp_guid: "https://blimacake.com/?p=1540"
+original_date: "2011-09-10"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2 cups ketchup"
+  - "1/2 cup molasses"
+  - "1/2 cup vinegar"
+  - "1/8 cup yellow mustard"
+  - "1 tbsp white horse radish"
+  - "1 tbsp worcestershire sauce"
+  - "1 tsp salt"
+  - "1 tsp ground white pepper"
+  - "1 tsp onion powder"
+  - "1 tsp onion salt"
+  - "1 tsp ground chipotle pepper"
+  - "2 tbsp brown sugar"
+  - "2 tbsp dried onion flakes"
+steps:
+  - "Simmer together for about 20 minutes."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. "
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Better BBQ Sauce than Yours
+
+## Ingredients
+
+- 2 cups ketchup
+- 1/2 cup molasses
+- 1/2 cup vinegar
+- 1/8 cup yellow mustard
+- 1 tbsp white horse radish
+- 1 tbsp worcestershire sauce
+- 1 tsp salt
+- 1 tsp ground white pepper
+- 1 tsp onion powder
+- 1 tsp onion salt
+- 1 tsp ground chipotle pepper
+- 2 tbsp brown sugar
+- 2 tbsp dried onion flakes
+
+## Method
+
+1. Simmer together for about 20 minutes.
+
+We used it on ribs. It was good. Very good.

@@ -12,6 +12,15 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Sauces & Rubs category imported (12 recipes).** Imported the 12 actual Sauces &
+  Rubs category posts (`recipes/sauces-rubs/`) from the WXR export, quote-verified
+  verbatim — BBQ sauces, a piri-piri sauce, butterscotch sauce, apple butter, two
+  spice rubs (Magic Dust, Spice Rub), an herb pesto, and a Szechuan peanut sauce.
+  These are standalone sauces/rubs (no further forking). `better-bbq-sauce-than-
+  yours-2` carries a Bobby Flay `adapted` attribution. The category already held the
+  glaze/rub/sauce *forks* extracted from other dishes; these 12 are the category's
+  own posts. All ingredients/steps machine-verified verbatim against the source.
+
 - **Soups category imported (14 recipes) + 2 component forks.** Imported all 14
   Soups posts (`recipes/soups/`) from the WXR export, quote-verified verbatim, with
   their available images; added the `soups` entry to `_meta/taxonomy.yml`. Extracted

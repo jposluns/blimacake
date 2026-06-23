@@ -1,0 +1,58 @@
+---
+title: "Jeff's BBQ sauce."
+slug: "jeffs-bbq-sauce"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/jeffs-bbq-sauce/"
+wp_guid: "http://wordpress.blimacake.com/?p=955"
+original_date: "2011-03-06"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2 1/2 cups ketchup"
+  - "2/3 cup white vinegar"
+  - "1/2cup molasses"
+  - "1/2 cup honey"
+  - "2 teaspoon liquid smoke"
+  - "1 teaspoon salt"
+  - "1/2 teaspoon onion powder"
+  - "1/2 teaspoon chili powder"
+  - "1/4 teaspoon cayene powder"
+steps:
+  - "Combine the sauce ingredients in a small saucepan over medium heat. Stir until ingredients are well combined and bring to a boil. Then reduce heat and simmer uncovered for 30 minutes."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. "
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Jeff's BBQ sauce
+
+## Ingredients
+
+- 2 1/2 cups ketchup
+- 2/3 cup white vinegar
+- 1/2cup molasses
+- 1/2 cup honey
+- 2 teaspoon liquid smoke
+- 1 teaspoon salt
+- 1/2 teaspoon onion powder
+- 1/2 teaspoon chili powder
+- 1/4 teaspoon cayene powder
+
+## Method
+
+1. Combine the sauce ingredients in a small saucepan over medium heat. Stir until ingredients are well combined and bring to a boil. Then reduce heat and simmer uncovered for 30 minutes.
+
+Jeff it really doesn't go with Tuna.
