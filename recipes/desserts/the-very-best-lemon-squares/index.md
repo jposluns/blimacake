@@ -45,6 +45,8 @@ verification:
 
 They are fabulous!
 
+*The lemon filling used here is also available as a standalone recipe: [Lemon Filling (The Very Best Lemon Squares)](../../desserts/the-very-best-lemon-squares-filling/index.md).*
+
 ## Ingredients
 
 ### For the crust

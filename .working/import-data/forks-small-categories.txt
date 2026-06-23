@@ -1,0 +1,138 @@
+@@blueberry-ice-cream-pie-blueberry-sauce
+.dir: desserts
+.catname: Desserts
+.title: Blueberry Sauce (Blueberry Ice Cream Pie)
+.source_of: blueberry-ice-cream-pie
+.kind: sauce
+.ings
+3 cups blueberries, rinsed, well drained, and carefully picked over for damaged berries
+1/3 cup granulated sugar
+1 tsp. cornstarch
+1/4 tsp. kosher salt
+1 tsp. grated lemon zest
+2 tsp. freshly squeezed lemon juice
+1 Tbsp. water
+.steps
+In large, wide, skillet combine blueberries, sugar, cornstarch, and salt, stirring well with a spoon to distribute the sugar and cornstarch. Add zest, lemon juice and water, stir again to blend.
+Cook and stir over medium heat until blueberries begin to pop, give off juice, and come to a full simmer. Simmer, stirring gently for 1 additional minute until sauce is lightly thickened and cornstarch is well cooked.
+Set aside to cool; refrigerate sauce until completely chilled before proceeding.
+
+@@blueberry-ice-cream-pie-whipped-cream
+.dir: desserts
+.catname: Desserts
+.title: Sweetened Whipped Cream (Blueberry Ice Cream Pie)
+.source_of: blueberry-ice-cream-pie
+.kind: whipped cream
+.ings
+1 cup heavy cream
+1 Tbsp. sugar
+.steps
+In chilled mixing bowl, whisk  heavy cream, and sugar until just thickened to spreading consistency. Do not overbeat.
+
+@@sour-cherry-crisp-topping
+.dir: desserts
+.catname: Desserts
+.title: Sour Cherry Crisp Crumble Topping
+.source_of: sour-cherry-crisp
+.kind: crumble topping
+.ings
+1 cup rolled oats
+3/4 cup all-purpose flour
+1/2 cup light brown sugar, firmly packed
+1 teaspoon ground cinnamon
+1/2 teaspoon ground ginger
+1/2 teaspoon salt
+1 stick (4 oz) unsalted butter, cold, cut into small pieces
+1/2 cup pecans or walnuts, chopped (optional)
+.steps
+In a medium bowl, whisk together all the crumble topping, Work the butter in with your fingertips until the mixture is crumbly.
+
+@@lemon-pudding-cake-lemon-curd
+.dir: desserts
+.catname: Desserts
+.title: Lemon Curd (Lemon Pudding Cake)
+.source_of: lemon-pudding-cake
+.kind: lemon curd
+.ings
+1 1/2 cups sugar
+4 teaspoons cornstarch
+2 eggs
+1 1/2 cups water
+3/4 cup lemon juice
+3 tablespoons unsalted butter, softened
+.steps
+In a saucepan off the heat, combine the sugar and cornstarch. Add the eggs and whisk until smooth. Add the water, lemon juice and butter. Bring to a boil over medium-low heat, whisking constantly and scraping the bottom and corners of the saucepan. Pour the curd into a 2-litre (8-cup) soufflé dish. Set aside.
+
+@@lemon-yogurt-cake-glaze
+.dir: desserts
+.catname: Desserts
+.title: Lemon Glaze (Lemon Yogurt Cake)
+.source_of: lemon-yogurt-cake
+.kind: glaze
+.ings
+1 cup confectioners' sugar
+2 tablespoons freshly squeezed lemon juice
+.steps
+For the glaze, combine the confectioners' sugar and lemon juice and pour over the cake.
+
+@@the-very-best-lemon-squares-filling
+.dir: desserts
+.catname: Desserts
+.title: Lemon Filling (The Very Best Lemon Squares)
+.source_of: the-very-best-lemon-squares
+.kind: lemon filling
+.ings
+6 extra-large eggs at room temp.
+3 cups granulated sugar
+2 TBSP. grated lemon zest (about 4 lemons)
+1 cup freshly squeezed lemon juice
+1 cup all-purpose flour
+Confectioners' sugar, for dusting
+.steps
+For the filling, whisk together the eggs, sugar, lemon zest, lemon juice and flour. Pour over the crust and bake for 30 to 35 minutes until the filling is set. Let cool to room temp
+
+@@peach-and-blueberry-crisp-topping
+.dir: desserts
+.catname: Desserts
+.title: Peach & Blueberry Crisp Pecan Crumble Topping
+.source_of: peach-and-blueberry-crisp
+.kind: crumble topping
+.ings
+2/3 cup all-purpose flour
+3/4 cup firmly packed light brown sugar
+1/2 cup old-fashioned rolled oats
+1/2 teaspoon salt
+1 teaspoon cinnamon
+6 tablespoons cold unsalted butter, cut into bits
+3/4 cup coarsely chopped lightly toasted pecans
+.steps
+In a small bowl stir together the flour, the brown sugar, the oats, the salt,and the cinnamon,add the butter, blending the mixture until it resembles coarse meal, and stir in the pecans.
+
+@@frozen-key-lime-pie-whipped-cream
+.dir: desserts
+.catname: Desserts
+.title: Whipped Cream Topping (Frozen Key Lime Pie)
+.source_of: frozen-key-lime-pie
+.kind: whipped cream
+.ings
+1 cup (1/2 pint) cold heavy cream
+1/4 cup sugar
+1/4 teaspoon pure vanilla extract
+.steps
+For the decoration, beat the heavy cream on high speed in the bowl of an electric mixer fitted with the whisk attachment until soft peaks form. Add the sugar and vanilla and beat until firm. Spoon or pipe decoratively onto the pie and decorate with lime. Freeze for several hours or overnight.
+
+@@salmon-capers-dill-marinade
+.dir: sauces-rubs
+.catname: Sauces & Rubs
+.title: Caper & Dill Marinade
+.source_of: salmon-with-capers-and-dill
+.kind: marinade
+.ings
+1/2 cup olive oil
+2 garlic cloves, finely chopped
+2 lemons, juiced
+2 tablespoons small capers, drained, chopped
+1/3 cup dill leaves, finely chopped
+sea salt
+.steps
+Combine oil, garlic, 1/3 cup lemon juice, capers and dill  in a 9x12 pan . Season with sea salt and pepper.

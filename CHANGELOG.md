@@ -12,6 +12,18 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Components as standalone recipes (smaller imported categories).** Extracted 9
+  accompanying components from the Pies, Seafood, and Desserts categories: a
+  blueberry sauce and a sweetened whipped cream (blueberry-ice-cream-pie), two
+  crumble toppings (sour-cherry-crisp, peach-and-blueberry-crisp), a lemon curd
+  (lemon-pudding-cake), a lemon glaze (lemon-yogurt-cake), a lemon filling
+  (the-very-best-lemon-squares), and a whipped cream topping (frozen-key-lime-pie)
+  → `recipes/desserts/`; plus a savory caper & dill marinade (salmon-with-capers-
+  and-dill) → `recipes/sauces-rubs/`. Each kept inline in its parent and
+  cross-linked both ways. Not forked: doughs/batters, pie and tart primary
+  fillings, crusts, and serving suggestions. All ingredients/steps machine-verified
+  verbatim against the source posts.
+
 - **Dessert components as standalone recipes (Cookies & Bars).** Per the owner's
   fork rule, extracted 11 components from the Cookies & Bars category into
   standalone `recipes/desserts/` recipes — cream-cheese/cheesecake fillings, a

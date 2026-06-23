@@ -39,6 +39,8 @@ verification:
 
 # Salmon with Capers and Dill
 
+*The marinade used here is also available as a standalone recipe: [Caper & Dill Marinade](../../sauces-rubs/salmon-capers-dill-marinade/index.md).*
+
 ## Ingredients
 
 - 1/2 cup olive oil
