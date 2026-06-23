@@ -1,0 +1,46 @@
+---
+title: "Buttered Raisin & Almond Topping (Rice Pilaf)"
+slug: "rice-pilaf-raisin-almond-topping"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/rice-pilaf-with-raisins-and-almonds/"
+wp_guid: "https://blimacake.com/?p=2532"
+original_date: "2015-11-07"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "5-6 tablespoons butter"
+  - "½ cup coarsely chopped almonds"
+  - "½ cup coarsely chopped golden or black raisins"
+steps:
+  - "Meanwhile, in a sauté pan over medium heat, melt remaining 1 or 2 tablespoons butter. Add the almonds and stir often until golden, about 5 minutes. Add the raisins and stir until they puff, about 2 minutes. Remove from heat."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone topping extracted (a \"fork\") from Rice Pilaf With Raisins and Almonds; the topping also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Buttered Raisin & Almond Topping (Rice Pilaf)
+
+*A topping forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Rice Pilaf With Raisins and Almonds](../../side-dishes/rice-pilaf-with-raisins-and-almonds/index.md), where it is originally used.*
+
+## Ingredients
+
+- 5-6 tablespoons butter
+- ½ cup coarsely chopped almonds
+- ½ cup coarsely chopped golden or black raisins
+
+## Method
+
+1. Meanwhile, in a sauté pan over medium heat, melt remaining 1 or 2 tablespoons butter. Add the almonds and stir often until golden, about 5 minutes. Add the raisins and stir until they puff, about 2 minutes. Remove from heat.
