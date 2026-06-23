@@ -12,6 +12,14 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Curation phase opened (ADR 0002).** Recorded the owner's decision that, with
+  the verbatim import complete, a defined set of post-import edits is sanctioned
+  (inline metric+imperial conversions, logged corrections of clear defects,
+  controlled tags, re-categorization). Reframed `.claude/rules/import-fidelity.md`
+  with a "Curation discipline" section and noted the phase in `CLAUDE.md`. The
+  verbatim baseline remains preserved in the WXR + git history; CI gates are
+  unchanged.
+
 - **Browsing indexes for the recipe archive.** Generated a top-level
   `recipes/README.md` (all 16 categories with counts + a preview thumbnail) and a
   `README.md` inside each category (every recipe as a title link + thumbnail). In

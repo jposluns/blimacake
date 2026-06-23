@@ -19,6 +19,14 @@ speed, cleverness, and breadth.
 - Recipes are reference material people will cook from. A wrong quantity is a
   real-world failure, so **fidelity to source is the prime directive**.
 
+> **Phase note (2026-06-23):** the verbatim import is complete; the project is in
+> a **curation phase** ([ADR 0002](docs/adr/0002-curation-phase.md)). Sanctioned
+> post-import edits — inline metric+imperial conversions (exact), logged
+> corrections of clear defects, controlled tags, re-categorization — are made by
+> re-runnable tools and logged. The verbatim baseline is preserved in the WXR +
+> git history. The prime directive's spirit holds: never silently corrupt a
+> cook-from value.
+
 ## How to work here
 
 - **Branch**: work on `claude/<topic>`; never commit to `main`.
