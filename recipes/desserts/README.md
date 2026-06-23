@@ -1,6 +1,6 @@
 # Desserts
 
-89 recipes in the **Desserts** category of the [Blima Cake recipe archive](../README.md).
+90 recipes in the **Desserts** category of the [Blima Cake recipe archive](../README.md).
 
 | Recipe | Preview |
 | --- | --- |
@@ -14,6 +14,7 @@
 | [Blueberry Sauce (Blueberry Ice Cream Pie)](blueberry-ice-cream-pie-blueberry-sauce/index.md) <sub>— component of [Blueberry Ice Cream Pie](../pies/blueberry-ice-cream-pie/index.md)</sub> | — |
 | [Broiled Coconut-Pecan Icing](broiled-icing/index.md) <sub>— component of [Oatmeal Cake with Broiled Icing](../cakes/oatmeal-cake-with-broiled-icing/index.md)</sub> | — |
 | [Brown Sugar Glaze](brown-sugar-glaze/index.md) <sub>— component of [APPLE SPICE CAKE WITH BROWN SUGAR GLAZE](../cakes/apple-spice-cake-with-brown-sugar-glaze/index.md)</sub> | — |
+| [butterscotch sauce](butterscotch-sauce/index.md) | — |
 | [Caramel Nut Topping (Upside-Down Cake)](caramel-nut-topping/index.md) <sub>— component of [Chocolate Nut Upside-Down Cake](../cakes/chocolate-nut-upside-down-cake/index.md)</sub> | — |
 | [Caramel Topping (Date Cake)](date-cake-caramel-topping/index.md) <sub>— component of [Date Cake](../cakes/date-cake/index.md)</sub> | — |
 | [Caramelized Almond Topping](caramelized-almond-topping/index.md) <sub>— component of [Caramelized Almond Cake](../cakes/caramelized-almond-cake/index.md)</sub> | — |

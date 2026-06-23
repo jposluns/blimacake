@@ -1,6 +1,6 @@
 # Cakes
 
-88 recipes in the **Cakes** category of the [Blima Cake recipe archive](../README.md).
+91 recipes in the **Cakes** category of the [Blima Cake recipe archive](../README.md).
 
 | Recipe | Preview |
 | --- | --- |
@@ -18,6 +18,7 @@
 | [Blima's Berry Cake](blimas-berry-cake/index.md) | — |
 | [Blueberry Cream Cheese Cake](blueberry-cream-cheese-cake/index.md) | — |
 | [Blueberry Lemon Crumble Cake](blueberry-lemon-crumble-cake/index.md) | — |
+| [Blueberry Ricotta Breakfast Cake](blueberry-ricotta-breakfast-cake/index.md) | <img src="blueberry-ricotta-breakfast-cake/images/blueberry-ricotta-breakfast-cake-01.jpg" alt="Blueberry Ricotta Breakfast Cake" height="90"> |
 | [CakeBoss Sponge Cake](cakeboss-sponge-cake/index.md) | — |
 | [Caramel-Topped Cheesecakes, Oat-Pecan Crust](caramel-topped-cheesecakes-oat-pecan-crust/index.md) | — |
 | [Caramelized Almond Cake](caramelized-almond-cake/index.md) | — |
@@ -54,6 +55,7 @@
 | [Lemon Layer Cake](lemon-layer-cake/index.md) | — |
 | [lemon meringue pavlova](lemon-meringue-pavlova/index.md) | — |
 | [Lemon Pudding Cake](lemon-pudding-cake-2/index.md) | <img src="lemon-pudding-cake-2/images/lemon-pudding-cake-2-01.jpg" alt="Lemon Pudding Cake" height="90"> |
+| [LEMON-BLUEBERRY YOGURT LOAF](lemon-blueberry-yogurt-loaf/index.md) | <img src="lemon-blueberry-yogurt-loaf/images/lemon-blueberry-yogurt-loaf-01.jpg" alt="LEMON-BLUEBERRY YOGURT LOAF" height="90"> |
 | [Light Cheesecake](light-cheesecake/index.md) | <img src="light-cheesecake/images/light-cheesecake-01.jpg" alt="Light Cheesecake" height="90"> |
 | [Linda's Favorite Banana Cake](1476/index.md) | — |
 | [Mango Swirl Cheesecake](mango-swirl-cheesecake/index.md) | — |
@@ -78,6 +80,7 @@
 | [Pecan Toffee Coffee Cake](pecan-toffee-coffee-cake/index.md) | <img src="pecan-toffee-coffee-cake/images/pecan-toffee-coffee-cake-01.jpg" alt="Pecan Toffee Coffee Cake" height="90"> |
 | [Perfect Cheesecake](perfect-cheesecake/index.md) | <img src="perfect-cheesecake/images/perfect-cheesecake-01.jpg" alt="Perfect Cheesecake" height="90"> |
 | [Perfect Summer Peach Cake](perfect-summer-peach-cake/index.md) | <img src="perfect-summer-peach-cake/images/perfect-summer-peach-cake-01.jpg" alt="Perfect Summer Peach Cake" height="90"> |
+| [Prune Cake](prune-cake/index.md) | — |
 | [Raspberry Buttermilk  Bundt Cake](raspberry-buttermilk-bundt-cake/index.md) | <img src="raspberry-buttermilk-bundt-cake/images/raspberry-buttermilk-bundt-cake-01.jpg" alt="Raspberry Buttermilk  Bundt Cake" height="90"> |
 | [RASPBERRY CAKE WITH MARSALA, CREME FRAICHE, AND RASPBERRIES](raspberry-cake-with-marsala-creme-fraiche-and-raspberries/index.md) | — |
 | [Raspberry Cream Cheese Coffee Cake](raspberry-cream-cheese-coffee-cake/index.md) | — |

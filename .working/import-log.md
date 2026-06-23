@@ -533,3 +533,13 @@ itself), the lemon-sugar soak (made from divided main ingredients), and the prun
 puree (trivial 2-ingredient blend, kept inline). Source defects flagged in
 review-todo (prune-cake: Honey Glaze ingredients with no method; a step references
 "cinnamon" not in the ingredient list).
+
+## Re-categorization (5 recipes) — 2026-06-23 (curation phase)
+
+Per the owner's decision (ADR 0002), moved borderline recipes to better-fitting
+categories: butterscotch-sauce (Sauces & Rubs → Desserts); prune-cake,
+blueberry-ricotta-breakfast-cake, lemon-blueberry-yogurt-loaf (Breakfast & Brunch
+→ Cakes); blueberry-muffins (Breakfast & Brunch → Muffins). Folder moved via
+git mv (history preserved); categories frontmatter, source-map.csv path+label,
+and media-map.csv category column updated; READMEs regenerated. None were fork
+parents (no inbound cross-links). source_url/wp_guid unchanged.

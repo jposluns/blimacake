@@ -12,6 +12,14 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Re-categorized borderline recipes (curation phase).** Moved recipes filed under
+  a less-fitting category to their natural home: `butterscotch-sauce` → Desserts;
+  `prune-cake`, `blueberry-ricotta-breakfast-cake`, `lemon-blueberry-yogurt-loaf` →
+  Cakes; `blueberry-muffins` → Muffins. Each move updates the folder, the
+  `categories` frontmatter, `_meta/source-map.csv`, `_meta/media-map.csv`, and the
+  regenerated README indexes. No recipes are fork parents, so no cross-links broke;
+  `source_url`/`wp_guid` are unchanged (provenance intact).
+
 - **Inline metric measurements on every recipe (curation phase).** Added a
   deterministic, idempotent converter `tools/add_measurements.py` and ran it over
   all recipes: every ingredient/step measurement now shows its metric equivalent

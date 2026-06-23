@@ -1,6 +1,6 @@
 # Sauces & Rubs
 
-65 recipes in the **Sauces & Rubs** category of the [Blima Cake recipe archive](../README.md).
+64 recipes in the **Sauces & Rubs** category of the [Blima Cake recipe archive](../README.md).
 
 | Recipe | Preview |
 | --- | --- |
@@ -16,7 +16,6 @@
 | [Black Bean & Garlic Paste](black-bean-garlic-paste/index.md) <sub>— component of [Beef with Peppers and Black Bean Sauce](../main-courses/beef-with-peppers-and-black-bean-sauce/index.md)</sub> | — |
 | [Black Bean Stir-Fry Sauce](black-bean-stir-fry-sauce/index.md) <sub>— component of [Beef with Peppers and Black Bean Sauce](../main-courses/beef-with-peppers-and-black-bean-sauce/index.md)</sub> | — |
 | [Buttered Raisin & Almond Topping (Rice Pilaf)](rice-pilaf-raisin-almond-topping/index.md) <sub>— component of [Rice Pilaf With Raisins and Almonds](../side-dishes/rice-pilaf-with-raisins-and-almonds/index.md)</sub> | — |
-| [butterscotch sauce](butterscotch-sauce/index.md) | — |
 | [Caesar Dressing (Portobello Caesar Salad)](caesar-salad-portobello-dressing/index.md) <sub>— component of [Caesar Salad with Portobello Mushrooms](../salads/caesar-salad-with-portobello-mushrooms/index.md)</sub> | — |
 | [Caper & Dill Marinade](salmon-capers-dill-marinade/index.md) <sub>— component of [Salmon with Capers and Dill](../seafood/salmon-with-capers-and-dill/index.md)</sub> | — |
 | [Cherry Pie Filling](cherry-pie-filling/index.md) | — |

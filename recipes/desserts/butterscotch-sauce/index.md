@@ -2,7 +2,7 @@
 title: "butterscotch sauce"
 slug: "butterscotch-sauce"
 author: "Blima Posluns"
-categories: ["Sauces & Rubs"]
+categories: ["Desserts"]
 tags: []
 source_url: "https://blimacake.com/butterscotch-sauce/"
 wp_guid: "http://wordpress.blimacake.com/?p=881"
