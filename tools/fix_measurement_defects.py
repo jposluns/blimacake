@@ -13,9 +13,13 @@ Two kinds of correction, both EVIDENCE-BACKED — nothing is invented:
      convention). Per the owner's curation decision, units are taken from sources,
      not guessed.
 
-Ingredients whose unit can be determined NEITHER from a findable original NOR from
-the recipe itself stay flagged in `.working/review-todo.md`, untouched
-(Rule 3, flag-don't-fix) — e.g. flourless-chocolate-cake's '½ granulated sugar'.
+  3. Best-inference fills — a quantity with no unit, no findable original, and no
+     recipe-internal anchor, where only the conventional unit for the ingredient
+     remains (e.g. graham-cracker crumbs -> cups). These are filled ONLY at the
+     owner's explicit direction (2026-06-23) and each carries an "Inference:" reason.
+
+Truly indeterminate quantities (a missing number, a garbled line) are still left
+flagged in `.working/review-todo.md`, untouched (Rule 3, flag-don't-fix).
 
 Each correction is an explicit allowlist entry (file, old, new, reason) applied as
 a literal string replacement to every occurrence (frontmatter + body), so the change
@@ -102,6 +106,21 @@ FIXES = [
     ("recipes/main-courses/foolproof-grilled-chicken-with-mediterranean-vinaigrette/index.md",
      "2 tablesdpoons kosher salt", "2 tablespoons kosher salt",
      "Misspelled unit 'tablesdpoons' -> 'tablespoons'."),
+
+    # --- Best-inference fills (owner-approved 2026-06-23) ---
+    # These have NO confirmable published original and NO recipe-internal anchor;
+    # the unit is the conventional one for the ingredient/preparation. Filled at the
+    # owner's explicit direction to apply best inference rather than leave flagged.
+    ("recipes/passover/flourless-chocolate-cake/index.md",
+     "½ granulated sugar", "½ cup granulated sugar",
+     "Inference: granulated sugar by volume in a cake -> cup (½ cup typical for this size)."),
+    ("recipes/desserts/loris-low-fat-lemon-mousse/index.md",
+     "1 1/2 graham cracker crumbs", "1 1/2 cups graham cracker crumbs",
+     "Inference: graham-cracker crumbs for a crust are measured in cups."),
+    ("recipes/main-courses/pasta-chicken-risotto-style/index.md",
+     "1/2 dry white wine ( or water if u like, but why?)",
+     "1/2 cup dry white wine ( or water if u like, but why?)",
+     "Inference: wine to deglaze a risotto-style pan -> cup."),
 ]
 
 
