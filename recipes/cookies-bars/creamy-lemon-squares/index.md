@@ -46,6 +46,8 @@ verification:
 
 From one of my favorite chef's Anna Olsen
 
+*The lemon cream-cheese filling used here is also available as a standalone recipe: [Creamy Lemon Squares Filling](../../desserts/creamy-lemon-squares-filling/index.md).*
+
 ## Ingredients
 
 - 1 cup all-purpose flour

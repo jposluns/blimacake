@@ -1,0 +1,54 @@
+---
+title: "Peanut Butter Frosting"
+slug: "peanut-butter-brownie-frosting"
+author: "Blima Posluns"
+categories: ["Desserts"]
+tags: []
+source_url: "https://blimacake.com/peanutbutter-brownies/"
+wp_guid: "http://wordpress.blimacake.com/?p=599"
+original_date: "2011-03-06"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "1 cup chunky peanut butter (do not use natural or old-fashioned)"
+  - "1/2 cup (1 stick) unsalted butter, divided, room temperature"
+  - "3/4 cup powdered sugar"
+  - "1/8 teaspoon salt"
+  - "1/8 teaspoon ground nutmeg"
+  - "1 tablespoon whole milk"
+  - "1 teaspoon vanilla extract"
+steps:
+  - "Using electric mixer, beat peanut butter and 1/4 cup butter in medium bowl to blend. Beat in powdered sugar, salt, and nutmeg, then milk and vanilla. Spread frosting over brownies."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. Standalone peanut butter frosting extracted (a \"fork\") from Peanutbutter Brownies; the peanut butter frosting also remains inline in the parent recipe(s)."
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Peanut Butter Frosting
+
+*A peanut butter frosting forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Peanutbutter Brownies](../../cookies-bars/peanutbutter-brownies/index.md), where it is originally used.*
+
+## Ingredients
+
+- 1 cup chunky peanut butter (do not use natural or old-fashioned)
+- 1/2 cup (1 stick) unsalted butter, divided, room temperature
+- 3/4 cup powdered sugar
+- 1/8 teaspoon salt
+- 1/8 teaspoon ground nutmeg
+- 1 tablespoon whole milk
+- 1 teaspoon vanilla extract
+
+## Method
+
+1. Using electric mixer, beat peanut butter and 1/4 cup butter in medium bowl to blend. Beat in powdered sugar, salt, and nutmeg, then milk and vanilla. Spread frosting over brownies.

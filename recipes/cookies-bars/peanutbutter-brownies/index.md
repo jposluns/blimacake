@@ -51,6 +51,10 @@ verification:
 
 # Peanutbutter Brownies
 
+*The peanut butter frosting used here is also available as a standalone recipe: [Peanut Butter Frosting](../../desserts/peanut-butter-brownie-frosting/index.md).*
+
+*The chocolate ganache used here is also available as a standalone recipe: [Chocolate Ganache (Peanut Butter Brownies)](../../desserts/peanut-butter-brownie-ganache/index.md).*
+
 ## Ingredients
 
 - 3/4 cup (1 1/2 sticks) unsalted butter

@@ -48,6 +48,8 @@ verification:
 
 # Starbucks Black Bottom Cupcakes
 
+*The cream-cheese filling used here is also available as a standalone recipe: [Black-Bottom Cupcake Cream-Cheese Filling](../../desserts/starbucks-black-bottom-cupcakes-cream-cheese-filling/index.md).*
+
 ## Ingredients
 
 - 8 ounces cream cheese, room temp
