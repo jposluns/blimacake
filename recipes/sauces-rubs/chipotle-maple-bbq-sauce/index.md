@@ -1,0 +1,70 @@
+---
+title: "Chipotle Maple BBQ Sauce"
+slug: "chipotle-maple-bbq-sauce"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/chipotle-maple-bbq-sauce/"
+wp_guid: "https://blimacake.com/?p=1433"
+original_date: "2011-06-11"
+imported_date: "2026-06-23"
+yield: "Makes about 4 cups"
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "One 28-ounce can crushed tomatoes"
+  - "1/2 cup maple syrup"
+  - "1/2 cup packed light brown sugar"
+  - "3 chipotle peppers in adobo, diced"
+  - "1 cup white vinegar"
+  - "1/4 cup Worcestershire sauce"
+  - "1/2 cup unfiltered apple juice ( I used apple sauce)"
+  - "Juice of 2 lemons"
+  - "4 garlic cloves, minced"
+  - "2 tablespoons  dry mustard"
+  - "2 teaspoons  salt"
+  - "2 teaspoons black pepper"
+steps:
+  - "Combine all of the ingredients in a heavy-bottomed saucepan and stir to combine."
+  - "Bring the sauce to a boil over medium-high heat."
+  - "Reduce the heat and simmer until the sauce is thick and reduced by about a quarter, 30 to 35 minutes. Let cool slightly."
+  - "The sauce will keep, refrigerated, in an airtight container for up to 2 weeks."
+images: []
+notes: "Imported from the WXR export and quote-verified against source. "
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# Chipotle Maple BBQ Sauce
+
+This sauce has the  sweetness of maple syrup and the  spice of chipotle peppers. Jeff Approved.
+
+## Ingredients
+
+- One 28-ounce can crushed tomatoes
+- 1/2 cup maple syrup
+- 1/2 cup packed light brown sugar
+- 3 chipotle peppers in adobo, diced
+- 1 cup white vinegar
+- 1/4 cup Worcestershire sauce
+- 1/2 cup unfiltered apple juice ( I used apple sauce)
+- Juice of 2 lemons
+- 4 garlic cloves, minced
+- 2 tablespoons  dry mustard
+- 2 teaspoons  salt
+- 2 teaspoons black pepper
+
+## Method
+
+1. Combine all of the ingredients in a heavy-bottomed saucepan and stir to combine.
+2. Bring the sauce to a boil over medium-high heat.
+3. Reduce the heat and simmer until the sauce is thick and reduced by about a quarter, 30 to 35 minutes. Let cool slightly.
+4. The sauce will keep, refrigerated, in an airtight container for up to 2 weeks.

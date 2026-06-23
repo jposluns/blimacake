@@ -1,0 +1,58 @@
+---
+title: "HERB PESTO"
+slug: "herb-pesto"
+author: "Blima Posluns"
+categories: ["Sauces & Rubs"]
+tags: []
+source_url: "https://blimacake.com/herb-pesto/"
+wp_guid: "http://wordpress.blimacake.com/?p=1008"
+original_date: "2011-03-06"
+imported_date: "2026-06-23"
+yield: ""
+prep_time: ""
+cook_time: ""
+total_time: ""
+ingredients:
+  - "2/3 cup firmly packed fresh basil leaves"
+  - "2/3 cup firmly packed fresh mint leaves"
+  - "2/3 cup firmly packed fresh parsley leaves"
+  - "1/3 cup pine nuts"
+  - "1/3 cup freshly grated Parmesan cheese"
+  - "2 large garlic cloves, minced and mashed to a paste with 1/2 teaspoon salt"
+  - "1/2 cup olive oil"
+  - "1 tablespoon balsamic vinegar, or to taste"
+steps:
+  - "In a blender or food processor purée all ingredients with salt and pepper to taste until smooth.Pesto keeps in a jar with a tight-fitting lid, chilled, up to 1 week."
+  - "Let pesto come to room temperature before using. Makes about 1 cup"
+images: []
+notes: "Imported from the WXR export and quote-verified against source. "
+license: "CC-BY-4.0"
+rights:
+  status: "original"
+  source: ""
+  note: ""
+verification:
+  quantities_verified: true
+  verified_by: "Claude Code (automated import); pending owner review"
+  verified_date: "2026-06-23"
+---
+
+# HERB PESTO
+
+HERB PESTO (I double and triple the recipes,)
+
+## Ingredients
+
+- 2/3 cup firmly packed fresh basil leaves
+- 2/3 cup firmly packed fresh mint leaves
+- 2/3 cup firmly packed fresh parsley leaves
+- 1/3 cup pine nuts
+- 1/3 cup freshly grated Parmesan cheese
+- 2 large garlic cloves, minced and mashed to a paste with 1/2 teaspoon salt
+- 1/2 cup olive oil
+- 1 tablespoon balsamic vinegar, or to taste
+
+## Method
+
+1. In a blender or food processor purée all ingredients with salt and pepper to taste until smooth.Pesto keeps in a jar with a tight-fitting lid, chilled, up to 1 week.
+2. Let pesto come to room temperature before using. Makes about 1 cup
