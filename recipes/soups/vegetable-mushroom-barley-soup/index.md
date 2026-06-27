@@ -28,7 +28,8 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) pepper"
   - "2 tablespoon (30 ml) snipped fresh dill"
 steps:
-  - "In a large saucepan combine the tomatoes, juice, water, onion, celery, parsley, green pepper, barley, and lima beans. Bring to a boil. Simmer, covered, 1 1/2 hours."
+  - "In a large saucepan, combine the tomatoes, juice, water, onion, celery, parsley, green pepper, barley, and lima beans. Bring to a boil."
+  - "Simmer, covered, for 1 1/2 hours."
   - "Add the carrot, mushrooms, salt, and dill. Continue simmering until the carrot is tender, about 20 minutes."
   - "Correct the seasonings and sprinkle on additional dill, if desired."
 images:
@@ -73,6 +74,7 @@ Where I live Fall is in the air, and I had the urge to make soup today, soup soo
 
 ## Method
 
-1. In a large saucepan combine the tomatoes, juice, water, onion, celery, parsley, green pepper, barley, and lima beans. Bring to a boil. Simmer, covered, 1 1/2 hours.
-2. Add the carrot, mushrooms, salt, and dill. Continue simmering until the carrot is tender, about 20 minutes.
-3. Correct the seasonings and sprinkle on additional dill, if desired.
+1. In a large saucepan, combine the tomatoes, juice, water, onion, celery, parsley, green pepper, barley, and lima beans. Bring to a boil.
+2. Simmer, covered, for 1 1/2 hours.
+3. Add the carrot, mushrooms, salt, and dill. Continue simmering until the carrot is tender, about 20 minutes.
+4. Correct the seasonings and sprinkle on additional dill, if desired.

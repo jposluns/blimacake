@@ -27,14 +27,14 @@ ingredients:
   - "3 small red potatoes, cut into half inch cubes"
   - "1 (12 ounce) cans V8 vegetable juice"
 steps:
-  - "Rinse lentils and split peas well then add to boiling water and simmer until done, about 40 minutes keep checking water make sure the waster doesn't go below the beans and peas."
-  - "Heat olive oil in large pot, saute onions and garlic over medium heat until onions are clear about 5 minutes."
-  - "Add celery, carrots and 1 cup (240 ml) of water, simmer until al dente."
-  - "Add 4 cups (960 ml) water"
-  - "add cooked lentils and split peas that have been drained."
-  - "add  tomatoes and plus the juice,  to pot."
-  - "Add v8 juice, salt, pepper, and basil to pot."
-  - "Bring to a boil reduce heat to simmer. Add potatoes and simmer until potatoes are done about 30 minutes, stirring at least every 10 minutes."
+  - "Rinse the lentils and split peas well, then add to boiling water and simmer until done, about 40 minutes. Keep checking the water to make sure it doesn't go below the beans and peas."
+  - "Heat the olive oil in a large pot and sauté the onions and garlic over medium heat until the onions are clear, about 5 minutes."
+  - "Add the celery, carrots, and 1 cup (240 ml) of water, and simmer until al dente."
+  - "Add 4 cups (960 ml) water."
+  - "Add the cooked lentils and split peas that have been drained."
+  - "Add the tomatoes, along with their juice, to the pot."
+  - "Add the V8 juice, salt, pepper, and basil to the pot."
+  - "Bring to a boil, then reduce the heat to a simmer. Add the potatoes and simmer until the potatoes are done, about 30 minutes, stirring at least every 10 minutes."
 images:
   - file: "images/split-pea-and-lentil-soup-01.jpg"
     alt: "IMG_4181"
@@ -74,13 +74,13 @@ verification:
 
 ## Method
 
-1. Rinse lentils and split peas well then add to boiling water and simmer until done, about 40 minutes keep checking water make sure the waster doesn't go below the beans and peas.
-2. Heat olive oil in large pot, saute onions and garlic over medium heat until onions are clear about 5 minutes.
-3. Add celery, carrots and 1 cup (240 ml) of water, simmer until al dente.
-4. Add 4 cups (960 ml) water
-5. add cooked lentils and split peas that have been drained.
-6. add  tomatoes and plus the juice,  to pot.
-7. Add v8 juice, salt, pepper, and basil to pot.
-8. Bring to a boil reduce heat to simmer. Add potatoes and simmer until potatoes are done about 30 minutes, stirring at least every 10 minutes.
+1. Rinse the lentils and split peas well, then add to boiling water and simmer until done, about 40 minutes. Keep checking the water to make sure it doesn't go below the beans and peas.
+2. Heat the olive oil in a large pot and sauté the onions and garlic over medium heat until the onions are clear, about 5 minutes.
+3. Add the celery, carrots, and 1 cup (240 ml) of water, and simmer until al dente.
+4. Add 4 cups (960 ml) water.
+5. Add the cooked lentils and split peas that have been drained.
+6. Add the tomatoes, along with their juice, to the pot.
+7. Add the V8 juice, salt, pepper, and basil to the pot.
+8. Bring to a boil, then reduce the heat to a simmer. Add the potatoes and simmer until the potatoes are done, about 30 minutes, stirring at least every 10 minutes.
 
 Garnish with parmesan cheese. Optional

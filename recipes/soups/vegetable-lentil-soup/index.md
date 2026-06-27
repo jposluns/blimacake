@@ -30,9 +30,12 @@ ingredients:
   - "2 cups (480 ml) kale or spinach (stems removed, chopped)"
   - "1/2 cup (120 ml) parsley (chopped)"
 steps:
-  - "Heat oil olive in pot, add onions carrots and celery, cook for 5 minutes, add garlic, cook another minute, add rest of vegetables, cook another 5 minutes, add lentils and peas, add stock and spices, cook until peas and melted and lentils are tender about an hour."
-  - "Place about 2 cups (480 ml) of soup in a blender Pulse gently until semi-smooth and creamy-looking, Add back to the pot and stir to combine. Stir in the spinach and parsley. Turn the heat off and let all the flavours come together for a bit before serving. The taste gets better with time and so does the texture."
-  - "Season to taste and to really go next level, serve with crusty wheat bread and a little Parmesan cheese."
+  - "Heat the olive oil in a pot. Add the onions, carrots, and celery, and cook for 5 minutes. Add the garlic and cook for another minute."
+  - "Add the rest of the vegetables and cook for another 5 minutes."
+  - "Add the lentils and peas, then add the stock and spices. Cook until the peas have melted and the lentils are tender, about an hour."
+  - "Place about 2 cups (480 ml) of soup in a blender and pulse gently until semi-smooth and creamy-looking. Add it back to the pot and stir to combine."
+  - "Stir in the spinach and parsley. Turn the heat off and let all the flavours come together for a bit before serving. The taste gets better with time, and so does the texture."
+  - "Season to taste and, to really go next level, serve with crusty wheat bread and a little Parmesan cheese."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/WnVkbq) that is not an embedded image; not archived. Ingredient groupings: main; Add at the end."
 license: "CC-BY-4.0"
@@ -69,6 +72,9 @@ verification:
 
 ## Method
 
-1. Heat oil olive in pot, add onions carrots and celery, cook for 5 minutes, add garlic, cook another minute, add rest of vegetables, cook another 5 minutes, add lentils and peas, add stock and spices, cook until peas and melted and lentils are tender about an hour.
-2. Place about 2 cups (480 ml) of soup in a blender Pulse gently until semi-smooth and creamy-looking, Add back to the pot and stir to combine. Stir in the spinach and parsley. Turn the heat off and let all the flavours come together for a bit before serving. The taste gets better with time and so does the texture.
-3. Season to taste and to really go next level, serve with crusty wheat bread and a little Parmesan cheese.
+1. Heat the olive oil in a pot. Add the onions, carrots, and celery, and cook for 5 minutes. Add the garlic and cook for another minute.
+2. Add the rest of the vegetables and cook for another 5 minutes.
+3. Add the lentils and peas, then add the stock and spices. Cook until the peas have melted and the lentils are tender, about an hour.
+4. Place about 2 cups (480 ml) of soup in a blender and pulse gently until semi-smooth and creamy-looking. Add it back to the pot and stir to combine.
+5. Stir in the spinach and parsley. Turn the heat off and let all the flavours come together for a bit before serving. The taste gets better with time, and so does the texture.
+6. Season to taste and, to really go next level, serve with crusty wheat bread and a little Parmesan cheese.

@@ -24,10 +24,11 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) black pepper"
   - "10 - 12 cups (2.4–2.88 L) water, enough to cover"
 steps:
-  - "Heat the oil in a large pot on medium heat. Add the diced onions and sauté for five minutes, until translucent."
-  - "Add the diced carrot,parsnip and celery. Sauté for an additional five minutes."
-  - "Add the cubed chicken, barley, salt pepper and water."
-  - "Bring soup to a boil, then reduce heat to medium and leave to simmer for 3 hours. Serve hot."
+  - "Heat the oil in a large pot over medium heat. Add the diced onions and sauté for five minutes, until translucent."
+  - "Add the diced carrot, parsnip, and celery. Sauté for an additional five minutes."
+  - "Add the cubed chicken, barley, salt, pepper, and water."
+  - "Bring the soup to a boil, then reduce the heat to medium and leave to simmer for 3 hours."
+  - "Serve hot."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -60,9 +61,10 @@ This soup is delicious, easy and filling,  it is comfort food done right.
 
 ## Method
 
-1. Heat the oil in a large pot on medium heat. Add the diced onions and sauté for five minutes, until translucent.
-2. Add the diced carrot,parsnip and celery. Sauté for an additional five minutes.
-3. Add the cubed chicken, barley, salt pepper and water.
-4. Bring soup to a boil, then reduce heat to medium and leave to simmer for 3 hours. Serve hot.
+1. Heat the oil in a large pot over medium heat. Add the diced onions and sauté for five minutes, until translucent.
+2. Add the diced carrot, parsnip, and celery. Sauté for an additional five minutes.
+3. Add the cubed chicken, barley, salt, pepper, and water.
+4. Bring the soup to a boil, then reduce the heat to medium and leave to simmer for 3 hours.
+5. Serve hot.
 
 Enjoy!
