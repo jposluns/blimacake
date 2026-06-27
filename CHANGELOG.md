@@ -332,6 +332,12 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Breads (9 recipes).** Rephrased/re-segmented the
+  methods of all 9; run-on steps split, stray punctuation artifacts removed, a
+  fragment bake-continuation merged into its bake step (pizza dough). All
+  quantities/temps/times/sizes verbatim (value guard clean), incl. preserved source
+  quirks (`puree.add`, `(1 cup)`/`(3 cups)`). Per curation rule 6.
+
 - **Instruction readability pass — Pies (8 recipes).** Rephrased/re-segmented the
   methods of all 8; run-on steps split, multi-component `###` sub-headings flattened
   into one numbered list with the component folded into the step lead-in (e.g. "To make

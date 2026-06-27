@@ -23,13 +23,15 @@ ingredients:
   - "1/4 cup (60 ml) sesame seeds"
   - "1/4 cup (60 ml) flax seed, ground or flaxseed meal"
 steps:
-  - "Preheat oven to 350° F (175°C). Grease two 8x4-inch (20x10 cm) loaf pans or several mini loaf pans, for a smaller crisp."
-  - "Measure out fruit and seeds and chop nuts and any herbs and set aside. If you are using raisins, you can plump them if you like by soaking in boiling water for 10 minutes and then draining before adding to recipe)"
-  - "In a large bowl, stir together the flour, baking soda and salt. Add the buttermilk, brown sugar and honey and stir a few strokes. Add the pumpkin seeds, sesame seeds and flax seed. Add your fruit and nuts as per the recipe specifications above. Add any herbs as specified. Stir just until combined."
-  - "Pour the batter into two greased 8 x 4” loaf pans or one 5 x 9 (or several mini loaf pans). *If making Salty Date and Almond, sprinkle salt on top of loaves before baking."
+  - "Preheat the oven to 350° F (175°C). Grease two 8x4-inch (20x10 cm) loaf pans, or several mini loaf pans for a smaller crisp."
+  - "Measure out the fruit and seeds, chop the nuts and any herbs, and set aside. If you are using raisins, you can plump them if you like by soaking in boiling water for 10 minutes and then draining before adding to the recipe."
+  - "In a large bowl, stir together the flour, baking soda, and salt. Add the buttermilk, brown sugar, and honey, and stir a few strokes. Add the pumpkin seeds, sesame seeds, and flax seed. Add your fruit and nuts as per the recipe specifications above, and add any herbs as specified. Stir just until combined."
+  - "Pour the batter into two greased 8 x 4” loaf pans or one 5 x 9 (or several mini loaf pans). If making Salty Date and Almond, sprinkle salt on top of the loaves before baking."
   - "Bake for about 35 minutes (less for mini loaves), until golden and springy to the touch. Remove from the pans and cool on a wire rack."
-  - "Once loaves have cooled, wrap or place in a freezer bag and put in freezer for at least several hours (to make them easier to slice thin). When ready to bake, remove from freezer. Slice the loaves as thin as you can and place the slices in a single layer on an ungreased cookie sheet."
-  - "Preheat oven to 300° F (150°C). and bake them for about 15 minutes. Remove from oven, flip them over and bake for another 10 minutes, until crisp and deep golden. Remove to a cooling rack to cool and crisp up."
+  - "Once the loaves have cooled, wrap them or place them in a freezer bag and put in the freezer for at least several hours (to make them easier to slice thin)."
+  - "When ready to bake, remove from the freezer. Slice the loaves as thin as you can and place the slices in a single layer on an ungreased cookie sheet."
+  - "Preheat the oven to 300° F (150°C) and bake them for about 15 minutes."
+  - "Remove from the oven, flip them over, and bake for another 10 minutes, until crisp and deep golden. Remove to a cooling rack to cool and crisp up."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Titled by the author as a clone of Raincoast Crisps (rights: adapted). The frontmatter ingredients list is the base recipe; the four flavour variations (Rosemary Raisin Pecan / Cranberry Hazelnut / Salty Date and Almond / Fig and Walnut) are preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -87,10 +89,12 @@ These are best on the day after they are double-baked, but will keep for longer 
 
 ## Method
 
-1. Preheat oven to 350° F (175°C). Grease two 8x4-inch (20x10 cm) loaf pans or several mini loaf pans, for a smaller crisp.
-2. Measure out fruit and seeds and chop nuts and any herbs and set aside. If you are using raisins, you can plump them if you like by soaking in boiling water for 10 minutes and then draining before adding to recipe)
-3. In a large bowl, stir together the flour, baking soda and salt. Add the buttermilk, brown sugar and honey and stir a few strokes. Add the pumpkin seeds, sesame seeds and flax seed. Add your fruit and nuts as per the recipe specifications above. Add any herbs as specified. Stir just until combined.
-4. Pour the batter into two greased 8 x 4” loaf pans or one 5 x 9 (or several mini loaf pans). *If making Salty Date and Almond, sprinkle salt on top of loaves before baking.
+1. Preheat the oven to 350° F (175°C). Grease two 8x4-inch (20x10 cm) loaf pans, or several mini loaf pans for a smaller crisp.
+2. Measure out the fruit and seeds, chop the nuts and any herbs, and set aside. If you are using raisins, you can plump them if you like by soaking in boiling water for 10 minutes and then draining before adding to the recipe.
+3. In a large bowl, stir together the flour, baking soda, and salt. Add the buttermilk, brown sugar, and honey, and stir a few strokes. Add the pumpkin seeds, sesame seeds, and flax seed. Add your fruit and nuts as per the recipe specifications above, and add any herbs as specified. Stir just until combined.
+4. Pour the batter into two greased 8 x 4” loaf pans or one 5 x 9 (or several mini loaf pans). If making Salty Date and Almond, sprinkle salt on top of the loaves before baking.
 5. Bake for about 35 minutes (less for mini loaves), until golden and springy to the touch. Remove from the pans and cool on a wire rack.
-6. Once loaves have cooled, wrap or place in a freezer bag and put in freezer for at least several hours (to make them easier to slice thin). When ready to bake, remove from freezer. Slice the loaves as thin as you can and place the slices in a single layer on an ungreased cookie sheet.
-7. Preheat oven to 300° F (150°C). and bake them for about 15 minutes. Remove from oven, flip them over and bake for another 10 minutes, until crisp and deep golden. Remove to a cooling rack to cool and crisp up.
+6. Once the loaves have cooled, wrap them or place them in a freezer bag and put in the freezer for at least several hours (to make them easier to slice thin).
+7. When ready to bake, remove from the freezer. Slice the loaves as thin as you can and place the slices in a single layer on an ungreased cookie sheet.
+8. Preheat the oven to 300° F (150°C) and bake them for about 15 minutes.
+9. Remove from the oven, flip them over, and bake for another 10 minutes, until crisp and deep golden. Remove to a cooling rack to cool and crisp up.

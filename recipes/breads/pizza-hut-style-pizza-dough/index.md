@@ -24,13 +24,12 @@ ingredients:
   - "1/4 teaspoon (1 ml) garlic powder"
   - "1/4 teaspoon (1 ml) onion powder"
 steps:
-  - "add yeast to sugar and water till foamy"
-  - "add rest of ingredients and let rise for 30 min.."
-  - "Once completed place in 2- round pizza pans sprayed with Pam."
-  - "Let rest in pans for -15 minutes."
+  - "Add the yeast to the sugar and water until foamy."
+  - "Add the rest of the ingredients and let rise for 30 min."
+  - "Once completed, place in 2 round pizza pans sprayed with Pam."
+  - "Let rest in the pans for 15 minutes."
   - "Add toppings of your choice."
-  - "Bake 450 degrees F (230°C)."
-  - "until done (Approximately 18-20 minutes, depending on your thickness of toppings)."
+  - "Bake at 450 degrees F (230°C) until done (approximately 18-20 minutes, depending on the thickness of your toppings)."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient quantities, split across lines in the source (quantity and unit on separate lines), are rejoined per line item. The author's note about using 9x13 pans is preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -63,12 +62,11 @@ This is one of the best pizza dough recipes I have found.
 
 ## Method
 
-1. add yeast to sugar and water till foamy
-2. add rest of ingredients and let rise for 30 min..
-3. Once completed place in 2- round pizza pans sprayed with Pam.
-4. Let rest in pans for -15 minutes.
+1. Add the yeast to the sugar and water until foamy.
+2. Add the rest of the ingredients and let rise for 30 min.
+3. Once completed, place in 2 round pizza pans sprayed with Pam.
+4. Let rest in the pans for 15 minutes.
 5. Add toppings of your choice.
-6. Bake 450 degrees F (230°C).
-7. until done (Approximately 18-20 minutes, depending on your thickness of toppings).
+6. Bake at 450 degrees F (230°C) until done (approximately 18-20 minutes, depending on the thickness of your toppings).
 
 You can make the pizza in 9x13 rectangular pans rather than the round pizza pans, because the squares pieces are easier to reheat and pack in school lunches
