@@ -27,10 +27,14 @@ ingredients:
   - "1 egg white"
   - "cinnamon sugar"
 steps:
-  - "Sift dry ingredients into a large bowl. Make a well in the center, add eggs and oil. Oil or wet hands and knead dough. Wrap in plastic and chill at least two hours."
+  - "Sift the dry ingredients into a large bowl. Make a well in the center and add the eggs and oil."
+  - "Oil or wet your hands and knead the dough. Wrap in plastic and chill at least two hours."
   - "Preheat oven to 325-degrees F."
   - "parchment paper on baking sheets."
-  - "Divide dough into quarters. Roll one piece of dough between sheets of parchment paper. Spread dough with preserves, sprinkle with nuts and raisins. Roll from long side. Brush roll with egg white and sprinkle with cinnamon sugar. Slice and place on an oiled cookie sheet. Repeat with remaining dough. Bake 30 to 35 minutes. Cool on rack. May be frozen"
+  - "Divide the dough into quarters. Roll one piece of dough between sheets of parchment paper."
+  - "Spread the dough with preserves and sprinkle with nuts and raisins. Roll from the long side."
+  - "Brush the roll with egg white and sprinkle with cinnamon sugar. Slice and place on an oiled cookie sheet. Repeat with the remaining dough."
+  - "Bake 30 to 35 minutes. Cool on a rack. May be frozen"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -64,7 +68,11 @@ verification:
 
 ## Method
 
-1. Sift dry ingredients into a large bowl. Make a well in the center, add eggs and oil. Oil or wet hands and knead dough. Wrap in plastic and chill at least two hours.
-2. Preheat oven to 325-degrees F.
-3. parchment paper on baking sheets.
-4. Divide dough into quarters. Roll one piece of dough between sheets of parchment paper. Spread dough with preserves, sprinkle with nuts and raisins. Roll from long side. Brush roll with egg white and sprinkle with cinnamon sugar. Slice and place on an oiled cookie sheet. Repeat with remaining dough. Bake 30 to 35 minutes. Cool on rack. May be frozen
+1. Sift the dry ingredients into a large bowl. Make a well in the center and add the eggs and oil.
+2. Oil or wet your hands and knead the dough. Wrap in plastic and chill at least two hours.
+3. Preheat oven to 325-degrees F.
+4. parchment paper on baking sheets.
+5. Divide the dough into quarters. Roll one piece of dough between sheets of parchment paper.
+6. Spread the dough with preserves and sprinkle with nuts and raisins. Roll from the long side.
+7. Brush the roll with egg white and sprinkle with cinnamon sugar. Slice and place on an oiled cookie sheet. Repeat with the remaining dough.
+8. Bake 30 to 35 minutes. Cool on a rack. May be frozen

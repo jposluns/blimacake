@@ -24,9 +24,13 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) freshly ground black pepper"
   - "1/2 cup (1 stick) melted unsalted pareve margarine,or vegetable oil,"
 steps:
-  - "Position rack in top third of oven and preheat to 400°F (205°C). Combine 3 eggs, half of onions, and half of green onions in processor. Blend until mixture is almost smooth and fluffy. Add half of potatoes, half of carrots, and half of zucchini. Blend until vegetables are finely chopped (bits of carrots and zucchini will remain). Transfer mixture to large bowl. Repeat with remaining 2 eggs, onions, and green onions, then potatoes, carrots, and zucchini. Add to mixture in bowl. Whisk in matzo meal, 2 1/2 teaspoons (10 ml) salt, and 1/2 teaspoon (2.5 ml) pepper, then 1/4 cup (60 ml) margarine."
-  - "Brush remaining 1/4 cup (60 ml) margarine over bottom and sides of 13x9x2-inch (33x23x5 cm) glass baking dish. Place dish in oven until very hot, about 7 minutes. Pour kugel batter into hot dish. Bake until top is brown and crisp, about 1 hour."
-  - "Cut kugel into squares; serve hot"
+  - "Position a rack in the top third of the oven and preheat to 400°F (205°C)."
+  - "Combine 3 eggs, half of the onions, and half of the green onions in a processor and blend until the mixture is almost smooth and fluffy. Add half of the potatoes, half of the carrots, and half of the zucchini and blend until the vegetables are finely chopped (bits of carrots and zucchini will remain). Transfer the mixture to a large bowl."
+  - "Repeat with the remaining 2 eggs, onions, and green onions, then the potatoes, carrots, and zucchini, and add to the mixture in the bowl."
+  - "Whisk in the matzo meal, 2 1/2 teaspoons (10 ml) salt, and 1/2 teaspoon (2.5 ml) pepper, then 1/4 cup (60 ml) margarine."
+  - "Brush the remaining 1/4 cup (60 ml) margarine over the bottom and sides of a 13x9x2-inch (33x23x5 cm) glass baking dish. Place the dish in the oven until very hot, about 7 minutes."
+  - "Pour the kugel batter into the hot dish. Bake until the top is brown and crisp, about 1 hour."
+  - "Cut the kugel into squares; serve hot"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -57,6 +61,10 @@ verification:
 
 ## Method
 
-1. Position rack in top third of oven and preheat to 400°F (205°C). Combine 3 eggs, half of onions, and half of green onions in processor. Blend until mixture is almost smooth and fluffy. Add half of potatoes, half of carrots, and half of zucchini. Blend until vegetables are finely chopped (bits of carrots and zucchini will remain). Transfer mixture to large bowl. Repeat with remaining 2 eggs, onions, and green onions, then potatoes, carrots, and zucchini. Add to mixture in bowl. Whisk in matzo meal, 2 1/2 teaspoons (10 ml) salt, and 1/2 teaspoon (2.5 ml) pepper, then 1/4 cup (60 ml) margarine.
-2. Brush remaining 1/4 cup (60 ml) margarine over bottom and sides of 13x9x2-inch (33x23x5 cm) glass baking dish. Place dish in oven until very hot, about 7 minutes. Pour kugel batter into hot dish. Bake until top is brown and crisp, about 1 hour.
-3. Cut kugel into squares; serve hot
+1. Position a rack in the top third of the oven and preheat to 400°F (205°C).
+2. Combine 3 eggs, half of the onions, and half of the green onions in a processor and blend until the mixture is almost smooth and fluffy. Add half of the potatoes, half of the carrots, and half of the zucchini and blend until the vegetables are finely chopped (bits of carrots and zucchini will remain). Transfer the mixture to a large bowl.
+3. Repeat with the remaining 2 eggs, onions, and green onions, then the potatoes, carrots, and zucchini, and add to the mixture in the bowl.
+4. Whisk in the matzo meal, 2 1/2 teaspoons (10 ml) salt, and 1/2 teaspoon (2.5 ml) pepper, then 1/4 cup (60 ml) margarine.
+5. Brush the remaining 1/4 cup (60 ml) margarine over the bottom and sides of a 13x9x2-inch (33x23x5 cm) glass baking dish. Place the dish in the oven until very hot, about 7 minutes.
+6. Pour the kugel batter into the hot dish. Bake until the top is brown and crisp, about 1 hour.
+7. Cut the kugel into squares; serve hot

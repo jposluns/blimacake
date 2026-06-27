@@ -21,11 +21,11 @@ ingredients:
   - "1/4 tsp (1 ml) salt"
   - "1 cup (240 ml) chocolate chips"
 steps:
-  - "Prep Your Oven: Start by preheating your  oven to 350°F (175°C) . Greasing an 8×8 inch (20x20 cm) baking pan with oil or lining it with parchment paper will help with easy removal."
-  - "Mix Ingredients: In a medium bowl whisk together the cocoa powder, sugar, and salt. Then add the eggs, oil, and vanilla extract, mixing until smooth."
-  - "Add Chocolate Chips: If you love chocolate, fold in the chocolate chips at this stage for extra richness."
-  - "Bake: Pour the mixture into your prepared pan. bake for 25 minutes or until the top looks set and a toothpick inserted comes out with a few moist crumbs."
-  - "Cool and Slice: Let the brownies cool in the pan for about 10 minutes. Then transfer them to a wire rack to cool completely before slicing."
+  - "Preheat the oven to 350°F (175°C). Grease an 8×8 inch (20x20 cm) baking pan with oil, or line it with parchment paper, to make removal easy."
+  - "In a medium bowl, whisk together the cocoa powder, sugar, and salt. Add the eggs, oil, and vanilla extract, mixing until smooth."
+  - "If you love chocolate, fold in the chocolate chips at this stage for extra richness."
+  - "Pour the mixture into the prepared pan. Bake for 25 minutes, or until the top looks set and a toothpick inserted comes out with a few moist crumbs."
+  - "Let the brownies cool in the pan for about 10 minutes, then transfer them to a wire rack to cool completely before slicing."
 images:
   - file: "images/passover-brownies-01.jpg"
     alt: "Passover Brownies"
@@ -59,10 +59,10 @@ verification:
 
 ## Method
 
-1. Prep Your Oven: Start by preheating your  oven to 350°F (175°C) . Greasing an 8×8 inch (20x20 cm) baking pan with oil or lining it with parchment paper will help with easy removal.
-2. Mix Ingredients: In a medium bowl whisk together the cocoa powder, sugar, and salt. Then add the eggs, oil, and vanilla extract, mixing until smooth.
-3. Add Chocolate Chips: If you love chocolate, fold in the chocolate chips at this stage for extra richness.
-4. Bake: Pour the mixture into your prepared pan. bake for 25 minutes or until the top looks set and a toothpick inserted comes out with a few moist crumbs.
-5. Cool and Slice: Let the brownies cool in the pan for about 10 minutes. Then transfer them to a wire rack to cool completely before slicing.
+1. Preheat the oven to 350°F (175°C). Grease an 8×8 inch (20x20 cm) baking pan with oil, or line it with parchment paper, to make removal easy.
+2. In a medium bowl, whisk together the cocoa powder, sugar, and salt. Add the eggs, oil, and vanilla extract, mixing until smooth.
+3. If you love chocolate, fold in the chocolate chips at this stage for extra richness.
+4. Pour the mixture into the prepared pan. Bake for 25 minutes, or until the top looks set and a toothpick inserted comes out with a few moist crumbs.
+5. Let the brownies cool in the pan for about 10 minutes, then transfer them to a wire rack to cool completely before slicing.
 
 The key to great brownies is balancing the moistness and chewiness. Overbaking can lead to dryness, so keep an eye on them. If you prefer fudgy brownies, aim for slightly underbaked center, as they will continue to cook while cooling.

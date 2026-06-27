@@ -332,6 +332,14 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Passover (21 recipes).** Rephrased/re-segmented the
+  methods of all 21; run-on steps split, section lead-ins folded into a flat list, typos
+  fixed ("Poor schmaltz"→"Pour the schmaltz", "refrigerator overnight"→"refrigerate
+  overnight"). All quantities/temps/times verbatim (value guard clean). Three pre-existing
+  source defects surfaced and flagged in `review-todo.md` (fresh-fruit-tart cream
+  cheese/mascarpone mismatch, linzer-torte bad inline conversion, raspberry-cookies
+  truncated step) — left verbatim. Per curation rule 6.
+
 - **Instruction readability pass — Appetizers (20 recipes).** Rephrased/re-segmented
   the methods of all 20; run-on steps split, section labels folded into lead-ins, typos
   fixed ("amke"→"make", "bow"→"bowl", glued "strips.now"). `baba-ganoush`'s branching

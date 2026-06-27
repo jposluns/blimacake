@@ -24,9 +24,12 @@ ingredients:
   - "1/2 cup (120 ml) mango pulp (about ½ large mango)"
   - "3 mango diced or berries of your choice"
 steps:
-  - "To prepare crust, preheat oven to 275 F. Stir together egg whites, sugar and vanilla until sugar has half dissolved. Stir in coconut until evenly coated with egg mixture. Grease a 10-x-4-inch (10 cm) rectangular tart tin and spoon coconut mixture into it. Press filling into pan, pressing into bottom and up sides of each cup (dip your fingers in a cup of cool water while doing this to prevent the mixture from sticking to your fingers). Bake for 35 to 45 minutes, rotating pan halfway through baking. Shells will be a rich golden brown around edges. Allow to cool in pan then remove."
-  - "To prepare mousse, cream mascarpone gently with sugar to soften. Add lemon zest, lemon juice and mango pulp and stir until evenly blended (switch to a whisk if you wish, but be careful not to over beat). If mousse is too soft, chill for 20 minutes to firm up. Pipe or spoon mousse into coconut tart shell and chill until ready to serve."
-  - "Garnish with a selection of berries, sliced mango or any fruits you love."
+  - "To prepare the crust, preheat the oven to 275 F. Stir together the egg whites, sugar, and vanilla until the sugar has half dissolved, then stir in the coconut until evenly coated with the egg mixture."
+  - "Grease a 10-x-4-inch (10 cm) rectangular tart tin and spoon the coconut mixture into it. Press the filling into the bottom and up the sides of each cup (dip your fingers in a cup of cool water while doing this to prevent the mixture from sticking to your fingers)."
+  - "Bake for 35 to 45 minutes, rotating the pan halfway through baking. The shells will be a rich golden brown around the edges. Allow to cool in the pan, then remove."
+  - "To prepare the mousse, cream the mascarpone gently with the sugar to soften. Add the lemon zest, lemon juice, and mango pulp and stir until evenly blended (switch to a whisk if you wish, but be careful not to overbeat)."
+  - "If the mousse is too soft, chill for 20 minutes to firm up. Pipe or spoon the mousse into the coconut tart shell and chill until ready to serve."
+  - "Garnish with a selection of berries, sliced mango, or any fruits you love."
 images:
   - file: "images/fresh-fruit-tart-with-mango-mousse-and-coconut-crust-01.jpg"
     alt: "passover march 2013 001"
@@ -63,6 +66,9 @@ verification:
 
 ## Method
 
-1. To prepare crust, preheat oven to 275 F. Stir together egg whites, sugar and vanilla until sugar has half dissolved. Stir in coconut until evenly coated with egg mixture. Grease a 10-x-4-inch (10 cm) rectangular tart tin and spoon coconut mixture into it. Press filling into pan, pressing into bottom and up sides of each cup (dip your fingers in a cup of cool water while doing this to prevent the mixture from sticking to your fingers). Bake for 35 to 45 minutes, rotating pan halfway through baking. Shells will be a rich golden brown around edges. Allow to cool in pan then remove.
-2. To prepare mousse, cream mascarpone gently with sugar to soften. Add lemon zest, lemon juice and mango pulp and stir until evenly blended (switch to a whisk if you wish, but be careful not to over beat). If mousse is too soft, chill for 20 minutes to firm up. Pipe or spoon mousse into coconut tart shell and chill until ready to serve.
-3. Garnish with a selection of berries, sliced mango or any fruits you love.
+1. To prepare the crust, preheat the oven to 275 F. Stir together the egg whites, sugar, and vanilla until the sugar has half dissolved, then stir in the coconut until evenly coated with the egg mixture.
+2. Grease a 10-x-4-inch (10 cm) rectangular tart tin and spoon the coconut mixture into it. Press the filling into the bottom and up the sides of each cup (dip your fingers in a cup of cool water while doing this to prevent the mixture from sticking to your fingers).
+3. Bake for 35 to 45 minutes, rotating the pan halfway through baking. The shells will be a rich golden brown around the edges. Allow to cool in the pan, then remove.
+4. To prepare the mousse, cream the mascarpone gently with the sugar to soften. Add the lemon zest, lemon juice, and mango pulp and stir until evenly blended (switch to a whisk if you wish, but be careful not to overbeat).
+5. If the mousse is too soft, chill for 20 minutes to firm up. Pipe or spoon the mousse into the coconut tart shell and chill until ready to serve.
+6. Garnish with a selection of berries, sliced mango, or any fruits you love.
