@@ -31,11 +31,12 @@ ingredients:
   - "1 teaspoon (5 ml) vanilla extract"
   - "7 ounces (200 g) bittersweet or semisweet chocolate, chopped"
 steps:
-  - "Position rack in center of oven and preheat to 325°F (165°C). Line 13x9x2-inch (33x23x5 cm) metal baking pan with foil, leaving long overhang; butter foil."
-  - "Place 3/4 cup (180 ml) butter in heavy large saucepan. Add both chocolates; stir over low heat until smooth. Remove from heat. Whisk in sugar, vanilla, and salt, then eggs, 1 at a time. Fold in flour, then nuts. Spread in prepared pan. Bake until tester inserted into center comes out with moist crumbs attached, about 30 minutes. Place pan on rack; cool."
-  - "Using electric mixer, beat peanut butter and 1/4 cup (60 ml) butter in medium bowl to blend. Beat in powdered sugar, salt, and nutmeg, then milk and vanilla. Spread frosting over brownies."
-  - "Stir chocolate and 1/4 cup (60 ml) butter in heavy small saucepan over low heat until smooth. Drop ganache all over frosting; spread to cover. Chill until set, about 1 1/2 hours. Do ahead Can be made 1 day ahead. Cover and keep chilled."
-  - "Using foil as aid, transfer brownie cake to work surface; cut into squares. Bring to room temperature; serve."
+  - "Position a rack in the center of the oven and preheat to 325°F (165°C). Line a 13x9x2-inch (33x23x5 cm) metal baking pan with foil, leaving a long overhang, then butter the foil."
+  - "Place 3/4 cup (180 ml) butter in a heavy large saucepan. Add both chocolates and stir over low heat until smooth. Remove from heat. Whisk in the sugar, vanilla, and salt, then the eggs, 1 at a time. Fold in the flour, then the nuts."
+  - "Spread in the prepared pan. Bake until a tester inserted into the center comes out with moist crumbs attached, about 30 minutes. Place the pan on a rack and cool."
+  - "To make the frosting, using an electric mixer, beat the peanut butter and 1/4 cup (60 ml) butter in a medium bowl to blend. Beat in the powdered sugar, salt, and nutmeg, then the milk and vanilla. Spread the frosting over the brownies."
+  - "To make the ganache, stir the chocolate and 1/4 cup (60 ml) butter in a heavy small saucepan over low heat until smooth. Drop the ganache all over the frosting and spread to cover. Chill until set, about 1 1/2 hours. Do ahead: can be made 1 day ahead. Cover and keep chilled."
+  - "Using the foil as an aid, transfer the brownie cake to a work surface and cut into squares. Bring to room temperature and serve."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as the brownie batter and \"Frosting and ganache\"."
 license: "CC-BY-4.0"
@@ -77,8 +78,9 @@ verification:
 
 ## Method
 
-1. Position rack in center of oven and preheat to 325°F (165°C). Line 13x9x2-inch (33x23x5 cm) metal baking pan with foil, leaving long overhang; butter foil.
-2. Place 3/4 cup (180 ml) butter in heavy large saucepan. Add both chocolates; stir over low heat until smooth. Remove from heat. Whisk in sugar, vanilla, and salt, then eggs, 1 at a time. Fold in flour, then nuts. Spread in prepared pan. Bake until tester inserted into center comes out with moist crumbs attached, about 30 minutes. Place pan on rack; cool.
-3. Using electric mixer, beat peanut butter and 1/4 cup (60 ml) butter in medium bowl to blend. Beat in powdered sugar, salt, and nutmeg, then milk and vanilla. Spread frosting over brownies.
-4. Stir chocolate and 1/4 cup (60 ml) butter in heavy small saucepan over low heat until smooth. Drop ganache all over frosting; spread to cover. Chill until set, about 1 1/2 hours. Do ahead Can be made 1 day ahead. Cover and keep chilled.
-5. Using foil as aid, transfer brownie cake to work surface; cut into squares. Bring to room temperature; serve.
+1. Position a rack in the center of the oven and preheat to 325°F (165°C). Line a 13x9x2-inch (33x23x5 cm) metal baking pan with foil, leaving a long overhang, then butter the foil.
+2. Place 3/4 cup (180 ml) butter in a heavy large saucepan. Add both chocolates and stir over low heat until smooth. Remove from heat. Whisk in the sugar, vanilla, and salt, then the eggs, 1 at a time. Fold in the flour, then the nuts.
+3. Spread in the prepared pan. Bake until a tester inserted into the center comes out with moist crumbs attached, about 30 minutes. Place the pan on a rack and cool.
+4. To make the frosting, using an electric mixer, beat the peanut butter and 1/4 cup (60 ml) butter in a medium bowl to blend. Beat in the powdered sugar, salt, and nutmeg, then the milk and vanilla. Spread the frosting over the brownies.
+5. To make the ganache, stir the chocolate and 1/4 cup (60 ml) butter in a heavy small saucepan over low heat until smooth. Drop the ganache all over the frosting and spread to cover. Chill until set, about 1 1/2 hours. Do ahead: can be made 1 day ahead. Cover and keep chilled.
+6. Using the foil as an aid, transfer the brownie cake to a work surface and cut into squares. Bring to room temperature and serve.

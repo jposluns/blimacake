@@ -27,9 +27,9 @@ ingredients:
   - "1 cup (240 ml) BitterSweet Chocolate Chips"
   - "1cup (240 ml) oatmeal"
 steps:
-  - "Cream eggs, sugars, butter and shortening."
-  - "Add water and vanilla"
-  - "Add flour, soda and salt. Mix"
+  - "Cream the eggs, sugars, butter, and shortening."
+  - "Add the water and vanilla."
+  - "Add the flour, soda, and salt, and mix."
   - "Stir in the chocolate chips, oatmeal, and pecans."
   - "No baking instructions were given in the source and no published original could be located; the following is a conventional method for drop cookies of this type, inferred — not from the blimacake source. See the in-page Source reference. Drop rounded spoonfuls of dough, spaced well apart, onto an ungreased or parchment-lined baking sheet and bake at 350°F (175°C) until the edges are golden, about 10 to 12 minutes. Let cool on the sheet for a few minutes, then transfer to a rack."
 images: []
@@ -65,9 +65,9 @@ verification:
 
 ## Method
 
-1. Cream eggs, sugars, butter and shortening.
-2. Add water and vanilla
-3. Add flour, soda and salt. Mix
+1. Cream the eggs, sugars, butter, and shortening.
+2. Add the water and vanilla.
+3. Add the flour, soda, and salt, and mix.
 4. Stir in the chocolate chips, oatmeal, and pecans.
 5. No baking instructions were given in the source and no published original could be located; the following is a conventional method for drop cookies of this type, inferred — not from the blimacake source. See the in-page Source reference. Drop rounded spoonfuls of dough, spaced well apart, onto an ungreased or parchment-lined baking sheet and bake at 350°F (175°C) until the edges are golden, about 10 to 12 minutes. Let cool on the sheet for a few minutes, then transfer to a rack.
 

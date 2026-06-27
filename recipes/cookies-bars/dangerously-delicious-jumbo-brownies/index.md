@@ -25,9 +25,13 @@ ingredients:
   - "6 ounces (170 g) semisweet chocolate chips (1 cup)"
   - "1 cup (240 ml) walnut halves, lightly toasted and coarsely chopped (optional)"
 steps:
-  - "Preheat the oven to 350° (175°C). Spray a 9-by-13-inch (33 cm) glass or ceramic baking dish with cooking spray. In a double boiler, melt the butter with the chopped chocolate over low heat. In a small bowl, whisk the flour with the baking powder and salt."
-  - "In a large bowl, using a handheld mixer, beat the eggs with the sugar at medium-high speed until pale and thick, 4 minutes. Beat in the vanilla and espresso. Add the flour mixture and beat until just incorporated. Beat in the melted chocolate at medium speed. Using a spoon, stir in the chocolate chips and walnuts."
-  - "Scrape the batter into the prepared baking dish. Bake in the center of the oven for about 1 hour, until the top is shiny and lightly cracked, the edges are set and the center is still a bit jiggly. Transfer the dish to a rack and let cool completely. Cut the brownie into 12 large rectangles and serve."
+  - "Preheat the oven to 350° (175°C). Spray a 9-by-13-inch (33 cm) glass or ceramic baking dish with cooking spray."
+  - "In a double boiler, melt the butter with the chopped chocolate over low heat."
+  - "In a small bowl, whisk the flour with the baking powder and salt."
+  - "In a large bowl, using a handheld mixer, beat the eggs with the sugar at medium-high speed until pale and thick, 4 minutes. Beat in the vanilla and espresso."
+  - "Add the flour mixture and beat until just incorporated. Beat in the melted chocolate at medium speed. Using a spoon, stir in the chocolate chips and walnuts."
+  - "Scrape the batter into the prepared baking dish. Bake in the center of the oven for about 1 hour, until the top is shiny and lightly cracked, the edges are set, and the center is still a bit jiggly."
+  - "Transfer the dish to a rack and let cool completely. Cut the brownie into 12 large rectangles and serve."
 images:
   - file: "images/dangerously-delicious-jumbo-brownies-01.jpg"
     alt: "Jumbo Brownies"
@@ -71,8 +75,12 @@ The only thing I did different..I changed the semisweet chocolate to Bittersweet
 
 ## Method
 
-1. Preheat the oven to 350° (175°C). Spray a 9-by-13-inch (33 cm) glass or ceramic baking dish with cooking spray. In a double boiler, melt the butter with the chopped chocolate over low heat. In a small bowl, whisk the flour with the baking powder and salt.
-2. In a large bowl, using a handheld mixer, beat the eggs with the sugar at medium-high speed until pale and thick, 4 minutes. Beat in the vanilla and espresso. Add the flour mixture and beat until just incorporated. Beat in the melted chocolate at medium speed. Using a spoon, stir in the chocolate chips and walnuts.
-3. Scrape the batter into the prepared baking dish. Bake in the center of the oven for about 1 hour, until the top is shiny and lightly cracked, the edges are set and the center is still a bit jiggly. Transfer the dish to a rack and let cool completely. Cut the brownie into 12 large rectangles and serve.
+1. Preheat the oven to 350° (175°C). Spray a 9-by-13-inch (33 cm) glass or ceramic baking dish with cooking spray.
+2. In a double boiler, melt the butter with the chopped chocolate over low heat.
+3. In a small bowl, whisk the flour with the baking powder and salt.
+4. In a large bowl, using a handheld mixer, beat the eggs with the sugar at medium-high speed until pale and thick, 4 minutes. Beat in the vanilla and espresso.
+5. Add the flour mixture and beat until just incorporated. Beat in the melted chocolate at medium speed. Using a spoon, stir in the chocolate chips and walnuts.
+6. Scrape the batter into the prepared baking dish. Bake in the center of the oven for about 1 hour, until the top is shiny and lightly cracked, the edges are set, and the center is still a bit jiggly.
+7. Transfer the dish to a rack and let cool completely. Cut the brownie into 12 large rectangles and serve.
 
 Make Ahead The brownies can be kept in an airtight container for up to 3 days, or wrapped in foil and frozen for up to 3 months.

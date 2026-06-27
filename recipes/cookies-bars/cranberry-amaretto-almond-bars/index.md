@@ -36,28 +36,28 @@ ingredients:
   - "1 tbsp (15 ml) butter"
   - "1/2 tsp (2.5 ml) almond extract"
 steps:
-  - "Preheat oven to 325º F."
+  - "To make the base, preheat the oven to 325º F."
   - "Cream the butter in a large bowl with an electric mixer."
-  - "Add the sugar, cinnamon, almond extract and Amaretto. Beat to mix well."
-  - "Beat in egg yolk."
-  - "Gradually add the flour with the mixture on low speed, scraping bowl clean with spatula. Beat until thoroughly mixed. The dough will be thick."
+  - "Add the sugar, cinnamon, almond extract, and Amaretto, then beat to mix well."
+  - "Beat in the egg yolk."
+  - "With the mixer on low speed, gradually add the flour, scraping the bowl clean with a spatula. Beat until thoroughly mixed; the dough will be thick."
   - "Grease a foil-lined 9 x 15\" jellyroll pan with softened butter."
   - "Press the dough into the pan and spread it to cover the bottom. Cover the dough with waxed paper and smooth it out with your hands."
-  - "Bake dough for 30 minutes or until lightly browned. Let cool for about 20 minutes."
-  - "Place cranberries, Amaretto, sugar and orange juice into a medium saucepan and turn burner on to medium high heat."
-  - "Bring to a boil and simmer on medium to low heat, stirring often for 15-20 minutes until the cranberries have broken down and the mixture has thickened."
+  - "Bake the dough for 30 minutes, or until lightly browned. Let it cool for about 20 minutes."
+  - "To make the cranberry Amaretto sauce, place the cranberries, Amaretto, sugar, and orange juice in a medium saucepan and set the burner to medium-high heat."
+  - "Bring to a boil, then simmer over medium to low heat, stirring often, for 15-20 minutes, until the cranberries have broken down and the mixture has thickened."
   - "Let cool, then transfer to a bowl and cover with cling wrap. Set aside."
-  - "Soak dried cranberries in a small bowl with Amaretto. Let stand for 15 minutes."
-  - "In a medium sized bowl, thoroughly combine slivered almonds, flaked coconut, cinnamon and sugar."
+  - "To make the almond coconut topping, soak the dried cranberries in a small bowl with Amaretto. Let stand for 15 minutes."
+  - "In a medium-sized bowl, thoroughly combine the slivered almonds, flaked coconut, cinnamon, and sugar."
   - "Combine the Amaretto-soaked dried cranberries with the almond coconut mixture. Let stand until the baked dough (above) is completely cool."
-  - "In a small bowl, combine sugar, boiling water, lemon juice, butter and almond extract."
-  - "With electric mixer beat lightly until the mixture is completely smooth."
-  - "Preheat oven to 325º F."
+  - "To make the almond sugar glaze, combine the sugar, boiling water, lemon juice, butter, and almond extract in a small bowl."
+  - "With an electric mixer, beat lightly until the mixture is completely smooth."
+  - "To assemble, preheat the oven to 325º F."
   - "With a rubber spatula, spread the cranberry Amaretto sauce over the cooled, baked bar until it is completely covered."
-  - "Then sprinkle the almond coconut topping evenly over the cranberry Amaretto sauce until completely covered."
+  - "Sprinkle the almond coconut topping evenly over the cranberry Amaretto sauce until completely covered."
   - "Drizzle the almond sugar glaze back and forth across the entire topping."
-  - "Bake in oven for 40 minutes or until the topping turns golden brown. Make sure dried cranberries do not burn."
-  - "Let cool in pan completely and then slice into 32 bars"
+  - "Bake for 40 minutes, or until the topping turns golden brown. Make sure the dried cranberries do not burn."
+  - "Let cool completely in the pan, then slice into 32 bars."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as the bar base, Cranberry Amaretto Sauce, Almond Coconut Topping, and Almond Sugar Glaze."
 license: "CC-BY-4.0"
@@ -110,25 +110,25 @@ These pretty bars are the perfect combination of sweet and tart. The mixture of 
 
 ## Method
 
-1. Preheat oven to 325º F.
+1. To make the base, preheat the oven to 325º F.
 2. Cream the butter in a large bowl with an electric mixer.
-3. Add the sugar, cinnamon, almond extract and Amaretto. Beat to mix well.
-4. Beat in egg yolk.
-5. Gradually add the flour with the mixture on low speed, scraping bowl clean with spatula. Beat until thoroughly mixed. The dough will be thick.
+3. Add the sugar, cinnamon, almond extract, and Amaretto, then beat to mix well.
+4. Beat in the egg yolk.
+5. With the mixer on low speed, gradually add the flour, scraping the bowl clean with a spatula. Beat until thoroughly mixed; the dough will be thick.
 6. Grease a foil-lined 9 x 15" jellyroll pan with softened butter.
 7. Press the dough into the pan and spread it to cover the bottom. Cover the dough with waxed paper and smooth it out with your hands.
-8. Bake dough for 30 minutes or until lightly browned. Let cool for about 20 minutes.
-9. Place cranberries, Amaretto, sugar and orange juice into a medium saucepan and turn burner on to medium high heat.
-10. Bring to a boil and simmer on medium to low heat, stirring often for 15-20 minutes until the cranberries have broken down and the mixture has thickened.
+8. Bake the dough for 30 minutes, or until lightly browned. Let it cool for about 20 minutes.
+9. To make the cranberry Amaretto sauce, place the cranberries, Amaretto, sugar, and orange juice in a medium saucepan and set the burner to medium-high heat.
+10. Bring to a boil, then simmer over medium to low heat, stirring often, for 15-20 minutes, until the cranberries have broken down and the mixture has thickened.
 11. Let cool, then transfer to a bowl and cover with cling wrap. Set aside.
-12. Soak dried cranberries in a small bowl with Amaretto. Let stand for 15 minutes.
-13. In a medium sized bowl, thoroughly combine slivered almonds, flaked coconut, cinnamon and sugar.
+12. To make the almond coconut topping, soak the dried cranberries in a small bowl with Amaretto. Let stand for 15 minutes.
+13. In a medium-sized bowl, thoroughly combine the slivered almonds, flaked coconut, cinnamon, and sugar.
 14. Combine the Amaretto-soaked dried cranberries with the almond coconut mixture. Let stand until the baked dough (above) is completely cool.
-15. In a small bowl, combine sugar, boiling water, lemon juice, butter and almond extract.
-16. With electric mixer beat lightly until the mixture is completely smooth.
-17. Preheat oven to 325º F.
+15. To make the almond sugar glaze, combine the sugar, boiling water, lemon juice, butter, and almond extract in a small bowl.
+16. With an electric mixer, beat lightly until the mixture is completely smooth.
+17. To assemble, preheat the oven to 325º F.
 18. With a rubber spatula, spread the cranberry Amaretto sauce over the cooled, baked bar until it is completely covered.
-19. Then sprinkle the almond coconut topping evenly over the cranberry Amaretto sauce until completely covered.
+19. Sprinkle the almond coconut topping evenly over the cranberry Amaretto sauce until completely covered.
 20. Drizzle the almond sugar glaze back and forth across the entire topping.
-21. Bake in oven for 40 minutes or until the topping turns golden brown. Make sure dried cranberries do not burn.
-22. Let cool in pan completely and then slice into 32 bars
+21. Bake for 40 minutes, or until the topping turns golden brown. Make sure the dried cranberries do not burn.
+22. Let cool completely in the pan, then slice into 32 bars.

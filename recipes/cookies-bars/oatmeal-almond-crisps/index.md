@@ -21,10 +21,10 @@ ingredients:
   - "1/2 cup (120 ml) sliced almonds"
   - "Nonstick cooking spray"
 steps:
-  - "Preheat oven to 350° (175°C). Line two baking sheets with parchment paper."
-  - "In a large bowl, whisk brown sugar, butter, egg, and vanilla until smooth. Mix in oats and almonds."
-  - "Drop mixture by level tablespoons onto prepared baking sheets, spacing about 2 inches (5 cm) apart. Spray the underside of a metal spatula with nonstick cooking spray, and use to flatten cookies into 2 1/2-inch (6 cm) disks."
-  - "Bake until golden, 14 to 16 minutes. Cool completely on baking sheets. (Handle with care; cookies are fragile.)"
+  - "Preheat the oven to 350° (175°C). Line two baking sheets with parchment paper."
+  - "In a large bowl, whisk the brown sugar, butter, egg, and vanilla until smooth. Mix in the oats and almonds."
+  - "Drop the mixture by level tablespoons onto the prepared baking sheets, spacing about 2 inches (5 cm) apart. Spray the underside of a metal spatula with nonstick cooking spray and use it to flatten the cookies into 2 1/2-inch (6 cm) disks."
+  - "Bake until golden, 14 to 16 minutes. Cool completely on the baking sheets. (Handle with care; the cookies are fragile.)"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -52,7 +52,7 @@ verification:
 
 ## Method
 
-1. Preheat oven to 350° (175°C). Line two baking sheets with parchment paper.
-2. In a large bowl, whisk brown sugar, butter, egg, and vanilla until smooth. Mix in oats and almonds.
-3. Drop mixture by level tablespoons onto prepared baking sheets, spacing about 2 inches (5 cm) apart. Spray the underside of a metal spatula with nonstick cooking spray, and use to flatten cookies into 2 1/2-inch (6 cm) disks.
-4. Bake until golden, 14 to 16 minutes. Cool completely on baking sheets. (Handle with care; cookies are fragile.)
+1. Preheat the oven to 350° (175°C). Line two baking sheets with parchment paper.
+2. In a large bowl, whisk the brown sugar, butter, egg, and vanilla until smooth. Mix in the oats and almonds.
+3. Drop the mixture by level tablespoons onto the prepared baking sheets, spacing about 2 inches (5 cm) apart. Spray the underside of a metal spatula with nonstick cooking spray and use it to flatten the cookies into 2 1/2-inch (6 cm) disks.
+4. Bake until golden, 14 to 16 minutes. Cool completely on the baking sheets. (Handle with care; the cookies are fragile.)

@@ -19,10 +19,12 @@ ingredients:
   - "1 teaspoon (5 ml) almond extract"
   - "1 cup (240 ml) whole almonds"
 steps:
-  - "beat all ingredients well except almonds, fold in almonds, bake in a greased loaf pan at 350 degs for 35 - 40 min"
-  - "let cool on wire rack, wrap in tin foil till cold or over night, this makes the almonds soft and easy to slice."
-  - "Cut the chilled loaf into 1/8-inch (0 cm)” slices. Place the slices on two parchment-lined baking sheets."
-  - "Dry out the slices at 200 degrees (95°C) for 40-60 minutes. You are looking for crispness, not browning. To facilitate even drying out, flip the slices over through half of the baking time. You can let the slices cool in the turn-off the oven."
+  - "Beat all the ingredients well except the almonds, then fold in the almonds."
+  - "Bake in a greased loaf pan at 350 degs for 35 - 40 min."
+  - "Let cool on a wire rack, then wrap in tin foil till cold or overnight; this makes the almonds soft and easy to slice."
+  - "Cut the chilled loaf into 1/8-inch (0 cm) slices. Place the slices on two parchment-lined baking sheets."
+  - "Dry out the slices at 200 degrees (95°C) for 40-60 minutes. You are looking for crispness, not browning."
+  - "To facilitate even drying, flip the slices over through half of the baking time. You can let the slices cool in the turned-off oven."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -48,9 +50,11 @@ verification:
 
 ## Method
 
-1. beat all ingredients well except almonds, fold in almonds, bake in a greased loaf pan at 350 degs for 35 - 40 min
-2. let cool on wire rack, wrap in tin foil till cold or over night, this makes the almonds soft and easy to slice.
-3. Cut the chilled loaf into 1/8-inch (0 cm)” slices. Place the slices on two parchment-lined baking sheets.
-4. Dry out the slices at 200 degrees (95°C) for 40-60 minutes. You are looking for crispness, not browning. To facilitate even drying out, flip the slices over through half of the baking time. You can let the slices cool in the turn-off the oven.
+1. Beat all the ingredients well except the almonds, then fold in the almonds.
+2. Bake in a greased loaf pan at 350 degs for 35 - 40 min.
+3. Let cool on a wire rack, then wrap in tin foil till cold or overnight; this makes the almonds soft and easy to slice.
+4. Cut the chilled loaf into 1/8-inch (0 cm) slices. Place the slices on two parchment-lined baking sheets.
+5. Dry out the slices at 200 degrees (95°C) for 40-60 minutes. You are looking for crispness, not browning.
+6. To facilitate even drying, flip the slices over through half of the baking time. You can let the slices cool in the turned-off oven.
 
 Double recipe, they go fast and freeze well.

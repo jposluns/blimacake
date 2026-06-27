@@ -23,8 +23,10 @@ ingredients:
   - "300-mL can sweetened condensed milk"
 steps:
   - "Preheat the oven to 350°F (180°C). Grease and line an 8-inch (2 L) square pan with parchment paper so that the paper hangs over the sides of the pan."
-  - "Stir the oats, graham crumbs and salt in a bowl to combine, then stir in the melted butter. Press the crumbly oat mixture into the prepared pan. Sprinkle Skor bits evenly on top, followed by chocolate chips and sliced almonds. Pour condensed milk evenly over pan (it will sink in as it bakes) and bake for 30 to 40 minutes, or until the top is golden brown and the edges are bubbling. Cool to room temperature in the pan, then chill for at least 4 hours before slicing into bars."
-  - "Store toffee bars in the refrigerator for up to a week."
+  - "Stir the oats, graham crumbs, and salt in a bowl to combine, then stir in the melted butter. Press the crumbly oat mixture into the prepared pan."
+  - "Sprinkle the Skor bits evenly on top, followed by the chocolate chips and sliced almonds. Pour the condensed milk evenly over the pan (it will sink in as it bakes)."
+  - "Bake for 30 to 40 minutes, or until the top is golden brown and the edges are bubbling. Cool to room temperature in the pan, then chill for at least 4 hours before slicing into bars."
+  - "Store the toffee bars in the refrigerator for up to a week."
 images:
   - file: "images/chocolate-almond-toffee-bars-01.jpg"
     alt: "IMG_5210"
@@ -60,5 +62,7 @@ verification:
 ## Method
 
 1. Preheat the oven to 350°F (180°C). Grease and line an 8-inch (2 L) square pan with parchment paper so that the paper hangs over the sides of the pan.
-2. Stir the oats, graham crumbs and salt in a bowl to combine, then stir in the melted butter. Press the crumbly oat mixture into the prepared pan. Sprinkle Skor bits evenly on top, followed by chocolate chips and sliced almonds. Pour condensed milk evenly over pan (it will sink in as it bakes) and bake for 30 to 40 minutes, or until the top is golden brown and the edges are bubbling. Cool to room temperature in the pan, then chill for at least 4 hours before slicing into bars.
-3. Store toffee bars in the refrigerator for up to a week.
+2. Stir the oats, graham crumbs, and salt in a bowl to combine, then stir in the melted butter. Press the crumbly oat mixture into the prepared pan.
+3. Sprinkle the Skor bits evenly on top, followed by the chocolate chips and sliced almonds. Pour the condensed milk evenly over the pan (it will sink in as it bakes).
+4. Bake for 30 to 40 minutes, or until the top is golden brown and the edges are bubbling. Cool to room temperature in the pan, then chill for at least 4 hours before slicing into bars.
+5. Store the toffee bars in the refrigerator for up to a week.

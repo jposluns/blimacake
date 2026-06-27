@@ -26,10 +26,12 @@ ingredients:
   - "4 cups (960 ml) chopped Oreo cookies about 50 cookies"
 steps:
   - "Preheat the oven to 350° (175°C)."
-  - "Butter and flour an 12″ x 13″ x 1″ baking pan. I like to use foil for ease of getting them out. In a heatproof medium bowl set over a saucepan of simmering water, heat butter, chopped semisweet and unsweetened chocolate until melted and smooth. Allow to cool slightly."
-  - "In a large bowl, whisk eggs, coffee, vanilla and sugar. Blend chocolate mixture into egg mixture; cool to room temperature."
-  - "In a medium bowl, sift together one cup flour, baking powder and salt. Add flour mixture to chocolate mixture. In a small bowl, stir Oreos and remaining 1/4 cup (60 ml) flour. Add Oreo mixture to chocolate mixture. Pour batter into baking pan and smooth top with a rubber spatula."
-  - "Bake 28-35 minutes or until a toothpick inserted 3 inches (8 cm) from center comes out clean with some crumbs attached; do not overbake. Allow to cool. Refrigerate to get clean cuts"
+  - "Butter and flour an 12″ x 13″ x 1″ baking pan. I like to use foil for ease of getting them out."
+  - "In a heatproof medium bowl set over a saucepan of simmering water, heat the butter and the chopped semisweet and unsweetened chocolate until melted and smooth. Allow to cool slightly."
+  - "In a large bowl, whisk the eggs, coffee, vanilla, and sugar. Blend the chocolate mixture into the egg mixture, then cool to room temperature."
+  - "In a medium bowl, sift together one cup flour, the baking powder, and salt. Add the flour mixture to the chocolate mixture."
+  - "In a small bowl, stir together the Oreos and the remaining 1/4 cup (60 ml) flour. Add the Oreo mixture to the chocolate mixture. Pour the batter into the baking pan and smooth the top with a rubber spatula."
+  - "Bake 28-35 minutes, or until a toothpick inserted 3 inches (8 cm) from the center comes out clean with some crumbs attached; do not overbake. Allow to cool. Refrigerate to get clean cuts."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -62,7 +64,9 @@ verification:
 ## Method
 
 1. Preheat the oven to 350° (175°C).
-2. Butter and flour an 12″ x 13″ x 1″ baking pan. I like to use foil for ease of getting them out. In a heatproof medium bowl set over a saucepan of simmering water, heat butter, chopped semisweet and unsweetened chocolate until melted and smooth. Allow to cool slightly.
-3. In a large bowl, whisk eggs, coffee, vanilla and sugar. Blend chocolate mixture into egg mixture; cool to room temperature.
-4. In a medium bowl, sift together one cup flour, baking powder and salt. Add flour mixture to chocolate mixture. In a small bowl, stir Oreos and remaining 1/4 cup (60 ml) flour. Add Oreo mixture to chocolate mixture. Pour batter into baking pan and smooth top with a rubber spatula.
-5. Bake 28-35 minutes or until a toothpick inserted 3 inches (8 cm) from center comes out clean with some crumbs attached; do not overbake. Allow to cool. Refrigerate to get clean cuts
+2. Butter and flour an 12″ x 13″ x 1″ baking pan. I like to use foil for ease of getting them out.
+3. In a heatproof medium bowl set over a saucepan of simmering water, heat the butter and the chopped semisweet and unsweetened chocolate until melted and smooth. Allow to cool slightly.
+4. In a large bowl, whisk the eggs, coffee, vanilla, and sugar. Blend the chocolate mixture into the egg mixture, then cool to room temperature.
+5. In a medium bowl, sift together one cup flour, the baking powder, and salt. Add the flour mixture to the chocolate mixture.
+6. In a small bowl, stir together the Oreos and the remaining 1/4 cup (60 ml) flour. Add the Oreo mixture to the chocolate mixture. Pour the batter into the baking pan and smooth the top with a rubber spatula.
+7. Bake 28-35 minutes, or until a toothpick inserted 3 inches (8 cm) from the center comes out clean with some crumbs attached; do not overbake. Allow to cool. Refrigerate to get clean cuts.

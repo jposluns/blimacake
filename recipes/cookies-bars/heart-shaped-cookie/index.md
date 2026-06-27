@@ -23,10 +23,11 @@ ingredients:
   - "1 large egg"
   - "1 3/4 cups (420 ml) chocolate chips divided"
 steps:
-  - "PREHEAT oven to 375° F (190°C). Grease and wax paper-line 8 1/2 or 9-inch (23 cm) heart-shaped pan."
-  - "COMBINE flour, baking soda and salt in small bowl. Beat butter, brown sugar, granulated sugar and vanilla extract in large mixer bowl until creamy. Beat in egg. Gradually beat in flour mixture. Stir in 1 cup (240 ml) morsels; spread into prepared pan."
-  - "BAKE for 20 to 30 minutes or until golden brown. Let cool in pan for 10 minutes; remove to wire rack to cool completely."
-  - "MICROWAVE remaining morsels in small, microwave-safe bowl on MEDIUM-HIGH (70%) power for 1 minute; STIR. Morsels may retain some of their shape. If necessary, microwave at additional 10- to 15-second intervals, stirring until melted; spread over cookie."
+  - "Preheat the oven to 375° F (190°C). Grease and wax-paper-line an 8 1/2 or 9-inch (23 cm) heart-shaped pan."
+  - "Combine the flour, baking soda, and salt in a small bowl."
+  - "Beat the butter, brown sugar, granulated sugar, and vanilla extract in a large mixer bowl until creamy. Beat in the egg. Gradually beat in the flour mixture. Stir in 1 cup (240 ml) morsels, then spread into the prepared pan."
+  - "Bake for 20 to 30 minutes, or until golden brown. Let cool in the pan for 10 minutes, then remove to a wire rack to cool completely."
+  - "Microwave the remaining morsels in a small, microwave-safe bowl on medium-high (70%) power for 1 minute, then stir. The morsels may retain some of their shape. If necessary, microwave at additional 10- to 15-second intervals, stirring until melted. Spread over the cookie."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/QKABTN) that is not an embedded image; not archived."
 license: "CC-BY-4.0"
@@ -60,7 +61,8 @@ Enjoy!
 
 ## Method
 
-1. PREHEAT oven to 375° F (190°C). Grease and wax paper-line 8 1/2 or 9-inch (23 cm) heart-shaped pan.
-2. COMBINE flour, baking soda and salt in small bowl. Beat butter, brown sugar, granulated sugar and vanilla extract in large mixer bowl until creamy. Beat in egg. Gradually beat in flour mixture. Stir in 1 cup (240 ml) morsels; spread into prepared pan.
-3. BAKE for 20 to 30 minutes or until golden brown. Let cool in pan for 10 minutes; remove to wire rack to cool completely.
-4. MICROWAVE remaining morsels in small, microwave-safe bowl on MEDIUM-HIGH (70%) power for 1 minute; STIR. Morsels may retain some of their shape. If necessary, microwave at additional 10- to 15-second intervals, stirring until melted; spread over cookie.
+1. Preheat the oven to 375° F (190°C). Grease and wax-paper-line an 8 1/2 or 9-inch (23 cm) heart-shaped pan.
+2. Combine the flour, baking soda, and salt in a small bowl.
+3. Beat the butter, brown sugar, granulated sugar, and vanilla extract in a large mixer bowl until creamy. Beat in the egg. Gradually beat in the flour mixture. Stir in 1 cup (240 ml) morsels, then spread into the prepared pan.
+4. Bake for 20 to 30 minutes, or until golden brown. Let cool in the pan for 10 minutes, then remove to a wire rack to cool completely.
+5. Microwave the remaining morsels in a small, microwave-safe bowl on medium-high (70%) power for 1 minute, then stir. The morsels may retain some of their shape. If necessary, microwave at additional 10- to 15-second intervals, stirring until melted. Spread over the cookie.

@@ -35,7 +35,8 @@ steps:
   - "In a bowl, whisk together the eggs and brown sugar until blended. Gradually stir in the chocolate mixture until blended. Stir in the vanilla, then add the flour mixture and stir until blended."
   - "Pour the batter into the prepared pan. Bake until the edges pull away from the sides of the pan and the center is springy to the touch, about 25 minutes. Transfer the pan to a wire rack and let cool."
   - "Meanwhile, make the glaze: In a small saucepan over medium heat, combine the cream and espresso powder and heat, stirring, just until the powder is dissolved and bubbles start to appear around the pan edges. Add the chocolate and salt, remove from the heat and stir just until the chocolate is melted. Let cool to room temperature."
-  - "Using a small offset spatula, spread the cooled glaze over the cookie in a thin layer. Refrigerate until the glaze is set, about 30 minutes. Cut into 1 1⁄2-by-2 1⁄2-inch (6 cm) bars or 2-inch (5 cm) squares. Top each bar with a chocolate-covered espresso bean. Makes 16 bars"
+  - "Using a small offset spatula, spread the cooled glaze over the cookie in a thin layer. Refrigerate until the glaze is set, about 30 minutes."
+  - "Cut into 1 1⁄2-by-2 1⁄2-inch (6 cm) bars or 2-inch (5 cm) squares. Top each bar with a chocolate-covered espresso bean. Makes 16 bars."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as the bars and \"For the glaze\"; the cocoa-powder ingredient is split across two lines in the source and rejoined here."
 license: "CC-BY-4.0"
@@ -79,6 +80,7 @@ Instant espresso powder offers the most practical way to impart a good, rich cof
 4. In a bowl, whisk together the eggs and brown sugar until blended. Gradually stir in the chocolate mixture until blended. Stir in the vanilla, then add the flour mixture and stir until blended.
 5. Pour the batter into the prepared pan. Bake until the edges pull away from the sides of the pan and the center is springy to the touch, about 25 minutes. Transfer the pan to a wire rack and let cool.
 6. Meanwhile, make the glaze: In a small saucepan over medium heat, combine the cream and espresso powder and heat, stirring, just until the powder is dissolved and bubbles start to appear around the pan edges. Add the chocolate and salt, remove from the heat and stir just until the chocolate is melted. Let cool to room temperature.
-7. Using a small offset spatula, spread the cooled glaze over the cookie in a thin layer. Refrigerate until the glaze is set, about 30 minutes. Cut into 1 1⁄2-by-2 1⁄2-inch (6 cm) bars or 2-inch (5 cm) squares. Top each bar with a chocolate-covered espresso bean. Makes 16 bars
+7. Using a small offset spatula, spread the cooled glaze over the cookie in a thin layer. Refrigerate until the glaze is set, about 30 minutes.
+8. Cut into 1 1⁄2-by-2 1⁄2-inch (6 cm) bars or 2-inch (5 cm) squares. Top each bar with a chocolate-covered espresso bean. Makes 16 bars.
 
 This recipe is Lick The Bowl Good.

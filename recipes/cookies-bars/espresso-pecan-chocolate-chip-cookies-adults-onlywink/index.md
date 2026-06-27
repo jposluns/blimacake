@@ -23,11 +23,15 @@ ingredients:
   - "3 teaspoons (15 ml) of good Vanilla"
   - "2 cups (480 ml) of chocolate chips"
 steps:
-  - "Wisk all these dry ingredients together. Put aside"
-  - "In a food processor pulverize 2/3 cups (160 ml) of pecans"
-  - "Mix in with the dry ingredients"
-  - "1cup (240 ml) of butter beat until smooth add"
-  - "gently fold in the wet ingredients with the dry ingredients. Preheat oven to 375 degrees (190°C). Using a cookie scoop, or ¼ measuring cup scoop onto a cookie sheet. Bake for 10 mins for chewy cookies. Cool on the cookie sheet first for 2 mins than move to cooling rack"
+  - "Whisk all of the dry ingredients together and set aside."
+  - "In a food processor, pulverize 2/3 cups (160 ml) of pecans."
+  - "Mix the pecans in with the dry ingredients."
+  - "Beat 1cup (240 ml) of butter until smooth, then add the wet ingredients."
+  - "Gently fold the wet ingredients into the dry ingredients."
+  - "Preheat the oven to 375 degrees (190°C)."
+  - "Using a cookie scoop or a ¼ measuring cup, scoop the dough onto a cookie sheet."
+  - "Bake for 10 mins for chewy cookies."
+  - "Cool on the cookie sheet first for 2 mins, then move to a cooling rack."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: dropped transition header \"Then:\". The source interleaves ingredients with instructions and is informally written; partitioned for the archive with all text preserved verbatim (the butter and pecans appear inside instruction lines). CURATION (ADR 0002): the source's '3/4 white sugar' and '3/4 brown sugar' were missing their unit; filled to '3/4 cup' each — the recipe's base (2 1/4 cups flour, 1 tsp baking soda, 1 tsp salt, 2 eggs) is the canonical Nestlé Toll House cookie, which uses 3/4 cup of each sugar."
 license: "CC-BY-4.0"
@@ -57,8 +61,12 @@ verification:
 
 ## Method
 
-1. Wisk all these dry ingredients together. Put aside
-2. In a food processor pulverize 2/3 cups (160 ml) of pecans
-3. Mix in with the dry ingredients
-4. 1cup (240 ml) of butter beat until smooth add
-5. gently fold in the wet ingredients with the dry ingredients. Preheat oven to 375 degrees (190°C). Using a cookie scoop, or ¼ measuring cup scoop onto a cookie sheet. Bake for 10 mins for chewy cookies. Cool on the cookie sheet first for 2 mins than move to cooling rack
+1. Whisk all of the dry ingredients together and set aside.
+2. In a food processor, pulverize 2/3 cups (160 ml) of pecans.
+3. Mix the pecans in with the dry ingredients.
+4. Beat 1cup (240 ml) of butter until smooth, then add the wet ingredients.
+5. Gently fold the wet ingredients into the dry ingredients.
+6. Preheat the oven to 375 degrees (190°C).
+7. Using a cookie scoop or a ¼ measuring cup, scoop the dough onto a cookie sheet.
+8. Bake for 10 mins for chewy cookies.
+9. Cool on the cookie sheet first for 2 mins, then move to a cooling rack.

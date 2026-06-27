@@ -23,16 +23,16 @@ ingredients:
   - "1/2 cup (120 ml) semisweet chocolate chips (add 1/4 cups (60 ml) more if you want a chocolatier brownie!)"
   - "3/4 cup (180 ml) chopped nuts (optional"
 steps:
-  - "Preheat oven to 350 degrees F (175°C)."
-  - "Line 9x13 pan with parchment paper and spray lightly with cooking spray."
-  - "Melt butter and sugar in a heavy saucepan on very low heat. Let the mixture slightly cool and transfer to a large bowl."
-  - "Add eggs gradually, mixing well."
-  - "Add Vanilla Extract."
-  - "Sift dry ingredients together and add to egg mixture, stirring gently and minimally."
-  - "Add chocolate chips and nuts (if using)."
-  - "Pour into prepared pan and bake approximately 35 minutes - do NOT overbake!"
+  - "Preheat the oven to 350 degrees F (175°C)."
+  - "Line a 9x13 pan with parchment paper and spray lightly with cooking spray."
+  - "Melt the butter and sugar in a heavy saucepan over very low heat. Let the mixture cool slightly, then transfer to a large bowl."
+  - "Add the eggs gradually, mixing well."
+  - "Add the Vanilla Extract."
+  - "Sift the dry ingredients together and add to the egg mixture, stirring gently and minimally."
+  - "Add the chocolate chips and nuts (if using)."
+  - "Pour into the prepared pan and bake approximately 35 minutes - do NOT overbake!"
   - "Cool before cutting."
-  - "Turn onto a surface and peel parchment paper off."
+  - "Turn onto a surface and peel the parchment paper off."
   - "Cut into squares and enjoy!"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): two source lines had the ingredient name dropped — \"1/2 tbsp\" and \"3/4 cup + 1 tbsp\". The names were restored to 'vanilla extract' and 'cocoa powder' from the recipe's published original (Rodelle Kitchen: '1/2 TBSP vanilla extract'; '3/4 cup + 1 TBSP cocoa powder'), found via an AI web search and used only to fill the gaps; the method references \"Vanilla Extract\" and sifting \"dry ingredients\". See the in-page Source reference. The third-party image is referenced for attribution only and not stored (per NOTICE.md)."
@@ -69,16 +69,16 @@ Tip – make a regular batch and then make a batch with walnuts or even pecans! 
 
 ## Method
 
-1. Preheat oven to 350 degrees F (175°C).
-2. Line 9x13 pan with parchment paper and spray lightly with cooking spray.
-3. Melt butter and sugar in a heavy saucepan on very low heat. Let the mixture slightly cool and transfer to a large bowl.
-4. Add eggs gradually, mixing well.
-5. Add Vanilla Extract.
-6. Sift dry ingredients together and add to egg mixture, stirring gently and minimally.
-7. Add chocolate chips and nuts (if using).
-8. Pour into prepared pan and bake approximately 35 minutes - do NOT overbake!
+1. Preheat the oven to 350 degrees F (175°C).
+2. Line a 9x13 pan with parchment paper and spray lightly with cooking spray.
+3. Melt the butter and sugar in a heavy saucepan over very low heat. Let the mixture cool slightly, then transfer to a large bowl.
+4. Add the eggs gradually, mixing well.
+5. Add the Vanilla Extract.
+6. Sift the dry ingredients together and add to the egg mixture, stirring gently and minimally.
+7. Add the chocolate chips and nuts (if using).
+8. Pour into the prepared pan and bake approximately 35 minutes - do NOT overbake!
 9. Cool before cutting.
-10. Turn onto a surface and peel parchment paper off.
+10. Turn onto a surface and peel the parchment paper off.
 11. Cut into squares and enjoy!
 
 If you don't have butter on hand or are looking for a higher rise brownie with crispier/crunchier edges - try using a neutral oil like canola or vegetable. It's a 1:1 ratio!

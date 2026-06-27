@@ -30,12 +30,10 @@ steps:
   - "Combine the butter, sugar, cocoa, and salt in a medium heatproof bowl and set the bowl in a wide skillet of barely simmering water. Stir from time to time until the butter is melted and the mixture is smooth and hot enough that you want to remove your finger fairly quickly after dipping it in to test. Remove the bowl from the skillet and set aside briefly until the mixture is only warm, not hot."
   - "Stir in the vanilla with a wooden spoon. Add the eggs one at a time, stirring vigorously after each one. When the batter looks thick, shiny, and well blended, add the flour and stir until you cannot see it any longer, then beat vigorously for 40 strokes with the wooden spoon or a rubber spatula. Stir in the nuts, if using. Spread evenly in the lined pan."
   - "Bake until a toothpick plunged into the center emerges slightly moist with batter, 20 to 25 minutes. Let cool completely on a rack."
-  - "Lift up the ends of the parchment or foil liner, and transfer the brownies to a cutting board. Cut into 16 or 25 squares"
-  - "I added a ganache topping with a layer of carmel :)"
-  - "when the brownies were done I let them cool then poured on the carmel filling and put in the fridge till set."
+  - "Lift up the ends of the parchment or foil liner and transfer the brownies to a cutting board. Cut into 16 or 25 squares."
+  - "I added a ganache topping with a layer of carmel :) When the brownies were done, I let them cool, then poured on the carmel filling and put it in the fridge till set."
   - "Make the caramel filling by warming the cream with the caramels in a small saucepan over low heat, stirring, until the caramels are melted and the mixture is smooth."
-  - "then I made a ganache"
-  - "Make the chocolate ganache* by heating the cream in a small saucepan. Remove from heat and add the chopped chocolate. Let it sit for a minute, then whisk the chocolate into the cream until the mixture is smooth."
+  - "Then I made a ganache. Make the chocolate ganache* by heating the cream in a small saucepan. Remove from the heat and add the chopped chocolate. Let it sit for a minute, then whisk the chocolate into the cream until the mixture is smooth."
 images:
   - file: "images/cocoa-brownies-01.jpg"
     alt: "Best Chocolate Brownies 001"
@@ -86,11 +84,9 @@ Use the best cocoa you know for these fabulous brownies. Alice Medrich
 2. Combine the butter, sugar, cocoa, and salt in a medium heatproof bowl and set the bowl in a wide skillet of barely simmering water. Stir from time to time until the butter is melted and the mixture is smooth and hot enough that you want to remove your finger fairly quickly after dipping it in to test. Remove the bowl from the skillet and set aside briefly until the mixture is only warm, not hot.
 3. Stir in the vanilla with a wooden spoon. Add the eggs one at a time, stirring vigorously after each one. When the batter looks thick, shiny, and well blended, add the flour and stir until you cannot see it any longer, then beat vigorously for 40 strokes with the wooden spoon or a rubber spatula. Stir in the nuts, if using. Spread evenly in the lined pan.
 4. Bake until a toothpick plunged into the center emerges slightly moist with batter, 20 to 25 minutes. Let cool completely on a rack.
-5. Lift up the ends of the parchment or foil liner, and transfer the brownies to a cutting board. Cut into 16 or 25 squares
-6. I added a ganache topping with a layer of carmel :)
-7. when the brownies were done I let them cool then poured on the carmel filling and put in the fridge till set.
-8. Make the caramel filling by warming the cream with the caramels in a small saucepan over low heat, stirring, until the caramels are melted and the mixture is smooth.
-9. then I made a ganache
-10. Make the chocolate ganache* by heating the cream in a small saucepan. Remove from heat and add the chopped chocolate. Let it sit for a minute, then whisk the chocolate into the cream until the mixture is smooth.
+5. Lift up the ends of the parchment or foil liner and transfer the brownies to a cutting board. Cut into 16 or 25 squares.
+6. I added a ganache topping with a layer of carmel :) When the brownies were done, I let them cool, then poured on the carmel filling and put it in the fridge till set.
+7. Make the caramel filling by warming the cream with the caramels in a small saucepan over low heat, stirring, until the caramels are melted and the mixture is smooth.
+8. Then I made a ganache. Make the chocolate ganache* by heating the cream in a small saucepan. Remove from the heat and add the chopped chocolate. Let it sit for a minute, then whisk the chocolate into the cream until the mixture is smooth.
 
 man- o- man these babies were fabulous!

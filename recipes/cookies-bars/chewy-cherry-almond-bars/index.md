@@ -23,11 +23,12 @@ ingredients:
   - "1/2 cup (120 ml) sliced almonds"
   - "1 cup (240 ml) sour cherry preserves"
 steps:
-  - "Preheat oven to 350 degrees F (175°C). Line a 13x9x2-inch (33x23x5 cm) baking pan with foil, extending foil over the edges of the pan. Grease foil; set pan aside."
-  - "In a large bowl, beat butter with an electric mixer on medium to high speed for 30 seconds. Add brown sugar and baking powder. Beat until combined, scraping side of bowl occasionally. Beat in egg and almond extract until combined. Beat in as much of the flour as you can with the mixer. Using a wooden spoon, stir in any remaining flour, the oats, and almonds."
-  - "Remove 1/2 cup (120 ml) of the dough and set aside. Press the remaining dough evenly into the bottom of the prepared baking pan. Spread with preserves. Crumble the remaining dough evenly over preserves layer."
-  - "Bake in the preheated oven about 35 minutes or until lightly browned. Cool completely in pan on a wire rack. Using the edges of the foil, lift the uncut cookies out of the pan. Cut into bars or squares."
-  - "To Store: Place bars in a single layer in an airtight container; cover. Store in the refrigerator for up to 3 days or freeze for up to 1 month"
+  - "Preheat the oven to 350 degrees F (175°C). Line a 13x9x2-inch (33x23x5 cm) baking pan with foil, extending the foil over the edges of the pan. Grease the foil and set the pan aside."
+  - "In a large bowl, beat the butter with an electric mixer on medium to high speed for 30 seconds. Add the brown sugar and baking powder and beat until combined, scraping the side of the bowl occasionally. Beat in the egg and almond extract until combined."
+  - "Beat in as much of the flour as you can with the mixer. Using a wooden spoon, stir in any remaining flour, the oats, and the almonds."
+  - "Remove 1/2 cup (120 ml) of the dough and set aside. Press the remaining dough evenly into the bottom of the prepared baking pan. Spread with the preserves, then crumble the reserved dough evenly over the preserves layer."
+  - "Bake in the preheated oven about 35 minutes, or until lightly browned. Cool completely in the pan on a wire rack. Using the edges of the foil, lift the uncut cookies out of the pan. Cut into bars or squares."
+  - "To store, place the bars in a single layer in an airtight container and cover. Store in the refrigerator for up to 3 days or freeze for up to 1 month."
 images:
   - file: "images/chewy-cherry-almond-bars-01.jpg"
     alt: "sausage and cherry squares 002"
@@ -63,8 +64,9 @@ verification:
 
 ## Method
 
-1. Preheat oven to 350 degrees F (175°C). Line a 13x9x2-inch (33x23x5 cm) baking pan with foil, extending foil over the edges of the pan. Grease foil; set pan aside.
-2. In a large bowl, beat butter with an electric mixer on medium to high speed for 30 seconds. Add brown sugar and baking powder. Beat until combined, scraping side of bowl occasionally. Beat in egg and almond extract until combined. Beat in as much of the flour as you can with the mixer. Using a wooden spoon, stir in any remaining flour, the oats, and almonds.
-3. Remove 1/2 cup (120 ml) of the dough and set aside. Press the remaining dough evenly into the bottom of the prepared baking pan. Spread with preserves. Crumble the remaining dough evenly over preserves layer.
-4. Bake in the preheated oven about 35 minutes or until lightly browned. Cool completely in pan on a wire rack. Using the edges of the foil, lift the uncut cookies out of the pan. Cut into bars or squares.
-5. To Store: Place bars in a single layer in an airtight container; cover. Store in the refrigerator for up to 3 days or freeze for up to 1 month
+1. Preheat the oven to 350 degrees F (175°C). Line a 13x9x2-inch (33x23x5 cm) baking pan with foil, extending the foil over the edges of the pan. Grease the foil and set the pan aside.
+2. In a large bowl, beat the butter with an electric mixer on medium to high speed for 30 seconds. Add the brown sugar and baking powder and beat until combined, scraping the side of the bowl occasionally. Beat in the egg and almond extract until combined.
+3. Beat in as much of the flour as you can with the mixer. Using a wooden spoon, stir in any remaining flour, the oats, and the almonds.
+4. Remove 1/2 cup (120 ml) of the dough and set aside. Press the remaining dough evenly into the bottom of the prepared baking pan. Spread with the preserves, then crumble the reserved dough evenly over the preserves layer.
+5. Bake in the preheated oven about 35 minutes, or until lightly browned. Cool completely in the pan on a wire rack. Using the edges of the foil, lift the uncut cookies out of the pan. Cut into bars or squares.
+6. To store, place the bars in a single layer in an airtight container and cover. Store in the refrigerator for up to 3 days or freeze for up to 1 month.

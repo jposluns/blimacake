@@ -23,10 +23,11 @@ ingredients:
   - "6 ounces (170 g) pecans, coarsely chopped"
   - "4 ounces (115 g) bittersweet chocolate"
 steps:
-  - "Preheat oven to 350° (175°C). Line 13 x 9 x 2-inch (33x23x5 cm) metal baking pan with foil spray the foil with Pam. Mix flour, brown sugar, and salt in processor 5 seconds. Add 3/4 cup (180 ml) butter; using on/off turns, process until coarse meal forms. Transfer to pan and press firmly and evenly onto bottom of pan. Bake crust until golden, about 20 minutes. Maintain oven temperature."
-  - "Bring 6 tablespoons (90 ml) butter, 2/3 cup (160 ml) sugar, cream and honey to boil in heavy small saucepan, stirring until sugar dissolves and butter melts. Boil until about 8 minutes or until golden. Stir in nuts."
-  - "Spoon hot nut mixture evenly over crust in pan. Return to oven and bake until entire surface is bubbling, about 10 minutes. Cool 20 minutes. Using foil as aid, lift from pan. Carefully peel foil from edges. Cut warm cookie into 1 1/2-inch (4 cm) squares. Cool cookies completely."
-  - "Melt chocolate in small metal bowl set over saucepan of simmering water until warm to touch. Remove bowl from over water. Drizzle the chocolate of each cookie with the melted chocolate and place on a cooling rack. Chill until chocolate is set, about 1 hour."
+  - "Preheat the oven to 350° (175°C). Line a 13 x 9 x 2-inch (33x23x5 cm) metal baking pan with foil and spray the foil with Pam."
+  - "Mix the flour, brown sugar, and salt in a processor 5 seconds. Add 3/4 cup (180 ml) butter; using on/off turns, process until coarse meal forms. Transfer to the pan and press firmly and evenly onto the bottom of the pan. Bake the crust until golden, about 20 minutes. Maintain the oven temperature."
+  - "Bring 6 tablespoons (90 ml) butter, 2/3 cup (160 ml) sugar, the cream, and the honey to a boil in a heavy small saucepan, stirring until the sugar dissolves and the butter melts. Boil until about 8 minutes or until golden. Stir in the nuts."
+  - "Spoon the hot nut mixture evenly over the crust in the pan. Return to the oven and bake until the entire surface is bubbling, about 10 minutes. Cool 20 minutes. Using the foil as an aid, lift from the pan. Carefully peel the foil from the edges. Cut the warm cookie into 1 1/2-inch (4 cm) squares. Cool the cookies completely."
+  - "Melt the chocolate in a small metal bowl set over a saucepan of simmering water until warm to the touch. Remove the bowl from over the water. Drizzle each cookie with the melted chocolate and place on a cooling rack. Chill until the chocolate is set, about 1 hour."
 images:
   - file: "images/chocolate-pecan-caramel-squares-01.jpg"
     alt: "april 27, 2011 004"
@@ -66,9 +67,10 @@ Special people deserve special treats.
 
 ## Method
 
-1. Preheat oven to 350° (175°C). Line 13 x 9 x 2-inch (33x23x5 cm) metal baking pan with foil spray the foil with Pam. Mix flour, brown sugar, and salt in processor 5 seconds. Add 3/4 cup (180 ml) butter; using on/off turns, process until coarse meal forms. Transfer to pan and press firmly and evenly onto bottom of pan. Bake crust until golden, about 20 minutes. Maintain oven temperature.
-2. Bring 6 tablespoons (90 ml) butter, 2/3 cup (160 ml) sugar, cream and honey to boil in heavy small saucepan, stirring until sugar dissolves and butter melts. Boil until about 8 minutes or until golden. Stir in nuts.
-3. Spoon hot nut mixture evenly over crust in pan. Return to oven and bake until entire surface is bubbling, about 10 minutes. Cool 20 minutes. Using foil as aid, lift from pan. Carefully peel foil from edges. Cut warm cookie into 1 1/2-inch (4 cm) squares. Cool cookies completely.
-4. Melt chocolate in small metal bowl set over saucepan of simmering water until warm to touch. Remove bowl from over water. Drizzle the chocolate of each cookie with the melted chocolate and place on a cooling rack. Chill until chocolate is set, about 1 hour.
+1. Preheat the oven to 350° (175°C). Line a 13 x 9 x 2-inch (33x23x5 cm) metal baking pan with foil and spray the foil with Pam.
+2. Mix the flour, brown sugar, and salt in a processor 5 seconds. Add 3/4 cup (180 ml) butter; using on/off turns, process until coarse meal forms. Transfer to the pan and press firmly and evenly onto the bottom of the pan. Bake the crust until golden, about 20 minutes. Maintain the oven temperature.
+3. Bring 6 tablespoons (90 ml) butter, 2/3 cup (160 ml) sugar, the cream, and the honey to a boil in a heavy small saucepan, stirring until the sugar dissolves and the butter melts. Boil until about 8 minutes or until golden. Stir in the nuts.
+4. Spoon the hot nut mixture evenly over the crust in the pan. Return to the oven and bake until the entire surface is bubbling, about 10 minutes. Cool 20 minutes. Using the foil as an aid, lift from the pan. Carefully peel the foil from the edges. Cut the warm cookie into 1 1/2-inch (4 cm) squares. Cool the cookies completely.
+5. Melt the chocolate in a small metal bowl set over a saucepan of simmering water until warm to the touch. Remove the bowl from over the water. Drizzle each cookie with the melted chocolate and place on a cooling rack. Chill until the chocolate is set, about 1 hour.
 
 This is a Keeper!
