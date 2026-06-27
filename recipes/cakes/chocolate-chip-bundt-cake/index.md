@@ -21,8 +21,9 @@ ingredients:
   - "1/2 cup (120 ml) cold water"
   - "6 oz (170 g) pkg chocolate chips"
 steps:
-  - "In your Processor steel knife, combine all ingredients except chocolate chips, process for 2 min, stop machine once to scrape down batter, sprinkle chocolate chips over batter and process with 2 or 3 quick on/ off turns, just to mix the chips"
-  - "pour batter into a greased 12 cup (2.88 L) bundt pan and bake at 325 deg (165°C), for 50 to 60 min."
+  - "Using the steel knife in your processor, combine all the ingredients except the chocolate chips. Process for 2 min, stopping the machine once to scrape down the batter."
+  - "Sprinkle the chocolate chips over the batter and process with 2 or 3 quick on/off turns, just to mix in the chips."
+  - "Pour the batter into a greased 12 cup (2.88 L) bundt pan and bake at 325 deg (165°C) for 50 to 60 min."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The author's closing remarks are preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -50,8 +51,9 @@ verification:
 
 ## Procedure
 
-1. In your Processor steel knife, combine all ingredients except chocolate chips, process for 2 min, stop machine once to scrape down batter, sprinkle chocolate chips over batter and process with 2 or 3 quick on/ off turns, just to mix the chips
-2. pour batter into a greased 12 cup bundt pan and bake at 325 deg, for 50 to 60 min.
+1. Using the steel knife in your processor, combine all the ingredients except the chocolate chips. Process for 2 min, stopping the machine once to scrape down the batter.
+2. Sprinkle the chocolate chips over the batter and process with 2 or 3 quick on/off turns, just to mix in the chips.
+3. Pour the batter into a greased 12 cup (2.88 L) bundt pan and bake at 325 deg (165°C) for 50 to 60 min.
 
 you can dust with icing sugar when cool. Its so Yummy! one of the best chocolate cakes you will ever taste, and nobody can guess its from a mix. freezes well too.
 

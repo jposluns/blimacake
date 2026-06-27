@@ -25,14 +25,15 @@ ingredients:
   - "6 tablespoons (90 ml) unsalted butter"
   - "5 tablespoons (75 ml) heavy cream"
 steps:
-  - "Place the dates in a heatproof bowl. Bring 1 cup (240 ml) water to a boil in a small saucepan, pour it over the dates, and let them soak until plumped, 10 minutes. Do not drain."
+  - "To make the cake, place the dates in a heatproof bowl. Bring 1 cup (240 ml) water to a boil in a small saucepan, pour it over the dates, and let them soak until plumped, 10 minutes. Do not drain."
   - "Preheat the oven to 375°F (190°C). Coat a 7-by-11-inch (28 cm) baking dish with butter."
   - "Cream the butter and sugar together in a standing mixer fitted with the whisk attachment (or with a handheld electric mixer). Sift the flour and baking powder together in a bowl and set aside. Combine the dates and their soaking liquid, the baking soda, and the vanilla in a small bowl."
   - "With the mixer on medium speed, add the egg and one third of the flour mixture to the creamed butter and beat until incorporated, about 2 minutes. Gradually add the remaining flour and beat until it is mixed into the batter. Add the date mixture and beat until well blended."
   - "Pour the batter into the prepared baking dish and bake until the cake springs back when tapped with a finger, or when a cake tester inserted in the middle comes out clean, about 30 minutes. Using a fork, poke holes all over the surface of the cake."
   - "Preheat the broiler."
-  - "Combine the butter, brown sugar, and cream in a saucepan and cook over medium heat, stirring, until it bubbles slightly, about 3 minutes."
-  - "Pour this caramel syrup over the baked cake and then slide it under the broiler until the surface begins to bubble, about 30 seconds. Immediately remove the dish from the oven. Let the cake cool a bit; then cut it into squares. Serve warm or at room temperature"
+  - "To make the topping, combine the butter, brown sugar, and cream in a saucepan and cook over medium heat, stirring, until it bubbles slightly, about 3 minutes."
+  - "Pour this caramel syrup over the baked cake, then slide it under the broiler until the surface begins to bubble, about 30 seconds. Immediately remove the dish from the oven."
+  - "Let the cake cool a bit, then cut it into squares. Serve warm or at room temperature."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (For the cake; For the topping); quantity/unit lines that were split in the source were rejoined. No image in source."
 license: "CC-BY-4.0"
@@ -75,16 +76,12 @@ Note: When you are chopping the dates, dust them with a bit of flour to prevent 
 
 ## Method
 
-### Make the cake
-
-1. Place the dates in a heatproof bowl. Bring 1 cup (240 ml) water to a boil in a small saucepan, pour it over the dates, and let them soak until plumped, 10 minutes. Do not drain.
+1. To make the cake, place the dates in a heatproof bowl. Bring 1 cup (240 ml) water to a boil in a small saucepan, pour it over the dates, and let them soak until plumped, 10 minutes. Do not drain.
 2. Preheat the oven to 375°F (190°C). Coat a 7-by-11-inch (28 cm) baking dish with butter.
 3. Cream the butter and sugar together in a standing mixer fitted with the whisk attachment (or with a handheld electric mixer). Sift the flour and baking powder together in a bowl and set aside. Combine the dates and their soaking liquid, the baking soda, and the vanilla in a small bowl.
 4. With the mixer on medium speed, add the egg and one third of the flour mixture to the creamed butter and beat until incorporated, about 2 minutes. Gradually add the remaining flour and beat until it is mixed into the batter. Add the date mixture and beat until well blended.
 5. Pour the batter into the prepared baking dish and bake until the cake springs back when tapped with a finger, or when a cake tester inserted in the middle comes out clean, about 30 minutes. Using a fork, poke holes all over the surface of the cake.
 6. Preheat the broiler.
-
-### Make the topping
-
-1. Combine the butter, brown sugar, and cream in a saucepan and cook over medium heat, stirring, until it bubbles slightly, about 3 minutes.
-2. Pour this caramel syrup over the baked cake and then slide it under the broiler until the surface begins to bubble, about 30 seconds. Immediately remove the dish from the oven. Let the cake cool a bit; then cut it into squares. Serve warm or at room temperature
+7. To make the topping, combine the butter, brown sugar, and cream in a saucepan and cook over medium heat, stirring, until it bubbles slightly, about 3 minutes.
+8. Pour this caramel syrup over the baked cake, then slide it under the broiler until the surface begins to bubble, about 30 seconds. Immediately remove the dish from the oven.
+9. Let the cake cool a bit, then cut it into squares. Serve warm or at room temperature.

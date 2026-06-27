@@ -30,12 +30,14 @@ ingredients:
   - "1 1/4 teaspoons (6 ml) baking soda"
   - "1 teaspoon (5 ml) salt"
 steps:
-  - "Preheat oven to 350"
-  - "For the streusel - In a small bowl, mix together ground pecans, sugar, flour and cinnamon."
-  - "For the batter - In a medium bowl, whisk together eggs, sour cream, maple syrup and vanilla."
-  - "In a large mixing bowl, whisk together flours, ground pecans, sugar, baking powder, baking soda and salt. Add all the soft butter by tablespoons and then add half of the egg mixture. On low speed, beat mixture just until it starts to combine. Add the rest of the egg mixture, scrape the bowl, and then beat about 2 minutes on medium speed - the batter should be light and kind of fluffy."
-  - "Spray a 12 cup (2.88 L) tube pan with cooking spray that has flour added (like Bakers Joy or Pam with Flour). Add about 5 cups (1.2 L) of the cake batter and smooth the top. Scatter the streusel on top and then scoop and spread the remaining batter on top. Save a little streusel for the top of the cake"
-  - "Bake for 55-65 minutes, until a wooden pick inserted into the center comes out with a few moist crumbs attached. Remove from the oven and cool on a wire rack for 10-15 minutes - then invert on a wire rack to cool completely."
+  - "Preheat the oven to 350."
+  - "To make the streusel, mix together the ground pecans, sugar, flour, and cinnamon in a small bowl."
+  - "To make the batter, whisk together the eggs, sour cream, maple syrup, and vanilla in a medium bowl."
+  - "In a large mixing bowl, whisk together the flours, ground pecans, sugar, baking powder, baking soda, and salt. Add all the soft butter by tablespoons, then add half of the egg mixture. On low speed, beat the mixture just until it starts to combine."
+  - "Add the rest of the egg mixture, scrape the bowl, and then beat about 2 minutes on medium speed; the batter should be light and kind of fluffy."
+  - "Spray a 12 cup (2.88 L) tube pan with cooking spray that has flour added (like Bakers Joy or Pam with Flour). Add about 5 cups (1.2 L) of the cake batter and smooth the top."
+  - "Scatter the streusel on top, then scoop and spread the remaining batter on top. Save a little streusel for the top of the cake."
+  - "Bake for 55-65 minutes, until a wooden pick inserted into the center comes out with a few moist crumbs attached. Remove from the oven and cool on a wire rack for 10-15 minutes, then invert on a wire rack to cool completely."
 images:
   - file: "images/pecan-sour-cream-coffee-cake-01.jpg"
     alt: "coffee cake"
@@ -91,9 +93,11 @@ Pecan Sour Cream Coffee Cake (Adapted from Cooks Country)
 
 ## Method
 
-1. Preheat oven to 350
-2. For the streusel - In a small bowl, mix together ground pecans, sugar, flour and cinnamon.
-3. For the batter - In a medium bowl, whisk together eggs, sour cream, maple syrup and vanilla.
-4. In a large mixing bowl, whisk together flours, ground pecans, sugar, baking powder, baking soda and salt. Add all the soft butter by tablespoons and then add half of the egg mixture. On low speed, beat mixture just until it starts to combine. Add the rest of the egg mixture, scrape the bowl, and then beat about 2 minutes on medium speed - the batter should be light and kind of fluffy.
-5. Spray a 12 cup (2.88 L) tube pan with cooking spray that has flour added (like Bakers Joy or Pam with Flour). Add about 5 cups (1.2 L) of the cake batter and smooth the top. Scatter the streusel on top and then scoop and spread the remaining batter on top. Save a little streusel for the top of the cake
-6. Bake for 55-65 minutes, until a wooden pick inserted into the center comes out with a few moist crumbs attached. Remove from the oven and cool on a wire rack for 10-15 minutes - then invert on a wire rack to cool completely.
+1. Preheat the oven to 350.
+2. To make the streusel, mix together the ground pecans, sugar, flour, and cinnamon in a small bowl.
+3. To make the batter, whisk together the eggs, sour cream, maple syrup, and vanilla in a medium bowl.
+4. In a large mixing bowl, whisk together the flours, ground pecans, sugar, baking powder, baking soda, and salt. Add all the soft butter by tablespoons, then add half of the egg mixture. On low speed, beat the mixture just until it starts to combine.
+5. Add the rest of the egg mixture, scrape the bowl, and then beat about 2 minutes on medium speed; the batter should be light and kind of fluffy.
+6. Spray a 12 cup (2.88 L) tube pan with cooking spray that has flour added (like Bakers Joy or Pam with Flour). Add about 5 cups (1.2 L) of the cake batter and smooth the top.
+7. Scatter the streusel on top, then scoop and spread the remaining batter on top. Save a little streusel for the top of the cake.
+8. Bake for 55-65 minutes, until a wooden pick inserted into the center comes out with a few moist crumbs attached. Remove from the oven and cool on a wire rack for 10-15 minutes, then invert on a wire rack to cool completely.

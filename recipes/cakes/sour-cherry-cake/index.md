@@ -25,11 +25,13 @@ ingredients:
   - "½ cup (120 ml) milk"
   - "¼ teaspoon (1 ml) cream of tartar"
 steps:
-  - "Heat oven to 350° (175°C). Butter a 9-inch (23 cm) springform pan with 2-inch (5 cm)-high sides."
-  - "Combine cherries, 1 tablespoon (15 ml) of the sugar and water in a large skillet and bring to a simmer over medium heat; cook, stirring frequently, until cherries are tender, about 10 minutes. Remove from heat."
-  - "In a medium bowl, whisk together flour, baking powder and salt. Using an electric mixer, beat ¾ cup (180 ml) sugar and butter in a large bowl until light and fluffy, about 1 minute. Add egg yolks, one at a time, beating well after each addition; beat in vanilla. In 3 additions, mix in dry ingredients alternately with milk just until combined."
-  - "Using a clean bowl and beaters, beat egg whites and cream of tarter to stiff, but not dry, peaks. With a rubber spatula, fold ¼ of the whites into the batter to lighten, then fold remaining whites into batter."
-  - "Pour batter into pan and cover top with half of the cherries and half of their juice. Sprinkle top of batter with remaining tablespoon sugar. Bake cake until golden and tester inserted comes out clean, about 50 minutes. Remove from oven and run a small knife around edges of cake to loosen. Let cool on rack before serving with reserved cherries"
+  - "Heat the oven to 350° (175°C). Butter a 9-inch (23 cm) springform pan with 2-inch (5 cm)-high sides."
+  - "Combine the cherries, 1 tablespoon (15 ml) of the sugar, and the water in a large skillet and bring to a simmer over medium heat. Cook, stirring frequently, until the cherries are tender, about 10 minutes. Remove from heat."
+  - "In a medium bowl, whisk together the flour, baking powder, and salt."
+  - "Using an electric mixer, beat ¾ cup (180 ml) sugar and the butter in a large bowl until light and fluffy, about 1 minute. Add the egg yolks, one at a time, beating well after each addition, then beat in the vanilla. In 3 additions, mix in the dry ingredients alternately with the milk, just until combined."
+  - "Using a clean bowl and beaters, beat the egg whites and cream of tarter to stiff, but not dry, peaks. With a rubber spatula, fold ¼ of the whites into the batter to lighten, then fold the remaining whites into the batter."
+  - "Pour the batter into the pan and cover the top with half of the cherries and half of their juice. Sprinkle the top of the batter with the remaining tablespoon sugar."
+  - "Bake the cake until golden and a tester inserted comes out clean, about 50 minutes. Remove from the oven and run a small knife around the edges of the cake to loosen. Let cool on a rack before serving with the reserved cherries."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. No image in source."
 license: "CC-BY-4.0"
@@ -61,8 +63,10 @@ verification:
 
 ## Instructions
 
-1. Heat oven to 350° (175°C). Butter a 9-inch (23 cm) springform pan with 2-inch (5 cm)-high sides.
-2. Combine cherries, 1 tablespoon (15 ml) of the sugar and water in a large skillet and bring to a simmer over medium heat; cook, stirring frequently, until cherries are tender, about 10 minutes. Remove from heat.
-3. In a medium bowl, whisk together flour, baking powder and salt. Using an electric mixer, beat ¾ cup (180 ml) sugar and butter in a large bowl until light and fluffy, about 1 minute. Add egg yolks, one at a time, beating well after each addition; beat in vanilla. In 3 additions, mix in dry ingredients alternately with milk just until combined.
-4. Using a clean bowl and beaters, beat egg whites and cream of tarter to stiff, but not dry, peaks. With a rubber spatula, fold ¼ of the whites into the batter to lighten, then fold remaining whites into batter.
-5. Pour batter into pan and cover top with half of the cherries and half of their juice. Sprinkle top of batter with remaining tablespoon sugar. Bake cake until golden and tester inserted comes out clean, about 50 minutes. Remove from oven and run a small knife around edges of cake to loosen. Let cool on rack before serving with reserved cherries
+1. Heat the oven to 350° (175°C). Butter a 9-inch (23 cm) springform pan with 2-inch (5 cm)-high sides.
+2. Combine the cherries, 1 tablespoon (15 ml) of the sugar, and the water in a large skillet and bring to a simmer over medium heat. Cook, stirring frequently, until the cherries are tender, about 10 minutes. Remove from heat.
+3. In a medium bowl, whisk together the flour, baking powder, and salt.
+4. Using an electric mixer, beat ¾ cup (180 ml) sugar and the butter in a large bowl until light and fluffy, about 1 minute. Add the egg yolks, one at a time, beating well after each addition, then beat in the vanilla. In 3 additions, mix in the dry ingredients alternately with the milk, just until combined.
+5. Using a clean bowl and beaters, beat the egg whites and cream of tarter to stiff, but not dry, peaks. With a rubber spatula, fold ¼ of the whites into the batter to lighten, then fold the remaining whites into the batter.
+6. Pour the batter into the pan and cover the top with half of the cherries and half of their juice. Sprinkle the top of the batter with the remaining tablespoon sugar.
+7. Bake the cake until golden and a tester inserted comes out clean, about 50 minutes. Remove from the oven and run a small knife around the edges of the cake to loosen. Let cool on a rack before serving with the reserved cherries.

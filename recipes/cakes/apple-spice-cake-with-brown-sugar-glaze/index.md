@@ -36,9 +36,12 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) fresh lemon juice"
   - "1/4 teaspoon (1 ml) salt"
 steps:
-  - "For cake: Position rack in center of oven and preheat to 325°F (165°C). Spray 12-cup (2.88 L) Bundt pan with nonstick spray. Sift flour and next 6 ingredients into medium bowl. Drain grated apples in strainer. Using hands or kitchen towel, squeeze out excess liquid from apples. Measure 2 cups (480 ml) grated apples."
-  - "Using electric mixer, beat butter, both sugars, and lemon peel in large bowl until fluffy. Beat in eggs, 1 at a time. Mix in vanilla and lemon juice. Beat in flour mixture. Mix in grated apples. Transfer batter to prepared pan. Bake cake until tester inserted near center comes out clean, about 1 hour. Cool in pan on rack 20 minutes."
-  - "Meanwhile, prepare glaze: Stir all ingredients in small nonstick skillet over medium-high heat until sugar dissolves and mixture comes to boil. Reduce heat to medium; whisk until glaze is smooth, about 1 minute. Remove from heat. Invert cake onto rack set over baking sheet. Using small skewer, pierce holes all over top of warm cake. Pour glaze over top, allowing it to be absorbed before adding more. Cool cake 30 minutes. Serve warm or at room temperature"
+  - "To make the cake, position a rack in the center of the oven and preheat to 325°F (165°C). Spray a 12-cup (2.88 L) Bundt pan with nonstick spray. Sift the flour and next 6 ingredients into a medium bowl."
+  - "Drain the grated apples in a strainer. Using your hands or a kitchen towel, squeeze out the excess liquid from the apples. Measure 2 cups (480 ml) grated apples."
+  - "Using an electric mixer, beat the butter, both sugars, and lemon peel in a large bowl until fluffy. Beat in the eggs, 1 at a time. Mix in the vanilla and lemon juice. Beat in the flour mixture. Mix in the grated apples."
+  - "Transfer the batter to the prepared pan. Bake the cake until a tester inserted near the center comes out clean, about 1 hour. Cool in the pan on a rack 20 minutes."
+  - "Meanwhile, to make the glaze, stir all the ingredients in a small nonstick skillet over medium-high heat until the sugar dissolves and the mixture comes to a boil. Reduce the heat to medium and whisk until the glaze is smooth, about 1 minute. Remove from heat."
+  - "Invert the cake onto a rack set over a baking sheet. Using a small skewer, pierce holes all over the top of the warm cake. Pour the glaze over the top, allowing it to be absorbed before adding more. Cool the cake 30 minutes. Serve warm or at room temperature."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Cake; Glaze). WXR mojibake '325Â°F' decoded. No image in source."
 license: "CC-BY-4.0"
@@ -90,6 +93,9 @@ This moist cake keeps beautifully for a day or two after you make it.
 
 ## Method
 
-1. For cake: Position rack in center of oven and preheat to 325°F (165°C). Spray 12-cup (2.88 L) Bundt pan with nonstick spray. Sift flour and next 6 ingredients into medium bowl. Drain grated apples in strainer. Using hands or kitchen towel, squeeze out excess liquid from apples. Measure 2 cups (480 ml) grated apples.
-2. Using electric mixer, beat butter, both sugars, and lemon peel in large bowl until fluffy. Beat in eggs, 1 at a time. Mix in vanilla and lemon juice. Beat in flour mixture. Mix in grated apples. Transfer batter to prepared pan. Bake cake until tester inserted near center comes out clean, about 1 hour. Cool in pan on rack 20 minutes.
-3. Meanwhile, prepare glaze: Stir all ingredients in small nonstick skillet over medium-high heat until sugar dissolves and mixture comes to boil. Reduce heat to medium; whisk until glaze is smooth, about 1 minute. Remove from heat. Invert cake onto rack set over baking sheet. Using small skewer, pierce holes all over top of warm cake. Pour glaze over top, allowing it to be absorbed before adding more. Cool cake 30 minutes. Serve warm or at room temperature
+1. To make the cake, position a rack in the center of the oven and preheat to 325°F (165°C). Spray a 12-cup (2.88 L) Bundt pan with nonstick spray. Sift the flour and next 6 ingredients into a medium bowl.
+2. Drain the grated apples in a strainer. Using your hands or a kitchen towel, squeeze out the excess liquid from the apples. Measure 2 cups (480 ml) grated apples.
+3. Using an electric mixer, beat the butter, both sugars, and lemon peel in a large bowl until fluffy. Beat in the eggs, 1 at a time. Mix in the vanilla and lemon juice. Beat in the flour mixture. Mix in the grated apples.
+4. Transfer the batter to the prepared pan. Bake the cake until a tester inserted near the center comes out clean, about 1 hour. Cool in the pan on a rack 20 minutes.
+5. Meanwhile, to make the glaze, stir all the ingredients in a small nonstick skillet over medium-high heat until the sugar dissolves and the mixture comes to a boil. Reduce the heat to medium and whisk until the glaze is smooth, about 1 minute. Remove from heat.
+6. Invert the cake onto a rack set over a baking sheet. Using a small skewer, pierce holes all over the top of the warm cake. Pour the glaze over the top, allowing it to be absorbed before adding more. Cool the cake 30 minutes. Serve warm or at room temperature.

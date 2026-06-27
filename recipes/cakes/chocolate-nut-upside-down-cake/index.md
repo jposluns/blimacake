@@ -29,9 +29,14 @@ ingredients:
   - "1/2 cup (120 ml) buttermilk"
 steps:
   - "Heat the oven to 350°F (175°C) and lightly butter the sides of a 9x2-inch (23x5 cm) round cake pan."
-  - "In a small saucepan, combine the brown sugar, butter, and water. Cook over medium heat, stirring often, until the butter is melted and the mixture is smooth. Bring to a boil and pour into the prepared pan, swirling to coat the bottom evenly. Scatter in the nuts evenly and gently press them in."
-  - "Sift together the flour, cocoa powder, baking powder, baking soda, and salt. In a medium bowl, beat the butter with an electric mixer until smooth. Gradually add the sugar; continue beating until fluffy. Beat in the vanilla. Add the eggs one at a time, beating briefly after each addition. Sprinkle half of the flour mixture over the butter and mix on low speed just until the flour disappears. Add the buttermilk and mix until just blended. Gently mix in the remaining flour. Scoop spoonfuls of batter onto the nuts and gently spread the batter evenly in the pan. Lightly tap the pan on the counter to settle the ingredients."
-  - "Bake until a pick inserted in the center comes out clean, about 45 minutes. Immediately run a paring knife around the inside edge of the pan. Set a flat serving plate on top of the pan and invert the cake. Let the inverted pan rest for about 3 minutes to let the topping settle. Gently remove the pan and serve slightly warm or at room temperature"
+  - "To make the caramel, combine the brown sugar, butter, and water in a small saucepan. Cook over medium heat, stirring often, until the butter is melted and the mixture is smooth."
+  - "Bring to a boil and pour into the prepared pan, swirling to coat the bottom evenly. Scatter in the nuts evenly and gently press them in."
+  - "To make the cake, sift together the flour, cocoa powder, baking powder, baking soda, and salt. In a medium bowl, beat the butter with an electric mixer until smooth."
+  - "Gradually add the sugar; continue beating until fluffy. Beat in the vanilla. Add the eggs one at a time, beating briefly after each addition."
+  - "Sprinkle half of the flour mixture over the butter and mix on low speed just until the flour disappears. Add the buttermilk and mix until just blended. Gently mix in the remaining flour."
+  - "Scoop spoonfuls of batter onto the nuts and gently spread the batter evenly in the pan. Lightly tap the pan on the counter to settle the ingredients."
+  - "Bake until a pick inserted in the center comes out clean, about 45 minutes. Immediately run a paring knife around the inside edge of the pan."
+  - "Set a flat serving plate on top of the pan and invert the cake. Let the inverted pan rest for about 3 minutes to let the topping settle. Gently remove the pan and serve slightly warm or at room temperature."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (caramel; nuts; cake). WXR mojibake (apostrophes, '350Â°F') decoded. No image in source."
 license: "CC-BY-4.0"
@@ -78,13 +83,12 @@ For the toasted nuts, I like a mixture of whole pecans (roughly chopped after to
 
 ## How to make
 
-1. Heat the oven to 350°F and lightly butter the sides of a 9x2-inch round cake pan.
-
-### Make the caramel
-
-1. In a small saucepan, combine the brown sugar, butter, and water. Cook over medium heat, stirring often, until the butter is melted and the mixture is smooth. Bring to a boil and pour into the prepared pan, swirling to coat the bottom evenly. Scatter in the nuts evenly and gently press them in.
-
-### Make the cake
-
-1. Sift together the flour, cocoa powder, baking powder, baking soda, and salt. In a medium bowl, beat the butter with an electric mixer until smooth. Gradually add the sugar; continue beating until fluffy. Beat in the vanilla. Add the eggs one at a time, beating briefly after each addition. Sprinkle half of the flour mixture over the butter and mix on low speed just until the flour disappears. Add the buttermilk and mix until just blended. Gently mix in the remaining flour. Scoop spoonfuls of batter onto the nuts and gently spread the batter evenly in the pan. Lightly tap the pan on the counter to settle the ingredients.
-2. Bake until a pick inserted in the center comes out clean, about 45 minutes. Immediately run a paring knife around the inside edge of the pan. Set a flat serving plate on top of the pan and invert the cake. Let the inverted pan rest for about 3 minutes to let the topping settle. Gently remove the pan and serve slightly warm or at room temperature
+1. Heat the oven to 350°F (175°C) and lightly butter the sides of a 9x2-inch (23x5 cm) round cake pan.
+2. To make the caramel, combine the brown sugar, butter, and water in a small saucepan. Cook over medium heat, stirring often, until the butter is melted and the mixture is smooth.
+3. Bring to a boil and pour into the prepared pan, swirling to coat the bottom evenly. Scatter in the nuts evenly and gently press them in.
+4. To make the cake, sift together the flour, cocoa powder, baking powder, baking soda, and salt. In a medium bowl, beat the butter with an electric mixer until smooth.
+5. Gradually add the sugar; continue beating until fluffy. Beat in the vanilla. Add the eggs one at a time, beating briefly after each addition.
+6. Sprinkle half of the flour mixture over the butter and mix on low speed just until the flour disappears. Add the buttermilk and mix until just blended. Gently mix in the remaining flour.
+7. Scoop spoonfuls of batter onto the nuts and gently spread the batter evenly in the pan. Lightly tap the pan on the counter to settle the ingredients.
+8. Bake until a pick inserted in the center comes out clean, about 45 minutes. Immediately run a paring knife around the inside edge of the pan.
+9. Set a flat serving plate on top of the pan and invert the cake. Let the inverted pan rest for about 3 minutes to let the topping settle. Gently remove the pan and serve slightly warm or at room temperature.

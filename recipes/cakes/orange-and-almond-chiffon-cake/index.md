@@ -30,12 +30,12 @@ ingredients:
   - "Sliced almonds and strawberries, for garnish, optional"
 steps:
   - "Preheat the oven to 325°F (165°C). Have an ungreased 10-inch (25 cm) tube or angel food cake pan ready. Find a long-necked wine bottle to use when cooling the cake in Step 7. (If it is empty, fill it with water to keep it from falling over when used.)"
-  - "Stir together the almond flour, cornstarch, ¾ cup (180 ml) of the sugar, the baking powder and salt in a medium size bowl."
-  - "In a separate bowl whisk together the oil, egg yolks, orange juice, orange zest and vanilla until well combined. Make sure there are no lumps in the mixture. Fold the almond flour mixture into the egg yolk mixture."
-  - "Beat the egg whites until foamy in the clean, grease-free bowl of a mixer fitted with the whip attachment. Slowly beat in the remaining sugar. Continue beating until the egg whites are stiff but not dry."
-  - "Stir one-third of the egg whites into the batter to lighten it. Fold in the remaining egg whites."
+  - "Stir together the almond flour, cornstarch, ¾ cup (180 ml) of the sugar, the baking powder, and the salt in a medium size bowl."
+  - "In a separate bowl, whisk together the oil, egg yolks, orange juice, orange zest, and vanilla until well combined, making sure there are no lumps in the mixture. Fold the almond flour mixture into the egg yolk mixture."
+  - "Beat the egg whites until foamy in the clean, grease-free bowl of a mixer fitted with the whip attachment. Slowly beat in the remaining sugar, and continue beating until the egg whites are stiff but not dry."
+  - "Stir one-third of the egg whites into the batter to lighten it, then fold in the remaining egg whites."
   - "Pour the batter into the ungreased tube pan. Bake until a toothpick comes out clean, approximately 1 hour."
-  - "Immediately invert the pan over the neck of the bottle. Allow the cake to hang upside down until it is completely cool. Loosen the edges of the cake with a long knife and remove the cake from the pan."
+  - "Immediately invert the pan over the neck of the bottle and allow the cake to hang upside down until it is completely cool. Loosen the edges of the cake with a long knife and remove the cake from the pan."
   - "Stir the glaze ingredients together in a small bowl and drizzle over the top of the cooled cake."
 images:
   - file: "images/orange-and-almond-chiffon-cake-01.jpg"
@@ -86,12 +86,12 @@ Yield: One 10-inch Tube Cake
 ## Directions
 
 1. Preheat the oven to 325°F (165°C). Have an ungreased 10-inch (25 cm) tube or angel food cake pan ready. Find a long-necked wine bottle to use when cooling the cake in Step 7. (If it is empty, fill it with water to keep it from falling over when used.)
-2. Stir together the almond flour, cornstarch, ¾ cup (180 ml) of the sugar, the baking powder and salt in a medium size bowl.
-3. In a separate bowl whisk together the oil, egg yolks, orange juice, orange zest and vanilla until well combined. Make sure there are no lumps in the mixture. Fold the almond flour mixture into the egg yolk mixture.
-4. Beat the egg whites until foamy in the clean, grease-free bowl of a mixer fitted with the whip attachment. Slowly beat in the remaining sugar. Continue beating until the egg whites are stiff but not dry.
-5. Stir one-third of the egg whites into the batter to lighten it. Fold in the remaining egg whites.
+2. Stir together the almond flour, cornstarch, ¾ cup (180 ml) of the sugar, the baking powder, and the salt in a medium size bowl.
+3. In a separate bowl, whisk together the oil, egg yolks, orange juice, orange zest, and vanilla until well combined, making sure there are no lumps in the mixture. Fold the almond flour mixture into the egg yolk mixture.
+4. Beat the egg whites until foamy in the clean, grease-free bowl of a mixer fitted with the whip attachment. Slowly beat in the remaining sugar, and continue beating until the egg whites are stiff but not dry.
+5. Stir one-third of the egg whites into the batter to lighten it, then fold in the remaining egg whites.
 6. Pour the batter into the ungreased tube pan. Bake until a toothpick comes out clean, approximately 1 hour.
-7. Immediately invert the pan over the neck of the bottle. Allow the cake to hang upside down until it is completely cool. Loosen the edges of the cake with a long knife and remove the cake from the pan.
+7. Immediately invert the pan over the neck of the bottle and allow the cake to hang upside down until it is completely cool. Loosen the edges of the cake with a long knife and remove the cake from the pan.
 8. Stir the glaze ingredients together in a small bowl and drizzle over the top of the cooled cake.
 
 Notes: Serve this cake the day it is glazed. It will keep covered for a few days at room temperature but it may lose some of its volume.

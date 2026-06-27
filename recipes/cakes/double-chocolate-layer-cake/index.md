@@ -32,13 +32,18 @@ ingredients:
   - "1/2 stick (1/4 cup (960 ml)) unsalted butter"
   - "two 10- by 2-inch (5 cm) round cake pans ( I didn't have 2 10 inch (25 cm) cake pans, I used 2, 9 inch (23 cm) spring form pans, you will need the higher sides of a springform there is a lot of batter )"
 steps:
-  - "Make cake layers: Preheat oven to 300°F (150°C). and grease pans. Line bottoms with rounds of wax paper and grease paper."
-  - "Finely chop chocolate and in a bowl combine with hot coffee. Let mixture stand, stirring occasionally, until chocolate is melted and mixture is smooth."
-  - "Into a large bowl sift together sugar, flour, cocoa powder, baking soda, baking powder, and salt. In another large bowl with an electric mixer beat eggs until thickened slightly and lemon colored (about 3 minutes with a standing mixer or 5 minutes with a hand-held mixer). Slowly add oil, buttermilk, vanilla, and melted chocolate mixture to eggs, beating until combined well. Add sugar mixture and beat on medium speed until just combined well. Divide batter between pans and bake in middle of oven until a tester inserted in center comes out clean, 1 hour to 1 hour and 10 minutes."
-  - "Cool layers completely in pans on racks. Run a thin knife around edges of pans and invert layers onto racks. Carefully remove wax paper and cool layers completely. Cake layers may be made 1 day ahead and kept, wrapped well in plastic wrap, at room temperature."
-  - "Make frosting: Finely chop chocolate. In a 1 1/2- to 2-quart (1.89 L) saucepan bring cream, sugar, and corn syrup to a boil over moderately low heat, whisking until sugar is dissolved. Remove pan from heat and add chocolate, whisking until chocolate is melted. Cut butter into pieces and add to frosting, whisking until smooth."
-  - "Transfer frosting to a bowl and cool, stirring occasionally, until spreadable (depending on chocolate used, it may be necessary to chill frosting to spreadable consistency)."
-  - "Spread frosting between cake layers and over top and sides. Cake keeps, covered and chilled, 3 days. Bring cake to room temperature before serving."
+  - "To make the cake layers, preheat the oven to 300°F (150°C) and grease the pans. Line the bottoms with rounds of wax paper and grease the paper."
+  - "Finely chop the chocolate and, in a bowl, combine it with the hot coffee. Let the mixture stand, stirring occasionally, until the chocolate is melted and the mixture is smooth."
+  - "Into a large bowl, sift together the sugar, flour, cocoa powder, baking soda, baking powder, and salt."
+  - "In another large bowl, beat the eggs with an electric mixer until thickened slightly and lemon colored (about 3 minutes with a standing mixer or 5 minutes with a hand-held mixer)."
+  - "Slowly add the oil, buttermilk, vanilla, and melted chocolate mixture to the eggs, beating until well combined. Add the sugar mixture and beat on medium speed until well combined."
+  - "Divide the batter between the pans and bake in the middle of the oven until a tester inserted in the center comes out clean, 1 hour to 1 hour and 10 minutes."
+  - "Cool the layers completely in the pans on racks. Run a thin knife around the edges of the pans and invert the layers onto the racks."
+  - "Carefully remove the wax paper and cool the layers completely. The cake layers may be made 1 day ahead and kept, wrapped well in plastic wrap, at room temperature."
+  - "To make the frosting, finely chop the chocolate. In a 1 1/2- to 2-quart (1.89 L) saucepan, bring the cream, sugar, and corn syrup to a boil over moderately low heat, whisking until the sugar is dissolved."
+  - "Remove the pan from the heat and add the chocolate, whisking until the chocolate is melted. Cut the butter into pieces and add to the frosting, whisking until smooth."
+  - "Transfer the frosting to a bowl and cool, stirring occasionally, until spreadable (depending on the chocolate used, it may be necessary to chill the frosting to spreadable consistency)."
+  - "Spread the frosting between the cake layers and over the top and sides. The cake keeps, covered and chilled, 3 days. Bring the cake to room temperature before serving."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. From the Epicurious website (credited in the source); marked adapted. Ingredients preserve the source's groupings (cake layers; ganache frosting; special equipment). The author's headnote is preserved in the body. IMAGE UNAVAILABLE: both source Flickr photos (8924523364, 8924521200) are gone upstream (404), so no image is archived; one can be added later."
 license: "CC-BY-4.0"
@@ -92,10 +97,15 @@ from the  Epicurious website.
 
 ## Method
 
-1. Make cake layers: Preheat oven to 300°F (150°C). and grease pans. Line bottoms with rounds of wax paper and grease paper.
-2. Finely chop chocolate and in a bowl combine with hot coffee. Let mixture stand, stirring occasionally, until chocolate is melted and mixture is smooth.
-3. Into a large bowl sift together sugar, flour, cocoa powder, baking soda, baking powder, and salt. In another large bowl with an electric mixer beat eggs until thickened slightly and lemon colored (about 3 minutes with a standing mixer or 5 minutes with a hand-held mixer). Slowly add oil, buttermilk, vanilla, and melted chocolate mixture to eggs, beating until combined well. Add sugar mixture and beat on medium speed until just combined well. Divide batter between pans and bake in middle of oven until a tester inserted in center comes out clean, 1 hour to 1 hour and 10 minutes.
-4. Cool layers completely in pans on racks. Run a thin knife around edges of pans and invert layers onto racks. Carefully remove wax paper and cool layers completely. Cake layers may be made 1 day ahead and kept, wrapped well in plastic wrap, at room temperature.
-5. Make frosting: Finely chop chocolate. In a 1 1/2- to 2-quart (1.89 L) saucepan bring cream, sugar, and corn syrup to a boil over moderately low heat, whisking until sugar is dissolved. Remove pan from heat and add chocolate, whisking until chocolate is melted. Cut butter into pieces and add to frosting, whisking until smooth.
-6. Transfer frosting to a bowl and cool, stirring occasionally, until spreadable (depending on chocolate used, it may be necessary to chill frosting to spreadable consistency).
-7. Spread frosting between cake layers and over top and sides. Cake keeps, covered and chilled, 3 days. Bring cake to room temperature before serving.
+1. To make the cake layers, preheat the oven to 300°F (150°C) and grease the pans. Line the bottoms with rounds of wax paper and grease the paper.
+2. Finely chop the chocolate and, in a bowl, combine it with the hot coffee. Let the mixture stand, stirring occasionally, until the chocolate is melted and the mixture is smooth.
+3. Into a large bowl, sift together the sugar, flour, cocoa powder, baking soda, baking powder, and salt.
+4. In another large bowl, beat the eggs with an electric mixer until thickened slightly and lemon colored (about 3 minutes with a standing mixer or 5 minutes with a hand-held mixer).
+5. Slowly add the oil, buttermilk, vanilla, and melted chocolate mixture to the eggs, beating until well combined. Add the sugar mixture and beat on medium speed until well combined.
+6. Divide the batter between the pans and bake in the middle of the oven until a tester inserted in the center comes out clean, 1 hour to 1 hour and 10 minutes.
+7. Cool the layers completely in the pans on racks. Run a thin knife around the edges of the pans and invert the layers onto the racks.
+8. Carefully remove the wax paper and cool the layers completely. The cake layers may be made 1 day ahead and kept, wrapped well in plastic wrap, at room temperature.
+9. To make the frosting, finely chop the chocolate. In a 1 1/2- to 2-quart (1.89 L) saucepan, bring the cream, sugar, and corn syrup to a boil over moderately low heat, whisking until the sugar is dissolved.
+10. Remove the pan from the heat and add the chocolate, whisking until the chocolate is melted. Cut the butter into pieces and add to the frosting, whisking until smooth.
+11. Transfer the frosting to a bowl and cool, stirring occasionally, until spreadable (depending on the chocolate used, it may be necessary to chill the frosting to spreadable consistency).
+12. Spread the frosting between the cake layers and over the top and sides. The cake keeps, covered and chilled, 3 days. Bring the cake to room temperature before serving.

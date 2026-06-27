@@ -26,8 +26,13 @@ ingredients:
   - "1 can cherry pie filling"
   - "1/2 cup (120 ml) thinly sliced almonds"
 steps:
-  - "Preheat oven to 350°F (175°C). Butter 10-inch (25 cm)-diameter springform pan. Beat sugar and butter in large bowl until light. Add eggs, vanilla extract and almond extract and beat well. Sift flour, baking powder, baking soda and salt into medium bowl. Mix half of dry ingredients into butter mixture. Mix in sour cream, then remaining dry ingredients."
-  - "Pour 2/3 of batter (about 2 cups (480 ml)) into prepared pan. Drop pie filling by tablespoons evenly over batter. Drop remaining batter by spoonfuls over pie filling. Using back of spoon, carefully spread batter over filling. Sprinkle with almonds. Bake until tester inserted into center of cake comes out clean, about 1 hour 5 minutes. Cool in pan on rack. (Can be prepared 1 day ahead. Cover with foil and store at room temperature.) Cut around sides of pan. Remove pan."
+  - "Preheat the oven to 350°F (175°C). Butter a 10-inch (25 cm)-diameter springform pan."
+  - "Beat the sugar and butter in a large bowl until light. Add the eggs, vanilla extract, and almond extract and beat well."
+  - "Sift the flour, baking powder, baking soda, and salt into a medium bowl. Mix half of the dry ingredients into the butter mixture, then mix in the sour cream, followed by the remaining dry ingredients."
+  - "Pour 2/3 of the batter (about 2 cups (480 ml)) into the prepared pan. Drop the pie filling by tablespoons evenly over the batter."
+  - "Drop the remaining batter by spoonfuls over the pie filling. Using the back of a spoon, carefully spread the batter over the filling. Sprinkle with the almonds."
+  - "Bake until a tester inserted into the center of the cake comes out clean, about 1 hour 5 minutes. Cool in the pan on a rack. (Can be prepared 1 day ahead. Cover with foil and store at room temperature.)"
+  - "Cut around the sides of the pan and remove the pan."
 images:
   - file: "images/cherry-almond-coffee-cake-01.jpg"
     alt: "Cherry Coffee Cake"
@@ -66,7 +71,12 @@ This is a light, moist cake that's delicious with any fruit, but cherries are a 
 
 ## Method
 
-1. Preheat oven to 350°F (175°C). Butter 10-inch (25 cm)-diameter springform pan. Beat sugar and butter in large bowl until light. Add eggs, vanilla extract and almond extract and beat well. Sift flour, baking powder, baking soda and salt into medium bowl. Mix half of dry ingredients into butter mixture. Mix in sour cream, then remaining dry ingredients.
-2. Pour 2/3 of batter (about 2 cups (480 ml)) into prepared pan. Drop pie filling by tablespoons evenly over batter. Drop remaining batter by spoonfuls over pie filling. Using back of spoon, carefully spread batter over filling. Sprinkle with almonds. Bake until tester inserted into center of cake comes out clean, about 1 hour 5 minutes. Cool in pan on rack. (Can be prepared 1 day ahead. Cover with foil and store at room temperature.) Cut around sides of pan. Remove pan.
+1. Preheat the oven to 350°F (175°C). Butter a 10-inch (25 cm)-diameter springform pan.
+2. Beat the sugar and butter in a large bowl until light. Add the eggs, vanilla extract, and almond extract and beat well.
+3. Sift the flour, baking powder, baking soda, and salt into a medium bowl. Mix half of the dry ingredients into the butter mixture, then mix in the sour cream, followed by the remaining dry ingredients.
+4. Pour 2/3 of the batter (about 2 cups (480 ml)) into the prepared pan. Drop the pie filling by tablespoons evenly over the batter.
+5. Drop the remaining batter by spoonfuls over the pie filling. Using the back of a spoon, carefully spread the batter over the filling. Sprinkle with the almonds.
+6. Bake until a tester inserted into the center of the cake comes out clean, about 1 hour 5 minutes. Cool in the pan on a rack. (Can be prepared 1 day ahead. Cover with foil and store at room temperature.)
+7. Cut around the sides of the pan and remove the pan.
 
 ![Cherry Coffee Cake](images/cherry-almond-coffee-cake-01.jpg)

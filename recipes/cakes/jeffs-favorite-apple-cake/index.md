@@ -26,7 +26,11 @@ ingredients:
   - "2 tsp (10 ml) cinnamon"
   - "1/4 cup (60 ml) icing sugar, if desired. (I dont)"
 steps:
-  - "Beat eggs, sugar, and vanilla until fluffy. Beat in Oil, Add Liquid alternately with dry ingredients and beat just until smooth. Spoon Half of the batter into a lightly greased 9x12 baking pan. spread evenly with a rubber spatula. Add apples which have been sprinkled with brown sugar and cinnamon. Cover with remaining batter, (dont worry if it is not all covered, it spreads when baking)"
+  - "Beat the eggs, sugar, and vanilla until fluffy."
+  - "Beat in the oil, then add the liquid alternately with the dry ingredients and beat just until smooth."
+  - "Spoon half of the batter into a lightly greased 9x12 baking pan and spread evenly with a rubber spatula."
+  - "Add the apples, which have been sprinkled with brown sugar and cinnamon."
+  - "Cover with the remaining batter (dont worry if it is not all covered, it spreads when baking)."
   - "Bake at 350 deg (175°C) for 60 min, or until nicely brown."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The author's notes (cherry-filling variation; the remark about Jeff) are preserved in the body. No image in source."
@@ -60,8 +64,12 @@ verification:
 
 ## Method
 
-1. Beat eggs, sugar, and vanilla until fluffy. Beat in Oil, Add Liquid alternately with dry ingredients and beat just until smooth. Spoon Half of the batter into a lightly greased 9x12 baking pan. spread evenly with a rubber spatula. Add apples which have been sprinkled with brown sugar and cinnamon. Cover with remaining batter, (dont worry if it is not all covered, it spreads when baking)
-2. Bake at 350 deg (175°C) for 60 min, or until nicely brown.
+1. Beat the eggs, sugar, and vanilla until fluffy.
+2. Beat in the oil, then add the liquid alternately with the dry ingredients and beat just until smooth.
+3. Spoon half of the batter into a lightly greased 9x12 baking pan and spread evenly with a rubber spatula.
+4. Add the apples, which have been sprinkled with brown sugar and cinnamon.
+5. Cover with the remaining batter (dont worry if it is not all covered, it spreads when baking).
+6. Bake at 350 deg (175°C) for 60 min, or until nicely brown.
 
 I have made this recipe with cherry pie filling in place of apples.
 

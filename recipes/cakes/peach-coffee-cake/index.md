@@ -25,13 +25,13 @@ ingredients:
   - "3 cups (720 ml) peeled and chopped peaches (about 6 medium size.)"
   - "1 1/2 cups (360 ml) raspberries or blueberries"
 steps:
-  - "Heat oven to 350°F (175°C)."
-  - "Coat a 8 or 9-inch (23 cm) springform pan with nonstick cooking spray."
-  - "In a large bowl, whisk flour, granulated sugar and salt. Cut in butter until mixture becomes crumbly. Remove 1 cup (240 ml) of the mixture to a small bowl and stir in the almonds Reserve for topping."
-  - "Stir baking powder into the remaining flour mixture. In a small bowl, whisk milk, egg, and vanilla. Stir into the flour mixture until batter forms."
+  - "Heat the oven to 350°F (175°C)."
+  - "Coat an 8 or 9-inch (23 cm) springform pan with nonstick cooking spray."
+  - "In a large bowl, whisk the flour, granulated sugar, and salt. Cut in the butter until the mixture becomes crumbly. Remove 1 cup (240 ml) of the mixture to a small bowl and stir in the almonds. Reserve for topping."
+  - "Stir the baking powder into the remaining flour mixture. In a small bowl, whisk the milk, egg, and vanilla, then stir into the flour mixture until a batter forms."
   - "Spoon half the batter into the prepared pan. Scatter the peaches and raspberries or blueberries over the batter. Drop the remaining batter in tablespoons over the fruit and sprinkle with the reserved topping."
-  - "Bake at 350°F (175°C) for one hour, until golden-brown and toothpick inserted in the center comes out clean."
-  - "Cool slightly on wire rack. Run knife around the edge and remove side of pan."
+  - "Bake at 350°F (175°C) for one hour, until golden-brown and a toothpick inserted in the center comes out clean."
+  - "Cool slightly on a wire rack. Run a knife around the edge and remove the side of the pan."
 images:
   - file: "images/peach-coffee-cake-01.jpg"
     alt: "peach & blueberry coffee cake"
@@ -67,13 +67,13 @@ verification:
 
 ## Method
 
-1. Heat oven to 350°F (175°C).
-2. Coat a 8 or 9-inch (23 cm) springform pan with nonstick cooking spray.
-3. In a large bowl, whisk flour, granulated sugar and salt. Cut in butter until mixture becomes crumbly. Remove 1 cup (240 ml) of the mixture to a small bowl and stir in the almonds Reserve for topping.
-4. Stir baking powder into the remaining flour mixture. In a small bowl, whisk milk, egg, and vanilla. Stir into the flour mixture until batter forms.
+1. Heat the oven to 350°F (175°C).
+2. Coat an 8 or 9-inch (23 cm) springform pan with nonstick cooking spray.
+3. In a large bowl, whisk the flour, granulated sugar, and salt. Cut in the butter until the mixture becomes crumbly. Remove 1 cup (240 ml) of the mixture to a small bowl and stir in the almonds. Reserve for topping.
+4. Stir the baking powder into the remaining flour mixture. In a small bowl, whisk the milk, egg, and vanilla, then stir into the flour mixture until a batter forms.
 5. Spoon half the batter into the prepared pan. Scatter the peaches and raspberries or blueberries over the batter. Drop the remaining batter in tablespoons over the fruit and sprinkle with the reserved topping.
-6. Bake at 350°F (175°C) for one hour, until golden-brown and toothpick inserted in the center comes out clean.
-7. Cool slightly on wire rack. Run knife around the edge and remove side of pan.
+6. Bake at 350°F (175°C) for one hour, until golden-brown and a toothpick inserted in the center comes out clean.
+7. Cool slightly on a wire rack. Run a knife around the edge and remove the side of the pan.
 
 . Serve warm or at room temperature. Enjoy!
 

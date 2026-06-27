@@ -23,20 +23,21 @@ ingredients:
   - "7 ounces (200 g) milk"
   - "3/4 teaspoons (4 ml) vanilla extract"
 steps:
-  - "Measure out all your ingredients before hand and bring them to room temperature."
+  - "Measure out all your ingredients beforehand and bring them to room temperature."
   - "Preheat your oven to 385 degrees (195°C) Fahrenheit."
-  - "Mix flour and baking powder in a bowl."
-  - "Mix milk and vanilla in a bowl a separate bowl."
+  - "Mix the flour and baking powder in a bowl."
+  - "Mix the milk and vanilla in a separate bowl."
   - "Using your stand mixer with the paddle attachment, beat the butter on the slow setting until it is smooth and silky."
   - "Add the sugar and turn the mixer to medium speed. Beat until the mixture is light and fluffy."
-  - "Add salt and melted chocolate."
+  - "Add the salt and melted chocolate."
   - "Add the eggs a little at a time. After each egg is added, let the mixer completely integrate the egg before adding more."
   - "After all the eggs are added, let the mixer run for five minutes until the mixture is light and fluffy."
   - "Stop the mixer and scrape down the bowl."
   - "Add 1/4 of the flour/baking powder mixture and 1/3 of the milk/vanilla mixture."
-  - "Repeat this process until all ingredients are added. Stop the mixer and scrape down the bowl occasionally."
-  - "Get your cupcake pans ready by putting the little paper cups into them. Pour the batter into the cups and bake them for about 18-20 minutes. Test them at 18 minutes by inserting a toothpick into the center of one of the cupcakes: if it comes out clean, the cupcakes are done."
-  - "Let them cool and then pop them out of the pans. Ice them and bring them to your office or the next party you go to and you will see that everybody loves cupcakes."
+  - "Repeat this process until all the ingredients are added, stopping the mixer to scrape down the bowl occasionally."
+  - "Get your cupcake pans ready by putting the little paper cups into them. Pour the batter into the cups and bake them for about 18-20 minutes."
+  - "Test them at 18 minutes by inserting a toothpick into the center of one of the cupcakes: if it comes out clean, the cupcakes are done."
+  - "Let them cool, then pop them out of the pans. Ice them and bring them to your office or the next party you go to, and you will see that everybody loves cupcakes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The author's essay-style headnote and closing remarks are preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -74,19 +75,20 @@ In the world of cupcakes there are many options beyond the usual vanilla or choc
 
 This batter is prepared in the creaming method, which follows:
 
-1. Measure out all your ingredients before hand and bring them to room temperature.
+1. Measure out all your ingredients beforehand and bring them to room temperature.
 2. Preheat your oven to 385 degrees (195°C) Fahrenheit.
-3. Mix flour and baking powder in a bowl.
-4. Mix milk and vanilla in a bowl a separate bowl.
+3. Mix the flour and baking powder in a bowl.
+4. Mix the milk and vanilla in a separate bowl.
 5. Using your stand mixer with the paddle attachment, beat the butter on the slow setting until it is smooth and silky.
 6. Add the sugar and turn the mixer to medium speed. Beat until the mixture is light and fluffy.
-7. Add salt and melted chocolate.
+7. Add the salt and melted chocolate.
 8. Add the eggs a little at a time. After each egg is added, let the mixer completely integrate the egg before adding more.
 9. After all the eggs are added, let the mixer run for five minutes until the mixture is light and fluffy.
 10. Stop the mixer and scrape down the bowl.
 11. Add 1/4 of the flour/baking powder mixture and 1/3 of the milk/vanilla mixture.
-12. Repeat this process until all ingredients are added. Stop the mixer and scrape down the bowl occasionally.
-13. Get your cupcake pans ready by putting the little paper cups into them. Pour the batter into the cups and bake them for about 18-20 minutes. Test them at 18 minutes by inserting a toothpick into the center of one of the cupcakes: if it comes out clean, the cupcakes are done.
-14. Let them cool and then pop them out of the pans. Ice them and bring them to your office or the next party you go to and you will see that everybody loves cupcakes.
+12. Repeat this process until all the ingredients are added, stopping the mixer to scrape down the bowl occasionally.
+13. Get your cupcake pans ready by putting the little paper cups into them. Pour the batter into the cups and bake them for about 18-20 minutes.
+14. Test them at 18 minutes by inserting a toothpick into the center of one of the cupcakes: if it comes out clean, the cupcakes are done.
+15. Let them cool, then pop them out of the pans. Ice them and bring them to your office or the next party you go to, and you will see that everybody loves cupcakes.
 
 This recipe results in a very buttery cake that has a creamy texture. I would suggest either a chocolate icing to make this a death by chocolate cupcake or perhaps a white vanilla-flavored icing for a contrast of colors. Whether you use this recipe or any other recipe to make them, I’m sure you will find that everybody loves cupcakes.

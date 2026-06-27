@@ -23,10 +23,10 @@ ingredients:
   - "3/4 c. (180 ml) sugar"
   - "1/2 tsp. (2.5 ml) vanilla"
 steps:
-  - "Mix butter together with crumbs and press 2/3 of the mixture into the bottom of a 9 or 10 inch (25 cm) springform pan."
-  - "Mix together until smooth and pour over graham crust. Bake for approximately 20 mins. (I find it takes more like 30) , until semi-firm."
-  - "Spread fruit filling over mixture."
-  - "Mix separately and spread over fruit filling."
+  - "Mix the butter together with the crumbs and press 2/3 of the mixture into the bottom of a 9 or 10 inch (25 cm) springform pan."
+  - "Mix together until smooth and pour over the graham crust. Bake for approximately 20 mins. (I find it takes more like 30), until semi-firm."
+  - "Spread the fruit filling over the mixture."
+  - "Mix separately and spread over the fruit filling."
   - "Sprinkle the rest of the graham crumbs on top."
   - "Bake another 10 mins."
 images: []
@@ -58,10 +58,10 @@ verification:
 
 ## Method
 
-1. Mix butter together with crumbs and press 2/3 of the mixture into the bottom of a 9 or 10 inch (25 cm) springform pan.
-2. Mix together until smooth and pour over graham crust. Bake for approximately 20 mins. (I find it takes more like 30) , until semi-firm.
-3. Spread fruit filling over mixture.
-4. Mix separately and spread over fruit filling.
+1. Mix the butter together with the crumbs and press 2/3 of the mixture into the bottom of a 9 or 10 inch (25 cm) springform pan.
+2. Mix together until smooth and pour over the graham crust. Bake for approximately 20 mins. (I find it takes more like 30), until semi-firm.
+3. Spread the fruit filling over the mixture.
+4. Mix separately and spread over the fruit filling.
 5. Sprinkle the rest of the graham crumbs on top.
 6. Bake another 10 mins.
 

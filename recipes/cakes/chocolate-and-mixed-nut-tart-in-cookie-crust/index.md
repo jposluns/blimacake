@@ -29,9 +29,12 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) almond extract"
   - "1 cup (240 ml) semisweet chocolate chips"
 steps:
-  - "For crust: Combine flour and sugar in processor. Add butter and cut in, using on/off turns, until mixture resembles coarse meal. Add 2 tablespoons (30 ml) cream and vanilla extract. Using on/off turns, blend until moist clumps form, adding more cream by tablespoonfuls if dough is dry. Gather dough together. Press dough over bottom and up sides of 11-inch (28 cm)-diameter tart pan with removable bottom. (Can be made 1 day ahead. Cover and chill. Let stand at room temperature 30 minutes before filling.)"
-  - "For filling: Preheat oven to 350°F (175°C). Combine all nuts in processor; chop coarsely, using on/off turns. Whisk corn syrup, brown sugar, and melted butter in large bowl to blend. Whisk in eggs and vanilla and almond extracts. Mix in chocolate chips, then nuts. Transfer filling to prepared crust."
-  - "Bake tart until firmly set in center and top is deep golden brown, about 50 minutes. Cool tart in pan on rack 30 minutes. Push up pan bottom to release tart. Serve warm or at room temperature"
+  - "To make the crust, combine the flour and sugar in a processor. Add the butter and cut in, using on/off turns, until the mixture resembles coarse meal."
+  - "Add 2 tablespoons (30 ml) cream and the vanilla extract. Using on/off turns, blend until moist clumps form, adding more cream by tablespoonfuls if the dough is dry. Gather the dough together."
+  - "Press the dough over the bottom and up the sides of an 11-inch (28 cm)-diameter tart pan with a removable bottom. (Can be made 1 day ahead. Cover and chill. Let stand at room temperature 30 minutes before filling.)"
+  - "To make the filling, preheat the oven to 350°F (175°C). Combine all the nuts in a processor; chop coarsely, using on/off turns."
+  - "Whisk the corn syrup, brown sugar, and melted butter in a large bowl to blend. Whisk in the eggs and the vanilla and almond extracts. Mix in the chocolate chips, then the nuts. Transfer the filling to the prepared crust."
+  - "Bake the tart until firmly set in the center and the top is deep golden brown, about 50 minutes. Cool the tart in the pan on a rack 30 minutes. Push up the pan bottom to release the tart. Serve warm or at room temperature."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Crust; Filling). No image in source."
 license: "CC-BY-4.0"
@@ -76,6 +79,9 @@ The sweet, nutty filling might remind you of a pecan pie — with melted chocola
 
 ## Method
 
-1. For crust: Combine flour and sugar in processor. Add butter and cut in, using on/off turns, until mixture resembles coarse meal. Add 2 tablespoons (30 ml) cream and vanilla extract. Using on/off turns, blend until moist clumps form, adding more cream by tablespoonfuls if dough is dry. Gather dough together. Press dough over bottom and up sides of 11-inch (28 cm)-diameter tart pan with removable bottom. (Can be made 1 day ahead. Cover and chill. Let stand at room temperature 30 minutes before filling.)
-2. For filling: Preheat oven to 350°F (175°C). Combine all nuts in processor; chop coarsely, using on/off turns. Whisk corn syrup, brown sugar, and melted butter in large bowl to blend. Whisk in eggs and vanilla and almond extracts. Mix in chocolate chips, then nuts. Transfer filling to prepared crust.
-3. Bake tart until firmly set in center and top is deep golden brown, about 50 minutes. Cool tart in pan on rack 30 minutes. Push up pan bottom to release tart. Serve warm or at room temperature
+1. To make the crust, combine the flour and sugar in a processor. Add the butter and cut in, using on/off turns, until the mixture resembles coarse meal.
+2. Add 2 tablespoons (30 ml) cream and the vanilla extract. Using on/off turns, blend until moist clumps form, adding more cream by tablespoonfuls if the dough is dry. Gather the dough together.
+3. Press the dough over the bottom and up the sides of an 11-inch (28 cm)-diameter tart pan with a removable bottom. (Can be made 1 day ahead. Cover and chill. Let stand at room temperature 30 minutes before filling.)
+4. To make the filling, preheat the oven to 350°F (175°C). Combine all the nuts in a processor; chop coarsely, using on/off turns.
+5. Whisk the corn syrup, brown sugar, and melted butter in a large bowl to blend. Whisk in the eggs and the vanilla and almond extracts. Mix in the chocolate chips, then the nuts. Transfer the filling to the prepared crust.
+6. Bake the tart until firmly set in the center and the top is deep golden brown, about 50 minutes. Cool the tart in the pan on a rack 30 minutes. Push up the pan bottom to release the tart. Serve warm or at room temperature.

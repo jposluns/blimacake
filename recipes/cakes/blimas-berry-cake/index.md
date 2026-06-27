@@ -27,8 +27,15 @@ ingredients:
   - "1/3 cup (80 ml) fresh lemon juice"
   - "1/2 cup (120 ml) sugar"
 steps:
-  - "For the cake, preheat oven to 350 °F (175°C) and grease and flour a 12-cup (2.88 L) bundt pan. In a large bowl, cream butter and sugar until smooth. Stir in lemon zest and vanilla extract. Beat in eggs, one at a time, until fully incorporated. In separate bowl, sift 3 cups (720 ml) all purpose flour, baking powder and salt. Add flour to butter mixture alternately with buttermilk mixture, starting and finishing with the flour. Be sure to scrape the sides of the bowl often, for an evenly textured pound cake. Toss berries with remaining 2 Tbsp (30 ml) flour and fold gently into cake batter. Scrape batter into prepared pan and spread to level. Bake on center rack of the oven for 60 to 70 minutes, until a tester inserted in the center of the cake comes out clean."
-  - "For syrup, stir lemon juice and sugar in a small saucepot over medium heat until sugar is dissolved. As soon as cake comes out of the oven, pierce holes in it with a skewer and brush with half of the syrup. Allow cake to cool for 20 minutes, then turn it out onto a plate. Poke top of cake with more holes and brush with remaining syrup. Allow to cool before slicing"
+  - "To make the cake, preheat the oven to 350 °F (175°C) and grease and flour a 12-cup (2.88 L) bundt pan."
+  - "In a large bowl, cream the butter and sugar until smooth. Stir in the lemon zest and vanilla extract. Beat in the eggs, one at a time, until fully incorporated."
+  - "In a separate bowl, sift the 3 cups (720 ml) all purpose flour, baking powder, and salt."
+  - "Add the flour to the butter mixture alternately with the buttermilk mixture, starting and finishing with the flour. Be sure to scrape the sides of the bowl often, for an evenly textured pound cake."
+  - "Toss the berries with the remaining 2 Tbsp (30 ml) flour and fold gently into the cake batter. Scrape the batter into the prepared pan and spread to level."
+  - "Bake on the center rack of the oven for 60 to 70 minutes, until a tester inserted in the center of the cake comes out clean."
+  - "To make the syrup, stir the lemon juice and sugar in a small saucepot over medium heat until the sugar is dissolved."
+  - "As soon as the cake comes out of the oven, pierce holes in it with a skewer and brush with half of the syrup. Allow the cake to cool for 20 minutes, then turn it out onto a plate."
+  - "Poke the top of the cake with more holes and brush with the remaining syrup. Allow to cool before slicing."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Cake; Glaze) and the author's 'N x item' notation. The author's headnote tips are preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -75,5 +82,12 @@ Enjoy.
 
 ## To Assemble
 
-1. For the cake, preheat oven to 350 °F and grease and flour a 12-cup bundt pan. In a large bowl, cream butter and sugar until smooth. Stir in lemon zest and vanilla extract. Beat in eggs, one at a time, until fully incorporated. In separate bowl, sift 3 cups all purpose flour, baking powder and salt. Add flour to butter mixture alternately with buttermilk mixture, starting and finishing with the flour. Be sure to scrape the sides of the bowl often, for an evenly textured pound cake. Toss berries with remaining 2 Tbsp flour and fold gently into cake batter. Scrape batter into prepared pan and spread to level. Bake on center rack of the oven for 60 to 70 minutes, until a tester inserted in the center of the cake comes out clean.
-2. For syrup, stir lemon juice and sugar in a small saucepot over medium heat until sugar is dissolved. As soon as cake comes out of the oven, pierce holes in it with a skewer and brush with half of the syrup. Allow cake to cool for 20 minutes, then turn it out onto a plate. Poke top of cake with more holes and brush with remaining syrup. Allow to cool before slicing
+1. To make the cake, preheat the oven to 350 °F (175°C) and grease and flour a 12-cup (2.88 L) bundt pan.
+2. In a large bowl, cream the butter and sugar until smooth. Stir in the lemon zest and vanilla extract. Beat in the eggs, one at a time, until fully incorporated.
+3. In a separate bowl, sift the 3 cups (720 ml) all purpose flour, baking powder, and salt.
+4. Add the flour to the butter mixture alternately with the buttermilk mixture, starting and finishing with the flour. Be sure to scrape the sides of the bowl often, for an evenly textured pound cake.
+5. Toss the berries with the remaining 2 Tbsp (30 ml) flour and fold gently into the cake batter. Scrape the batter into the prepared pan and spread to level.
+6. Bake on the center rack of the oven for 60 to 70 minutes, until a tester inserted in the center of the cake comes out clean.
+7. To make the syrup, stir the lemon juice and sugar in a small saucepot over medium heat until the sugar is dissolved.
+8. As soon as the cake comes out of the oven, pierce holes in it with a skewer and brush with half of the syrup. Allow the cake to cool for 20 minutes, then turn it out onto a plate.
+9. Poke the top of the cake with more holes and brush with the remaining syrup. Allow to cool before slicing.

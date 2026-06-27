@@ -29,12 +29,18 @@ ingredients:
   - "1 cup (240 ml) confectioners (powdered or icing) sugar, sifted"
   - "1 teaspoon (5 ml) pure vanilla extract"
 steps:
-  - "Banana Cake: Preheat oven to 350 degrees F (175°C) and place rack in the center of the oven. Butter and flour, or spray with a non stick vegetable/flour spray, a 9 inch (23 cm) round cake pan."
+  - "To make the banana cake, preheat the oven to 350 degrees F (175°C) and place a rack in the center of the oven. Butter and flour a 9 inch (23 cm) round cake pan, or spray it with a non-stick vegetable/flour spray."
   - "In the bowl of your food processor, place the bananas, sour cream, and vanilla extract. Process just until blended and smooth. Add the eggs and process until combined."
-  - "In the bowl of your electric mixer, with the paddle attachment, (or with an electric hand mixer) combine the sugar, flour, baking powder, baking soda, salt, and ground cinnamon. Add the softened butter, along with half the banana mixture, and beat on low speed just until the dry ingredients are moistened. Increase the mixer speed to medium (on high if using a hand mixer) and beat the batter for 1 1/2 minutes. Scrape down the sides of the bowl as needed. Add the remaining banana mixture in two additions, beating well after each addition. Pour the batter into the prepared pan, smoothing the top, and bake for about 35  minutes or until a toothpick inserted in the center of the cake comes out clean."
-  - "Remove from oven and let cool on a wire rack for about 10 minutes before removing the cake from the pan. When completely cooled, frost with the Chocolate Fudge Frosting."
-  - "Chocolate Fudge Frosting: Melt the chocolate in a heatproof bowl placed over a saucepan of simmering water (or in the microwave). Remove from heat and let cool to room temperature."
-  - "In the bowl of your electric mixer, or with a hand mixer, beat the butter until smooth and creamy (about 1 minute). Add the sugar and beat until it is light and fluffy (about 2 minutes). Beat in the vanilla extract. Add the melted chocolate and beat on low speed until incorporated. Increase the speed to medium-high and beat until frosting is smooth and creamy and of spreading consistency (about 2 -3 minutes). Frost the top and sides of the cake.  Can be stored at room temperature or in the refrigerator for several days."
+  - "In the bowl of your electric mixer fitted with the paddle attachment (or with an electric hand mixer), combine the sugar, flour, baking powder, baking soda, salt, and ground cinnamon."
+  - "Add the softened butter, along with half the banana mixture, and beat on low speed just until the dry ingredients are moistened."
+  - "Increase the mixer speed to medium (or high if using a hand mixer) and beat the batter for 1 1/2 minutes, scraping down the sides of the bowl as needed."
+  - "Add the remaining banana mixture in two additions, beating well after each addition."
+  - "Pour the batter into the prepared pan, smoothing the top, and bake for about 35 minutes, or until a toothpick inserted in the center of the cake comes out clean."
+  - "Remove from the oven and let cool on a wire rack for about 10 minutes before removing the cake from the pan. When completely cooled, frost with the Chocolate Fudge Frosting."
+  - "To make the Chocolate Fudge Frosting, melt the chocolate in a heatproof bowl placed over a saucepan of simmering water (or in the microwave). Remove from heat and let cool to room temperature."
+  - "In the bowl of your electric mixer, or with a hand mixer, beat the butter until smooth and creamy (about 1 minute). Add the sugar and beat until it is light and fluffy (about 2 minutes). Beat in the vanilla extract."
+  - "Add the melted chocolate and beat on low speed until incorporated. Increase the speed to medium-high and beat until the frosting is smooth, creamy, and of spreading consistency (about 2 -3 minutes)."
+  - "Frost the top and sides of the cake. Can be stored at room temperature or in the refrigerator for several days."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The WordPress URL slug is the numeric post id ('1476'); kept as the slug. Adapted from Rose Levy Beranbaum's The Cake Bible (credited in the headnote). Ingredients preserve the source's two groupings (Banana Cake; Chocolate Fudge Frosting) and inline notes. The author's long headnote and closing 'Mikey loved it :)' are preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -82,11 +88,17 @@ Since bananas go so well with chocolate, I chose to cover this cake with a choco
 
 ## Method
 
-1. Banana Cake: Preheat oven to 350 degrees F (175°C) and place rack in the center of the oven. Butter and flour, or spray with a non stick vegetable/flour spray, a 9 inch (23 cm) round cake pan.
+1. To make the banana cake, preheat the oven to 350 degrees F (175°C) and place a rack in the center of the oven. Butter and flour a 9 inch (23 cm) round cake pan, or spray it with a non-stick vegetable/flour spray.
 2. In the bowl of your food processor, place the bananas, sour cream, and vanilla extract. Process just until blended and smooth. Add the eggs and process until combined.
-3. In the bowl of your electric mixer, with the paddle attachment, (or with an electric hand mixer) combine the sugar, flour, baking powder, baking soda, salt, and ground cinnamon. Add the softened butter, along with half the banana mixture, and beat on low speed just until the dry ingredients are moistened. Increase the mixer speed to medium (on high if using a hand mixer) and beat the batter for 1 1/2 minutes. Scrape down the sides of the bowl as needed. Add the remaining banana mixture in two additions, beating well after each addition. Pour the batter into the prepared pan, smoothing the top, and bake for about 35  minutes or until a toothpick inserted in the center of the cake comes out clean.
-4. Remove from oven and let cool on a wire rack for about 10 minutes before removing the cake from the pan. When completely cooled, frost with the Chocolate Fudge Frosting.
-5. Chocolate Fudge Frosting: Melt the chocolate in a heatproof bowl placed over a saucepan of simmering water (or in the microwave). Remove from heat and let cool to room temperature.
-6. In the bowl of your electric mixer, or with a hand mixer, beat the butter until smooth and creamy (about 1 minute). Add the sugar and beat until it is light and fluffy (about 2 minutes). Beat in the vanilla extract. Add the melted chocolate and beat on low speed until incorporated. Increase the speed to medium-high and beat until frosting is smooth and creamy and of spreading consistency (about 2 -3 minutes). Frost the top and sides of the cake.  Can be stored at room temperature or in the refrigerator for several days.
+3. In the bowl of your electric mixer fitted with the paddle attachment (or with an electric hand mixer), combine the sugar, flour, baking powder, baking soda, salt, and ground cinnamon.
+4. Add the softened butter, along with half the banana mixture, and beat on low speed just until the dry ingredients are moistened.
+5. Increase the mixer speed to medium (or high if using a hand mixer) and beat the batter for 1 1/2 minutes, scraping down the sides of the bowl as needed.
+6. Add the remaining banana mixture in two additions, beating well after each addition.
+7. Pour the batter into the prepared pan, smoothing the top, and bake for about 35 minutes, or until a toothpick inserted in the center of the cake comes out clean.
+8. Remove from the oven and let cool on a wire rack for about 10 minutes before removing the cake from the pan. When completely cooled, frost with the Chocolate Fudge Frosting.
+9. To make the Chocolate Fudge Frosting, melt the chocolate in a heatproof bowl placed over a saucepan of simmering water (or in the microwave). Remove from heat and let cool to room temperature.
+10. In the bowl of your electric mixer, or with a hand mixer, beat the butter until smooth and creamy (about 1 minute). Add the sugar and beat until it is light and fluffy (about 2 minutes). Beat in the vanilla extract.
+11. Add the melted chocolate and beat on low speed until incorporated. Increase the speed to medium-high and beat until the frosting is smooth, creamy, and of spreading consistency (about 2 -3 minutes).
+12. Frost the top and sides of the cake. Can be stored at room temperature or in the refrigerator for several days.
 
 Mikey loved it :)

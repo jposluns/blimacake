@@ -31,12 +31,15 @@ ingredients:
   - "1 1/2 teaspoons (7.5 ml) vanilla extract"
   - "1 cup (240 ml) sour cream, at room temperature"
 steps:
-  - "Place sugar, pecans and cinnamon in food processor. Cover and pulse until nuts are coarsely chopped. Transfer 3/4 cup (180 ml) of mixture to small bowl and stir in chocolate for filling. To remaining mixture in food processor add flour, cocoa powder and butter and pulse until mixture is crumbly for topping."
-  - "Preheat oven to 325°F (165°C). Butter bottom and sides of 9-inch (23 cm) springform pan. Dust pan with flour, tapping out excess."
-  - "Sift flour, baking powder, baking soda and salt into medium bowl; whisk to combine and set aside."
-  - "Beat butter at medium-high speed in mixing bowl for 1 minute or until creamy, using electric mixer at medium-high speed. Gradually add sugar and beat at high speed until well blended and light, about 2 minutes. Add eggs and yolk, one at a time, beating well after each addition and scraping down sides of bowl as necessary. Beat in vanilla extract. Reduce speed to low and alternately add dry ingredients and sour cream, beginning and ending with dry ingredients and mixing just until combined."
-  - "Scrape half of batter into prepared pan and smooth top. Sprinkle with filling. Scrape remaining batter over filling and smooth top. Sprinkle with topping."
-  - "Bake 65 to 75 minutes or until toothpick inserted into center of cake comes out clean and cake pulls away from edge of pan. Let cake cool in pan set on wire rack for 10 minutes. Remove side of pan and cool completely."
+  - "To make the streusel, place the sugar, pecans, and cinnamon in a food processor. Cover and pulse until the nuts are coarsely chopped. Transfer 3/4 cup (180 ml) of the mixture to a small bowl and stir in the chocolate for the filling."
+  - "To the remaining mixture in the food processor, add the flour, cocoa powder, and butter and pulse until the mixture is crumbly for the topping."
+  - "Preheat the oven to 325°F (165°C). Butter the bottom and sides of a 9-inch (23 cm) springform pan. Dust the pan with flour, tapping out the excess."
+  - "Sift the flour, baking powder, baking soda, and salt into a medium bowl; whisk to combine and set aside."
+  - "Using an electric mixer at medium-high speed, beat the butter in a mixing bowl for 1 minute, or until creamy. Gradually add the sugar and beat at high speed until well blended and light, about 2 minutes."
+  - "Add the eggs and yolk, one at a time, beating well after each addition and scraping down the sides of the bowl as necessary. Beat in the vanilla extract."
+  - "Reduce the speed to low and alternately add the dry ingredients and sour cream, beginning and ending with the dry ingredients and mixing just until combined."
+  - "Scrape half of the batter into the prepared pan and smooth the top. Sprinkle with the filling. Scrape the remaining batter over the filling and smooth the top. Sprinkle with the topping."
+  - "Bake 65 to 75 minutes, or until a toothpick inserted into the center of the cake comes out clean and the cake pulls away from the edge of the pan. Let the cake cool in the pan set on a wire rack for 10 minutes. Remove the side of the pan and cool completely."
 images:
   - file: "images/chocolate-swirl-coffee-cake-01.jpg"
     alt: "coffee cake"
@@ -85,12 +88,15 @@ verification:
 
 ## Method
 
-1. Place sugar, pecans and cinnamon in food processor. Cover and pulse until nuts are coarsely chopped. Transfer 3/4 cup (180 ml) of mixture to small bowl and stir in chocolate for filling. To remaining mixture in food processor add flour, cocoa powder and butter and pulse until mixture is crumbly for topping.
-2. Preheat oven to 325°F (165°C). Butter bottom and sides of 9-inch (23 cm) springform pan. Dust pan with flour, tapping out excess.
-3. Sift flour, baking powder, baking soda and salt into medium bowl; whisk to combine and set aside.
-4. Beat butter at medium-high speed in mixing bowl for 1 minute or until creamy, using electric mixer at medium-high speed. Gradually add sugar and beat at high speed until well blended and light, about 2 minutes. Add eggs and yolk, one at a time, beating well after each addition and scraping down sides of bowl as necessary. Beat in vanilla extract. Reduce speed to low and alternately add dry ingredients and sour cream, beginning and ending with dry ingredients and mixing just until combined.
-5. Scrape half of batter into prepared pan and smooth top. Sprinkle with filling. Scrape remaining batter over filling and smooth top. Sprinkle with topping.
-6. Bake 65 to 75 minutes or until toothpick inserted into center of cake comes out clean and cake pulls away from edge of pan. Let cake cool in pan set on wire rack for 10 minutes. Remove side of pan and cool completely.
+1. To make the streusel, place the sugar, pecans, and cinnamon in a food processor. Cover and pulse until the nuts are coarsely chopped. Transfer 3/4 cup (180 ml) of the mixture to a small bowl and stir in the chocolate for the filling.
+2. To the remaining mixture in the food processor, add the flour, cocoa powder, and butter and pulse until the mixture is crumbly for the topping.
+3. Preheat the oven to 325°F (165°C). Butter the bottom and sides of a 9-inch (23 cm) springform pan. Dust the pan with flour, tapping out the excess.
+4. Sift the flour, baking powder, baking soda, and salt into a medium bowl; whisk to combine and set aside.
+5. Using an electric mixer at medium-high speed, beat the butter in a mixing bowl for 1 minute, or until creamy. Gradually add the sugar and beat at high speed until well blended and light, about 2 minutes.
+6. Add the eggs and yolk, one at a time, beating well after each addition and scraping down the sides of the bowl as necessary. Beat in the vanilla extract.
+7. Reduce the speed to low and alternately add the dry ingredients and sour cream, beginning and ending with the dry ingredients and mixing just until combined.
+8. Scrape half of the batter into the prepared pan and smooth the top. Sprinkle with the filling. Scrape the remaining batter over the filling and smooth the top. Sprinkle with the topping.
+9. Bake 65 to 75 minutes, or until a toothpick inserted into the center of the cake comes out clean and the cake pulls away from the edge of the pan. Let the cake cool in the pan set on a wire rack for 10 minutes. Remove the side of the pan and cool completely.
 
 AMAZING! I will definitely make this again and again. This will qualify you as a domestic goddess
 

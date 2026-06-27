@@ -33,14 +33,16 @@ ingredients:
   - "3/4 teaspoon (4 ml) kosher salt"
   - "Powdered sugar, for dusting"
 steps:
-  - "Heat oven: To 325°F (165°C)  Lightly coat an 8-inch (20 cm) square pan with butter or nonstick spray."
-  - "Prepare apples: Toss apples with lemon juice, then cinnamon and sugar and set aside."
-  - "Make crumbs: Whisk butter, sugars, cinnamon, and salt together until evenly mixed. Add flour and mix until it disappears. It’s going to be very thick; set it it aside."
-  - "Make cake: Beat butter with sugar until lightened and fluffy. Add egg, sour cream, and vanilla and beat until combined. Sprinkle surface of batter with with baking powder and salt, and beat well to combine. Add flour and mix only until it disappears."
-  - "Assemble: Scrape batter into prepared cake pan and smooth it flat. Arrange apples on cake, slightly overlapped. I usually fit all but 2 wedges; those are cook’s snacks. Pour any cinnamon-apple juices in bottom of bowl over apples. Sprinkle crumbs over apple slices. For bigger crumbs, squeeze the crumbs into small fistfuls and break these up into a couple bigger chunks over the cake."
-  - "Bake: Bake the cake until a toothpick inserted into the apples doesn’t hit any crisp spots and if you look closely, you’ll see juices bubbling around some apples, about 50 to 55 minutes."
+  - "Heat the oven to 325°F (165°C). Lightly coat an 8-inch (20 cm) square pan with butter or nonstick spray."
+  - "To prepare the apples, toss them with the lemon juice, then with the cinnamon and sugar, and set aside."
+  - "To make the crumbs, whisk the butter, sugars, cinnamon, and salt together until evenly mixed. Add the flour and mix until it disappears. It’s going to be very thick; set it it aside."
+  - "To make the cake, beat the butter with the sugar until lightened and fluffy. Add the egg, sour cream, and vanilla and beat until combined."
+  - "Sprinkle the surface of the batter with with the baking powder and salt, and beat well to combine. Add the flour and mix only until it disappears."
+  - "To assemble, scrape the batter into the prepared cake pan and smooth it flat. Arrange the apples on the cake, slightly overlapped. I usually fit all but 2 wedges; those are cook’s snacks."
+  - "Pour any cinnamon-apple juices in the bottom of the bowl over the apples. Sprinkle the crumbs over the apple slices. For bigger crumbs, squeeze the crumbs into small fistfuls and break these up into a couple of bigger chunks over the cake."
+  - "Bake the cake until a toothpick inserted into the apples doesn’t hit any crisp spots and, if you look closely, you’ll see juices bubbling around some apples, about 50 to 55 minutes."
   - "Cool to room temperature, if you can bear it, before cutting into squares or wedges. Dust generously with powdered sugar."
-  - "Cake keeps at room temperature loosely covered (in an airtight container, the crumbs eventually soften) for 3 days or in the fridge, well-wrapped, for 6 days."
+  - "The cake keeps at room temperature loosely covered (in an airtight container, the crumbs eventually soften) for 3 days, or in the fridge, well-wrapped, for 6 days."
 images:
   - file: "images/apple-crumb-cake-01.webp"
     alt: "Apple crumb cake"
@@ -94,13 +96,15 @@ verification:
 
 ## Method
 
-1. Heat oven: To 325°F (165°C)  Lightly coat an 8-inch (20 cm) square pan with butter or nonstick spray.
-2. Prepare apples: Toss apples with lemon juice, then cinnamon and sugar and set aside.
-3. Make crumbs: Whisk butter, sugars, cinnamon, and salt together until evenly mixed. Add flour and mix until it disappears. It’s going to be very thick; set it it aside.
-4. Make cake: Beat butter with sugar until lightened and fluffy. Add egg, sour cream, and vanilla and beat until combined. Sprinkle surface of batter with with baking powder and salt, and beat well to combine. Add flour and mix only until it disappears.
-5. Assemble: Scrape batter into prepared cake pan and smooth it flat. Arrange apples on cake, slightly overlapped. I usually fit all but 2 wedges; those are cook’s snacks. Pour any cinnamon-apple juices in bottom of bowl over apples. Sprinkle crumbs over apple slices. For bigger crumbs, squeeze the crumbs into small fistfuls and break these up into a couple bigger chunks over the cake.
-6. Bake: Bake the cake until a toothpick inserted into the apples doesn’t hit any crisp spots and if you look closely, you’ll see juices bubbling around some apples, about 50 to 55 minutes.
-7. Cool to room temperature, if you can bear it, before cutting into squares or wedges. Dust generously with powdered sugar.
-8. Cake keeps at room temperature loosely covered (in an airtight container, the crumbs eventually soften) for 3 days or in the fridge, well-wrapped, for 6 days.
+1. Heat the oven to 325°F (165°C). Lightly coat an 8-inch (20 cm) square pan with butter or nonstick spray.
+2. To prepare the apples, toss them with the lemon juice, then with the cinnamon and sugar, and set aside.
+3. To make the crumbs, whisk the butter, sugars, cinnamon, and salt together until evenly mixed. Add the flour and mix until it disappears. It’s going to be very thick; set it it aside.
+4. To make the cake, beat the butter with the sugar until lightened and fluffy. Add the egg, sour cream, and vanilla and beat until combined.
+5. Sprinkle the surface of the batter with with the baking powder and salt, and beat well to combine. Add the flour and mix only until it disappears.
+6. To assemble, scrape the batter into the prepared cake pan and smooth it flat. Arrange the apples on the cake, slightly overlapped. I usually fit all but 2 wedges; those are cook’s snacks.
+7. Pour any cinnamon-apple juices in the bottom of the bowl over the apples. Sprinkle the crumbs over the apple slices. For bigger crumbs, squeeze the crumbs into small fistfuls and break these up into a couple of bigger chunks over the cake.
+8. Bake the cake until a toothpick inserted into the apples doesn’t hit any crisp spots and, if you look closely, you’ll see juices bubbling around some apples, about 50 to 55 minutes.
+9. Cool to room temperature, if you can bear it, before cutting into squares or wedges. Dust generously with powdered sugar.
+10. The cake keeps at room temperature loosely covered (in an airtight container, the crumbs eventually soften) for 3 days, or in the fridge, well-wrapped, for 6 days.
 
 ![Apple crumb cake](images/apple-crumb-cake-01.webp)

@@ -30,21 +30,21 @@ ingredients:
   - "1 teaspoon (5 ml) vanilla extract"
   - "1/8 teaspoon (0.5 ml) table salt"
 steps:
-  - "Adjust oven rack to lower-middle position and heat oven to 325°F (165°C). Grease and flour round 9 by 2-inch (23x5 cm) cake pan or 9-inch (23 cm) springform pan and line with parchment paper."
-  - "Whisk flour, baking powder, salt, and all but 3 tablespoons (45 ml) sugar in mixing bowl.Whisk in 2 whole eggs and 3 yolks (reserving whites), butter, water, and vanilla; whisk until smooth."
-  - "In clean bowl of standing mixer fitted with whisk attachment, beat remaining 3 egg whites at medium-low speed until frothy, 1 to 2 minutes."
-  - "With machine running, gradually add remaining 3 tablespoons (45 ml) sugar, increase speed to medium-high, and beat until soft peaks form, 60 to 90 seconds."
-  - "Stir one-third of whites into batter to lighten; add remaining whites and gently fold into batter until no white streaks remain."
-  - "Pour batter into prepared pan and bake until toothpick or wooden skewer inserted into center of cake comes out clean, 30 to 40 minutes."
-  - "Cool in pan 10 minutes, then invert cake onto greased wire rack; peel off and discard parchment. Invert cake again; cool completely, about 2 hours."
-  - "Halve 24 of best-looking berries and reserve. Quarter remaining berries; toss with 4 to 6 tablespoons (60–90 ml) sugar (depending on sweetness of berries) in medium bowl and let sit 1 hour, stirring occasionally. Strain juices from berries and reserve (you should have about 1/2 cup (120 ml))."
-  - "In work bowl of food processor fitted with metal blade, give macerated berries five 1-second pulses (you should have about 1 1/2 cups (360 ml))."
-  - "In small saucepan over medium-high heat, simmer reserved juices and Kirsch until syrupy and reduced to about 3 tablespoons (45 ml), 3 to 5 minutes."
-  - "Pour reduced syrup over macerated berries, add pinch of salt, and toss to combine. Set aside until cake is cooled."
-  - "WHIPPED CREAM FROSTING: When cake has cooled, place whipping cream, 35 %, sugar, vanilla, and salt in bowl of standing mixer fitted with whisk attachment. Whisk at medium-high speed until light and fluffy, scraping down bowl with rubber spatula as needed."
-  - "ASSEMBLE THE CAKE: Using large serrated knife, slice cake into three even layers. Place bottom layer on cardboard round or cake plate and arrange ring of 20 strawberry halves, cut sides down and stem ends facing out, around perimeter of cake layer."
-  - "Pour one half of pureed berry mixture (about 3/4 cup (180 ml)) in center, then spread to cover any exposed cake."
-  - "Gently spread about one-third of whipped cream (about 1 1/2 cups (360 ml)) over berry layer, leaving 1/2-inch (1 cm) border from edge.Place middle cake layer on top and press down gently (whipped cream layer should become flush with cake edge).Repeat with 20 additional strawberry halves, remaining berry mixture, and half of remaining whipped cream; gently press last cake layer on top.Spread remaining whipped cream over top; decorate with remaining cut strawberries."
+  - "To make the cake, adjust the oven rack to the lower-middle position and heat the oven to 325°F (165°C). Grease and flour a round 9 by 2-inch (23x5 cm) cake pan or 9-inch (23 cm) springform pan and line with parchment paper."
+  - "Whisk the flour, baking powder, salt, and all but 3 tablespoons (45 ml) sugar in a mixing bowl. Whisk in 2 whole eggs and 3 yolks (reserving the whites), the butter, water, and vanilla; whisk until smooth."
+  - "In the clean bowl of a standing mixer fitted with the whisk attachment, beat the remaining 3 egg whites at medium-low speed until frothy, 1 to 2 minutes."
+  - "With the machine running, gradually add the remaining 3 tablespoons (45 ml) sugar, increase the speed to medium-high, and beat until soft peaks form, 60 to 90 seconds."
+  - "Stir one-third of the whites into the batter to lighten it, then add the remaining whites and gently fold into the batter until no white streaks remain."
+  - "Pour the batter into the prepared pan and bake until a toothpick or wooden skewer inserted into the center of the cake comes out clean, 30 to 40 minutes."
+  - "Cool in the pan 10 minutes, then invert the cake onto a greased wire rack and peel off and discard the parchment. Invert the cake again and cool completely, about 2 hours."
+  - "To make the strawberry filling, halve 24 of the best-looking berries and reserve. Quarter the remaining berries; toss with 4 to 6 tablespoons (60–90 ml) sugar (depending on the sweetness of the berries) in a medium bowl and let sit 1 hour, stirring occasionally. Strain the juices from the berries and reserve (you should have about 1/2 cup (120 ml))."
+  - "In the work bowl of a food processor fitted with the metal blade, give the macerated berries five 1-second pulses (you should have about 1 1/2 cups (360 ml))."
+  - "In a small saucepan over medium-high heat, simmer the reserved juices and Kirsch until syrupy and reduced to about 3 tablespoons (45 ml), 3 to 5 minutes."
+  - "Pour the reduced syrup over the macerated berries, add a pinch of salt, and toss to combine. Set aside until the cake is cooled."
+  - "To make the whipped cream frosting, when the cake has cooled, place the whipping cream, 35 %, sugar, vanilla, and salt in the bowl of a standing mixer fitted with the whisk attachment. Whisk at medium-high speed until light and fluffy, scraping down the bowl with a rubber spatula as needed."
+  - "To assemble the cake, use a large serrated knife to slice the cake into three even layers. Place the bottom layer on a cardboard round or cake plate and arrange a ring of 20 strawberry halves, cut sides down and stem ends facing out, around the perimeter of the cake layer."
+  - "Pour one half of the pureed berry mixture (about 3/4 cup (180 ml)) in the center, then spread to cover any exposed cake."
+  - "Gently spread about one-third of the whipped cream (about 1 1/2 cups (360 ml)) over the berry layer, leaving a 1/2-inch (1 cm) border from the edge. Place the middle cake layer on top and press down gently (the whipped cream layer should become flush with the cake edge). Repeat with 20 additional strawberry halves, the remaining berry mixture, and half of the remaining whipped cream, then gently press the last cake layer on top. Spread the remaining whipped cream over the top and decorate with the remaining cut strawberries."
   - "Serve, or chill for up to 4 hours."
 images:
   - file: "images/strawberry-cream-cake-01.jpg"
@@ -100,27 +100,22 @@ Every summer I anxiously await the arrival of locally grown sweet, red strawberr
 
 ## Instructions
 
-### CAKE
-
-1. Adjust oven rack to lower-middle position and heat oven to 325°F (165°C). Grease and flour round 9 by 2-inch (23x5 cm) cake pan or 9-inch (23 cm) springform pan and line with parchment paper.
-2. Whisk flour, baking powder, salt, and all but 3 tablespoons (45 ml) sugar in mixing bowl.Whisk in 2 whole eggs and 3 yolks (reserving whites), butter, water, and vanilla; whisk until smooth.
-3. In clean bowl of standing mixer fitted with whisk attachment, beat remaining 3 egg whites at medium-low speed until frothy, 1 to 2 minutes.
-4. With machine running, gradually add remaining 3 tablespoons (45 ml) sugar, increase speed to medium-high, and beat until soft peaks form, 60 to 90 seconds.
-5. Stir one-third of whites into batter to lighten; add remaining whites and gently fold into batter until no white streaks remain.
-6. Pour batter into prepared pan and bake until toothpick or wooden skewer inserted into center of cake comes out clean, 30 to 40 minutes.
-7. Cool in pan 10 minutes, then invert cake onto greased wire rack; peel off and discard parchment. Invert cake again; cool completely, about 2 hours.
-
-### STRAWBERRY FILLING
-
-1. Halve 24 of best-looking berries and reserve. Quarter remaining berries; toss with 4 to 6 tablespoons (60–90 ml) sugar (depending on sweetness of berries) in medium bowl and let sit 1 hour, stirring occasionally. Strain juices from berries and reserve (you should have about 1/2 cup (120 ml)).
-2. In work bowl of food processor fitted with metal blade, give macerated berries five 1-second pulses (you should have about 1 1/2 cups (360 ml)).
-3. In small saucepan over medium-high heat, simmer reserved juices and Kirsch until syrupy and reduced to about 3 tablespoons (45 ml), 3 to 5 minutes.
-4. Pour reduced syrup over macerated berries, add pinch of salt, and toss to combine. Set aside until cake is cooled.
-5. WHIPPED CREAM FROSTING: When cake has cooled, place whipping cream, 35 %, sugar, vanilla, and salt in bowl of standing mixer fitted with whisk attachment. Whisk at medium-high speed until light and fluffy, scraping down bowl with rubber spatula as needed.
-6. ASSEMBLE THE CAKE: Using large serrated knife, slice cake into three even layers. Place bottom layer on cardboard round or cake plate and arrange ring of 20 strawberry halves, cut sides down and stem ends facing out, around perimeter of cake layer.
-7. Pour one half of pureed berry mixture (about 3/4 cup (180 ml)) in center, then spread to cover any exposed cake.
-8. Gently spread about one-third of whipped cream (about 1 1/2 cups (360 ml)) over berry layer, leaving 1/2-inch (1 cm) border from edge.Place middle cake layer on top and press down gently (whipped cream layer should become flush with cake edge).Repeat with 20 additional strawberry halves, remaining berry mixture, and half of remaining whipped cream; gently press last cake layer on top.Spread remaining whipped cream over top; decorate with remaining cut strawberries.
-9. Serve, or chill for up to 4 hours.
+1. To make the cake, adjust the oven rack to the lower-middle position and heat the oven to 325°F (165°C). Grease and flour a round 9 by 2-inch (23x5 cm) cake pan or 9-inch (23 cm) springform pan and line with parchment paper.
+2. Whisk the flour, baking powder, salt, and all but 3 tablespoons (45 ml) sugar in a mixing bowl. Whisk in 2 whole eggs and 3 yolks (reserving the whites), the butter, water, and vanilla; whisk until smooth.
+3. In the clean bowl of a standing mixer fitted with the whisk attachment, beat the remaining 3 egg whites at medium-low speed until frothy, 1 to 2 minutes.
+4. With the machine running, gradually add the remaining 3 tablespoons (45 ml) sugar, increase the speed to medium-high, and beat until soft peaks form, 60 to 90 seconds.
+5. Stir one-third of the whites into the batter to lighten it, then add the remaining whites and gently fold into the batter until no white streaks remain.
+6. Pour the batter into the prepared pan and bake until a toothpick or wooden skewer inserted into the center of the cake comes out clean, 30 to 40 minutes.
+7. Cool in the pan 10 minutes, then invert the cake onto a greased wire rack and peel off and discard the parchment. Invert the cake again and cool completely, about 2 hours.
+8. To make the strawberry filling, halve 24 of the best-looking berries and reserve. Quarter the remaining berries; toss with 4 to 6 tablespoons (60–90 ml) sugar (depending on the sweetness of the berries) in a medium bowl and let sit 1 hour, stirring occasionally. Strain the juices from the berries and reserve (you should have about 1/2 cup (120 ml)).
+9. In the work bowl of a food processor fitted with the metal blade, give the macerated berries five 1-second pulses (you should have about 1 1/2 cups (360 ml)).
+10. In a small saucepan over medium-high heat, simmer the reserved juices and Kirsch until syrupy and reduced to about 3 tablespoons (45 ml), 3 to 5 minutes.
+11. Pour the reduced syrup over the macerated berries, add a pinch of salt, and toss to combine. Set aside until the cake is cooled.
+12. To make the whipped cream frosting, when the cake has cooled, place the whipping cream, 35 %, sugar, vanilla, and salt in the bowl of a standing mixer fitted with the whisk attachment. Whisk at medium-high speed until light and fluffy, scraping down the bowl with a rubber spatula as needed.
+13. To assemble the cake, use a large serrated knife to slice the cake into three even layers. Place the bottom layer on a cardboard round or cake plate and arrange a ring of 20 strawberry halves, cut sides down and stem ends facing out, around the perimeter of the cake layer.
+14. Pour one half of the pureed berry mixture (about 3/4 cup (180 ml)) in the center, then spread to cover any exposed cake.
+15. Gently spread about one-third of the whipped cream (about 1 1/2 cups (360 ml)) over the berry layer, leaving a 1/2-inch (1 cm) border from the edge. Place the middle cake layer on top and press down gently (the whipped cream layer should become flush with the cake edge). Repeat with 20 additional strawberry halves, the remaining berry mixture, and half of the remaining whipped cream, then gently press the last cake layer on top. Spread the remaining whipped cream over the top and decorate with the remaining cut strawberries.
+16. Serve, or chill for up to 4 hours.
 
 Recipe source: America’s Test Kitchen
 

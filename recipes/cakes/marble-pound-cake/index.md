@@ -23,10 +23,13 @@ ingredients:
   - "1/4 teaspoon (1 ml) - salt"
   - "4 ounces (115 g) - bittersweet chocolate - melted and cooled"
 steps:
-  - "Preheat the oven to 325 F. Grease and flour a 9 x 5  pan  tapping out any excess flour."
-  - "Beat the butter and sugar using electric beaters or in a stand mixer fitted with the paddle attachment, until fluffy. add eggs one at a time while mixing on medium speed. Stir the sour cream and vanilla together and beat in."
-  - "In a separate bowl, sift the flour, baking powder and salt. Add this to the batter, while beating on low speed until fully incorporated, scraping the sides and bottom of the bowl to ensure this."
-  - "Spoon out half of the batter into another bowl. Stir the melted chocolate  and stir until blended. Dollop vanilla batter and chocolate batter in alternate spoonfuls into the pan. Use a knife or skewer to swirl the batter just a little. Bake the cakes for about 60 minutes, until a skewer inserted in the centre of the cake comes out clean. Cool the cakes for 30 minutes"
+  - "Preheat the oven to 325 F. Grease and flour a 9 x 5 pan, tapping out any excess flour."
+  - "Beat the butter and sugar, using electric beaters or a stand mixer fitted with the paddle attachment, until fluffy."
+  - "Add the eggs one at a time while mixing on medium speed. Stir the sour cream and vanilla together and beat in."
+  - "In a separate bowl, sift the flour, baking powder, and salt. Add this to the batter, beating on low speed until fully incorporated, scraping the sides and bottom of the bowl to ensure this."
+  - "Spoon out half of the batter into another bowl. Stir in the melted chocolate until blended."
+  - "Dollop the vanilla batter and chocolate batter in alternate spoonfuls into the pan. Use a knife or skewer to swirl the batter just a little."
+  - "Bake the cakes for about 60 minutes, until a skewer inserted in the centre of the cake comes out clean. Cool the cakes for 30 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Adapted from Anna Olson (credited in the headnote); the author notes it is her friend Linda's favourite. IMAGE UNAVAILABLE: the source Flickr photo (10825071066) is gone upstream (404), so no image is archived; one can be added later."
 license: "CC-BY-4.0"
@@ -60,7 +63,10 @@ adapted from Anna Olson
 
 ## Method
 
-1. Preheat the oven to 325 F. Grease and flour a 9 x 5  pan  tapping out any excess flour.
-2. Beat the butter and sugar using electric beaters or in a stand mixer fitted with the paddle attachment, until fluffy. add eggs one at a time while mixing on medium speed. Stir the sour cream and vanilla together and beat in.
-3. In a separate bowl, sift the flour, baking powder and salt. Add this to the batter, while beating on low speed until fully incorporated, scraping the sides and bottom of the bowl to ensure this.
-4. Spoon out half of the batter into another bowl. Stir the melted chocolate  and stir until blended. Dollop vanilla batter and chocolate batter in alternate spoonfuls into the pan. Use a knife or skewer to swirl the batter just a little. Bake the cakes for about 60 minutes, until a skewer inserted in the centre of the cake comes out clean. Cool the cakes for 30 minutes
+1. Preheat the oven to 325 F. Grease and flour a 9 x 5 pan, tapping out any excess flour.
+2. Beat the butter and sugar, using electric beaters or a stand mixer fitted with the paddle attachment, until fluffy.
+3. Add the eggs one at a time while mixing on medium speed. Stir the sour cream and vanilla together and beat in.
+4. In a separate bowl, sift the flour, baking powder, and salt. Add this to the batter, beating on low speed until fully incorporated, scraping the sides and bottom of the bowl to ensure this.
+5. Spoon out half of the batter into another bowl. Stir in the melted chocolate until blended.
+6. Dollop the vanilla batter and chocolate batter in alternate spoonfuls into the pan. Use a knife or skewer to swirl the batter just a little.
+7. Bake the cakes for about 60 minutes, until a skewer inserted in the centre of the cake comes out clean. Cool the cakes for 30 minutes.

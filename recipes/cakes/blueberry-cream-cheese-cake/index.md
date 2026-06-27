@@ -31,13 +31,13 @@ ingredients:
   - "1/2 tsp (2.5 ml) cinnamon"
   - "3 tbsp (45 ml) unsalted butter"
 steps:
-  - "Preheat oven to 350º F."
-  - "Cream together butter and sugar until pale yellow and creamy. Add egg and vanilla and beat in."
-  - "Sift together flour, baking powder and salt. Add alternately with milk until incorporated. Scrape batter into cake pan and spread evenly"
-  - "Beat cream cheese until very smooth. Gradually add sugar, scraping the sides of the mixing bowl well. Add vanilla and blend. Add egg and mix well."
-  - "Spoon cream cheese filling over cake batter. Top with blueberries."
-  - "In small bowl blend sugar, flour and cinnamon. Cut in butter with your fingers until crumbly and no large bits of butter are visible."
-  - "Sprinkle streusel on top of berries and bake for 50-60 minutes."
+  - "To make the cake, preheat the oven to 350º F."
+  - "Cream together the butter and sugar until pale yellow and creamy. Add the egg and vanilla and beat in."
+  - "Sift together the flour, baking powder, and salt. Add alternately with the milk until incorporated. Scrape the batter into the cake pan and spread evenly."
+  - "To make the cream cheese filling, beat the cream cheese until very smooth. Gradually add the sugar, scraping the sides of the mixing bowl well. Add the vanilla and blend. Add the egg and mix well."
+  - "Spoon the cream cheese filling over the cake batter. Top with the blueberries."
+  - "To make the streusel, blend the sugar, flour, and cinnamon in a small bowl. Cut in the butter with your fingers until crumbly and no large bits of butter are visible."
+  - "Sprinkle the streusel on top of the berries and bake for 50-60 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (Cake; Cream Cheese Filling; Streusel). No image in source."
 license: "CC-BY-4.0"
@@ -89,21 +89,13 @@ This was just fabulous!
 
 ## Directions
 
-### Cake
-
-1. Preheat oven to 350º F.
-2. Cream together butter and sugar until pale yellow and creamy. Add egg and vanilla and beat in.
-3. Sift together flour, baking powder and salt. Add alternately with milk until incorporated. Scrape batter into cake pan and spread evenly
-
-### Cream Cheese Filling
-
-1. Beat cream cheese until very smooth. Gradually add sugar, scraping the sides of the mixing bowl well. Add vanilla and blend. Add egg and mix well.
-2. Spoon cream cheese filling over cake batter. Top with blueberries.
-
-### Streusel
-
-1. In small bowl blend sugar, flour and cinnamon. Cut in butter with your fingers until crumbly and no large bits of butter are visible.
-2. Sprinkle streusel on top of berries and bake for 50-60 minutes.
+1. To make the cake, preheat the oven to 350º F.
+2. Cream together the butter and sugar until pale yellow and creamy. Add the egg and vanilla and beat in.
+3. Sift together the flour, baking powder, and salt. Add alternately with the milk until incorporated. Scrape the batter into the cake pan and spread evenly.
+4. To make the cream cheese filling, beat the cream cheese until very smooth. Gradually add the sugar, scraping the sides of the mixing bowl well. Add the vanilla and blend. Add the egg and mix well.
+5. Spoon the cream cheese filling over the cake batter. Top with the blueberries.
+6. To make the streusel, blend the sugar, flour, and cinnamon in a small bowl. Cut in the butter with your fingers until crumbly and no large bits of butter are visible.
+7. Sprinkle the streusel on top of the berries and bake for 50-60 minutes.
 
 ## To Assemble
 
