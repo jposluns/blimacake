@@ -29,18 +29,18 @@ ingredients:
   - "1 teaspoon (5 ml) vanilla"
   - "1 1/2 cups (360 ml) fresh raspberries"
 steps:
-  - "Preheat oven to 375 degrees (190°C)."
+  - "Preheat the oven to 375 degrees (190°C)."
   - "Grease a bundt or tube pan."
-  - "Make filling by creaming together, cream cheese with sugar and vanilla."
-  - "Mix in chocolate chips and set aside."
-  - "For cake, sift together the flour, cocoa, baking powder and salt."
-  - "Beat eggs and gradually add the sugar and beat until the mixture is thick and pale yellow."
-  - "Beat in melted butter, then milk, water and vanilla."
-  - "Gradually add in the flour mixture and mix well."
+  - "To make the filling, cream together the cream cheese with the sugar and vanilla."
+  - "Mix in the chocolate chips and set aside."
+  - "To make the cake, sift together the flour, cocoa, baking powder, and salt."
+  - "Beat the eggs, then gradually add the sugar and beat until the mixture is thick and pale yellow."
+  - "Beat in the melted butter, then the milk, water, and vanilla."
+  - "Gradually add the flour mixture and mix well."
   - "Spread half the batter into the prepared pan."
   - "Drop spoonfuls of the cream cheese filling evenly over the batter."
-  - "Sprinkle raspberries over the top."
-  - "Cover with remaining batter."
+  - "Sprinkle the raspberries over the top."
+  - "Cover with the remaining batter."
   - "Bake at 375 degrees (190°C) for about 1 1/4 hours."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Cake; Filling). The author's closing glaze note is preserved in the body. No image in source."
@@ -84,18 +84,18 @@ verification:
 
 ## Method
 
-1. Preheat oven to 375 degrees (190°C).
+1. Preheat the oven to 375 degrees (190°C).
 2. Grease a bundt or tube pan.
-3. Make filling by creaming together, cream cheese with sugar and vanilla.
-4. Mix in chocolate chips and set aside.
-5. For cake, sift together the flour, cocoa, baking powder and salt.
-6. Beat eggs and gradually add the sugar and beat until the mixture is thick and pale yellow.
-7. Beat in melted butter, then milk, water and vanilla.
-8. Gradually add in the flour mixture and mix well.
+3. To make the filling, cream together the cream cheese with the sugar and vanilla.
+4. Mix in the chocolate chips and set aside.
+5. To make the cake, sift together the flour, cocoa, baking powder, and salt.
+6. Beat the eggs, then gradually add the sugar and beat until the mixture is thick and pale yellow.
+7. Beat in the melted butter, then the milk, water, and vanilla.
+8. Gradually add the flour mixture and mix well.
 9. Spread half the batter into the prepared pan.
 10. Drop spoonfuls of the cream cheese filling evenly over the batter.
-11. Sprinkle raspberries over the top.
-12. Cover with remaining batter.
+11. Sprinkle the raspberries over the top.
+12. Cover with the remaining batter.
 13. Bake at 375 degrees (190°C) for about 1 1/4 hours.
 
 Needs a glaze..chocolate and white chocolate for effect

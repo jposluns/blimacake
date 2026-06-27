@@ -26,12 +26,15 @@ ingredients:
   - "1 cup (240 ml) walnuts (3 ounces), toasted , cooled, and coarsely chopped"
   - "1/2 teaspoon (2.5 ml) cinnamon"
 steps:
-  - "Preheat oven to 375°F (190°C) with rack in middle. Butter a 9-inch (23 cm) square cake pan."
-  - "Stir together flour, baking soda, and salt."
-  - "Beat together softened butter (1 stick) and 3/4 cup (180 ml) sugar in a medium bowl with an electric mixer at medium speed until pale and fluffy, then beat in eggs 1 at a time until blended. Beat in bananas, yogurt, and vanilla (mixture will look curdled)."
-  - "With mixer at low speed, add flour mixture and mix until just incorporated."
-  - "Toss together chocolate, nuts, cinnamon, melted butter, and remaining 1/4 cup (60 ml) sugar in a small bowl. Spread half of banana batter in cake pan and sprinkle with half of chocolate mixture. Spread remaining batter evenly over filling and sprinkle remaining chocolate mixture on top."
-  - "Bake until cake is golden and a wooden pick inserted in center of cake comes out clean, 35 to 40 minutes. Cool cake in pan on a rack 30 minutes, then turn out onto rack and cool completely, right side up."
+  - "Preheat the oven to 375°F (190°C) with a rack in the middle. Butter a 9-inch (23 cm) square cake pan."
+  - "Stir together the flour, baking soda, and salt."
+  - "In a medium bowl, beat together the softened butter (1 stick) and 3/4 cup (180 ml) sugar with an electric mixer at medium speed until pale and fluffy."
+  - "Beat in the eggs 1 at a time until blended, then beat in the bananas, yogurt, and vanilla (the mixture will look curdled)."
+  - "With the mixer at low speed, add the flour mixture and mix until just incorporated."
+  - "In a small bowl, toss together the chocolate, nuts, cinnamon, melted butter, and remaining 1/4 cup (60 ml) sugar."
+  - "Spread half of the banana batter in the cake pan and sprinkle with half of the chocolate mixture. Spread the remaining batter evenly over the filling and sprinkle the remaining chocolate mixture on top."
+  - "Bake until the cake is golden and a wooden pick inserted in the center comes out clean, 35 to 40 minutes."
+  - "Cool the cake in the pan on a rack for 30 minutes, then turn out onto the rack and cool completely, right side up."
 images:
   - file: "images/banana-chocolate-walnut-cake-01.jpg"
     alt: "Banana Chocolate Walnut Cake / Photo by Romulo Yanes"
@@ -68,12 +71,15 @@ verification:
 
 ## PREPARATION
 
-1. Preheat oven to 375°F (190°C) with rack in middle. Butter a 9-inch (23 cm) square cake pan.
-2. Stir together flour, baking soda, and salt.
-3. Beat together softened butter (1 stick) and 3/4 cup (180 ml) sugar in a medium bowl with an electric mixer at medium speed until pale and fluffy, then beat in eggs 1 at a time until blended. Beat in bananas, yogurt, and vanilla (mixture will look curdled).
-4. With mixer at low speed, add flour mixture and mix until just incorporated.
-5. Toss together chocolate, nuts, cinnamon, melted butter, and remaining 1/4 cup (60 ml) sugar in a small bowl. Spread half of banana batter in cake pan and sprinkle with half of chocolate mixture. Spread remaining batter evenly over filling and sprinkle remaining chocolate mixture on top.
-6. Bake until cake is golden and a wooden pick inserted in center of cake comes out clean, 35 to 40 minutes. Cool cake in pan on a rack 30 minutes, then turn out onto rack and cool completely, right side up.
+1. Preheat the oven to 375°F (190°C) with a rack in the middle. Butter a 9-inch (23 cm) square cake pan.
+2. Stir together the flour, baking soda, and salt.
+3. In a medium bowl, beat together the softened butter (1 stick) and 3/4 cup (180 ml) sugar with an electric mixer at medium speed until pale and fluffy.
+4. Beat in the eggs 1 at a time until blended, then beat in the bananas, yogurt, and vanilla (the mixture will look curdled).
+5. With the mixer at low speed, add the flour mixture and mix until just incorporated.
+6. In a small bowl, toss together the chocolate, nuts, cinnamon, melted butter, and remaining 1/4 cup (60 ml) sugar.
+7. Spread half of the banana batter in the cake pan and sprinkle with half of the chocolate mixture. Spread the remaining batter evenly over the filling and sprinkle the remaining chocolate mixture on top.
+8. Bake until the cake is golden and a wooden pick inserted in the center comes out clean, 35 to 40 minutes.
+9. Cool the cake in the pan on a rack for 30 minutes, then turn out onto the rack and cool completely, right side up.
 
 Cooks' note:Cake can be made 2 days ahead and kept in an airtight container at room temperature.
 

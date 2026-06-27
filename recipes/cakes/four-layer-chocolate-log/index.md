@@ -30,18 +30,21 @@ ingredients:
   - "1/4 cup (35 g) unsalted pistachios, roasted and chopped"
   - "2 tbsp (30 ml) unbleached all-purpose flour"
 steps:
-  - "With the rack in the middle position, preheat the oven to 350°F (175°C)  Line a 17 x 12-inch (43x30 cm)  baking sheet with parchment paper, letting it hang over both sides. Generously butter and flour the parchment paper and the uncovered sides of the baking sheet."
-  - "In a bowl, combine the flour, cocoa powder, baking soda and salt. Set aside."
-  - "In another bowl, beat the egg whites with an electric mixer until soft peaks form. Gradually whisk in 1 cup (240 ml)  of the sugar until stiff peaks form. Set the meringue aside."
-  - "In a third bowl, cream the butter and the remaining sugar with an electric mixer. Add the egg yolks and vanilla. Mixing at low speed, sift the flour mixture into the batter, alternating with the milk. With a spatula, gently fold the meringue into the batter. Spread the batter evenly on the prepared baking sheet."
-  - "Bake for 25 minutes or until a toothpick inserted into the centre of the cake comes out clean. Let cool completely on a wire rack."
-  - "Meanwhile, place the chocolate in a bowl."
-  - "In a small pot, bring the cream to a boil. Pour over the chocolate and let melt for 2 minutes without stirring. With a whisk, mix until the ganache is smooth. Whisk in the butter. Cover and refrigerate for 1 hour or just until the ganache is spreadable."
-  - "Line another baking sheet with a silicone mat or parchment paper."
-  - "In another small pot over medium-high heat, melt the butter with the brown sugar. Let simmer for 30 seconds, until the brown sugar has dissolved. Remove from the heat. Add the pistachios and flour. Mix until just moistened. Press the mixture together with your hands, then roughly crumble it up and let it fall onto the prepared baking sheet."
+  - "To make the cake, position the rack in the middle and preheat the oven to 350°F (175°C). Line a 17 x 12-inch (43x30 cm) baking sheet with parchment paper, letting it hang over both sides. Generously butter and flour the parchment paper and the uncovered sides of the baking sheet."
+  - "In a bowl, combine the flour, cocoa powder, baking soda, and salt. Set aside."
+  - "In another bowl, beat the egg whites with an electric mixer until soft peaks form. Gradually whisk in 1 cup (240 ml) of the sugar until stiff peaks form. Set the meringue aside."
+  - "In a third bowl, cream the butter and the remaining sugar with an electric mixer. Add the egg yolks and vanilla."
+  - "Mixing at low speed, sift the flour mixture into the batter, alternating with the milk. With a spatula, gently fold the meringue into the batter. Spread the batter evenly on the prepared baking sheet."
+  - "Bake for 25 minutes, or until a toothpick inserted into the centre of the cake comes out clean. Let cool completely on a wire rack."
+  - "To make the ganache, place the chocolate in a bowl."
+  - "In a small pot, bring the cream to a boil. Pour it over the chocolate and let melt for 2 minutes without stirring. With a whisk, mix until the ganache is smooth, then whisk in the butter. Cover and refrigerate for 1 hour, or just until the ganache is spreadable."
+  - "To make the pistachio crunch, line another baking sheet with a silicone mat or parchment paper."
+  - "In another small pot over medium-high heat, melt the butter with the brown sugar. Let simmer for 30 seconds, until the brown sugar has dissolved. Remove from the heat."
+  - "Add the pistachios and flour and mix until just moistened. Press the mixture together with your hands, then roughly crumble it up and let it fall onto the prepared baking sheet."
   - "Bake for 10 minutes, until lightly golden. Let cool completely on a wire rack."
-  - "Unmould the cake. Cut the sides slightly to straighten them. Cut the cake width-wise to create four equal rectangles of 11 1/2 x 4 inches (29 x 10 cm)."
-  - "Place one cake layer on a serving dish. Cover with 1/4 of the ganache. Repeat, alternating the remaining cake layers with the ganache and ending with the ganache. Sprinkle 3/4 of the pistachio crunch on top. Serve with the remaining pistachio crunch and fresh berries, if desired."
+  - "To assemble, unmould the cake. Cut the sides slightly to straighten them, then cut the cake width-wise to create four equal rectangles of 11 1/2 x 4 inches (29 x 10 cm)."
+  - "Place one cake layer on a serving dish and cover with 1/4 of the ganache. Repeat, alternating the remaining cake layers with the ganache and ending with the ganache."
+  - "Sprinkle 3/4 of the pistachio crunch on top. Serve with the remaining pistachio crunch and fresh berries, if desired."
 images:
   - file: "images/four-layer-chocolate-log-01.jpg"
     alt: "Four Layer Chocolate Log"
@@ -94,28 +97,20 @@ verification:
 
 ## PREPARATION
 
-### Cake
-
-1. With the rack in the middle position, preheat the oven to 350°F (175°C)  Line a 17 x 12-inch (43x30 cm)  baking sheet with parchment paper, letting it hang over both sides. Generously butter and flour the parchment paper and the uncovered sides of the baking sheet.
-2. In a bowl, combine the flour, cocoa powder, baking soda and salt. Set aside.
-3. In another bowl, beat the egg whites with an electric mixer until soft peaks form. Gradually whisk in 1 cup (240 ml)  of the sugar until stiff peaks form. Set the meringue aside.
-4. In a third bowl, cream the butter and the remaining sugar with an electric mixer. Add the egg yolks and vanilla. Mixing at low speed, sift the flour mixture into the batter, alternating with the milk. With a spatula, gently fold the meringue into the batter. Spread the batter evenly on the prepared baking sheet.
-5. Bake for 25 minutes or until a toothpick inserted into the centre of the cake comes out clean. Let cool completely on a wire rack.
-
-### Ganache
-
-1. Meanwhile, place the chocolate in a bowl.
-2. In a small pot, bring the cream to a boil. Pour over the chocolate and let melt for 2 minutes without stirring. With a whisk, mix until the ganache is smooth. Whisk in the butter. Cover and refrigerate for 1 hour or just until the ganache is spreadable.
-
-### Pistachio Crunch
-
-1. Line another baking sheet with a silicone mat or parchment paper.
-2. In another small pot over medium-high heat, melt the butter with the brown sugar. Let simmer for 30 seconds, until the brown sugar has dissolved. Remove from the heat. Add the pistachios and flour. Mix until just moistened. Press the mixture together with your hands, then roughly crumble it up and let it fall onto the prepared baking sheet.
-3. Bake for 10 minutes, until lightly golden. Let cool completely on a wire rack.
-
-### Assembly
-
-1. Unmould the cake. Cut the sides slightly to straighten them. Cut the cake width-wise to create four equal rectangles of 11 1/2 x 4 inches (29 x 10 cm).
-2. Place one cake layer on a serving dish. Cover with 1/4 of the ganache. Repeat, alternating the remaining cake layers with the ganache and ending with the ganache. Sprinkle 3/4 of the pistachio crunch on top. Serve with the remaining pistachio crunch and fresh berries, if desired.
+1. To make the cake, position the rack in the middle and preheat the oven to 350°F (175°C). Line a 17 x 12-inch (43x30 cm) baking sheet with parchment paper, letting it hang over both sides. Generously butter and flour the parchment paper and the uncovered sides of the baking sheet.
+2. In a bowl, combine the flour, cocoa powder, baking soda, and salt. Set aside.
+3. In another bowl, beat the egg whites with an electric mixer until soft peaks form. Gradually whisk in 1 cup (240 ml) of the sugar until stiff peaks form. Set the meringue aside.
+4. In a third bowl, cream the butter and the remaining sugar with an electric mixer. Add the egg yolks and vanilla.
+5. Mixing at low speed, sift the flour mixture into the batter, alternating with the milk. With a spatula, gently fold the meringue into the batter. Spread the batter evenly on the prepared baking sheet.
+6. Bake for 25 minutes, or until a toothpick inserted into the centre of the cake comes out clean. Let cool completely on a wire rack.
+7. To make the ganache, place the chocolate in a bowl.
+8. In a small pot, bring the cream to a boil. Pour it over the chocolate and let melt for 2 minutes without stirring. With a whisk, mix until the ganache is smooth, then whisk in the butter. Cover and refrigerate for 1 hour, or just until the ganache is spreadable.
+9. To make the pistachio crunch, line another baking sheet with a silicone mat or parchment paper.
+10. In another small pot over medium-high heat, melt the butter with the brown sugar. Let simmer for 30 seconds, until the brown sugar has dissolved. Remove from the heat.
+11. Add the pistachios and flour and mix until just moistened. Press the mixture together with your hands, then roughly crumble it up and let it fall onto the prepared baking sheet.
+12. Bake for 10 minutes, until lightly golden. Let cool completely on a wire rack.
+13. To assemble, unmould the cake. Cut the sides slightly to straighten them, then cut the cake width-wise to create four equal rectangles of 11 1/2 x 4 inches (29 x 10 cm).
+14. Place one cake layer on a serving dish and cover with 1/4 of the ganache. Repeat, alternating the remaining cake layers with the ganache and ending with the ganache.
+15. Sprinkle 3/4 of the pistachio crunch on top. Serve with the remaining pistachio crunch and fresh berries, if desired.
 
 ![Four Layer Chocolate Log](images/four-layer-chocolate-log-01.jpg)

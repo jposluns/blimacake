@@ -27,16 +27,19 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) lemon zest"
   - "2/3 cup (160 ml) almonds sliced"
 steps:
-  - "Adjust oven rack to middle position and preheat oven to 350F. Great a 9-inch (23 cm) cake pan  place a round parchment paper on the bottom to prevent any kind of sticking."
-  - "Whisk the four, cinnamon, baking powder, baking sod and 1/4 teaspoon (1 ml) of the salt together in a large bowl."
-  - "In a separate bowl, whisk sour cream, 1/4 cup (60 ml) honey, eggs, 3 tablespoons (45 ml) melted butter, vanilla, almond extract and lemon zest until smooth."
-  - "Whisk or stir in the sour cream mixture into the dry ingredients until the mixture is just combined.  The mixture will be very thick. Scrape the batter into the prepared pan and smooth the top. Set aside."
-  - "Bring the remaining 1/4 teaspoon (1 ml) salt, remaining 1/4 cup (60 ml) honey and remaining 4 tablespoons (60 ml) of butter to a simmer in a small saucepan over medium heat and whisk to combine."
-  - "Once simmering, stir in almonds to coat. Spread almond mixture evenly over the top of batter."
-  - "Bake until the top is golden brown and a toothpick, inserted into the center, comes out out with a few moist crumbs attached– 22-24minutes (mine took 22 minutes), rotating the pan halfway through baking."
-  - "Let the cake cool in the pan for 30 minutes.  Run a knife around the edge of the cake to loosen.  Place either a cooling rack or plat on top and gently flip over. If using parchment paper, remove it and toss away."
+  - "To make the cake, adjust the oven rack to the middle position and preheat the oven to 350F. Great a 9-inch (23 cm) cake pan and place a round of parchment paper on the bottom to prevent any kind of sticking."
+  - "Whisk the four, cinnamon, baking powder, baking sod, and 1/4 teaspoon (1 ml) of the salt together in a large bowl."
+  - "In a separate bowl, whisk the sour cream, 1/4 cup (60 ml) honey, eggs, 3 tablespoons (45 ml) melted butter, vanilla, almond extract, and lemon zest until smooth."
+  - "Whisk or stir the sour cream mixture into the dry ingredients until just combined. The mixture will be very thick."
+  - "Scrape the batter into the prepared pan and smooth the top. Set aside."
+  - "To make the topping, bring the remaining 1/4 teaspoon (1 ml) salt, remaining 1/4 cup (60 ml) honey, and remaining 4 tablespoons (60 ml) of butter to a simmer in a small saucepan over medium heat, whisking to combine."
+  - "Once simmering, stir in the almonds to coat."
+  - "Spread the almond mixture evenly over the top of the batter."
+  - "Bake until the top is golden brown and a toothpick inserted into the center comes out with a few moist crumbs attached– 22-24minutes (mine took 22 minutes), rotating the pan halfway through baking."
+  - "Let the cake cool in the pan for 30 minutes. Run a knife around the edge of the cake to loosen."
+  - "Place either a cooling rack or plate on top and gently flip over. If using parchment paper, remove it and toss away."
   - "Place a serving plateon top and gently flip again, right side up."
-  - "Serve and enjoy with a cup of coffee, tea or milk."
+  - "Serve and enjoy with a cup of coffee, tea, or milk."
 images:
   - file: "images/honey-almond-coffee-cake-01.jpg"
     alt: "Honey Almond Coffee Cake"
@@ -78,20 +81,18 @@ This cake is sweetened only with honey. The cake has a perfect balance of cinnam
 
 ## Instructions
 
-### For the cake
-
-1. Adjust oven rack to middle position and preheat oven to 350F. Great a 9-inch (23 cm) cake pan  place a round parchment paper on the bottom to prevent any kind of sticking.
-2. Whisk the four, cinnamon, baking powder, baking sod and 1/4 teaspoon (1 ml) of the salt together in a large bowl.
-3. In a separate bowl, whisk sour cream, 1/4 cup (60 ml) honey, eggs, 3 tablespoons (45 ml) melted butter, vanilla, almond extract and lemon zest until smooth.
-4. Whisk or stir in the sour cream mixture into the dry ingredients until the mixture is just combined.  The mixture will be very thick. Scrape the batter into the prepared pan and smooth the top. Set aside.
-
-### For the topping
-
-1. Bring the remaining 1/4 teaspoon (1 ml) salt, remaining 1/4 cup (60 ml) honey and remaining 4 tablespoons (60 ml) of butter to a simmer in a small saucepan over medium heat and whisk to combine.
-2. Once simmering, stir in almonds to coat. Spread almond mixture evenly over the top of batter.
-3. Bake until the top is golden brown and a toothpick, inserted into the center, comes out out with a few moist crumbs attached– 22-24minutes (mine took 22 minutes), rotating the pan halfway through baking.
-4. Let the cake cool in the pan for 30 minutes.  Run a knife around the edge of the cake to loosen.  Place either a cooling rack or plat on top and gently flip over. If using parchment paper, remove it and toss away.
-5. Place a serving plateon top and gently flip again, right side up.
-6. Serve and enjoy with a cup of coffee, tea or milk.
+1. To make the cake, adjust the oven rack to the middle position and preheat the oven to 350F. Great a 9-inch (23 cm) cake pan and place a round of parchment paper on the bottom to prevent any kind of sticking.
+2. Whisk the four, cinnamon, baking powder, baking sod, and 1/4 teaspoon (1 ml) of the salt together in a large bowl.
+3. In a separate bowl, whisk the sour cream, 1/4 cup (60 ml) honey, eggs, 3 tablespoons (45 ml) melted butter, vanilla, almond extract, and lemon zest until smooth.
+4. Whisk or stir the sour cream mixture into the dry ingredients until just combined. The mixture will be very thick.
+5. Scrape the batter into the prepared pan and smooth the top. Set aside.
+6. To make the topping, bring the remaining 1/4 teaspoon (1 ml) salt, remaining 1/4 cup (60 ml) honey, and remaining 4 tablespoons (60 ml) of butter to a simmer in a small saucepan over medium heat, whisking to combine.
+7. Once simmering, stir in the almonds to coat.
+8. Spread the almond mixture evenly over the top of the batter.
+9. Bake until the top is golden brown and a toothpick inserted into the center comes out with a few moist crumbs attached– 22-24minutes (mine took 22 minutes), rotating the pan halfway through baking.
+10. Let the cake cool in the pan for 30 minutes. Run a knife around the edge of the cake to loosen.
+11. Place either a cooling rack or plate on top and gently flip over. If using parchment paper, remove it and toss away.
+12. Place a serving plateon top and gently flip again, right side up.
+13. Serve and enjoy with a cup of coffee, tea, or milk.
 
 ![Honey Almond Coffee Cake](images/honey-almond-coffee-cake-01.jpg)

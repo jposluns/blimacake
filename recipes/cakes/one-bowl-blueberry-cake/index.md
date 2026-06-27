@@ -22,7 +22,8 @@ ingredients:
   - "1 teaspoon (5 ml) vanilla"
   - "2 cups (480 ml) fresh blueberries"
 steps:
-  - "Mix all ingredients, excellept Blueberries together in a bowl until smooth, carefully add berries. Pour into a greased 9x9 pan bake at 350 deg (175°C) for 1 hour."
+  - "Mix all the ingredients excellept the blueberries together in a bowl until smooth, then carefully add the berries."
+  - "Pour into a greased 9x9 pan and bake at 350 deg (175°C) for 1 hour."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source typo 'excellept' (for 'except') preserved verbatim. No image in source."
 license: "CC-BY-4.0"
@@ -51,4 +52,5 @@ verification:
 
 ## Method
 
-1. Mix all ingredients, excellept Blueberries together in a bowl until smooth, carefully add berries. Pour into a greased 9x9 pan bake at 350 deg (175°C) for 1 hour.
+1. Mix all the ingredients excellept the blueberries together in a bowl until smooth, then carefully add the berries.
+2. Pour into a greased 9x9 pan and bake at 350 deg (175°C) for 1 hour.

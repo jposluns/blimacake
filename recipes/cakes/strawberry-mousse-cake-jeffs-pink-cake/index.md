@@ -19,10 +19,10 @@ ingredients:
   - "1 pint (470 ml) whipping cream"
   - "1 large angel food cake ( store bought)"
 steps:
-  - "Dissolve jello in water. Add partially-thawed berries, and dissolve completely."
-  - "In a small mixing bowl, beat whipping cream. Add to jello mixture. Break up cakes into pieces."
-  - "Place a layer of cake in the bottom of a 10 inch (25 cm) spring form pan. Cover with 1/3 of the jello mixture, repeat twice more, ending with jello mixture."
-  - "Important- Refridgerate Overnight"
+  - "Dissolve the jello in the water. Add the partially-thawed berries and dissolve completely."
+  - "In a small mixing bowl, beat the whipping cream. Add it to the jello mixture. Break up the cakes into pieces."
+  - "Place a layer of cake in the bottom of a 10 inch (25 cm) spring form pan. Cover with 1/3 of the jello mixture, then repeat twice more, ending with the jello mixture."
+  - "Important: Refridgerate overnight."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The author's closing remarks are preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -48,10 +48,10 @@ verification:
 
 ## Method
 
-1. Dissolve jello in water. Add partially-thawed berries, and dissolve completely.
-2. In a small mixing bowl, beat whipping cream. Add to jello mixture. Break up cakes into pieces.
-3. Place a layer of cake in the bottom of a 10 inch (25 cm) spring form pan. Cover with 1/3 of the jello mixture, repeat twice more, ending with jello mixture.
-4. Important- Refridgerate Overnight
+1. Dissolve the jello in the water. Add the partially-thawed berries and dissolve completely.
+2. In a small mixing bowl, beat the whipping cream. Add it to the jello mixture. Break up the cakes into pieces.
+3. Place a layer of cake in the bottom of a 10 inch (25 cm) spring form pan. Cover with 1/3 of the jello mixture, then repeat twice more, ending with the jello mixture.
+4. Important: Refridgerate overnight.
 
 Easy and Delicious.
 

@@ -27,10 +27,10 @@ ingredients:
   - "1/3 cup (80 ml) concentrated orange juice"
   - "1/3 cup (80 ml) sugar"
 steps:
-  - "beat eggs in a stand up mixer for a few minutes add sugar, oil and plain yogurt, beat well, add flour, baking powder and baking soda, add orange rind."
-  - "Spoon 1/3 of the batter in a  bundt pan that is sprayed with Pam, alternated with the cinnamon mixture, marble gently with a knife."
-  - "bake at 325 for 50 minutes"
-  - "brush on glaze while warm."
+  - "Beat the eggs in a stand-up mixer for a few minutes. Add the sugar, oil, and plain yogurt and beat well. Add the flour, baking powder, and baking soda, then add the orange rind."
+  - "Spoon 1/3 of the batter into a bundt pan that is sprayed with Pam, alternating with the cinnamon mixture, and marble gently with a knife."
+  - "Bake at 325 for 50 minutes."
+  - "Brush on the glaze while warm."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (cake; filling; glaze). The author notes 'My mom has been making this cake for years.' IMAGE UNAVAILABLE: both source Flickr photos (10518944454, 10518940044) are gone upstream (404), so no image is archived; one can be added later."
 license: "CC-BY-4.0"
@@ -76,9 +76,9 @@ My mom has been making this cake for years.
 
 ## Method
 
-1. beat eggs in a stand up mixer for a few minutes add sugar, oil and plain yogurt, beat well, add flour, baking powder and baking soda, add orange rind.
-2. Spoon 1/3 of the batter in a  bundt pan that is sprayed with Pam, alternated with the cinnamon mixture, marble gently with a knife.
-3. bake at 325 for 50 minutes
-4. brush on glaze while warm.
+1. Beat the eggs in a stand-up mixer for a few minutes. Add the sugar, oil, and plain yogurt and beat well. Add the flour, baking powder, and baking soda, then add the orange rind.
+2. Spoon 1/3 of the batter into a bundt pan that is sprayed with Pam, alternating with the cinnamon mixture, and marble gently with a knife.
+3. Bake at 325 for 50 minutes.
+4. Brush on the glaze while warm.
 
 enjoy!

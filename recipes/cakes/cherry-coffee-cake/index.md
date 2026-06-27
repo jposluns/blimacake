@@ -29,9 +29,11 @@ ingredients:
   - "1 teaspoon (5 ml) ground cinnamon"
   - "3 tablespoons (45 ml) Butter"
 steps:
-  - "Heat oven to 325°F (165°C). Combine 1 cup (240 ml) sugar and 1/2 cup (120 ml) butter in large mixer bowl . Beat at medium speed until creamy (1 to 2 minutes). Add sour cream, eggs and vanilla. Continue beating until well mixed. Reduce speed to low; add 2 cups (480 ml) flour, baking powder, baking soda and salt. Beat until well mixed (1 to 2 minutes)."
-  - "Spread half of batter into greased and floured 13x9-inch (33x23 cm) baking pan. Spoon cherry pie filling over batter. Spoon remaining batter over pie filling; spread carefully."
-  - "Stir together 1/4 cup (60 ml) flour, 1/4 cup (60 ml) sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons (45 ml) butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown."
+  - "Heat the oven to 325°F (165°C). Combine 1 cup (240 ml) sugar and 1/2 cup (120 ml) butter in a large mixer bowl. Beat at medium speed until creamy (1 to 2 minutes)."
+  - "Add the sour cream, eggs, and vanilla. Continue beating until well mixed. Reduce the speed to low; add 2 cups (480 ml) flour, the baking powder, baking soda, and salt. Beat until well mixed (1 to 2 minutes)."
+  - "Spread half of the batter into a greased and floured 13x9-inch (33x23 cm) baking pan. Spoon the cherry pie filling over the batter. Spoon the remaining batter over the pie filling; spread carefully."
+  - "To make the topping, stir together 1/4 cup (60 ml) flour, 1/4 cup (60 ml) sugar, the pecans, and the cinnamon in a medium bowl. Cut in 3 tablespoons (45 ml) butter until the mixture resembles coarse crumbs. Sprinkle over the batter."
+  - "Bake for 45 to 50 minutes, until a toothpick inserted in the center comes out clean and the topping is dark golden brown."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Coffee Cake; Topping). WXR mojibake '325Â°F' decoded to '325°F'. The pie-filling substitution footnote is preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -76,8 +78,10 @@ Prep: 30 min Baking 45 min
 
 ## Method
 
-1. Heat oven to 325°F (165°C). Combine 1 cup (240 ml) sugar and 1/2 cup (120 ml) butter in large mixer bowl . Beat at medium speed until creamy (1 to 2 minutes). Add sour cream, eggs and vanilla. Continue beating until well mixed. Reduce speed to low; add 2 cups (480 ml) flour, baking powder, baking soda and salt. Beat until well mixed (1 to 2 minutes).
-2. Spread half of batter into greased and floured 13x9-inch (33x23 cm) baking pan. Spoon cherry pie filling over batter. Spoon remaining batter over pie filling; spread carefully.
-3. Stir together 1/4 cup (60 ml) flour, 1/4 cup (60 ml) sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons (45 ml) butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown.
+1. Heat the oven to 325°F (165°C). Combine 1 cup (240 ml) sugar and 1/2 cup (120 ml) butter in a large mixer bowl. Beat at medium speed until creamy (1 to 2 minutes).
+2. Add the sour cream, eggs, and vanilla. Continue beating until well mixed. Reduce the speed to low; add 2 cups (480 ml) flour, the baking powder, baking soda, and salt. Beat until well mixed (1 to 2 minutes).
+3. Spread half of the batter into a greased and floured 13x9-inch (33x23 cm) baking pan. Spoon the cherry pie filling over the batter. Spoon the remaining batter over the pie filling; spread carefully.
+4. To make the topping, stir together 1/4 cup (60 ml) flour, 1/4 cup (60 ml) sugar, the pecans, and the cinnamon in a medium bowl. Cut in 3 tablespoons (45 ml) butter until the mixture resembles coarse crumbs. Sprinkle over the batter.
+5. Bake for 45 to 50 minutes, until a toothpick inserted in the center comes out clean and the topping is dark golden brown.
 
 \*Substitute 1 (21-ounce) can your favorite flavor pie filling

@@ -27,9 +27,15 @@ ingredients:
   - "Sifted confectioners’ sugar, for dusting"
 steps:
   - "Preheat the oven to 350 degrees F (175°C). Grease and flour a 9-inch (23 cm) round springform pan, shaking out any excess flour."
-  - "Place the butter and granulated sugar in the bowl of an electric mixer fitted with the paddle attachment and beat on medium speed for 3 minutes, until light and fluffy, scraping down the sides of the bowl as needed. With the mixer on low, add the eggs one at time, mixing until combined. Add the ricotta, sour cream, vanilla, and lemon zest and mix well. (The batter will look curdled.)"
-  - "In a small bowl, stir together the flour, baking powder, and 1 teaspoon (5 ml) salt. With the mixer on low, slowly add the dry ingredients to the batter, mixing just until incorporated. With a rubber spatula, fold 8 ounces (225 g) of the blueberries into the batter. Transfer the batter to the prepared springform pan and smooth the top. Scatter the remaining 4 ounces (115 g) of blueberries on the cake, pressing them lightly."
-  - "Bake for 45 to 55 minutes, until a toothpick inserted in the center comes out clean. Transfer to a wire rack and allow to cool for 15 minutes. When ready to serve, remove the sides of the pan and lightly dust the top with the confectioners’ sugar. Serve warm or at room temperature."
+  - "Place the butter and granulated sugar in the bowl of an electric mixer fitted with the paddle attachment. Beat on medium speed for 3 minutes, until light and fluffy, scraping down the sides of the bowl as needed."
+  - "With the mixer on low, add the eggs one at a time, mixing until combined."
+  - "Add the ricotta, sour cream, vanilla, and lemon zest and mix well. The batter will look curdled."
+  - "In a small bowl, stir together the flour, baking powder, and 1 teaspoon (5 ml) salt."
+  - "With the mixer on low, slowly add the dry ingredients to the batter, mixing just until incorporated."
+  - "With a rubber spatula, fold 8 ounces (225 g) of the blueberries into the batter."
+  - "Transfer the batter to the prepared springform pan and smooth the top. Scatter the remaining 4 ounces (115 g) of blueberries over the cake, pressing them in lightly."
+  - "Bake for 45 to 55 minutes, until a toothpick inserted in the center comes out clean. Transfer to a wire rack and let cool for 15 minutes."
+  - "When ready to serve, remove the sides of the pan and lightly dust the top with the confectioners’ sugar. Serve warm or at room temperature."
 images:
   - file: "images/blueberry-ricotta-breakfast-cake-01.jpg"
     alt: "Blueberry Ricotta Breakfast Cake"
@@ -71,6 +77,12 @@ Everyone who makes this cake can’t believe how easy it is! The ricotta and sou
 ## Method
 
 1. Preheat the oven to 350 degrees F (175°C). Grease and flour a 9-inch (23 cm) round springform pan, shaking out any excess flour.
-2. Place the butter and granulated sugar in the bowl of an electric mixer fitted with the paddle attachment and beat on medium speed for 3 minutes, until light and fluffy, scraping down the sides of the bowl as needed. With the mixer on low, add the eggs one at time, mixing until combined. Add the ricotta, sour cream, vanilla, and lemon zest and mix well. (The batter will look curdled.)
-3. In a small bowl, stir together the flour, baking powder, and 1 teaspoon (5 ml) salt. With the mixer on low, slowly add the dry ingredients to the batter, mixing just until incorporated. With a rubber spatula, fold 8 ounces (225 g) of the blueberries into the batter. Transfer the batter to the prepared springform pan and smooth the top. Scatter the remaining 4 ounces (115 g) of blueberries on the cake, pressing them lightly.
-4. Bake for 45 to 55 minutes, until a toothpick inserted in the center comes out clean. Transfer to a wire rack and allow to cool for 15 minutes. When ready to serve, remove the sides of the pan and lightly dust the top with the confectioners’ sugar. Serve warm or at room temperature.
+2. Place the butter and granulated sugar in the bowl of an electric mixer fitted with the paddle attachment. Beat on medium speed for 3 minutes, until light and fluffy, scraping down the sides of the bowl as needed.
+3. With the mixer on low, add the eggs one at a time, mixing until combined.
+4. Add the ricotta, sour cream, vanilla, and lemon zest and mix well. The batter will look curdled.
+5. In a small bowl, stir together the flour, baking powder, and 1 teaspoon (5 ml) salt.
+6. With the mixer on low, slowly add the dry ingredients to the batter, mixing just until incorporated.
+7. With a rubber spatula, fold 8 ounces (225 g) of the blueberries into the batter.
+8. Transfer the batter to the prepared springform pan and smooth the top. Scatter the remaining 4 ounces (115 g) of blueberries over the cake, pressing them in lightly.
+9. Bake for 45 to 55 minutes, until a toothpick inserted in the center comes out clean. Transfer to a wire rack and let cool for 15 minutes.
+10. When ready to serve, remove the sides of the pan and lightly dust the top with the confectioners’ sugar. Serve warm or at room temperature.

@@ -27,23 +27,22 @@ ingredients:
   - "2 large eggs, room temperature"
   - "4 cups (960 ml) fresh blueberries, picked over"
 steps:
-  - "For the streusel:."
-  - "In standing mixer fitted with flat beater, combine flour, sugars, and salt on low speed until well combined and no large brown sugar lumps remain, about 45 seconds."
-  - "Add butter and mix on low until mixture resembles wet sand and no large butter pieces remain, about 2 1/2 minutes."
-  - "Transfer streusel to small bowl and set aside."
-  - "For the cake:."
-  - "Adjust oven rack to lower-middle position; heat oven to 350 degrees (175°C). Spray Pam into a 9-inch (23 cm) round springform cake pan."
-  - "Whisk flour and baking powder in small bowl to combine; set aside."
-  - "In standing mixer fitted with flat beater, cream butter, sugar, salt, and lemon zest at medium-high speed until light and fluffy, about 3 minutes; using rubber spatula, scrape down bowl."
-  - "Beat in vanilla until combined, about 30 seconds."
-  - "With mixer running at medium speed, add eggs one at a time; beat until partially incorporated, then scrape down bowl and continue to beat until fully incorporated (mixture will appear broken). With mixer running on low speed, gradually add flour mixture; beat until flour is almost fully incorporated, about 20 seconds."
-  - "Disengage bowl from mixer; stir batter with rubber spatula, scraping bottom and sides of bowl, until no flour pockets remain and batter is homogenous; batter will be very heavy and thick."
-  - "Using rubber spatula, gently fold in blueberries until evenly distributed."
-  - "Transfer batter to prepared pan; with rubber spatula, using a pushing motion, spread batter evenly to pan edges and smooth surface."
-  - "Sprinkle streusel evenly over batter."
-  - "Bake until deep golden brown and toothpick or wooden skewer inserted into center of cake comes out clean, about 55 minutes."
-  - "Cool on wire rack 15 to 20 minutes (cake will fall slightly as it cools)."
-  - "cool until just warm or to room temperature, at least 1 hour. Cut into wedges and serve"
+  - "To make the streusel, combine the flour, sugars, and salt in a standing mixer fitted with the flat beater on low speed until well combined and no large brown sugar lumps remain, about 45 seconds."
+  - "Add the butter and mix on low until the mixture resembles wet sand and no large butter pieces remain, about 2 1/2 minutes."
+  - "Transfer the streusel to a small bowl and set aside."
+  - "To make the cake, adjust the oven rack to the lower-middle position and heat the oven to 350 degrees (175°C). Spray Pam into a 9-inch (23 cm) round springform cake pan."
+  - "Whisk the flour and baking powder in a small bowl to combine, then set aside."
+  - "In a standing mixer fitted with the flat beater, cream the butter, sugar, salt, and lemon zest at medium-high speed until light and fluffy, about 3 minutes. Using a rubber spatula, scrape down the bowl."
+  - "Beat in the vanilla until combined, about 30 seconds."
+  - "With the mixer running at medium speed, add the eggs one at a time; beat until partially incorporated, then scrape down the bowl and continue to beat until fully incorporated (the mixture will appear broken)."
+  - "With the mixer running on low speed, gradually add the flour mixture; beat until the flour is almost fully incorporated, about 20 seconds."
+  - "Disengage the bowl from the mixer and stir the batter with a rubber spatula, scraping the bottom and sides of the bowl, until no flour pockets remain and the batter is homogenous; the batter will be very heavy and thick."
+  - "Using a rubber spatula, gently fold in the blueberries until evenly distributed."
+  - "Transfer the batter to the prepared pan; with a rubber spatula, using a pushing motion, spread the batter evenly to the pan edges and smooth the surface."
+  - "Sprinkle the streusel evenly over the batter."
+  - "Bake until deep golden brown and a toothpick or wooden skewer inserted into the center of the cake comes out clean, about 55 minutes."
+  - "Cool on a wire rack 15 to 20 minutes (the cake will fall slightly as it cools)."
+  - "Cool until just warm or to room temperature, at least 1 hour. Cut into wedges and serve."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Streusel Topping; Cake). The author's headnote and closing remarks are preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -90,22 +89,21 @@ Despite the lengthy directions it takes about 10 minutes to put together.
 
 ## Method
 
-1. For the streusel:.
-2. In standing mixer fitted with flat beater, combine flour, sugars, and salt on low speed until well combined and no large brown sugar lumps remain, about 45 seconds.
-3. Add butter and mix on low until mixture resembles wet sand and no large butter pieces remain, about 2 1/2 minutes.
-4. Transfer streusel to small bowl and set aside.
-5. For the cake:.
-6. Adjust oven rack to lower-middle position; heat oven to 350 degrees (175°C). Spray Pam into a 9-inch (23 cm) round springform cake pan.
-7. Whisk flour and baking powder in small bowl to combine; set aside.
-8. In standing mixer fitted with flat beater, cream butter, sugar, salt, and lemon zest at medium-high speed until light and fluffy, about 3 minutes; using rubber spatula, scrape down bowl.
-9. Beat in vanilla until combined, about 30 seconds.
-10. With mixer running at medium speed, add eggs one at a time; beat until partially incorporated, then scrape down bowl and continue to beat until fully incorporated (mixture will appear broken). With mixer running on low speed, gradually add flour mixture; beat until flour is almost fully incorporated, about 20 seconds.
-11. Disengage bowl from mixer; stir batter with rubber spatula, scraping bottom and sides of bowl, until no flour pockets remain and batter is homogenous; batter will be very heavy and thick.
-12. Using rubber spatula, gently fold in blueberries until evenly distributed.
-13. Transfer batter to prepared pan; with rubber spatula, using a pushing motion, spread batter evenly to pan edges and smooth surface.
-14. Sprinkle streusel evenly over batter.
-15. Bake until deep golden brown and toothpick or wooden skewer inserted into center of cake comes out clean, about 55 minutes.
-16. Cool on wire rack 15 to 20 minutes (cake will fall slightly as it cools).
-17. cool until just warm or to room temperature, at least 1 hour. Cut into wedges and serve
+1. To make the streusel, combine the flour, sugars, and salt in a standing mixer fitted with the flat beater on low speed until well combined and no large brown sugar lumps remain, about 45 seconds.
+2. Add the butter and mix on low until the mixture resembles wet sand and no large butter pieces remain, about 2 1/2 minutes.
+3. Transfer the streusel to a small bowl and set aside.
+4. To make the cake, adjust the oven rack to the lower-middle position and heat the oven to 350 degrees (175°C). Spray Pam into a 9-inch (23 cm) round springform cake pan.
+5. Whisk the flour and baking powder in a small bowl to combine, then set aside.
+6. In a standing mixer fitted with the flat beater, cream the butter, sugar, salt, and lemon zest at medium-high speed until light and fluffy, about 3 minutes. Using a rubber spatula, scrape down the bowl.
+7. Beat in the vanilla until combined, about 30 seconds.
+8. With the mixer running at medium speed, add the eggs one at a time; beat until partially incorporated, then scrape down the bowl and continue to beat until fully incorporated (the mixture will appear broken).
+9. With the mixer running on low speed, gradually add the flour mixture; beat until the flour is almost fully incorporated, about 20 seconds.
+10. Disengage the bowl from the mixer and stir the batter with a rubber spatula, scraping the bottom and sides of the bowl, until no flour pockets remain and the batter is homogenous; the batter will be very heavy and thick.
+11. Using a rubber spatula, gently fold in the blueberries until evenly distributed.
+12. Transfer the batter to the prepared pan; with a rubber spatula, using a pushing motion, spread the batter evenly to the pan edges and smooth the surface.
+13. Sprinkle the streusel evenly over the batter.
+14. Bake until deep golden brown and a toothpick or wooden skewer inserted into the center of the cake comes out clean, about 55 minutes.
+15. Cool on a wire rack 15 to 20 minutes (the cake will fall slightly as it cools).
+16. Cool until just warm or to room temperature, at least 1 hour. Cut into wedges and serve.
 
 with this much fruit in the cake … I have to wonder and assume this is a healthy cake. With so much fruit, how can it be bad for you?

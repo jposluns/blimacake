@@ -19,8 +19,10 @@ ingredients:
   - "36 Kit Kat candy bar sticks (13.5 ounces (140 g) of Kit Kats)"
   - "1 12-ounce (340 g) bag M&M's"
 steps:
-  - "Follow directions on the box"
-  - "Frost a layer cake just as you would normally do- first one layer, then add the second and frost all the way around. Then stick Kit Kat's all the way around the cake- they will just stick to the frosting. Then pour M&M's on top. That's it!"
+  - "Prepare the cake by following the directions on the box."
+  - "Frost a layer cake just as you normally would: frost the first layer, add the second, and frost all the way around."
+  - "Stick Kit Kats all the way around the cake; they will adhere to the frosting."
+  - "Pour M&M's on top. That's it!"
 images:
   - file: "images/kit-kat-cake-01.jpg"
     alt: "Kit Kat Cake"
@@ -60,7 +62,9 @@ It’s really very simple to make. You’ll just need your favourite layer cake 
 
 ## Instructions
 
-1. Prepare the cake: Follow directions on the box
-2. Frost a layer cake just as you would normally do- first one layer, then add the second and frost all the way around. Then stick Kit Kat's all the way around the cake- they will just stick to the frosting. Then pour M&M's on top. That's it!
+1. Prepare the cake by following the directions on the box.
+2. Frost a layer cake just as you normally would: frost the first layer, add the second, and frost all the way around.
+3. Stick Kit Kats all the way around the cake; they will adhere to the frosting.
+4. Pour M&M's on top. That's it!
 
 ![Kit Kat Cake](images/kit-kat-cake-01.jpg)

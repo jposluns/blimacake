@@ -25,10 +25,11 @@ ingredients:
   - "1/4 cup (60 ml) fresh orange juice"
   - "1/4 cup (60 ml) Grand Marnier"
 steps:
-  - "Heat the oven to 350° F (175°C). Oil, butter, or spray a 9-inch (23 cm) cake pan that is at least 2 inches (5 cm) deep with cooking spray and line the bottom with parchment paper."
-  - "In a bowl, whisk the flour, sugar, salt, baking soda and powder. In another bowl, whisk the olive oil, milk, eggs, orange zest and juice and Grand Marnier. Add the dry ingredients; whisk until just combined."
+  - "Heat the oven to 350° F (175°C). Oil, butter, or spray a 9-inch (23 cm) cake pan that is at least 2 inches (5 cm) deep with cooking spray, and line the bottom with parchment paper."
+  - "In a bowl, whisk the flour, sugar, salt, baking soda, and powder. In another bowl, whisk the olive oil, milk, eggs, orange zest and juice, and Grand Marnier."
+  - "Add the dry ingredients and whisk until just combined."
   - "Pour the batter into the prepared pan and bake for 1 hour, until the top is golden and a cake tester comes out clean. Transfer the cake to a rack and let cool for 30 minutes."
-  - "Run a knife around the edge of the pan, invert the cake onto the rack and let cool completely, 2 hours"
+  - "Run a knife around the edge of the pan, invert the cake onto the rack, and let cool completely, 2 hours."
 images:
   - file: "images/olive-oil-cake-2-01.jpg"
     alt: "IMG_4516"
@@ -73,9 +74,10 @@ Makes a 9-inch round cake
 
 ## Method
 
-1. Heat the oven to 350° F (175°C). Oil, butter, or spray a 9-inch (23 cm) cake pan that is at least 2 inches (5 cm) deep with cooking spray and line the bottom with parchment paper.
-2. In a bowl, whisk the flour, sugar, salt, baking soda and powder. In another bowl, whisk the olive oil, milk, eggs, orange zest and juice and Grand Marnier. Add the dry ingredients; whisk until just combined.
-3. Pour the batter into the prepared pan and bake for 1 hour, until the top is golden and a cake tester comes out clean. Transfer the cake to a rack and let cool for 30 minutes.
-4. Run a knife around the edge of the pan, invert the cake onto the rack and let cool completely, 2 hours
+1. Heat the oven to 350° F (175°C). Oil, butter, or spray a 9-inch (23 cm) cake pan that is at least 2 inches (5 cm) deep with cooking spray, and line the bottom with parchment paper.
+2. In a bowl, whisk the flour, sugar, salt, baking soda, and powder. In another bowl, whisk the olive oil, milk, eggs, orange zest and juice, and Grand Marnier.
+3. Add the dry ingredients and whisk until just combined.
+4. Pour the batter into the prepared pan and bake for 1 hour, until the top is golden and a cake tester comes out clean. Transfer the cake to a rack and let cool for 30 minutes.
+5. Run a knife around the edge of the pan, invert the cake onto the rack, and let cool completely, 2 hours.
 
 ![IMG_4516](images/olive-oil-cake-2-01.jpg)

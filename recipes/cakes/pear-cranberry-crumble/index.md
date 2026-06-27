@@ -28,11 +28,12 @@ ingredients:
   - "Pinch of kosher salt"
   - "2 tablespoons (30 ml) all-purpose flour"
 steps:
-  - "In a stand mixer using the paddle attachment, combine the flour, oatmeal, brown sugar, and salt. Add the cold butter and mix on low speed until the topping just begins to come together and resembles large bits of chunky dough. (Do not mix so long that it comes together completely.)"
+  - "To make the crumble topping, combine the flour, oatmeal, brown sugar, and salt in a stand mixer using the paddle attachment. Add the cold butter and mix on low speed until the topping just begins to come together and resembles large bits of chunky dough. (Do not mix so long that it comes together completely.)"
   - "Transfer the topping to a shallow container, breaking it up a bit. Cover and refrigerate for at least 2 hours."
-  - "Heat the oven to 350°F (175°C)"
-  - "Combine the pears, cranberries, lemon juice, vanilla, cinnamon, nutmeg, sugar, salt, and flour. Toss the ingredients lightly to coat evenly and pour into a 1 1/2 quart (1.42 L) baking dish. Top with the crumble topping, breaking up any large clumps with your fingers and spreading it evenly. At this point, there may be areas that aren't completely covered with topping, but don't worry because it will spread a bit as it bakes."
-  - "Bake until the topping begins to brown and the filling is bubbling, about 40 minutes. Remove the crumble from the oven and let it cool somewhat before serving"
+  - "To make the filling, heat the oven to 350°F (175°C)."
+  - "Combine the pears, cranberries, lemon juice, vanilla, cinnamon, nutmeg, sugar, salt, and flour. Toss the ingredients lightly to coat evenly, then pour into a 1 1/2 quart (1.42 L) baking dish."
+  - "Top with the crumble topping, breaking up any large clumps with your fingers and spreading it evenly. At this point, there may be areas that aren't completely covered with topping, but don't worry, because it will spread a bit as it bakes."
+  - "Bake until the topping begins to brown and the filling is bubbling, about 40 minutes. Remove the crumble from the oven and let it cool somewhat before serving."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (crumble topping; filling) and quantity/unit lines that were split in the source were rejoined. CURATION (ADR 0002): the filling step uses nutmeg ('…cinnamon, nutmeg, sugar…') but the ingredient list omitted it; added '1/4 teaspoon ground nutmeg' from the Leite's Culinaria original this recipe follows (which lists '1/4 teaspoon nutmeg', in the order cinnamon, nutmeg, sugar). See the in-page Source reference. WXR mojibake '350Â°F' decoded. No image in source."
 license: "CC-BY-4.0"
@@ -78,16 +79,12 @@ You could also make the crumble in individual ramekins; just check on it sooner,
 
 ## Method
 
-### Make the crumble topping
-
-1. In a stand mixer using the paddle attachment, combine the flour, oatmeal, brown sugar, and salt. Add the cold butter and mix on low speed until the topping just begins to come together and resembles large bits of chunky dough. (Do not mix so long that it comes together completely.)
+1. To make the crumble topping, combine the flour, oatmeal, brown sugar, and salt in a stand mixer using the paddle attachment. Add the cold butter and mix on low speed until the topping just begins to come together and resembles large bits of chunky dough. (Do not mix so long that it comes together completely.)
 2. Transfer the topping to a shallow container, breaking it up a bit. Cover and refrigerate for at least 2 hours.
-
-### Make the filling
-
-1. Heat the oven to 350°F (175°C)
-2. Combine the pears, cranberries, lemon juice, vanilla, cinnamon, nutmeg, sugar, salt, and flour. Toss the ingredients lightly to coat evenly and pour into a 1 1/2 quart (1.42 L) baking dish. Top with the crumble topping, breaking up any large clumps with your fingers and spreading it evenly. At this point, there may be areas that aren't completely covered with topping, but don't worry because it will spread a bit as it bakes.
-3. Bake until the topping begins to brown and the filling is bubbling, about 40 minutes. Remove the crumble from the oven and let it cool somewhat before serving
+3. To make the filling, heat the oven to 350°F (175°C).
+4. Combine the pears, cranberries, lemon juice, vanilla, cinnamon, nutmeg, sugar, salt, and flour. Toss the ingredients lightly to coat evenly, then pour into a 1 1/2 quart (1.42 L) baking dish.
+5. Top with the crumble topping, breaking up any large clumps with your fingers and spreading it evenly. At this point, there may be areas that aren't completely covered with topping, but don't worry, because it will spread a bit as it bakes.
+6. Bake until the topping begins to brown and the filling is bubbling, about 40 minutes. Remove the crumble from the oven and let it cool somewhat before serving.
 
 <!-- source-reference -->
 ## Source reference

@@ -27,7 +27,13 @@ ingredients:
   - "2 teaspoons (10 ml) cinnamon"
   - "powdered sugar"
 steps:
-  - "Preheat oven to 350° (175°C). Beat eggs well; add 2 cups (480 ml) sugar and the oil, beating until well blended. Combine flour, salt, and baking powder; beat into egg and oil mixture alternating with orange juice. Blend in the vanilla extract. In a separate bowl, toss the sliced peaches (and pecans, if using) with 1/4 cup (60 ml) sugar and the cinnamon. Pour about one-third of the batter into a greased, and floured bundt pan. Layer one-half peach mixture over it. Cover with another one-third of batter and the remaining peach mixture. Spread remaining batter over the last layer. Bake at 350° for 60-70 minutes, or until a wooden pick or cake tester inserted in center comes out clean. Cool cake 10 minutes in pan; turn out onto a wire rack. Sprinkle with powdered sugar"
+  - "Preheat the oven to 350° (175°C)."
+  - "Beat the eggs well, then add 2 cups (480 ml) sugar and the oil, beating until well blended."
+  - "Combine the flour, salt, and baking powder, then beat into the egg and oil mixture, alternating with the orange juice. Blend in the vanilla extract."
+  - "In a separate bowl, toss the sliced peaches (and pecans, if using) with 1/4 cup (60 ml) sugar and the cinnamon."
+  - "Pour about one-third of the batter into a greased and floured bundt pan. Layer one-half of the peach mixture over it. Cover with another one-third of the batter and the remaining peach mixture. Spread the remaining batter over the last layer."
+  - "Bake at 350° for 60-70 minutes, or until a wooden pick or cake tester inserted in the center comes out clean."
+  - "Cool the cake 10 minutes in the pan, then turn out onto a wire rack. Sprinkle with powdered sugar."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The WXR stored bullets and degree signs as mojibake (Â·, Â°); decoded to the intended characters. No image in source."
 license: "CC-BY-4.0"
@@ -61,4 +67,10 @@ verification:
 
 ## Preparation
 
-1. Preheat oven to 350° (175°C). Beat eggs well; add 2 cups (480 ml) sugar and the oil, beating until well blended. Combine flour, salt, and baking powder; beat into egg and oil mixture alternating with orange juice. Blend in the vanilla extract. In a separate bowl, toss the sliced peaches (and pecans, if using) with 1/4 cup (60 ml) sugar and the cinnamon. Pour about one-third of the batter into a greased, and floured bundt pan. Layer one-half peach mixture over it. Cover with another one-third of batter and the remaining peach mixture. Spread remaining batter over the last layer. Bake at 350° for 60-70 minutes, or until a wooden pick or cake tester inserted in center comes out clean. Cool cake 10 minutes in pan; turn out onto a wire rack. Sprinkle with powdered sugar
+1. Preheat the oven to 350° (175°C).
+2. Beat the eggs well, then add 2 cups (480 ml) sugar and the oil, beating until well blended.
+3. Combine the flour, salt, and baking powder, then beat into the egg and oil mixture, alternating with the orange juice. Blend in the vanilla extract.
+4. In a separate bowl, toss the sliced peaches (and pecans, if using) with 1/4 cup (60 ml) sugar and the cinnamon.
+5. Pour about one-third of the batter into a greased and floured bundt pan. Layer one-half of the peach mixture over it. Cover with another one-third of the batter and the remaining peach mixture. Spread the remaining batter over the last layer.
+6. Bake at 350° for 60-70 minutes, or until a wooden pick or cake tester inserted in the center comes out clean.
+7. Cool the cake 10 minutes in the pan, then turn out onto a wire rack. Sprinkle with powdered sugar.

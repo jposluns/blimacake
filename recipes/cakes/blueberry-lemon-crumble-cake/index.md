@@ -35,11 +35,15 @@ ingredients:
   - "1/2 vanilla bean, seeded"
   - "2 teaspoons (10 ml) lemon juice"
 steps:
-  - "For cake: Preheat oven to 350 degrees F (175°C). Grease and flour a 10-inch (25 cm) tube pan. Cream butter and sugar in large mixing bowl until light and fluffy. Add eggs, one at a time, beating well after each addition. Add the vanilla extract and lemon juice. Beat very well."
-  - "Combine the flour, baking soda, baking powder and salt in a separate bowl. Alternately add the dry ingredients and the sour cream into the butter mixture. *Begin and end with the dry ingredients. Mix well. Gently fold in the blueberries."
-  - "For Streusel: Combine sugars, flour and cinnamon in a bowl. Cut in chilled butter with a pastry blender until mixture resembles coarse crumbs. You can also use an electric mixer with a paddle attachment. *You will have some extra streusel--keep in freezer for quick fruit tart another day!*"
-  - "Assemble and Bake: Spread half of the batter into the prepared pan. Sprinkle with a layer of the streusel. Top with remaining batter, then top with another layer of streusel. Bake for approximately 55 minutes. Cake will be done when golden brown, sides of cake pull away slightly from edge of pan and toothpick inserted in center comes out clean. Remove pan from oven and cool on a rack for 45 minutes. Unmold onto rack streusel side down and allow to cool completely. Then invert, streusel side up onto a cake plate. Serve dusted with confectioners sugar or with blueberry sauce."
-  - "Sauce: In a saucepan over medium low heat add blueberries, sugar mixed with cornstarch, vanilla bean seeds and lemon juice. Heat to a boil, stirring occasionally. Cool completely. Serve with cake, over ice cream"
+  - "To make the cake, preheat the oven to 350 degrees F (175°C). Grease and flour a 10-inch (25 cm) tube pan."
+  - "Cream the butter and sugar in a large mixing bowl until light and fluffy. Add the eggs, one at a time, beating well after each addition. Add the vanilla extract and lemon juice. Beat very well."
+  - "Combine the flour, baking soda, baking powder, and salt in a separate bowl. Alternately add the dry ingredients and the sour cream into the butter mixture. *Begin and end with the dry ingredients. Mix well."
+  - "Gently fold in the blueberries."
+  - "To make the streusel, combine the sugars, flour, and cinnamon in a bowl. Cut in the chilled butter with a pastry blender until the mixture resembles coarse crumbs. You can also use an electric mixer with a paddle attachment. *You will have some extra streusel--keep in freezer for quick fruit tart another day!*"
+  - "To assemble and bake, spread half of the batter into the prepared pan. Sprinkle with a layer of the streusel. Top with the remaining batter, then top with another layer of streusel."
+  - "Bake for approximately 55 minutes. The cake will be done when golden brown, the sides of the cake pull away slightly from the edge of the pan, and a toothpick inserted in the center comes out clean."
+  - "Remove the pan from the oven and cool on a rack for 45 minutes. Unmold onto the rack streusel side down and allow to cool completely. Then invert, streusel side up, onto a cake plate. Serve dusted with confectioners sugar or with blueberry sauce."
+  - "To make the sauce, add the blueberries, sugar mixed with cornstarch, vanilla bean seeds, and lemon juice to a saucepan over medium low heat. Heat to a boil, stirring occasionally. Cool completely. Serve with cake, over ice cream."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (Cake; Streusel Topping; Blueberry Sauce). Source typo '2 teasoons' corrected to '2 teaspoons' in the curation phase (clear unit misspelling; ADR 0002). No image in source."
 license: "CC-BY-4.0"
@@ -93,8 +97,12 @@ verification:
 
 ## Method
 
-1. For cake: Preheat oven to 350 degrees F (175°C). Grease and flour a 10-inch (25 cm) tube pan. Cream butter and sugar in large mixing bowl until light and fluffy. Add eggs, one at a time, beating well after each addition. Add the vanilla extract and lemon juice. Beat very well.
-2. Combine the flour, baking soda, baking powder and salt in a separate bowl. Alternately add the dry ingredients and the sour cream into the butter mixture. *Begin and end with the dry ingredients. Mix well. Gently fold in the blueberries.
-3. For Streusel: Combine sugars, flour and cinnamon in a bowl. Cut in chilled butter with a pastry blender until mixture resembles coarse crumbs. You can also use an electric mixer with a paddle attachment. *You will have some extra streusel--keep in freezer for quick fruit tart another day!*
-4. Assemble and Bake: Spread half of the batter into the prepared pan. Sprinkle with a layer of the streusel. Top with remaining batter, then top with another layer of streusel. Bake for approximately 55 minutes. Cake will be done when golden brown, sides of cake pull away slightly from edge of pan and toothpick inserted in center comes out clean. Remove pan from oven and cool on a rack for 45 minutes. Unmold onto rack streusel side down and allow to cool completely. Then invert, streusel side up onto a cake plate. Serve dusted with confectioners sugar or with blueberry sauce.
-5. Sauce: In a saucepan over medium low heat add blueberries, sugar mixed with cornstarch, vanilla bean seeds and lemon juice. Heat to a boil, stirring occasionally. Cool completely. Serve with cake, over ice cream
+1. To make the cake, preheat the oven to 350 degrees F (175°C). Grease and flour a 10-inch (25 cm) tube pan.
+2. Cream the butter and sugar in a large mixing bowl until light and fluffy. Add the eggs, one at a time, beating well after each addition. Add the vanilla extract and lemon juice. Beat very well.
+3. Combine the flour, baking soda, baking powder, and salt in a separate bowl. Alternately add the dry ingredients and the sour cream into the butter mixture. *Begin and end with the dry ingredients. Mix well.
+4. Gently fold in the blueberries.
+5. To make the streusel, combine the sugars, flour, and cinnamon in a bowl. Cut in the chilled butter with a pastry blender until the mixture resembles coarse crumbs. You can also use an electric mixer with a paddle attachment. *You will have some extra streusel--keep in freezer for quick fruit tart another day!*
+6. To assemble and bake, spread half of the batter into the prepared pan. Sprinkle with a layer of the streusel. Top with the remaining batter, then top with another layer of streusel.
+7. Bake for approximately 55 minutes. The cake will be done when golden brown, the sides of the cake pull away slightly from the edge of the pan, and a toothpick inserted in the center comes out clean.
+8. Remove the pan from the oven and cool on a rack for 45 minutes. Unmold onto the rack streusel side down and allow to cool completely. Then invert, streusel side up, onto a cake plate. Serve dusted with confectioners sugar or with blueberry sauce.
+9. To make the sauce, add the blueberries, sugar mixed with cornstarch, vanilla bean seeds, and lemon juice to a saucepan over medium low heat. Heat to a boil, stirring occasionally. Cool completely. Serve with cake, over ice cream.

@@ -26,12 +26,13 @@ ingredients:
   - "1 cup (240 ml) honey"
   - "1 cup (240 ml) apple juice or cider"
 steps:
-  - "For the cake: Preheat the oven to 350 degrees (175°C). Lightly grease and flour a 10-inch (25 cm) tube pan."
+  - "To make the cake, preheat the oven to 350 degrees (175°C). Lightly grease and flour a 10-inch (25 cm) tube pan."
   - "In a medium bowl, combine the cinnamon and 1/4 cup (60 ml) of the sugar, then add the apples and toss to combine. Set aside."
-  - "In a large bowl, using an electric mixer on medium speed, combine the remaining sugar, flour, baking powder, oil, eggs, orange juice, salt and vanilla extract. Beat just until the batter is smooth. Pour an inch of the batter into the prepared pan and top it with a layer of apple slices, taking care not to let the apples touch the side of the pan; then add alternating layers of apple slices and batter, ending with the batter. You should have 4 layers of batter and 3 of apples."
+  - "In a large bowl, using an electric mixer on medium speed, combine the remaining sugar, flour, baking powder, oil, eggs, orange juice, salt, and vanilla extract. Beat just until the batter is smooth."
+  - "Pour an inch of the batter into the prepared pan and top it with a layer of apple slices, taking care not to let the apples touch the side of the pan. Then add alternating layers of apple slices and batter, ending with the batter. You should have 4 layers of batter and 3 of apples."
   - "Bake for 1 1/4 hours, or until a toothpick inserted in the cake comes out clean. Cool in the pan for 30 minutes on a wire rack, then turn the cake out onto the rack to cool thoroughly."
-  - "For the honey sauce: In a medium saucepan over medium-high heat, combine the honey and apple juice or cider and bring to a boil. Stirring constantly, continue boiling until the mixture thickens, 1 to 2 minutes. For a thicker sauce, reduce the heat to low and cook, stirring, a few minutes more, until it reaches the desired consistency."
-  - "Serve the cake with the warm honey sauce on the side or with whipped cream"
+  - "To make the honey sauce, combine the honey and apple juice or cider in a medium saucepan over medium-high heat and bring to a boil. Stirring constantly, continue boiling until the mixture thickens, 1 to 2 minutes. For a thicker sauce, reduce the heat to low and cook, stirring, a few minutes more, until it reaches the desired consistency."
+  - "Serve the cake with the warm honey sauce on the side or with whipped cream."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (For the cake; For the honey sauce). No image in source."
 license: "CC-BY-4.0"
@@ -71,9 +72,10 @@ verification:
 
 ## Directions
 
-1. For the cake: Preheat the oven to 350 degrees (175°C). Lightly grease and flour a 10-inch (25 cm) tube pan.
+1. To make the cake, preheat the oven to 350 degrees (175°C). Lightly grease and flour a 10-inch (25 cm) tube pan.
 2. In a medium bowl, combine the cinnamon and 1/4 cup (60 ml) of the sugar, then add the apples and toss to combine. Set aside.
-3. In a large bowl, using an electric mixer on medium speed, combine the remaining sugar, flour, baking powder, oil, eggs, orange juice, salt and vanilla extract. Beat just until the batter is smooth. Pour an inch of the batter into the prepared pan and top it with a layer of apple slices, taking care not to let the apples touch the side of the pan; then add alternating layers of apple slices and batter, ending with the batter. You should have 4 layers of batter and 3 of apples.
-4. Bake for 1 1/4 hours, or until a toothpick inserted in the cake comes out clean. Cool in the pan for 30 minutes on a wire rack, then turn the cake out onto the rack to cool thoroughly.
-5. For the honey sauce: In a medium saucepan over medium-high heat, combine the honey and apple juice or cider and bring to a boil. Stirring constantly, continue boiling until the mixture thickens, 1 to 2 minutes. For a thicker sauce, reduce the heat to low and cook, stirring, a few minutes more, until it reaches the desired consistency.
-6. Serve the cake with the warm honey sauce on the side or with whipped cream
+3. In a large bowl, using an electric mixer on medium speed, combine the remaining sugar, flour, baking powder, oil, eggs, orange juice, salt, and vanilla extract. Beat just until the batter is smooth.
+4. Pour an inch of the batter into the prepared pan and top it with a layer of apple slices, taking care not to let the apples touch the side of the pan. Then add alternating layers of apple slices and batter, ending with the batter. You should have 4 layers of batter and 3 of apples.
+5. Bake for 1 1/4 hours, or until a toothpick inserted in the cake comes out clean. Cool in the pan for 30 minutes on a wire rack, then turn the cake out onto the rack to cool thoroughly.
+6. To make the honey sauce, combine the honey and apple juice or cider in a medium saucepan over medium-high heat and bring to a boil. Stirring constantly, continue boiling until the mixture thickens, 1 to 2 minutes. For a thicker sauce, reduce the heat to low and cook, stirring, a few minutes more, until it reaches the desired consistency.
+7. Serve the cake with the warm honey sauce on the side or with whipped cream.

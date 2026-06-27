@@ -29,7 +29,8 @@ ingredients:
   - "Vanilla ice cream for serving (optional)"
 steps:
   - "Heat the oven to 350 degrees (175°C). Butter and flour a 9-inch (23 cm) tube pan. Sift together the flour, salt, cinnamon, and baking soda."
-  - "Beat the oil, butter, apple sauce and sugar together in a mixer  for 5 minutes. Add the eggs and beat until the mixture is creamy. Stir in the dry ingredients. Add the vanilla, apples, walnuts, and cranberries and stir until combined. ( best done by hand so not to break up the apple)"
+  - "Beat the oil, butter, apple sauce, and sugar together in a mixer for 5 minutes. Add the eggs and beat until the mixture is creamy."
+  - "Stir in the dry ingredients. Add the vanilla, apples, walnuts, and cranberries and stir until combined (best done by hand so as not to break up the apple)."
   - "Turn the batter into the prepared pan. Bake for 1 hour and 10 minutes, or until a toothpick inserted in the center comes out clean. Cool in the pan before turning out."
   - "Serve with vanilla ice cream, if desired."
 images:
@@ -71,8 +72,9 @@ verification:
 ## Method
 
 1. Heat the oven to 350 degrees (175°C). Butter and flour a 9-inch (23 cm) tube pan. Sift together the flour, salt, cinnamon, and baking soda.
-2. Beat the oil, butter, apple sauce and sugar together in a mixer  for 5 minutes. Add the eggs and beat until the mixture is creamy. Stir in the dry ingredients. Add the vanilla, apples, walnuts, and cranberries and stir until combined. ( best done by hand so not to break up the apple)
-3. Turn the batter into the prepared pan. Bake for 1 hour and 10 minutes, or until a toothpick inserted in the center comes out clean. Cool in the pan before turning out.
-4. Serve with vanilla ice cream, if desired.
+2. Beat the oil, butter, apple sauce, and sugar together in a mixer for 5 minutes. Add the eggs and beat until the mixture is creamy.
+3. Stir in the dry ingredients. Add the vanilla, apples, walnuts, and cranberries and stir until combined (best done by hand so as not to break up the apple).
+4. Turn the batter into the prepared pan. Bake for 1 hour and 10 minutes, or until a toothpick inserted in the center comes out clean. Cool in the pan before turning out.
+5. Serve with vanilla ice cream, if desired.
 
 ![apple cake and cran sauce 002](images/apple-cranberry-walnut-cake-01.jpg)

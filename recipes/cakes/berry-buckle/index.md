@@ -25,11 +25,14 @@ ingredients:
   - "4 ½ cups (1.08 L) summer berries (a mix of blueberries, raspberries, blackberries or use any one kind)"
   - "Confectioners sugar, for dusting"
 steps:
-  - "Heat oven to 375 degrees (190°C). Butter a 9-inch (23 cm) round cake pan."
-  - "In the bowl of an electric mixer, add butter, granulated sugar and brown sugar and beat until light and fluffy. Add eggs one at a time, then add lemon zest and vanilla and mix until combined."
-  - "In a separate bowl, combine flour, salt,  and baking powder, and whisk to combine. Add dry ingredients to egg mixture and mix until just combined."
-  - "Gently fold berries into the batter, then spread batter in pan and sprinkle lightly with more granulated sugar. Bake 40 to 50 minutes, or until top is golden and cake is cooked through."
-  - "Allow cake to cool, then sprinkle with confectioners sugar if using."
+  - "Heat the oven to 375 degrees (190°C). Butter a 9-inch (23 cm) round cake pan."
+  - "In the bowl of an electric mixer, beat the butter, granulated sugar, and brown sugar until light and fluffy."
+  - "Add the eggs one at a time, then add the lemon zest and vanilla and mix until combined."
+  - "In a separate bowl, whisk together the flour, salt, and baking powder."
+  - "Add the dry ingredients to the egg mixture and mix until just combined."
+  - "Gently fold the berries into the batter, then spread the batter in the pan and sprinkle lightly with more granulated sugar."
+  - "Bake 40 to 50 minutes, or until the top is golden and the cake is cooked through."
+  - "Allow the cake to cool, then sprinkle with confectioners sugar if using."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The source post contained a Flickr short link (no embedded image), so no image is archived. No image stored."
 license: "CC-BY-4.0"
@@ -63,8 +66,11 @@ Softer and more fruit-filled than a coffeecake, but with a higher percentage of 
 
 ## Preparation
 
-1. Heat oven to 375 degrees (190°C). Butter a 9-inch (23 cm) round cake pan.
-2. In the bowl of an electric mixer, add butter, granulated sugar and brown sugar and beat until light and fluffy. Add eggs one at a time, then add lemon zest and vanilla and mix until combined.
-3. In a separate bowl, combine flour, salt,  and baking powder, and whisk to combine. Add dry ingredients to egg mixture and mix until just combined.
-4. Gently fold berries into the batter, then spread batter in pan and sprinkle lightly with more granulated sugar. Bake 40 to 50 minutes, or until top is golden and cake is cooked through.
-5. Allow cake to cool, then sprinkle with confectioners sugar if using.
+1. Heat the oven to 375 degrees (190°C). Butter a 9-inch (23 cm) round cake pan.
+2. In the bowl of an electric mixer, beat the butter, granulated sugar, and brown sugar until light and fluffy.
+3. Add the eggs one at a time, then add the lemon zest and vanilla and mix until combined.
+4. In a separate bowl, whisk together the flour, salt, and baking powder.
+5. Add the dry ingredients to the egg mixture and mix until just combined.
+6. Gently fold the berries into the batter, then spread the batter in the pan and sprinkle lightly with more granulated sugar.
+7. Bake 40 to 50 minutes, or until the top is golden and the cake is cooked through.
+8. Allow the cake to cool, then sprinkle with confectioners sugar if using.

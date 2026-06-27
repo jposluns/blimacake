@@ -22,11 +22,12 @@ ingredients:
   - "3/4 cup (180 ml) Yogurt"
   - "1/2 cup (120 ml) Extra-virgin olive oil"
 steps:
-  - "Preheat oven to 300 degrees (150°C)."
-  - "Toast pistachios in the oven until crisp but not brown, about 15 minutes. When cool enough to handle, rub pistachios between your hands or towels to remove the outer skins, then grind them finely in food processor. Add the flour, soda, and salt, and process briefly."
-  - "Butter and flour a 10-inch (25 cm) springform pan. Increase oven temperature to 350 degrees (175°C)."
+  - "Preheat the oven to 300 degrees (150°C)."
+  - "Toast the pistachios in the oven until crisp but not brown, about 15 minutes. When cool enough to handle, rub the pistachios between your hands or towels to remove the outer skins, then grind them finely in a food processor. Add the flour, soda, and salt and process briefly."
+  - "Butter and flour a 10-inch (25 cm) springform pan. Increase the oven temperature to 350 degrees (175°C)."
   - "In a mixer, beat the egg yolks with 1/2 cup (120 ml) of the sugar until pale yellow and thick ribbons form. Mix in the yogurt, then the olive oil. With a spatula, fold in the reserved flour mixture."
-  - "Beat the egg whites to soft peaks, add remaining 3/4 cup (180 ml) sugar and beat to stiff peaks. Fold egg whites into the batter. Pour batter into prepared pan and bake 45 to 55 minutes, or until done. Cool on a rack, remove from pan and serve with drained yogurt, honey and chopped pistachios."
+  - "Beat the egg whites to soft peaks, add the remaining 3/4 cup (180 ml) sugar, and beat to stiff peaks. Fold the egg whites into the batter."
+  - "Pour the batter into the prepared pan and bake 45 to 55 minutes, or until done. Cool on a rack, remove from the pan, and serve with drained yogurt, honey, and chopped pistachios."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The first ingredient's quantity wrapped across lines in the source; rejoined. The author's serving suggestions and closing remark are preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -55,11 +56,12 @@ verification:
 
 ## Method
 
-1. Preheat oven to 300 degrees (150°C).
-2. Toast pistachios in the oven until crisp but not brown, about 15 minutes. When cool enough to handle, rub pistachios between your hands or towels to remove the outer skins, then grind them finely in food processor. Add the flour, soda, and salt, and process briefly.
-3. Butter and flour a 10-inch (25 cm) springform pan. Increase oven temperature to 350 degrees (175°C).
+1. Preheat the oven to 300 degrees (150°C).
+2. Toast the pistachios in the oven until crisp but not brown, about 15 minutes. When cool enough to handle, rub the pistachios between your hands or towels to remove the outer skins, then grind them finely in a food processor. Add the flour, soda, and salt and process briefly.
+3. Butter and flour a 10-inch (25 cm) springform pan. Increase the oven temperature to 350 degrees (175°C).
 4. In a mixer, beat the egg yolks with 1/2 cup (120 ml) of the sugar until pale yellow and thick ribbons form. Mix in the yogurt, then the olive oil. With a spatula, fold in the reserved flour mixture.
-5. Beat the egg whites to soft peaks, add remaining 3/4 cup (180 ml) sugar and beat to stiff peaks. Fold egg whites into the batter. Pour batter into prepared pan and bake 45 to 55 minutes, or until done. Cool on a rack, remove from pan and serve with drained yogurt, honey and chopped pistachios.
+5. Beat the egg whites to soft peaks, add the remaining 3/4 cup (180 ml) sugar, and beat to stiff peaks. Fold the egg whites into the batter.
+6. Pour the batter into the prepared pan and bake 45 to 55 minutes, or until done. Cool on a rack, remove from the pan, and serve with drained yogurt, honey, and chopped pistachios.
 
 serve with whipped cream and fruit.
 

@@ -31,12 +31,17 @@ ingredients:
   - "3/4 cup (180 ml) sweetened, shredded coconut"
   - "3/4 cup (180 ml) chopped pecans"
 steps:
-  - "Preheat oven to 350° F (175°C), with rack in the middle position. Spray an 8×8 inch (20x20 cm) baking pan with nonstick cooking spray and line the pan with two 16-inch (41 cm) pieces of foil, each of which has been folded in half lengthwise. The bottom of the pan should be covered with overlapping pieces and the foil should hang over two opposing sides of the pan. Spray the foil lightly with cooking spray."
-  - "Combine the oats with the water in a small bowl until the water is absorbed, about 5 minutes. In a medium bowl, whisk the flour, baking soda, baking powder, salt, and cinnamon together. In the bowl of a stand mixer fitted with the paddle attachment, beat the butter and sugars on medium speed until combined and the mixture has the consistency of damp sand, 2 to 4 minutes. Scrape down the bowl as needed. Add egg and vanilla and beat until combined, about 30 seconds. Add the flour mixture in two additions and beat until just incorporated, about 30 seconds. Add soaked oats and mix until combined, about 15 seconds. Give the batter a final stir with rubber spatula to be sure batter is thoroughly combined."
-  - "Transfer batter to prepared pan and lightly tap against counter 3 or 4 times to dislodge any large air bubbles; smooth surface with spatula. Bake until cake tester inserted into center comes out with few crumbs attached, 30 to 35 minutes. Let cool slightly in pan, at least 10 minutes."
-  - "While cake cools. adjust oven rack about 9 inches (23 cm) from broiler element and heat broiler."
-  - "In a medium bowl, whisk brown sugar, melted butter, and milk together; stir in coconut and pecans. Spread mixture evenly over warm cake. Broil until topping is bubbling and golden, 2 to 5 minutes."
-  - "Let cake cool for 1 hour, transfer cake to serving platter and carefully slide the foil out from under the cake. Cut cake into squares and serve."
+  - "Preheat the oven to 350° F (175°C), with a rack in the middle position. Spray an 8×8 inch (20x20 cm) baking pan with nonstick cooking spray and line the pan with two 16-inch (41 cm) pieces of foil, each folded in half lengthwise. The bottom of the pan should be covered with overlapping pieces, and the foil should hang over two opposing sides of the pan. Spray the foil lightly with cooking spray."
+  - "Combine the oats with the water in a small bowl until the water is absorbed, about 5 minutes."
+  - "In a medium bowl, whisk the flour, baking soda, baking powder, salt, and cinnamon together."
+  - "In the bowl of a stand mixer fitted with the paddle attachment, beat the butter and sugars on medium speed until combined and the mixture has the consistency of damp sand, 2 to 4 minutes, scraping down the bowl as needed."
+  - "Add the egg and vanilla and beat until combined, about 30 seconds. Add the flour mixture in two additions and beat until just incorporated, about 30 seconds."
+  - "Add the soaked oats and mix until combined, about 15 seconds. Give the batter a final stir with a rubber spatula to be sure it is thoroughly combined."
+  - "Transfer the batter to the prepared pan and lightly tap against the counter 3 or 4 times to dislodge any large air bubbles. Smooth the surface with a spatula."
+  - "Bake until a cake tester inserted into the center comes out with few crumbs attached, 30 to 35 minutes. Let cool slightly in the pan, at least 10 minutes."
+  - "While the cake cools, adjust the oven rack about 9 inches (23 cm) from the broiler element and heat the broiler."
+  - "In a medium bowl, whisk the brown sugar, melted butter, and milk together, then stir in the coconut and pecans. Spread the mixture evenly over the warm cake. Broil until the topping is bubbling and golden, 2 to 5 minutes."
+  - "Let the cake cool for 1 hour, then transfer it to a serving platter and carefully slide the foil out from under the cake. Cut the cake into squares and serve."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Cake; Broiled Icing) and a stray trailing '•' on the cinnamon line. No image in source."
 license: "CC-BY-4.0"
@@ -81,9 +86,14 @@ verification:
 
 ## Method
 
-1. Preheat oven to 350° F (175°C), with rack in the middle position. Spray an 8×8 inch (20x20 cm) baking pan with nonstick cooking spray and line the pan with two 16-inch (41 cm) pieces of foil, each of which has been folded in half lengthwise. The bottom of the pan should be covered with overlapping pieces and the foil should hang over two opposing sides of the pan. Spray the foil lightly with cooking spray.
-2. Combine the oats with the water in a small bowl until the water is absorbed, about 5 minutes. In a medium bowl, whisk the flour, baking soda, baking powder, salt, and cinnamon together. In the bowl of a stand mixer fitted with the paddle attachment, beat the butter and sugars on medium speed until combined and the mixture has the consistency of damp sand, 2 to 4 minutes. Scrape down the bowl as needed. Add egg and vanilla and beat until combined, about 30 seconds. Add the flour mixture in two additions and beat until just incorporated, about 30 seconds. Add soaked oats and mix until combined, about 15 seconds. Give the batter a final stir with rubber spatula to be sure batter is thoroughly combined.
-3. Transfer batter to prepared pan and lightly tap against counter 3 or 4 times to dislodge any large air bubbles; smooth surface with spatula. Bake until cake tester inserted into center comes out with few crumbs attached, 30 to 35 minutes. Let cool slightly in pan, at least 10 minutes.
-4. While cake cools. adjust oven rack about 9 inches (23 cm) from broiler element and heat broiler.
-5. In a medium bowl, whisk brown sugar, melted butter, and milk together; stir in coconut and pecans. Spread mixture evenly over warm cake. Broil until topping is bubbling and golden, 2 to 5 minutes.
-6. Let cake cool for 1 hour, transfer cake to serving platter and carefully slide the foil out from under the cake. Cut cake into squares and serve.
+1. Preheat the oven to 350° F (175°C), with a rack in the middle position. Spray an 8×8 inch (20x20 cm) baking pan with nonstick cooking spray and line the pan with two 16-inch (41 cm) pieces of foil, each folded in half lengthwise. The bottom of the pan should be covered with overlapping pieces, and the foil should hang over two opposing sides of the pan. Spray the foil lightly with cooking spray.
+2. Combine the oats with the water in a small bowl until the water is absorbed, about 5 minutes.
+3. In a medium bowl, whisk the flour, baking soda, baking powder, salt, and cinnamon together.
+4. In the bowl of a stand mixer fitted with the paddle attachment, beat the butter and sugars on medium speed until combined and the mixture has the consistency of damp sand, 2 to 4 minutes, scraping down the bowl as needed.
+5. Add the egg and vanilla and beat until combined, about 30 seconds. Add the flour mixture in two additions and beat until just incorporated, about 30 seconds.
+6. Add the soaked oats and mix until combined, about 15 seconds. Give the batter a final stir with a rubber spatula to be sure it is thoroughly combined.
+7. Transfer the batter to the prepared pan and lightly tap against the counter 3 or 4 times to dislodge any large air bubbles. Smooth the surface with a spatula.
+8. Bake until a cake tester inserted into the center comes out with few crumbs attached, 30 to 35 minutes. Let cool slightly in the pan, at least 10 minutes.
+9. While the cake cools, adjust the oven rack about 9 inches (23 cm) from the broiler element and heat the broiler.
+10. In a medium bowl, whisk the brown sugar, melted butter, and milk together, then stir in the coconut and pecans. Spread the mixture evenly over the warm cake. Broil until the topping is bubbling and golden, 2 to 5 minutes.
+11. Let the cake cool for 1 hour, then transfer it to a serving platter and carefully slide the foil out from under the cake. Cut the cake into squares and serve.

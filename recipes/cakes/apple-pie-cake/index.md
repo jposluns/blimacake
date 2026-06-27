@@ -23,8 +23,9 @@ ingredients:
 steps:
   - "Preheat the oven to 350 degrees F (175°C). Spray a 9 1/2 to 10-inch (25 cm) springform pan with nonstick spray. Line the bottom with a round of parchment paper and then spray again."
   - "Layer the apple slices in the pan until they come about 2/3 of the way up the side. Sprinkle half the cinnamon-sugar over the apples."
-  - "Prepare the batter by beating the eggs and sugar until light and fluffy. Add the oil and the vanilla and beat well, then stir in the flour. Pour the batter on top of the apples, and sprinkle with remaining  cinnamon-sugar. Tap the pan on the counter a few times to allow the batter to sink down and around the apples."
-  - "Bake for 1 hour and 20 minutes, or until a skewer inserted into the center of the cake comes out clean. Cool *completely* in the pan. If you try to remove the cake from the pan while it is still warm, it will tend to break apart.  Serve slices with ice cream."
+  - "Prepare the batter by beating the eggs and sugar until light and fluffy. Add the oil and the vanilla and beat well, then stir in the flour."
+  - "Pour the batter on top of the apples, and sprinkle with the remaining cinnamon-sugar. Tap the pan on the counter a few times to allow the batter to sink down and around the apples."
+  - "Bake for 1 hour and 20 minutes, or until a skewer inserted into the center of the cake comes out clean. Cool *completely* in the pan. If you try to remove the cake from the pan while it is still warm, it will tend to break apart. Serve slices with ice cream."
 images:
   - file: "images/apple-pie-cake-01.jpg"
     alt: "IMG_4279"
@@ -58,8 +59,9 @@ verification:
 
 1. Preheat the oven to 350 degrees F (175°C). Spray a 9 1/2 to 10-inch (25 cm) springform pan with nonstick spray. Line the bottom with a round of parchment paper and then spray again.
 2. Layer the apple slices in the pan until they come about 2/3 of the way up the side. Sprinkle half the cinnamon-sugar over the apples.
-3. Prepare the batter by beating the eggs and sugar until light and fluffy. Add the oil and the vanilla and beat well, then stir in the flour. Pour the batter on top of the apples, and sprinkle with remaining  cinnamon-sugar. Tap the pan on the counter a few times to allow the batter to sink down and around the apples.
-4. Bake for 1 hour and 20 minutes, or until a skewer inserted into the center of the cake comes out clean. Cool *completely* in the pan. If you try to remove the cake from the pan while it is still warm, it will tend to break apart.  Serve slices with ice cream.
+3. Prepare the batter by beating the eggs and sugar until light and fluffy. Add the oil and the vanilla and beat well, then stir in the flour.
+4. Pour the batter on top of the apples, and sprinkle with the remaining cinnamon-sugar. Tap the pan on the counter a few times to allow the batter to sink down and around the apples.
+5. Bake for 1 hour and 20 minutes, or until a skewer inserted into the center of the cake comes out clean. Cool *completely* in the pan. If you try to remove the cake from the pan while it is still warm, it will tend to break apart. Serve slices with ice cream.
 
 Warm individual slices in the microwave.
 

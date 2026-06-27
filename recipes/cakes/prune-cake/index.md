@@ -33,11 +33,12 @@ ingredients:
   - "1  cup (240 ml) lightly packed pitted prunes"
   - "1 cup (240 ml) water"
 steps:
-  - "With the rack in the middle position, preheat the oven to350 °F (175°C). Line the bottom of a  (8-inch) springform pan or 9x5 loaf pan."
+  - "With the rack in the middle position, preheat the oven to 350 °F (175°C). Line the bottom of a (8-inch) springform pan or 9x5 loaf pan."
   - "In a bowl, combine the flour, baking soda, baking powder, salt, and cinnamon. Set aside."
   - "In another bowl, combine the prune purée and yogurt. Set aside."
-  - "In another bowl, cream the butter with the oil, brown sugar, and vanilla with an electric mixer. Add the eggs, one at a time, beating until smooth. At low speed, add the dry ingredients alternately with the yogurt mixture. With a spatula, stir in the walnuts and prunes."
-  - "Pour the batter into the prepared pan. Bake for about 45 - 50 minutes or until a toothpick inserted in the centre of the cake comes out clean. Let cool. Unmould and cool completely on a rack."
+  - "In another bowl, cream the butter with the oil, brown sugar, and vanilla with an electric mixer. Add the eggs, one at a time, beating until smooth."
+  - "At low speed, add the dry ingredients alternately with the yogurt mixture. With a spatula, stir in the walnuts and prunes."
+  - "Pour the batter into the prepared pan. Bake for about 45 - 50 minutes, or until a toothpick inserted in the centre of the cake comes out clean. Let cool, then unmould and cool completely on a rack."
   - "In a blender, purée the prunes with the water."
   - "Make the honey glaze (method reconstructed from the published original, Ricardo — the source listed the glaze ingredients but omitted this step; see the in-page Source reference): in a small saucepan or microwave, bring the honey, icing sugar, and butter to a boil, stirring until the sugar has dissolved. Let cool for about 10 minutes, then pour over the cooled cake."
 images: []
@@ -79,13 +80,14 @@ verification:
 
 ## Method
 
-1. With the rack in the middle position, preheat the oven to350 °F (175°C). Line the bottom of a  (8-inch) springform pan or 9x5 loaf pan.
+1. With the rack in the middle position, preheat the oven to 350 °F (175°C). Line the bottom of a (8-inch) springform pan or 9x5 loaf pan.
 2. In a bowl, combine the flour, baking soda, baking powder, salt, and cinnamon. Set aside.
 3. In another bowl, combine the prune purée and yogurt. Set aside.
-4. In another bowl, cream the butter with the oil, brown sugar, and vanilla with an electric mixer. Add the eggs, one at a time, beating until smooth. At low speed, add the dry ingredients alternately with the yogurt mixture. With a spatula, stir in the walnuts and prunes.
-5. Pour the batter into the prepared pan. Bake for about 45 - 50 minutes or until a toothpick inserted in the centre of the cake comes out clean. Let cool. Unmould and cool completely on a rack.
-6. In a blender, purée the prunes with the water.
-7. Make the honey glaze (method reconstructed from the published original, Ricardo — the source listed the glaze ingredients but omitted this step; see the in-page Source reference): in a small saucepan or microwave, bring the honey, icing sugar, and butter to a boil, stirring until the sugar has dissolved. Let cool for about 10 minutes, then pour over the cooled cake.
+4. In another bowl, cream the butter with the oil, brown sugar, and vanilla with an electric mixer. Add the eggs, one at a time, beating until smooth.
+5. At low speed, add the dry ingredients alternately with the yogurt mixture. With a spatula, stir in the walnuts and prunes.
+6. Pour the batter into the prepared pan. Bake for about 45 - 50 minutes, or until a toothpick inserted in the centre of the cake comes out clean. Let cool, then unmould and cool completely on a rack.
+7. In a blender, purée the prunes with the water.
+8. Make the honey glaze (method reconstructed from the published original, Ricardo — the source listed the glaze ingredients but omitted this step; see the in-page Source reference): in a small saucepan or microwave, bring the honey, icing sugar, and butter to a boil, stirring until the sugar has dissolved. Let cool for about 10 minutes, then pour over the cooled cake.
 
 <!-- source-reference -->
 ## Source reference

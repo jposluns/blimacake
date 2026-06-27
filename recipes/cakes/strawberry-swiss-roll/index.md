@@ -25,16 +25,16 @@ ingredients:
   - "1 teaspoon (5 ml) vanilla extract"
 steps:
   - "Preheat the oven to 350°F (175°C) and line a 13×9 baking sheet with parchment paper. Set aside."
-  - "Using a hand mixer or a stand mixer with a whisk attachment, beat 4 eggs eggs on a high speed for about a minute until foamy. Gradually add ½ cup (120 ml) of granulated sugar and 1 tsp (5 ml) vanilla extract and continue beat on a high speed for 6-7 minutes, until the mixture is thick, pale, and tripled in size."
-  - "In a separate mixing bowl, mix ½ cup (120 ml) all-purpose flour, ½ tsp (2.5 ml) baking powder, ¼ tsp (1 ml) salt, and sift it to the mixture in three steps. Using a spatula, fold it in until smooth consistency with no hidden flour pockets. Do not over mix."
-  - "Pour the batter on the baking sheet, and using a spatula, spread evenly."
-  - "Bake at 350°F (175°C) for about 10-12 minutes until the top is golden and a toothpick comes out clean."
+  - "Using a hand mixer or a stand mixer with a whisk attachment, beat 4 eggs eggs on high speed for about a minute, until foamy. Gradually add ½ cup (120 ml) of granulated sugar and 1 tsp (5 ml) vanilla extract and continue to beat on high speed for 6-7 minutes, until the mixture is thick, pale, and tripled in size."
+  - "In a separate mixing bowl, mix ½ cup (120 ml) all-purpose flour, ½ tsp (2.5 ml) baking powder, and ¼ tsp (1 ml) salt, then sift it into the egg mixture in three steps. Using a spatula, fold it in until the consistency is smooth with no hidden flour pockets. Do not over mix."
+  - "Pour the batter onto the baking sheet and, using a spatula, spread it evenly."
+  - "Bake at 350°F (175°C) for about 10-12 minutes, until the top is golden and a toothpick comes out clean."
   - "While it's baking, place a clean towel on a counter and sprinkle it with powdered sugar. This step will prevent the cake from sticking to the towel when rolling."
-  - "Take it of the oven, use a paring knife to loosen the cake from the pan. Remove it from the baking pan to the clean linen towel (face down) and remove the parchment paper. Roll into the towel and let it cool off."
+  - "Take it out of the oven and use a paring knife to loosen the cake from the pan. Remove it from the baking pan to the clean linen towel (face down) and remove the parchment paper. Roll it into the towel and let it cool off."
   - "While it's cooling off, finely dice the strawberries."
-  - "Using a hand or stand mixer with a whisk attachment, beat cold heavy cream, powdered sugar, and vanilla extract until stiff peaks."
-  - "When the cake is cooled off, carefully unroll and loosen it from the towel. Spread ⅔ of the whipped cream evenly and top with diced strawberries, then roll the cake again. Place it on a serving plate."
-  - "To decorate, dust the dessert with 2 tablespoons (30 ml) of powdered sugar. Using the rest ⅓ of the cold whipped cream, pipe 4 large swirls on top and top them with 4 half strawberries."
+  - "Using a hand or stand mixer with a whisk attachment, beat the cold heavy cream, powdered sugar, and vanilla extract until stiff peaks form."
+  - "When the cake is cooled off, carefully unroll and loosen it from the towel. Spread ⅔ of the whipped cream evenly and top with the diced strawberries, then roll the cake again. Place it on a serving plate."
+  - "To decorate, dust the dessert with 2 tablespoons (30 ml) of powdered sugar. Using the remaining ⅓ of the cold whipped cream, pipe 4 large swirls on top and top them with 4 half strawberries."
   - "Refrigerate for a couple of hours before serving. Enjoy!"
 images:
   - file: "images/strawberry-swiss-roll-01.png"
@@ -80,16 +80,16 @@ verification:
 ## Instructions
 
 1. Preheat the oven to 350°F (175°C) and line a 13×9 baking sheet with parchment paper. Set aside.
-2. Using a hand mixer or a stand mixer with a whisk attachment, beat 4 eggs eggs on a high speed for about a minute until foamy. Gradually add ½ cup (120 ml) of granulated sugar and 1 tsp (5 ml) vanilla extract and continue beat on a high speed for 6-7 minutes, until the mixture is thick, pale, and tripled in size.
-3. In a separate mixing bowl, mix ½ cup (120 ml) all-purpose flour, ½ tsp (2.5 ml) baking powder, ¼ tsp (1 ml) salt, and sift it to the mixture in three steps. Using a spatula, fold it in until smooth consistency with no hidden flour pockets. Do not over mix.
-4. Pour the batter on the baking sheet, and using a spatula, spread evenly.
-5. Bake at 350°F (175°C) for about 10-12 minutes until the top is golden and a toothpick comes out clean.
+2. Using a hand mixer or a stand mixer with a whisk attachment, beat 4 eggs eggs on high speed for about a minute, until foamy. Gradually add ½ cup (120 ml) of granulated sugar and 1 tsp (5 ml) vanilla extract and continue to beat on high speed for 6-7 minutes, until the mixture is thick, pale, and tripled in size.
+3. In a separate mixing bowl, mix ½ cup (120 ml) all-purpose flour, ½ tsp (2.5 ml) baking powder, and ¼ tsp (1 ml) salt, then sift it into the egg mixture in three steps. Using a spatula, fold it in until the consistency is smooth with no hidden flour pockets. Do not over mix.
+4. Pour the batter onto the baking sheet and, using a spatula, spread it evenly.
+5. Bake at 350°F (175°C) for about 10-12 minutes, until the top is golden and a toothpick comes out clean.
 6. While it's baking, place a clean towel on a counter and sprinkle it with powdered sugar. This step will prevent the cake from sticking to the towel when rolling.
-7. Take it of the oven, use a paring knife to loosen the cake from the pan. Remove it from the baking pan to the clean linen towel (face down) and remove the parchment paper. Roll into the towel and let it cool off.
+7. Take it out of the oven and use a paring knife to loosen the cake from the pan. Remove it from the baking pan to the clean linen towel (face down) and remove the parchment paper. Roll it into the towel and let it cool off.
 8. While it's cooling off, finely dice the strawberries.
-9. Using a hand or stand mixer with a whisk attachment, beat cold heavy cream, powdered sugar, and vanilla extract until stiff peaks.
-10. When the cake is cooled off, carefully unroll and loosen it from the towel. Spread ⅔ of the whipped cream evenly and top with diced strawberries, then roll the cake again. Place it on a serving plate.
-11. To decorate, dust the dessert with 2 tablespoons (30 ml) of powdered sugar. Using the rest ⅓ of the cold whipped cream, pipe 4 large swirls on top and top them with 4 half strawberries.
+9. Using a hand or stand mixer with a whisk attachment, beat the cold heavy cream, powdered sugar, and vanilla extract until stiff peaks form.
+10. When the cake is cooled off, carefully unroll and loosen it from the towel. Spread ⅔ of the whipped cream evenly and top with the diced strawberries, then roll the cake again. Place it on a serving plate.
+11. To decorate, dust the dessert with 2 tablespoons (30 ml) of powdered sugar. Using the remaining ⅓ of the cold whipped cream, pipe 4 large swirls on top and top them with 4 half strawberries.
 12. Refrigerate for a couple of hours before serving. Enjoy!
 
 ### Tips

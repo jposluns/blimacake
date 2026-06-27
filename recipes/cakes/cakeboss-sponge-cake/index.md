@@ -26,13 +26,15 @@ ingredients:
   - "4 cups (960 ml) confectioners' sugar, sift before measuring"
   - "zest of 1 lemon plus 1 tablespoon (15 ml) of lemon juice and 1 tablespoon (15 ml) of vanilla"
 steps:
-  - "Beat eggs in large mixing bowl with paddle attachment for 4 minutes.  Do not skip this step!"
-  - "Add sugar, and continue beating for another 4-5 minutes until light and fluffy.  Add vanilla and stir on low until just combined."
-  - "In a separate bowl, sift together dry ingredients.  Add to eggs and sugar on low speed until just combined."
-  - "In a saucepan, heat milk and butter on low heat just until butter is melted.  Add to batter, beat just until combined."
+  - "Beat the eggs in a large mixing bowl with the paddle attachment for 4 minutes. Do not skip this step!"
+  - "Add the sugar and continue beating for another 4-5 minutes, until light and fluffy."
+  - "Add the vanilla and stir on low until just combined."
+  - "In a separate bowl, sift together the dry ingredients. Add to the eggs and sugar on low speed until just combined."
+  - "In a saucepan, heat the milk and butter over low heat just until the butter is melted. Add to the batter and beat just until combined."
   - "Pour into two greased and floured 8\" round cake pans."
-  - "Bake at 325 until the middle springs back when touched, or a toothpick inserted in the center comes out clean. Remove from oven and let stand in pans for 10 minutes. Then turn out onto wire cooling racks and cool completely."
-  - "Make frosting. In large mixing bowl, beat cream cheese and butter 4 minutes, until fluffy. At low speed, beat in confectioners sugar, add the rest of ingredients beat until smooth."
+  - "Bake at 325 until the middle springs back when touched, or a toothpick inserted in the center comes out clean."
+  - "Remove from the oven and let stand in the pans for 10 minutes, then turn out onto wire cooling racks and cool completely."
+  - "To make the frosting, beat the cream cheese and butter in a large mixing bowl for 4 minutes, until fluffy. At low speed, beat in the confectioners' sugar, then add the rest of the ingredients and beat until smooth."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The official 'CakeBoss Sponge Cake' recipe; the frosting (the last four ingredients) is preserved as a sub-group. The author's notes/hints are preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -70,13 +72,15 @@ By popular demand, it's the official CakeBoss Sponge Cake recipe! It is a scratc
 
 ## Method
 
-1. Beat eggs in large mixing bowl with paddle attachment for 4 minutes.  Do not skip this step!
-2. Add sugar, and continue beating for another 4-5 minutes until light and fluffy.  Add vanilla and stir on low until just combined.
-3. In a separate bowl, sift together dry ingredients.  Add to eggs and sugar on low speed until just combined.
-4. In a saucepan, heat milk and butter on low heat just until butter is melted.  Add to batter, beat just until combined.
-5. Pour into two greased and floured 8" round cake pans.
-6. Bake at 325 until the middle springs back when touched, or a toothpick inserted in the center comes out clean. Remove from oven and let stand in pans for 10 minutes. Then turn out onto wire cooling racks and cool completely.
-7. Make frosting. In large mixing bowl, beat cream cheese and butter 4 minutes, until fluffy. At low speed, beat in confectioners sugar, add the rest of ingredients beat until smooth.
+1. Beat the eggs in a large mixing bowl with the paddle attachment for 4 minutes. Do not skip this step!
+2. Add the sugar and continue beating for another 4-5 minutes, until light and fluffy.
+3. Add the vanilla and stir on low until just combined.
+4. In a separate bowl, sift together the dry ingredients. Add to the eggs and sugar on low speed until just combined.
+5. In a saucepan, heat the milk and butter over low heat just until the butter is melted. Add to the batter and beat just until combined.
+6. Pour into two greased and floured 8" round cake pans.
+7. Bake at 325 until the middle springs back when touched, or a toothpick inserted in the center comes out clean.
+8. Remove from the oven and let stand in the pans for 10 minutes, then turn out onto wire cooling racks and cool completely.
+9. To make the frosting, beat the cream cheese and butter in a large mixing bowl for 4 minutes, until fluffy. At low speed, beat in the confectioners' sugar, then add the rest of the ingredients and beat until smooth.
 
 Hint: Cakes are close to being done when you start to smell them. The cakes took about 30 min in my convection oven.
 After they cooled, I cut them in half to get 4 layers, filled them with lemon curd then covered the cake with this most delicious frosting.

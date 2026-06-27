@@ -332,6 +332,16 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Cakes (91 recipes).** Rephrased/re-segmented the
+  methods across the whole category (worked in two halves); run-on steps split,
+  `###` method sub-headings flattened into a single numbered list with "To make
+  the …" lead-ins, and body numbered lists synced to the frontmatter `steps:`
+  values where they had drifted. All quantities/temps/times/pan sizes and inline
+  metric conversions verbatim (value guard clean across all 91); Source-reference
+  footers, reconstructed-step markers, cross-link lines, notes, and the separate
+  `### Tips` list (strawberry-swiss-roll) left intact; source typos (e.g. "beat 4
+  eggs eggs") preserved verbatim. Per curation rule 6.
+
 - **Instruction readability pass — Sauces & Rubs (56 of 64 recipes).** Rephrased/
   re-segmented the methods of the fork recipes (two halves); run-on steps split,
   section labels folded into lead-ins, glued words/typos fixed ("smooth.Pesto"). 8
