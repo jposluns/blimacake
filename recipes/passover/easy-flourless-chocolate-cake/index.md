@@ -22,14 +22,15 @@ ingredients:
   - "1 cup (240 ml) whipping cream"
   - "3 tbsp. (45 ml) sugar"
 steps:
-  - "Set rack at middle level of oven; preheat to 350°F (175°C)."
-  - "Beat butter and sugar until light, with a hand mixer at medium speed, or in a heavy-duty mixer using paddle attachment, about 3 to 5 minutes."
-  - "Add yolks one at a time, beating until smooth after each addition. Beat in chocolate."
-  - "In a clean, dry bowl, beat egg whites with salt until soft peaks form. Stir about a third of whites into batter, then, using a rubber spatula, gently fold in remaining whites."
-  - "Pour batter into prepared pan; smooth to make the top even. Bake about 40 minutes, until well risen and center is firm and elastic to a fingertip."
-  - "Cool cake in pan for 5 minutes; invert onto a rack to cool completely. Slide cake onto a platter."
-  - "To finish, place preserves in a small pan and stir over low heat to melt. Pour preserves into center of cake. Cool to room temperature."
-  - "Whip cream with sugar until soft peaks form. Spread over top of cake, covering preserves, shortly before serving."
+  - "Set a rack at the middle level of the oven and preheat to 350°F (175°C)."
+  - "Beat the butter and sugar until light, using a hand mixer at medium speed or a heavy-duty mixer with the paddle attachment, about 3 to 5 minutes."
+  - "Add the yolks one at a time, beating until smooth after each addition. Beat in the chocolate."
+  - "In a clean, dry bowl, beat the egg whites with the salt until soft peaks form."
+  - "Stir about a third of the whites into the batter, then, using a rubber spatula, gently fold in the remaining whites."
+  - "Pour the batter into the prepared pan and smooth the top even. Bake about 40 minutes, until well risen and the center is firm and elastic to a fingertip."
+  - "Cool the cake in the pan for 5 minutes, then invert onto a rack to cool completely. Slide the cake onto a platter."
+  - "To finish, place the preserves in a small pan and stir over low heat to melt. Pour the preserves into the center of the cake and cool to room temperature."
+  - "Whip the cream with the sugar until soft peaks form. Spread over the top of the cake, covering the preserves, shortly before serving."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: Cake; Finishing."
 license: "CC-BY-4.0"
@@ -62,13 +63,14 @@ One 9-inch springform pan, buttered; line bottom with a disk of parchment paper
 
 ## Method
 
-1. Set rack at middle level of oven; preheat to 350°F (175°C).
-2. Beat butter and sugar until light, with a hand mixer at medium speed, or in a heavy-duty mixer using paddle attachment, about 3 to 5 minutes.
-3. Add yolks one at a time, beating until smooth after each addition. Beat in chocolate.
-4. In a clean, dry bowl, beat egg whites with salt until soft peaks form. Stir about a third of whites into batter, then, using a rubber spatula, gently fold in remaining whites.
-5. Pour batter into prepared pan; smooth to make the top even. Bake about 40 minutes, until well risen and center is firm and elastic to a fingertip.
-6. Cool cake in pan for 5 minutes; invert onto a rack to cool completely. Slide cake onto a platter.
-7. To finish, place preserves in a small pan and stir over low heat to melt. Pour preserves into center of cake. Cool to room temperature.
-8. Whip cream with sugar until soft peaks form. Spread over top of cake, covering preserves, shortly before serving.
+1. Set a rack at the middle level of the oven and preheat to 350°F (175°C).
+2. Beat the butter and sugar until light, using a hand mixer at medium speed or a heavy-duty mixer with the paddle attachment, about 3 to 5 minutes.
+3. Add the yolks one at a time, beating until smooth after each addition. Beat in the chocolate.
+4. In a clean, dry bowl, beat the egg whites with the salt until soft peaks form.
+5. Stir about a third of the whites into the batter, then, using a rubber spatula, gently fold in the remaining whites.
+6. Pour the batter into the prepared pan and smooth the top even. Bake about 40 minutes, until well risen and the center is firm and elastic to a fingertip.
+7. Cool the cake in the pan for 5 minutes, then invert onto a rack to cool completely. Slide the cake onto a platter.
+8. To finish, place the preserves in a small pan and stir over low heat to melt. Pour the preserves into the center of the cake and cool to room temperature.
+9. Whip the cream with the sugar until soft peaks form. Spread over the top of the cake, covering the preserves, shortly before serving.
 
 Serving: Cut into 10 or 12 wedges. Serve with fresh fruit or berries on the side, if desired

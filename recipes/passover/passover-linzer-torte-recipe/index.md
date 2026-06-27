@@ -22,8 +22,12 @@ ingredients:
   - "2 eggs, separated"
   - "1/2 cup (120 ml) red raspberry jam"
 steps:
-  - "Position knife blade in food processor bowl; add cake meal and potato starch. Top with cover; pulse 3 or 4 times or until blended. Add margarine to cake meal mixture. Pulse 7 or 8 times or until blended. Add almonds, sugar, cinnamon and egg yolks; process until smooth. Remove two-thirds of dough (1 3/4 cups (180 ml)) and spread on bottom and 1 inch (3 cm) up sides of ungreased 9-inch (23 cm) springform pan; top with jam."
-  - "Divide remaining dough into six equal portions. Shape each portion with fingers into a ropelike cylinder; arrange on top of jam in lattice fashion, pressing each end into dough at edge of pan. Slightly beat egg whites (at room temperature), and brush evenly over dough. Bake at 325 degrees F (165°C) for 45 minutes. Let cool slightly before removing sides of springform pan"
+  - "Position the knife blade in the food processor bowl and add the cake meal and potato starch. Cover and pulse 3 or 4 times, or until blended."
+  - "Add the margarine to the cake meal mixture and pulse 7 or 8 times, or until blended. Add the almonds, sugar, cinnamon, and egg yolks and process until smooth."
+  - "Remove two-thirds of the dough (1 3/4 cups (180 ml)) and spread it on the bottom and 1 inch (3 cm) up the sides of an ungreased 9-inch (23 cm) springform pan, then top with the jam."
+  - "Divide the remaining dough into six equal portions. Shape each portion with your fingers into a ropelike cylinder and arrange on top of the jam in a lattice pattern, pressing each end into the dough at the edge of the pan."
+  - "Lightly beat the egg whites (at room temperature) and brush evenly over the dough."
+  - "Bake at 325 degrees F (165°C) for 45 minutes. Let cool slightly before removing the sides of the springform pan"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -54,5 +58,9 @@ Pareve margarine is made from water, oil and flavorings (not dairy products).
 
 ## Method
 
-1. Position knife blade in food processor bowl; add cake meal and potato starch. Top with cover; pulse 3 or 4 times or until blended. Add margarine to cake meal mixture. Pulse 7 or 8 times or until blended. Add almonds, sugar, cinnamon and egg yolks; process until smooth. Remove two-thirds of dough (1 3/4 cups (180 ml)) and spread on bottom and 1 inch (3 cm) up sides of ungreased 9-inch (23 cm) springform pan; top with jam.
-2. Divide remaining dough into six equal portions. Shape each portion with fingers into a ropelike cylinder; arrange on top of jam in lattice fashion, pressing each end into dough at edge of pan. Slightly beat egg whites (at room temperature), and brush evenly over dough. Bake at 325 degrees F (165°C) for 45 minutes. Let cool slightly before removing sides of springform pan
+1. Position the knife blade in the food processor bowl and add the cake meal and potato starch. Cover and pulse 3 or 4 times, or until blended.
+2. Add the margarine to the cake meal mixture and pulse 7 or 8 times, or until blended. Add the almonds, sugar, cinnamon, and egg yolks and process until smooth.
+3. Remove two-thirds of the dough (1 3/4 cups (180 ml)) and spread it on the bottom and 1 inch (3 cm) up the sides of an ungreased 9-inch (23 cm) springform pan, then top with the jam.
+4. Divide the remaining dough into six equal portions. Shape each portion with your fingers into a ropelike cylinder and arrange on top of the jam in a lattice pattern, pressing each end into the dough at the edge of the pan.
+5. Lightly beat the egg whites (at room temperature) and brush evenly over the dough.
+6. Bake at 325 degrees F (165°C) for 45 minutes. Let cool slightly before removing the sides of the springform pan

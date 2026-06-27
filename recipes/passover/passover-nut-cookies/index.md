@@ -20,7 +20,11 @@ ingredients:
   - "2 tbsp (30 ml) honey plus the zest from one small orange"
   - "3/4 tsp (4 ml) cinnamon"
 steps:
-  - "Preheat oven to 350 degrees (175°C) fahrenheit. Cover a baking sheet with a \"Silpat\" or parchment paper. Mix together the nuts, eggs, sugar, honey and cinnamon. Mix until moist and workable. If needed add a little more honey for moisture. The mixture will be sticky so wet your hands before shaping the mixture into balls about 1\" and place on the baking sheet, flatten with a fork. Bake for 10 to 15 minutes or until very lightly browned for chewy cookies. Let them cool on sheet and then remove with a spatula. Makes about 36 pieces. Sprinkle with powdered sugar if desired. Can be frozen in airtight container"
+  - "Preheat the oven to 350 degrees (175°C) fahrenheit. Cover a baking sheet with a \"Silpat\" or parchment paper."
+  - "Mix together the nuts, eggs, sugar, honey, and cinnamon until moist and workable. If needed, add a little more honey for moisture."
+  - "The mixture will be sticky, so wet your hands before shaping it into balls about 1\". Place them on the baking sheet and flatten with a fork."
+  - "Bake for 10 to 15 minutes, or until very lightly browned for chewy cookies."
+  - "Let them cool on the sheet, then remove with a spatula. Makes about 36 pieces. Sprinkle with powdered sugar if desired. Can be frozen in an airtight container"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -49,4 +53,8 @@ no one will be able to resist these great Passover cookies!
 
 ## Method
 
-1. Preheat oven to 350 degrees (175°C) fahrenheit. Cover a baking sheet with a "Silpat" or parchment paper. Mix together the nuts, eggs, sugar, honey and cinnamon. Mix until moist and workable. If needed add a little more honey for moisture. The mixture will be sticky so wet your hands before shaping the mixture into balls about 1" and place on the baking sheet, flatten with a fork. Bake for 10 to 15 minutes or until very lightly browned for chewy cookies. Let them cool on sheet and then remove with a spatula. Makes about 36 pieces. Sprinkle with powdered sugar if desired. Can be frozen in airtight container
+1. Preheat the oven to 350 degrees (175°C) fahrenheit. Cover a baking sheet with a "Silpat" or parchment paper.
+2. Mix together the nuts, eggs, sugar, honey, and cinnamon until moist and workable. If needed, add a little more honey for moisture.
+3. The mixture will be sticky, so wet your hands before shaping it into balls about 1". Place them on the baking sheet and flatten with a fork.
+4. Bake for 10 to 15 minutes, or until very lightly browned for chewy cookies.
+5. Let them cool on the sheet, then remove with a spatula. Makes about 36 pieces. Sprinkle with powdered sugar if desired. Can be frozen in an airtight container

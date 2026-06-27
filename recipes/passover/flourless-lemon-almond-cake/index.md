@@ -20,8 +20,13 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) ground cinnamon"
   - "Pinch of salt"
 steps:
-  - "Preheat oven to 375°F (190°C). Butter and flour 9-inch (23 cm)-diameter cake pan with 1 1/2-inch (4 cm)-high sides. Line bottom of pan with waxed paper. Finely grind almonds with 2 tablespoons (30 ml) sugar in processor. Combine yolks, 2 tablespoons (30 ml) sugar, lemon peel, cinnamon and salt in medium bowl. Using electric mixer, beat until thick and smooth, about 2 minutes. Stir in almond mixture. Using clean beaters, beat egg whites in large bowl until soft peaks form. Gradually add 4 tablespoons (60 ml) sugar, beating until stiff but not dry. Fold large spoonful of whites into almond mixture. Gently fold in remaining whites."
-  - "Transfer batter to pan. Bake until tester inserted into center comes out clean, about 35 minutes. Cool in pan on rack. Turn out onto platter. Remove waxed paper"
+  - "Preheat the oven to 375°F (190°C). Butter and flour a 9-inch (23 cm)-diameter cake pan with 1 1/2-inch (4 cm)-high sides, then line the bottom with waxed paper."
+  - "Finely grind the almonds with 2 tablespoons (30 ml) sugar in a processor."
+  - "In a medium bowl, combine the yolks, 2 tablespoons (30 ml) sugar, lemon peel, cinnamon, and salt. Using an electric mixer, beat until thick and smooth, about 2 minutes. Stir in the almond mixture."
+  - "Using clean beaters, beat the egg whites in a large bowl until soft peaks form. Gradually add 4 tablespoons (60 ml) sugar, beating until stiff but not dry."
+  - "Fold a large spoonful of the whites into the almond mixture, then gently fold in the remaining whites."
+  - "Transfer the batter to the pan. Bake until a tester inserted into the center comes out clean, about 35 minutes."
+  - "Cool in the pan on a rack. Turn out onto a platter and remove the waxed paper"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -48,5 +53,10 @@ verification:
 
 ## Method
 
-1. Preheat oven to 375°F (190°C). Butter and flour 9-inch (23 cm)-diameter cake pan with 1 1/2-inch (4 cm)-high sides. Line bottom of pan with waxed paper. Finely grind almonds with 2 tablespoons (30 ml) sugar in processor. Combine yolks, 2 tablespoons (30 ml) sugar, lemon peel, cinnamon and salt in medium bowl. Using electric mixer, beat until thick and smooth, about 2 minutes. Stir in almond mixture. Using clean beaters, beat egg whites in large bowl until soft peaks form. Gradually add 4 tablespoons (60 ml) sugar, beating until stiff but not dry. Fold large spoonful of whites into almond mixture. Gently fold in remaining whites.
-2. Transfer batter to pan. Bake until tester inserted into center comes out clean, about 35 minutes. Cool in pan on rack. Turn out onto platter. Remove waxed paper
+1. Preheat the oven to 375°F (190°C). Butter and flour a 9-inch (23 cm)-diameter cake pan with 1 1/2-inch (4 cm)-high sides, then line the bottom with waxed paper.
+2. Finely grind the almonds with 2 tablespoons (30 ml) sugar in a processor.
+3. In a medium bowl, combine the yolks, 2 tablespoons (30 ml) sugar, lemon peel, cinnamon, and salt. Using an electric mixer, beat until thick and smooth, about 2 minutes. Stir in the almond mixture.
+4. Using clean beaters, beat the egg whites in a large bowl until soft peaks form. Gradually add 4 tablespoons (60 ml) sugar, beating until stiff but not dry.
+5. Fold a large spoonful of the whites into the almond mixture, then gently fold in the remaining whites.
+6. Transfer the batter to the pan. Bake until a tester inserted into the center comes out clean, about 35 minutes.
+7. Cool in the pan on a rack. Turn out onto a platter and remove the waxed paper

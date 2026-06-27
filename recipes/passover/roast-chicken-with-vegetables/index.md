@@ -25,9 +25,11 @@ ingredients:
   - "3 large tomatoes, sliced"
   - "4 large potatoes, peeled and each cut into 6 large chunks."
 steps:
-  - "Combine vinegar, paprika, hot pepper flakes, crushed garlic and oregano in a small bowl. Whisk in oil. Season to taste with salt and pepper. Pour sauce over chicken, rubbing skin well. Cover with plastic wrap, and refrigerator overnight."
-  - "When ready to roast, preheat oven to 400 degrees (205°C). Grease a large baking pan. Add peppers, then tomatoes. Place chicken, bottom sides up, on top, pouring the marinade over. Scatter potatoes around chicken."
-  - "Roast 20 minutes, then turn chicken pieces over, and continue roasting until the chicken is crispy on top, about 40 minutes more."
+  - "Combine the vinegar, paprika, hot pepper flakes, crushed garlic, and oregano in a small bowl. Whisk in the oil and season to taste with salt and pepper."
+  - "Pour the sauce over the chicken, rubbing the skin well. Cover with plastic wrap and refrigerate overnight."
+  - "When ready to roast, preheat the oven to 400 degrees (205°C). Grease a large baking pan. Add the peppers, then the tomatoes."
+  - "Place the chicken, bottom sides up, on top, pouring the marinade over it. Scatter the potatoes around the chicken."
+  - "Roast 20 minutes, then turn the chicken pieces over and continue roasting until the chicken is crispy on top, about 40 minutes more."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -63,6 +65,8 @@ Time: 50 minutes, plus overnight marination
 
 ## Method
 
-1. Combine vinegar, paprika, hot pepper flakes, crushed garlic and oregano in a small bowl. Whisk in oil. Season to taste with salt and pepper. Pour sauce over chicken, rubbing skin well. Cover with plastic wrap, and refrigerator overnight.
-2. When ready to roast, preheat oven to 400 degrees (205°C). Grease a large baking pan. Add peppers, then tomatoes. Place chicken, bottom sides up, on top, pouring the marinade over. Scatter potatoes around chicken.
-3. Roast 20 minutes, then turn chicken pieces over, and continue roasting until the chicken is crispy on top, about 40 minutes more.
+1. Combine the vinegar, paprika, hot pepper flakes, crushed garlic, and oregano in a small bowl. Whisk in the oil and season to taste with salt and pepper.
+2. Pour the sauce over the chicken, rubbing the skin well. Cover with plastic wrap and refrigerate overnight.
+3. When ready to roast, preheat the oven to 400 degrees (205°C). Grease a large baking pan. Add the peppers, then the tomatoes.
+4. Place the chicken, bottom sides up, on top, pouring the marinade over it. Scatter the potatoes around the chicken.
+5. Roast 20 minutes, then turn the chicken pieces over and continue roasting until the chicken is crispy on top, about 40 minutes more.

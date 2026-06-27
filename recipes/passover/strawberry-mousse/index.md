@@ -18,9 +18,9 @@ ingredients:
   - "2 cups (480 ml) chopped fresh strawberries"
   - "Fresh fruit for garnish"
 steps:
-  - "Place egg white in a large bowl of a stand up mixer, full power for  2 minutes until light and foamy."
-  - "gradually beat in sugar and strawberries on medium speed.  Increase speed to high and beat for 15 minutes.  Mixture will fill the bowl."
-  - "Transfer to a bowl and freeze for 4 hours.  To serve, remove from freezer and garnish with fresh fruit."
+  - "Place the egg white in the large bowl of a stand mixer and beat at full power for 2 minutes, until light and foamy."
+  - "Gradually beat in the sugar and strawberries on medium speed. Increase the speed to high and beat for 15 minutes; the mixture will fill the bowl."
+  - "Transfer to a bowl and freeze for 4 hours. To serve, remove from the freezer and garnish with fresh fruit."
 images:
   - file: "images/strawberry-mousse-01.jpg"
     alt: "IMG_3711"
@@ -51,8 +51,8 @@ verification:
 
 ## Method
 
-1. Place egg white in a large bowl of a stand up mixer, full power for  2 minutes until light and foamy.
-2. gradually beat in sugar and strawberries on medium speed.  Increase speed to high and beat for 15 minutes.  Mixture will fill the bowl.
-3. Transfer to a bowl and freeze for 4 hours.  To serve, remove from freezer and garnish with fresh fruit.
+1. Place the egg white in the large bowl of a stand mixer and beat at full power for 2 minutes, until light and foamy.
+2. Gradually beat in the sugar and strawberries on medium speed. Increase the speed to high and beat for 15 minutes; the mixture will fill the bowl.
+3. Transfer to a bowl and freeze for 4 hours. To serve, remove from the freezer and garnish with fresh fruit.
 
 this recipe would be great for Passover.
