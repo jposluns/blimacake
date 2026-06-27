@@ -27,11 +27,15 @@ ingredients:
   - "1 large egg yolk"
   - "2 cups (480 ml)  fresh or frozen blueberries"
 steps:
-  - "Preheat oven to 350 degrees F (175°C). Grease 18 muffins cups or line with paper liners."
-  - "In a large mixing bowl, sift together the flour, baking powder, baking soda and salt; mix well."
-  - "In a medium mixing bowl, whisk together the sugar, butter, milk, vanilla, lemon zest, sour cream, eggs and yolk."
-  - "Pour the wet ingredients into the dry and fold gently with a rubber spatula until the dry ingredients are mostly moistened. The batter will be lumpy and there will be streaks of flour. Add blueberries"
-  - "Using a measuring spoon for scooping, scoop batter into tins. It should be slightly stiff and go up and over the top by about 3/4 inch (2 cm). Bake for 30-35 minutes. Let the tin cool on a rack for 15 to 20 minutes."
+  - "Preheat the oven to 350 degrees F (175°C)."
+  - "Grease 18 muffin cups or line them with paper liners."
+  - "In a large mixing bowl, sift together the flour, baking powder, baking soda, and salt, then mix well."
+  - "In a medium mixing bowl, whisk together the sugar, butter, milk, vanilla, lemon zest, sour cream, eggs, and yolk."
+  - "Pour the wet ingredients into the dry and fold gently with a rubber spatula until the dry ingredients are mostly moistened. The batter will be lumpy and there will be streaks of flour."
+  - "Add the blueberries."
+  - "Using a measuring spoon for scooping, scoop the batter into the tins. It should be slightly stiff and go up and over the top by about 3/4 inch (2 cm)."
+  - "Bake for 30-35 minutes."
+  - "Let the tin cool on a rack for 15 to 20 minutes."
 images:
   - file: "images/blueberry-muffins-01.png"
     alt: "Blueberry Muffins"
@@ -73,8 +77,12 @@ I got this recipe online for Flour Bakery’s Blueberry Muffin recipe. I don’t
 
 ## Method
 
-1. Preheat oven to 350 degrees F (175°C). Grease 18 muffins cups or line with paper liners.
-2. In a large mixing bowl, sift together the flour, baking powder, baking soda and salt; mix well.
-3. In a medium mixing bowl, whisk together the sugar, butter, milk, vanilla, lemon zest, sour cream, eggs and yolk.
-4. Pour the wet ingredients into the dry and fold gently with a rubber spatula until the dry ingredients are mostly moistened. The batter will be lumpy and there will be streaks of flour. Add blueberries
-5. Using a measuring spoon for scooping, scoop batter into tins. It should be slightly stiff and go up and over the top by about 3/4 inch (2 cm). Bake for 30-35 minutes. Let the tin cool on a rack for 15 to 20 minutes.
+1. Preheat the oven to 350 degrees F (175°C).
+2. Grease 18 muffin cups or line them with paper liners.
+3. In a large mixing bowl, sift together the flour, baking powder, baking soda, and salt, then mix well.
+4. In a medium mixing bowl, whisk together the sugar, butter, milk, vanilla, lemon zest, sour cream, eggs, and yolk.
+5. Pour the wet ingredients into the dry and fold gently with a rubber spatula until the dry ingredients are mostly moistened. The batter will be lumpy and there will be streaks of flour.
+6. Add the blueberries.
+7. Using a measuring spoon for scooping, scoop the batter into the tins. It should be slightly stiff and go up and over the top by about 3/4 inch (2 cm).
+8. Bake for 30-35 minutes.
+9. Let the tin cool on a rack for 15 to 20 minutes.

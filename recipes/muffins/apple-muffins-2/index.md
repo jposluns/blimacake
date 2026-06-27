@@ -25,10 +25,11 @@ ingredients:
   - "3 cups (720 ml) chopped apples"
   - "2 tablespoons (30 ml) milk or cream"
 steps:
-  - "cream butter and sugar, add vanilla and eggs"
-  - "Stir together dry ingredients and add wet ingredients just to moisten"
-  - "Add apples and fold gently."
-  - "Fill greased muffin cups and bake @ 350 deg (175°C) for 20 - 25 min."
+  - "Cream the butter and sugar together."
+  - "Add the vanilla and eggs, and mix well."
+  - "Stir together the dry ingredients, then add the wet ingredients just to moisten."
+  - "Add the apples and fold gently."
+  - "Fill greased muffin cups and bake at 350 deg (175°C) for 20 - 25 min."
 images:
   - file: "images/apple-muffins-2-01.jpg"
     alt: "IMG_5173"
@@ -64,10 +65,11 @@ verification:
 
 ## Method
 
-1. cream butter and sugar, add vanilla and eggs
-2. Stir together dry ingredients and add wet ingredients just to moisten
-3. Add apples and fold gently.
-4. Fill greased muffin cups and bake @ 350 deg (175°C) for 20 - 25 min.
+1. Cream the butter and sugar together.
+2. Add the vanilla and eggs, and mix well.
+3. Stir together the dry ingredients, then add the wet ingredients just to moisten.
+4. Add the apples and fold gently.
+5. Fill greased muffin cups and bake at 350 deg (175°C) for 20 - 25 min.
 
 The batter is very thick and these muffins do not rise high but are moist and delicious.
 
