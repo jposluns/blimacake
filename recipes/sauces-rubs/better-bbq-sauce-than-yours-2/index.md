@@ -27,7 +27,9 @@ ingredients:
   - "2 cups (480 ml) dry red wine, such as pinot noir, reduced to about 1 cup (240 ml)"
   - "Salt and freshly ground pepper"
 steps:
-  - "For the sauce: Combine the ketchup, 1 cup (240 ml) water, ancho chile powder, honey, molasses, sugar, mustard, paprika, vinegar, Worcestershire sauce and chile de arbol and simmer until thickened, about 30 minutes, stirring occasionally. Stir in the reduced wine. Season with salt and pepper. Pour into a bowl and allow to cool at room temperature. (The sauce will keep for 1 week in the refrigerator stored in a tightly sealed container.)"
+  - "For the sauce, combine the ketchup, 1 cup (240 ml) water, ancho chile powder, honey, molasses, sugar, mustard, paprika, vinegar, Worcestershire sauce, and chile de arbol, and simmer until thickened, about 30 minutes, stirring occasionally."
+  - "Stir in the reduced wine and season with salt and pepper."
+  - "Pour into a bowl and allow to cool at room temperature. (The sauce will keep for 1 week in the refrigerator, stored in a tightly sealed container.)"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -65,4 +67,6 @@ Bobby Flay does it again.
 
 ## Method
 
-1. For the sauce: Combine the ketchup, 1 cup (240 ml) water, ancho chile powder, honey, molasses, sugar, mustard, paprika, vinegar, Worcestershire sauce and chile de arbol and simmer until thickened, about 30 minutes, stirring occasionally. Stir in the reduced wine. Season with salt and pepper. Pour into a bowl and allow to cool at room temperature. (The sauce will keep for 1 week in the refrigerator stored in a tightly sealed container.)
+1. For the sauce, combine the ketchup, 1 cup (240 ml) water, ancho chile powder, honey, molasses, sugar, mustard, paprika, vinegar, Worcestershire sauce, and chile de arbol, and simmer until thickened, about 30 minutes, stirring occasionally.
+2. Stir in the reduced wine and season with salt and pepper.
+3. Pour into a bowl and allow to cool at room temperature. (The sauce will keep for 1 week in the refrigerator, stored in a tightly sealed container.)

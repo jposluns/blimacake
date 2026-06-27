@@ -22,10 +22,13 @@ ingredients:
   - "1 teaspoon (5 ml) chili powder"
   - "1/4 teaspoon (1 ml) cayenne pepper"
 steps:
-  - "Whisk ketchup, Worcestershire, mustard, molasses, maple syrup, vinegar, chili powder, and cayenne in small sauce pan."
-  - "bake chicken with your favorite dry rub,350 for an hour."
-  - "Simmer sauce over medium heat, stirring frequently, until sauce is thick and glossy, about 5 minutes. spoon half the sauce over the cooked chicken."
-  - "Set oven to broil and continue to cook 5 to 10 minutes longer. Transfer chicken to platter and let rest 5 minutes. Serve chicken, passing extra sauce separately"
+  - "Whisk the ketchup, Worcestershire, mustard, molasses, maple syrup, vinegar, chili powder, and cayenne in a small saucepan."
+  - "Bake the chicken with your favorite dry rub, 350 for an hour."
+  - "Simmer the sauce over medium heat, stirring frequently, until the sauce is thick and glossy, about 5 minutes."
+  - "Spoon half the sauce over the cooked chicken."
+  - "Set the oven to broil and continue to cook 5 to 10 minutes longer."
+  - "Transfer the chicken to a platter and let rest for 5 minutes."
+  - "Serve the chicken, passing extra sauce separately."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -54,7 +57,10 @@ verification:
 
 ## Method
 
-1. Whisk ketchup, Worcestershire, mustard, molasses, maple syrup, vinegar, chili powder, and cayenne in small sauce pan.
-2. bake chicken with your favorite dry rub,350 for an hour.
-3. Simmer sauce over medium heat, stirring frequently, until sauce is thick and glossy, about 5 minutes. spoon half the sauce over the cooked chicken.
-4. Set oven to broil and continue to cook 5 to 10 minutes longer. Transfer chicken to platter and let rest 5 minutes. Serve chicken, passing extra sauce separately
+1. Whisk the ketchup, Worcestershire, mustard, molasses, maple syrup, vinegar, chili powder, and cayenne in a small saucepan.
+2. Bake the chicken with your favorite dry rub, 350 for an hour.
+3. Simmer the sauce over medium heat, stirring frequently, until the sauce is thick and glossy, about 5 minutes.
+4. Spoon half the sauce over the cooked chicken.
+5. Set the oven to broil and continue to cook 5 to 10 minutes longer.
+6. Transfer the chicken to a platter and let rest for 5 minutes.
+7. Serve the chicken, passing extra sauce separately.

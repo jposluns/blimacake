@@ -22,7 +22,8 @@ ingredients:
   - "½ tsp (2.5 ml) ground black pepper"
   - "½ tsp (2.5 ml) dried ground mustard"
 steps:
-  - "Place chicken legs in a large ziptop bag and add all the spices . Close bag and shake to coat chicken well"
+  - "Place the chicken legs in a large ziptop bag and add all the spices."
+  - "Close the bag and shake to coat the chicken well."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone rub extracted (a \"fork\") from Baked Chicken legs; the rub also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -53,4 +54,5 @@ verification:
 
 ## Method
 
-1. Place chicken legs in a large ziptop bag and add all the spices . Close bag and shake to coat chicken well
+1. Place the chicken legs in a large ziptop bag and add all the spices.
+2. Close the bag and shake to coat the chicken well.

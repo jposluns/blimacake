@@ -19,7 +19,8 @@ ingredients:
   - "1/2 cup (120 ml) olive oil"
   - "Salt and freshly ground pepper"
 steps:
-  - "In a small bowl, whisk together the vinegar, mustard and garlic, slowly add the olive oil and whisk until combined. Season with salt and pepper."
+  - "In a small bowl, whisk together the vinegar, mustard, and garlic, then slowly add the olive oil and whisk until combined."
+  - "Season with salt and pepper."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone vinaigrette extracted (a \"fork\") from Toasted Israeli Couscous with Roasted Vegetables; the vinaigrette also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -47,4 +48,5 @@ verification:
 
 ## Method
 
-1. In a small bowl, whisk together the vinegar, mustard and garlic, slowly add the olive oil and whisk until combined. Season with salt and pepper.
+1. In a small bowl, whisk together the vinegar, mustard, and garlic, then slowly add the olive oil and whisk until combined.
+2. Season with salt and pepper.

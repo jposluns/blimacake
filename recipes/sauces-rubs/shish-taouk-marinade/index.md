@@ -21,7 +21,9 @@ ingredients:
   - "1 teaspoon (5 ml) dried oregano"
   - "1/4 teaspoon (1 ml) ground black pepper"
 steps:
-  - "Whisk together the lemon juice, vegetable oil, plain yogurt, garlic, salt, oregano, pepper, in a large bowl; add the chicken and toss to coat. Transfer the chicken mixture into a large plastic bag; refrigerate at least 4 hours over night is better."
+  - "Whisk together the lemon juice, vegetable oil, plain yogurt, garlic, salt, oregano, and pepper in a large bowl."
+  - "Add the chicken and toss to coat."
+  - "Transfer the chicken mixture into a large plastic bag and refrigerate for at least 4 hours; overnight is better."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from Shish Taouk Lebanese Grilled Chicken; the marinade also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -51,4 +53,6 @@ verification:
 
 ## Method
 
-1. Whisk together the lemon juice, vegetable oil, plain yogurt, garlic, salt, oregano, pepper, in a large bowl; add the chicken and toss to coat. Transfer the chicken mixture into a large plastic bag; refrigerate at least 4 hours over night is better.
+1. Whisk together the lemon juice, vegetable oil, plain yogurt, garlic, salt, oregano, and pepper in a large bowl.
+2. Add the chicken and toss to coat.
+3. Transfer the chicken mixture into a large plastic bag and refrigerate for at least 4 hours; overnight is better.

@@ -20,7 +20,8 @@ ingredients:
   - "2 tablespoons (30 ml) coarse-ground pepper"
   - "1 tablespoon (15 ml) salt"
 steps:
-  - "In a bowl, mix minced garlic, lemon juice, olive oil, oregano, pepper, and salt. Smear garlic mixture evenly over chicken, then arrange legs, cut side down, in a single layer."
+  - "In a bowl, mix the minced garlic, lemon juice, olive oil, oregano, pepper, and salt."
+  - "Smear the garlic mixture evenly over the chicken, then arrange the legs, cut side down, in a single layer."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from Greek Garlic Chicken; the marinade also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -49,4 +50,5 @@ verification:
 
 ## Method
 
-1. In a bowl, mix minced garlic, lemon juice, olive oil, oregano, pepper, and salt. Smear garlic mixture evenly over chicken, then arrange legs, cut side down, in a single layer.
+1. In a bowl, mix the minced garlic, lemon juice, olive oil, oregano, pepper, and salt.
+2. Smear the garlic mixture evenly over the chicken, then arrange the legs, cut side down, in a single layer.

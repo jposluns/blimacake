@@ -21,7 +21,9 @@ ingredients:
   - "1/2 cup (120 ml) kosher-for-Passover vegetable or olive oil"
   - "Salt and freshly ground black pepper to taste ( 1 teaspoon (5 ml) kosher salt & 1/2 teaspoon (2.5 ml) black pepper)"
 steps:
-  - "Combine vinegar, paprika, hot pepper flakes, crushed garlic and oregano in a small bowl. Whisk in oil. Season to taste with salt and pepper."
+  - "Combine the vinegar, paprika, hot pepper flakes, crushed garlic, and oregano in a small bowl."
+  - "Whisk in the oil."
+  - "Season to taste with salt and pepper."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from ROAST CHICKEN WITH VEGETABLES; the marinade also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -51,4 +53,6 @@ verification:
 
 ## Method
 
-1. Combine vinegar, paprika, hot pepper flakes, crushed garlic and oregano in a small bowl. Whisk in oil. Season to taste with salt and pepper.
+1. Combine the vinegar, paprika, hot pepper flakes, crushed garlic, and oregano in a small bowl.
+2. Whisk in the oil.
+3. Season to taste with salt and pepper.

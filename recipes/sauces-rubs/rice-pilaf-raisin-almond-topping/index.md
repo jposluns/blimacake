@@ -17,7 +17,10 @@ ingredients:
   - "½ cup (120 ml) coarsely chopped almonds"
   - "½ cup (120 ml) coarsely chopped golden or black raisins"
 steps:
-  - "Meanwhile, in a sauté pan over medium heat, melt remaining 1 or 2 tablespoons (30 ml) butter. Add the almonds and stir often until golden, about 5 minutes. Add the raisins and stir until they puff, about 2 minutes. Remove from heat."
+  - "Meanwhile, in a sauté pan over medium heat, melt the remaining 1 or 2 tablespoons (30 ml) butter."
+  - "Add the almonds and stir often until golden, about 5 minutes."
+  - "Add the raisins and stir until they puff, about 2 minutes."
+  - "Remove from the heat."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone topping extracted (a \"fork\") from Rice Pilaf With Raisins and Almonds; the topping also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -43,4 +46,7 @@ verification:
 
 ## Method
 
-1. Meanwhile, in a sauté pan over medium heat, melt remaining 1 or 2 tablespoons (30 ml) butter. Add the almonds and stir often until golden, about 5 minutes. Add the raisins and stir until they puff, about 2 minutes. Remove from heat.
+1. Meanwhile, in a sauté pan over medium heat, melt the remaining 1 or 2 tablespoons (30 ml) butter.
+2. Add the almonds and stir often until golden, about 5 minutes.
+3. Add the raisins and stir until they puff, about 2 minutes.
+4. Remove from the heat.

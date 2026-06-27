@@ -332,6 +332,14 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Sauces & Rubs (56 of 64 recipes).** Rephrased/
+  re-segmented the methods of the fork recipes (two halves); run-on steps split,
+  section labels folded into lead-ins, glued words/typos fixed ("smooth.Pesto"). 8
+  recipes that were already a single clean step were left as-is. All quantities/temps/
+  times verbatim (value guard clean); cross-link lines and the emerils-essence Source
+  reference footer left intact. A bare "350" oven temp (sweet-and-tangy-bbq-sauce) was
+  left verbatim and flagged in `review-todo.md`. Per curation rule 6.
+
 - **Instruction readability pass — Cookies & Bars (55 of 56 recipes).** Rephrased/
   re-segmented the methods (two halves); run-on steps split, section/exclamation labels
   folded into lead-ins, clear typos fixed ("stand ixer"→"stand mixer"). All

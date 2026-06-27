@@ -19,8 +19,8 @@ ingredients:
   - "2 teaspoons (10 ml) wasabi powder"
   - "1 tablespoon (15 ml) water"
 steps:
-  - "Make sauces: Boil soy sauce, honey, and lime juice in a small saucepan, stirring frequently, until thickened, about 4 minutes."
-  - "Stir together wasabi powder and water in a small bowl, add to sauce."
+  - "Make the sauce: boil the soy sauce, honey, and lime juice in a small saucepan, stirring frequently, until thickened, about 4 minutes."
+  - "Stir together the wasabi powder and water in a small bowl, then add to the sauce."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from salmon with soy-maple and wasabi; the sauce also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -48,5 +48,5 @@ verification:
 
 ## Method
 
-1. Make sauces: Boil soy sauce, honey, and lime juice in a small saucepan, stirring frequently, until thickened, about 4 minutes.
-2. Stir together wasabi powder and water in a small bowl, add to sauce.
+1. Make the sauce: boil the soy sauce, honey, and lime juice in a small saucepan, stirring frequently, until thickened, about 4 minutes.
+2. Stir together the wasabi powder and water in a small bowl, then add to the sauce.

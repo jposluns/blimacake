@@ -18,7 +18,8 @@ ingredients:
   - "2 teaspoons (10 ml) Dijon mustard"
   - "2 teaspoons (10 ml) honey"
 steps:
-  - "In a small bowl, whisk together the remaining 1/4 cup (60 ml) plus 2 tablespoons (30 ml) olive oil with the lemon juice, mustard, and honey. Season with salt and pepper. Alternatively, add dressing ingredients to a jar, cover, and shake until emulsified."
+  - "In a small bowl, whisk together the remaining 1/4 cup (60 ml) plus 2 tablespoons (30 ml) olive oil with the lemon juice, mustard, and honey. Season with salt and pepper."
+  - "Alternatively, add the dressing ingredients to a jar, cover, and shake until emulsified."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone dressing extracted (a \"fork\") from Arugula and Caramelized Mushroom Salad; the dressing also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -45,4 +46,5 @@ verification:
 
 ## Method
 
-1. In a small bowl, whisk together the remaining 1/4 cup (60 ml) plus 2 tablespoons (30 ml) olive oil with the lemon juice, mustard, and honey. Season with salt and pepper. Alternatively, add dressing ingredients to a jar, cover, and shake until emulsified.
+1. In a small bowl, whisk together the remaining 1/4 cup (60 ml) plus 2 tablespoons (30 ml) olive oil with the lemon juice, mustard, and honey. Season with salt and pepper.
+2. Alternatively, add the dressing ingredients to a jar, cover, and shake until emulsified.

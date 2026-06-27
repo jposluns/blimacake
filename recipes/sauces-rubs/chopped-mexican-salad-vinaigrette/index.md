@@ -23,7 +23,10 @@ ingredients:
   - "1/4 cup (60 ml) extra-virgin olive oil"
   - "Freshly ground black pepper"
 steps:
-  - "Mince and mash the garlic to a paste with 1/4 tsp. (1 ml) kosher salt. In a medium bowl, whisk the garlic paste with the lime and orange juices, shallot, honey, and toasted ground cumin. Slowly add the oil in a thin stream, whisking until well blended. Season to taste with black pepper and more salt and honey, if you like."
+  - "Mince and mash the garlic to a paste with 1/4 tsp. (1 ml) kosher salt."
+  - "In a medium bowl, whisk the garlic paste with the lime and orange juices, shallot, honey, and toasted ground cumin."
+  - "Slowly add the oil in a thin stream, whisking until well blended."
+  - "Season to taste with black pepper and more salt and honey, if you like."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone vinaigrette extracted (a \"fork\") from Chopped Mexican Salad with Roasted Peppers, Corn, Tomatoes & Avocado; the vinaigrette also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -55,4 +58,7 @@ verification:
 
 ## Method
 
-1. Mince and mash the garlic to a paste with 1/4 tsp. (1 ml) kosher salt. In a medium bowl, whisk the garlic paste with the lime and orange juices, shallot, honey, and toasted ground cumin. Slowly add the oil in a thin stream, whisking until well blended. Season to taste with black pepper and more salt and honey, if you like.
+1. Mince and mash the garlic to a paste with 1/4 tsp. (1 ml) kosher salt.
+2. In a medium bowl, whisk the garlic paste with the lime and orange juices, shallot, honey, and toasted ground cumin.
+3. Slowly add the oil in a thin stream, whisking until well blended.
+4. Season to taste with black pepper and more salt and honey, if you like.

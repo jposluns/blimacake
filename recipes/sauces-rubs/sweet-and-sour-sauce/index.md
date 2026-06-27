@@ -20,7 +20,11 @@ ingredients:
   - "¼ cup (60 ml) firmly packed dark brown sugar"
   - "Kosher salt and freshly ground black pepper, to taste"
 steps:
-  - "Prepare the sauce: In a large Dutch oven, heat the oil, then sauté the minced onion over medium heat until tender and golden, 8 to 10 minutes. Add the tomato sauce, and rinse out the can with ½ cup (120 ml) water to loosen any sauce that remains, adding that liquid to the pan. stir in the lemon juice and brown sugar. Bring to a simmer, uncovered, over medium heat. Remove from the heat and set aside."
+  - "Prepare the sauce: in a large Dutch oven, heat the oil, then sauté the minced onion over medium heat until tender and golden, 8 to 10 minutes."
+  - "Add the tomato sauce, and rinse out the can with ½ cup (120 ml) water to loosen any sauce that remains, adding that liquid to the pan."
+  - "Stir in the lemon juice and brown sugar."
+  - "Bring to a simmer, uncovered, over medium heat."
+  - "Remove from the heat and set aside."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from Sweet and Sour Meatballs; the sauce also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -49,4 +53,8 @@ verification:
 
 ## Method
 
-1. Prepare the sauce: In a large Dutch oven, heat the oil, then sauté the minced onion over medium heat until tender and golden, 8 to 10 minutes. Add the tomato sauce, and rinse out the can with ½ cup (120 ml) water to loosen any sauce that remains, adding that liquid to the pan. stir in the lemon juice and brown sugar. Bring to a simmer, uncovered, over medium heat. Remove from the heat and set aside.
+1. Prepare the sauce: in a large Dutch oven, heat the oil, then sauté the minced onion over medium heat until tender and golden, 8 to 10 minutes.
+2. Add the tomato sauce, and rinse out the can with ½ cup (120 ml) water to loosen any sauce that remains, adding that liquid to the pan.
+3. Stir in the lemon juice and brown sugar.
+4. Bring to a simmer, uncovered, over medium heat.
+5. Remove from the heat and set aside.

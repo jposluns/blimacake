@@ -17,7 +17,7 @@ ingredients:
   - "1 finely grated garlic clove"
   - "salt and pepper to taste"
 steps:
-  - "add 1 grated garlic clove, salt and pepper and whisk"
+  - "Add 1 grated garlic clove, salt, and pepper, and whisk."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone lemon dressing extracted (a \"fork\") from Barley, Roasted Butternut & Grape Salad.; the lemon dressing also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -43,4 +43,4 @@ verification:
 
 ## Method
 
-1. add 1 grated garlic clove, salt and pepper and whisk
+1. Add 1 grated garlic clove, salt, and pepper, and whisk.

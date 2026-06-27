@@ -19,7 +19,7 @@ ingredients:
   - "1 teaspoon (5 ml) ginger, grated"
   - "1/2 teaspoon (2.5 ml) salt"
 steps:
-  - "add garlic-black bean paste, stir, cook until paste releases its fragrance, about 30 seconds."
+  - "Add the garlic-black bean paste and stir, then cook until the paste releases its fragrance, about 30 seconds."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone paste extracted (a \"fork\") from Beef with Peppers and Black Bean Sauce; the paste also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -47,4 +47,4 @@ verification:
 
 ## Method
 
-1. add garlic-black bean paste, stir, cook until paste releases its fragrance, about 30 seconds.
+1. Add the garlic-black bean paste and stir, then cook until the paste releases its fragrance, about 30 seconds.

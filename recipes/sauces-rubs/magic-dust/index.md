@@ -23,8 +23,8 @@ ingredients:
   - "1/4 cup (60 ml) granulated garlic"
   - "2 tablespoons (30 ml) cayenne"
 steps:
-  - "Mix all ingredients and store in a tightly covered container."
-  - "You'll want to keep some in a shaker next to the grill or stove. Keeps indefinitely but won't last long"
+  - "Mix all the ingredients and store in a tightly covered container."
+  - "You'll want to keep some in a shaker next to the grill or stove. It keeps indefinitely, but won't last long."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -56,5 +56,5 @@ There's a big shaker of Magic Dust next to the salt and pepper in my kitchen.
 
 ## Method
 
-1. Mix all ingredients and store in a tightly covered container.
-2. You'll want to keep some in a shaker next to the grill or stove. Keeps indefinitely but won't last long
+1. Mix all the ingredients and store in a tightly covered container.
+2. You'll want to keep some in a shaker next to the grill or stove. It keeps indefinitely, but won't last long.

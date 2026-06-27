@@ -19,7 +19,8 @@ ingredients:
   - "2 garlic cloves, minced"
   - "1/2 cup (120 ml) plus 3 tablespoons (45 ml) olive oil"
 steps:
-  - "Combine minced anchovy fillets, fresh lemon juice, Dijon mustard and minced garlic in small bowl. Gradually whisk in 1/2 cup (120 ml) olive oil."
+  - "Combine the minced anchovy fillets, fresh lemon juice, Dijon mustard, and minced garlic in a small bowl."
+  - "Gradually whisk in 1/2 cup (120 ml) olive oil."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone caesar dressing extracted (a \"fork\") from Caesar Salad with Portobello Mushrooms; the caesar dressing also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -47,4 +48,5 @@ verification:
 
 ## Method
 
-1. Combine minced anchovy fillets, fresh lemon juice, Dijon mustard and minced garlic in small bowl. Gradually whisk in 1/2 cup (120 ml) olive oil.
+1. Combine the minced anchovy fillets, fresh lemon juice, Dijon mustard, and minced garlic in a small bowl.
+2. Gradually whisk in 1/2 cup (120 ml) olive oil.

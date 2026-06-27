@@ -22,7 +22,10 @@ ingredients:
   - "1 teaspoon (5 ml) ground cumin"
   - "Kosher salt"
 steps:
-  - "In a medium skillet, heat the olive oil until shimmering. Add the onion, garlic and jalapeño and cook over moderate heat, stirring occasionally, until the vegetables are softened and golden, about 8 minutes. Add the chickpeas, chili pepper, cumin,  and cook, stirring occasionally, until the spices are fragrant and the chickpeas are golden , about 10 minutes. Season with salt and fresh parsley."
+  - "In a medium skillet, heat the olive oil until shimmering."
+  - "Add the onion, garlic, and jalapeño and cook over moderate heat, stirring occasionally, until the vegetables are softened and golden, about 8 minutes."
+  - "Add the chickpeas, chili pepper, and cumin, and cook, stirring occasionally, until the spices are fragrant and the chickpeas are golden, about 10 minutes."
+  - "Season with salt and fresh parsley."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone topping extracted (a \"fork\") from Hummus with Spicy Chickpeas; the topping also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -53,4 +56,7 @@ verification:
 
 ## Method
 
-1. In a medium skillet, heat the olive oil until shimmering. Add the onion, garlic and jalapeño and cook over moderate heat, stirring occasionally, until the vegetables are softened and golden, about 8 minutes. Add the chickpeas, chili pepper, cumin,  and cook, stirring occasionally, until the spices are fragrant and the chickpeas are golden , about 10 minutes. Season with salt and fresh parsley.
+1. In a medium skillet, heat the olive oil until shimmering.
+2. Add the onion, garlic, and jalapeño and cook over moderate heat, stirring occasionally, until the vegetables are softened and golden, about 8 minutes.
+3. Add the chickpeas, chili pepper, and cumin, and cook, stirring occasionally, until the spices are fragrant and the chickpeas are golden, about 10 minutes.
+4. Season with salt and fresh parsley.

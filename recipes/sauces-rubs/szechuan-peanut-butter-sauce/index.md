@@ -22,7 +22,8 @@ ingredients:
   - "2 tablespoons (30 ml) sugar"
   - "1 tablespoon (15 ml) rice wine, Mirin or Sake."
 steps:
-  - "In your Food processor give the garlic a buzz, then add remaining ingredients, process until smooth."
+  - "In your food processor, give the garlic a buzz."
+  - "Add the remaining ingredients and process until smooth."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -53,4 +54,5 @@ This sauce is fabulous, it is traditionally served with boiled dumplings in rest
 
 ## Method
 
-1. In your Food processor give the garlic a buzz, then add remaining ingredients, process until smooth.
+1. In your food processor, give the garlic a buzz.
+2. Add the remaining ingredients and process until smooth.

@@ -25,7 +25,8 @@ ingredients:
   - "1 cup (240 ml) sugar"
   - "1 1/2 teaspoons (7.5 ml) crushed red pepper flakes ( i cut the pepper flakes to 1 teaspoon (5 ml) )"
 steps:
-  - "In a large saute pan set over medium-high heat, place the orange juice, pineapple juice, orange zest, garlic, ginger, green onion, sesame oil, soy sauce, mirin, sugar and red pepper flakes. Bring the pan to a boil and stir occasionally until the sugar is dissolved and the liquid has reduced to a thick syrup, about 40 minutes."
+  - "In a large saute pan set over medium-high heat, place the orange juice, pineapple juice, orange zest, garlic, ginger, green onion, sesame oil, soy sauce, mirin, sugar, and red pepper flakes."
+  - "Bring the pan to a boil and stir occasionally until the sugar is dissolved and the liquid has reduced to a thick syrup, about 40 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone glaze extracted (a \"fork\") from Sweet and Spicy Asian Drumsticks; the glaze also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -59,4 +60,5 @@ verification:
 
 ## Method
 
-1. In a large saute pan set over medium-high heat, place the orange juice, pineapple juice, orange zest, garlic, ginger, green onion, sesame oil, soy sauce, mirin, sugar and red pepper flakes. Bring the pan to a boil and stir occasionally until the sugar is dissolved and the liquid has reduced to a thick syrup, about 40 minutes.
+1. In a large saute pan set over medium-high heat, place the orange juice, pineapple juice, orange zest, garlic, ginger, green onion, sesame oil, soy sauce, mirin, sugar, and red pepper flakes.
+2. Bring the pan to a boil and stir occasionally until the sugar is dissolved and the liquid has reduced to a thick syrup, about 40 minutes.

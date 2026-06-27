@@ -23,7 +23,10 @@ ingredients:
   - "1 tsp (5 ml) Garlic crushed"
   - "Salt & Pepper to taste"
 steps:
-  - "Combine all the ingredients of the dressing. Shake or stir well. Save extras in an airtight container or jar in the fridge if there are any, Taste and adjust if needed."
+  - "Combine all of the dressing ingredients."
+  - "Shake or stir well."
+  - "Taste and adjust if needed."
+  - "Save any extras in an airtight container or jar in the fridge."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone dressing extracted (a \"fork\") from Pearl Couscous Salad; the dressing also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -55,4 +58,7 @@ verification:
 
 ## Method
 
-1. Combine all the ingredients of the dressing. Shake or stir well. Save extras in an airtight container or jar in the fridge if there are any, Taste and adjust if needed.
+1. Combine all of the dressing ingredients.
+2. Shake or stir well.
+3. Taste and adjust if needed.
+4. Save any extras in an airtight container or jar in the fridge.

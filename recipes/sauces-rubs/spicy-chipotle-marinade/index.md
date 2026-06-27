@@ -23,7 +23,8 @@ ingredients:
   - "1 teaspoon (5 ml) chili powder"
   - "1 teaspoon (5 ml) salt"
 steps:
-  - "Combine chipotles in adobo, olive oil, and garlic cloves in processor; puree until paste forms. Add chopped onion, chopped cilantro, paprika, ground cumin, chili powder, and salt; process until onion is finely chopped."
+  - "Combine the chipotles in adobo, olive oil, and garlic cloves in a processor and puree until a paste forms."
+  - "Add the chopped onion, chopped cilantro, paprika, ground cumin, chili powder, and salt, and process until the onion is finely chopped."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from SPICY CHIPOTLE GRILLED CHICKEN; the marinade also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -55,4 +56,5 @@ verification:
 
 ## Method
 
-1. Combine chipotles in adobo, olive oil, and garlic cloves in processor; puree until paste forms. Add chopped onion, chopped cilantro, paprika, ground cumin, chili powder, and salt; process until onion is finely chopped.
+1. Combine the chipotles in adobo, olive oil, and garlic cloves in a processor and puree until a paste forms.
+2. Add the chopped onion, chopped cilantro, paprika, ground cumin, chili powder, and salt, and process until the onion is finely chopped.

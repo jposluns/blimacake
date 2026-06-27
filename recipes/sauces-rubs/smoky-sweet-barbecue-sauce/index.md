@@ -26,7 +26,8 @@ ingredients:
   - "1 1/2 teaspoons (7.5 ml) yellow mustard"
   - "1 1/2 teaspoons (7.5 ml) pure ancho chile powder"
 steps:
-  - "In a medium saucepan, combine all of the ingredients and bring to a boil. Simmer over very low heat, stirring frequently, until thick and glossy, about 15 minutes."
+  - "In a medium saucepan, combine all of the ingredients and bring to a boil."
+  - "Simmer over very low heat, stirring frequently, until thick and glossy, about 15 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from Beef Ribs with Smoky-Sweet Barbecue Sauce; the sauce also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -61,4 +62,5 @@ verification:
 
 ## Method
 
-1. In a medium saucepan, combine all of the ingredients and bring to a boil. Simmer over very low heat, stirring frequently, until thick and glossy, about 15 minutes.
+1. In a medium saucepan, combine all of the ingredients and bring to a boil.
+2. Simmer over very low heat, stirring frequently, until thick and glossy, about 15 minutes.

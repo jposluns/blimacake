@@ -21,8 +21,15 @@ ingredients:
   - "2 tablespoons (30 ml) finely chopped fresh flat-leaf parsley"
   - "1 cup (240 ml) packed coarsely chopped arugula or watercress"
 steps:
-  - "At this point, make the warm clam salad: Heat the olive oil in a saute pan over medium-high heat until hot. Add the garlic and sauti briefly until light brown. Add the wine, clams, and salt and pepper to taste. Cook, uncovered, shaking the pan occasionally to redistribute and turn the clams, until open and cooked, about 3 minutes. If you use clams other than Manilas, you will need to cover the pan while they cook."
-  - "Remove the opened clams to a plate with a slotted spoon. Give any clam that has not opened a firm crack with a pair of tongs or metal spoon, turn it in the liquid, and cook for another minute to see if it will open. Discard any that do not open. Return the pan to high heat and bring the liquids to a boil to reduce the cooking juices slightly. Add the parsley and arugula and stir just to wilt. Taste for seasoning, return the clams to the pan, and toss well to reheat."
+  - "At this point, make the warm clam salad: heat the olive oil in a saute pan over medium-high heat until hot."
+  - "Add the garlic and sauté briefly until light brown."
+  - "Add the wine, clams, and salt and pepper to taste."
+  - "Cook, uncovered, shaking the pan occasionally to redistribute and turn the clams, until open and cooked, about 3 minutes. If you use clams other than Manilas, you will need to cover the pan while they cook."
+  - "Remove the opened clams to a plate with a slotted spoon."
+  - "Give any clam that has not opened a firm crack with a pair of tongs or a metal spoon, turn it in the liquid, and cook for another minute to see if it will open. Discard any that do not open."
+  - "Return the pan to high heat and bring the liquids to a boil to reduce the cooking juices slightly."
+  - "Add the parsley and arugula and stir just to wilt."
+  - "Taste for seasoning, return the clams to the pan, and toss well to reheat."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone warm clam salad extracted (a \"fork\") from Potato Soup with Warm Clam Salad; the warm clam salad also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -52,5 +59,12 @@ verification:
 
 ## Method
 
-1. At this point, make the warm clam salad: Heat the olive oil in a saute pan over medium-high heat until hot. Add the garlic and sauti briefly until light brown. Add the wine, clams, and salt and pepper to taste. Cook, uncovered, shaking the pan occasionally to redistribute and turn the clams, until open and cooked, about 3 minutes. If you use clams other than Manilas, you will need to cover the pan while they cook.
-2. Remove the opened clams to a plate with a slotted spoon. Give any clam that has not opened a firm crack with a pair of tongs or metal spoon, turn it in the liquid, and cook for another minute to see if it will open. Discard any that do not open. Return the pan to high heat and bring the liquids to a boil to reduce the cooking juices slightly. Add the parsley and arugula and stir just to wilt. Taste for seasoning, return the clams to the pan, and toss well to reheat.
+1. At this point, make the warm clam salad: heat the olive oil in a saute pan over medium-high heat until hot.
+2. Add the garlic and sauté briefly until light brown.
+3. Add the wine, clams, and salt and pepper to taste.
+4. Cook, uncovered, shaking the pan occasionally to redistribute and turn the clams, until open and cooked, about 3 minutes. If you use clams other than Manilas, you will need to cover the pan while they cook.
+5. Remove the opened clams to a plate with a slotted spoon.
+6. Give any clam that has not opened a firm crack with a pair of tongs or a metal spoon, turn it in the liquid, and cook for another minute to see if it will open. Discard any that do not open.
+7. Return the pan to high heat and bring the liquids to a boil to reduce the cooking juices slightly.
+8. Add the parsley and arugula and stir just to wilt.
+9. Taste for seasoning, return the clams to the pan, and toss well to reheat.

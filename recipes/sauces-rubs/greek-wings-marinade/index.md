@@ -20,7 +20,9 @@ ingredients:
   - "1¼ tsp. (6 ml)  kosher salt"
   - "2tsp. (10 ml) dried oregano"
 steps:
-  - "Whisk lemon zest and juice, garlic, oil, black pepper, salt, and oregano in a large bowl to combine. Add wings and toss to coat. Cover and chill at least 2 hours and up to 12 hours."
+  - "Whisk the lemon zest and juice, garlic, oil, black pepper, salt, and oregano in a large bowl to combine."
+  - "Add the wings and toss to coat."
+  - "Cover and chill at least 2 hours and up to 12 hours."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from Greek Wings; the marinade also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -49,4 +51,6 @@ verification:
 
 ## Method
 
-1. Whisk lemon zest and juice, garlic, oil, black pepper, salt, and oregano in a large bowl to combine. Add wings and toss to coat. Cover and chill at least 2 hours and up to 12 hours.
+1. Whisk the lemon zest and juice, garlic, oil, black pepper, salt, and oregano in a large bowl to combine.
+2. Add the wings and toss to coat.
+3. Cover and chill at least 2 hours and up to 12 hours.

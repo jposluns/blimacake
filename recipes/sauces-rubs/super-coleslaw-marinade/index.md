@@ -19,7 +19,10 @@ ingredients:
   - "1 tsp. (5 ml) salt"
   - "1/4 tsp. (1 ml) pepper"
 steps:
-  - "Combine ingredients for marinade in a saucepan or microsafe bowl. Heat until almost boiling (2 to 3 minutes on HIGH in the microwave), stirring occasionally. Pour hot marinade over coleslaw mixture and mix well. Refrigerate."
+  - "Combine the ingredients for the marinade in a saucepan or microsafe bowl."
+  - "Heat until almost boiling (2 to 3 minutes on HIGH in the microwave), stirring occasionally."
+  - "Pour the hot marinade over the coleslaw mixture and mix well."
+  - "Refrigerate."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from Super Coleslaw; the marinade also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -47,4 +50,7 @@ verification:
 
 ## Method
 
-1. Combine ingredients for marinade in a saucepan or microsafe bowl. Heat until almost boiling (2 to 3 minutes on HIGH in the microwave), stirring occasionally. Pour hot marinade over coleslaw mixture and mix well. Refrigerate.
+1. Combine the ingredients for the marinade in a saucepan or microsafe bowl.
+2. Heat until almost boiling (2 to 3 minutes on HIGH in the microwave), stirring occasionally.
+3. Pour the hot marinade over the coleslaw mixture and mix well.
+4. Refrigerate.
