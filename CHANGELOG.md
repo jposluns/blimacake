@@ -324,6 +324,10 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- Updated `.working/resume.md`: the source-defect editorial queue is resolved
+  (PRs #32–#38) except `almond-cookies-2` (flagged — no confirmable original); noted
+  the AI-web-search-with-disclosure workflow and the new curation tools.
+
 - Rewrote `.working/resume.md` as the current session handoff: import + curation
   phase both complete (PRs #3–#30); the remaining work is owner-facing editorial
   decisions on genuine source defects in `.working/review-todo.md`, not measurement

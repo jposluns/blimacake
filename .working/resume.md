@@ -61,19 +61,28 @@ complete, a defined set of post-import edits became sanctioned. All shipped:
 
 ## What REMAINS (owner-facing, not blocking)
 
-1. **Editorial decisions on genuine source defects** in `.working/review-todo.md`.
-   These are NOT measurement gaps anymore (all units are filled). What's left are
-   **Open** items needing an editorial call: truncated/incomplete methods
-   (`chocolate-chunk-cookies-everyones-favorite`, `almond-cookies-2`,
-   `honey-barbecued-chicken`), garbled source lines (`hot-italian-giardiniera`,
-   `peach-blueberry-cake`), missing ingredient names (`rodelle-gooey-fudge-brownies`,
-   `puttanesca-pasta` "2 teaspoons", `salmon-with-soy-maple-and-wasabi` "mirin",
-   `berry-brownie-wedgies` missing quantity), ingredient/step mismatches
-   (`pear-cranberry-crumble` nutmeg, `grilled-italian-vegetables` thyme,
-   `brownie-bottom-cherry-cheesecake-squares` shortening, `prune-cake` cinnamon),
-   an upstream-truncated post (`mango-swirl-cheesecake` ends mid-word), and the
-   Ottolenghi salad's truncated `¾ tsp` / urfa chilli. Each is preserved verbatim.
-   **The owner offered to start these next session** — a reasonable first task.
+1. **Source-defect editorial items** in `.working/review-todo.md` — **DONE 2026-06-27**
+   (PRs #32–#38), except one honestly-flagged recipe. The owner directed that gaps be
+   filled from the published original located by **AI web search**, with an on-page
+   **Source reference** disclosing the AI-assisted fix and stating the archived recipe
+   remains its own version (never implying it's a copy). Resolved: missing ingredient
+   **names** (`puttanesca-pasta`→dried oregano, `salmon-with-soy-maple-and-wasabi`→mirin,
+   `rodelle-gooey-fudge-brownies`→vanilla+cocoa); garbled/fragmented lines
+   (`peach-blueberry-cake`, `hot-italian-giardiniera`); ingredient/step mismatches
+   (`pear-cranberry-crumble`+nutmeg, `brownie-bottom-cherry-cheesecake-squares`
+   butter→shortening, `grilled-italian-vegetables` thyme→oregano/basil,
+   `chicken-with-peppers` rest-time+"juices"); truncated **methods** reconstructed from
+   originals (`honey-barbecued-chicken`, `prune-cake` glaze+cinnamon,
+   `mango-swirl-cheesecake` final step, `chocolate-chunk-cookies-everyones-favorite`);
+   truncated ingredients (`yotam-ottolenghis-…-salad`→urfa chilli,
+   `berry-brownie-wedgies`→1 egg).
+   **Still OPEN (1):** `almond-cookies-2` — its dough/shaping/baking method has no
+   confirmable published original and can't be reconstructed without inventing cook-from
+   values (flag-don't-fix). Needs the owner's source (e.g. the original cookbook).
+   New re-runnable tools added: `tools/fix_structural_defects.py` (garble/fragment/
+   truncation block fixes, idempotent), `tools/add_source_references.py` (in-page
+   AI-assist disclosure footers); `tools/fix_measurement_defects.py` gained an
+   exact-line match mode and now also does ingredient-name fills/corrections.
 
 2. **Verification flip:** every recipe's `verification.verified_by` still reads
    `"… ; pending owner review"`. An owner spot-check can flip these.
