@@ -23,10 +23,11 @@ ingredients:
   - "1 teaspoons (5 ml) salt"
   - "1/4 teaspoon (1 ml) pepper"
 steps:
-  - "Dice tomatoes and drain in a colander for 5 minutes. Chop the jalapeno and the onions. I did this all in the food processor."
-  - "Mix the tomatoes, onions, jalapeno, the parsley with the vinegar, the oil the salt and the pepper,"
-  - "Peel the avocados, puree the most ripe one, cut the other one into dice."
-  - "Add to the other ingredients and place the avocado pit in the sauce, so it does not go black."
+  - "Dice the tomatoes and drain them in a colander for 5 minutes."
+  - "Chop the jalapeno and the onions. I did this all in the food processor."
+  - "Mix the tomatoes, onions, jalapeno, and parsley with the vinegar, the oil, the salt, and the pepper."
+  - "Peel the avocados, puree the most ripe one, and cut the other one into dice."
+  - "Add to the other ingredients and place the avocado pit in the sauce so it does not go black."
   - "Before you serve, remove the pit."
 images:
   - file: "images/guasacaca-sauce-venezuela-01.jpg"
@@ -63,8 +64,9 @@ verification:
 
 ## Method
 
-1. Dice tomatoes and drain in a colander for 5 minutes. Chop the jalapeno and the onions. I did this all in the food processor.
-2. Mix the tomatoes, onions, jalapeno, the parsley with the vinegar, the oil the salt and the pepper,
-3. Peel the avocados, puree the most ripe one, cut the other one into dice.
-4. Add to the other ingredients and place the avocado pit in the sauce, so it does not go black.
-5. Before you serve, remove the pit.
+1. Dice the tomatoes and drain them in a colander for 5 minutes.
+2. Chop the jalapeno and the onions. I did this all in the food processor.
+3. Mix the tomatoes, onions, jalapeno, and parsley with the vinegar, the oil, the salt, and the pepper.
+4. Peel the avocados, puree the most ripe one, and cut the other one into dice.
+5. Add to the other ingredients and place the avocado pit in the sauce so it does not go black.
+6. Before you serve, remove the pit.

@@ -20,8 +20,11 @@ ingredients:
   - "3 tablespoons (45 ml) extra virgin olive oil"
   - "15 ounces (430 g) lukewarm water about 1 3/4 cups (420 ml))"
 steps:
-  - "Combine flour, sugar, salt, and yeast in bowl of food processor. Pulse 3 to 4 times until incorporated. Add olive oil and water. Run food processor until mixture forms ball that rides around the bowl above the blade, about 15 seconds. Continue processing 15 seconds longer."
-  - "Transfer dough ball to lightly floured surface and knead once or twice by hand until smooth ball is formed. Divide dough into three even parts and place each in a covered quart-sized container or in a zipper-lock freezer bag. Place in refrigerator and allow to rise at least 1 day, and up to 5. Remove from refrigerator, shape into balls, and allow to rest at room temperature for at least 2 hours before baking."
+  - "Combine the flour, sugar, salt, and yeast in the bowl of a food processor. Pulse 3 to 4 times until incorporated."
+  - "Add the olive oil and water. Run the food processor until the mixture forms a ball that rides around the bowl above the blade, about 15 seconds, then continue processing 15 seconds longer."
+  - "Transfer the dough ball to a lightly floured surface and knead it once or twice by hand until a smooth ball is formed. Divide the dough into three even parts and place each in a covered quart-sized container or in a zipper-lock freezer bag."
+  - "Place in the refrigerator and allow to rise at least 1 day, and up to 5."
+  - "Remove from the refrigerator, shape into balls, and allow to rest at room temperature for at least 2 hours before baking."
 images:
   - file: "images/basic-new-york-style-pizza-dough-01.png"
     alt: "Basic New York-Style Pizza Dough"
@@ -54,5 +57,8 @@ verification:
 
 ## Method
 
-1. Combine flour, sugar, salt, and yeast in bowl of food processor. Pulse 3 to 4 times until incorporated. Add olive oil and water. Run food processor until mixture forms ball that rides around the bowl above the blade, about 15 seconds. Continue processing 15 seconds longer.
-2. Transfer dough ball to lightly floured surface and knead once or twice by hand until smooth ball is formed. Divide dough into three even parts and place each in a covered quart-sized container or in a zipper-lock freezer bag. Place in refrigerator and allow to rise at least 1 day, and up to 5. Remove from refrigerator, shape into balls, and allow to rest at room temperature for at least 2 hours before baking.
+1. Combine the flour, sugar, salt, and yeast in the bowl of a food processor. Pulse 3 to 4 times until incorporated.
+2. Add the olive oil and water. Run the food processor until the mixture forms a ball that rides around the bowl above the blade, about 15 seconds, then continue processing 15 seconds longer.
+3. Transfer the dough ball to a lightly floured surface and knead it once or twice by hand until a smooth ball is formed. Divide the dough into three even parts and place each in a covered quart-sized container or in a zipper-lock freezer bag.
+4. Place in the refrigerator and allow to rise at least 1 day, and up to 5.
+5. Remove from the refrigerator, shape into balls, and allow to rest at room temperature for at least 2 hours before baking.

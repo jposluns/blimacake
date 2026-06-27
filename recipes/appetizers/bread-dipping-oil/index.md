@@ -23,7 +23,8 @@ ingredients:
   - "Dash of Red Pepper Flakes (Optional)"
   - "1 Tablespoon (15 ml) Sundried Tomatoes, Finely Chopped (Optional)"
 steps:
-  - "Mix all the ingredients together (process if preferred) and let sit to allow the flavors to meld for at least an hour or two before serving. Serve in a shallow bowl with crusty Italian bread cut into thick slices"
+  - "Mix all the ingredients together (process if preferred) and let sit to allow the flavors to meld for at least an hour or two before serving."
+  - "Serve in a shallow bowl with crusty Italian bread cut into thick slices."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -55,4 +56,5 @@ A simple recipe for making an herbed olive oil dip for Italian bread. Serve in a
 
 ## Method
 
-1. Mix all the ingredients together (process if preferred) and let sit to allow the flavors to meld for at least an hour or two before serving. Serve in a shallow bowl with crusty Italian bread cut into thick slices
+1. Mix all the ingredients together (process if preferred) and let sit to allow the flavors to meld for at least an hour or two before serving.
+2. Serve in a shallow bowl with crusty Italian bread cut into thick slices.

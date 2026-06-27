@@ -21,12 +21,13 @@ ingredients:
   - "1/4 cup (60 ml) pickling spices"
   - "2 spanish onions"
 steps:
-  - "Into a pot add the 3 cups (720 ml) of water, slice in one onion, add the collar,  tail or skeleton of the fish simmer for 30 min , you will have your fish stock. once that is cooked strain, throw out onion and bones and put the broth back into the pot."
-  - "add  fish fillets and cook for 7 - 10 min, (no More) you may have to do this in 2 batches, do not crowd the fish, let it cook gently so it will not fall apart."
-  - "Slice remaining onions and line a glass 9x12 pyrex pan with the onions and cooked fish on top of onions,"
-  - "Combine vinegar, sugar, chili sauce, strained cooked fish broth, add spices and pour over the fish."
-  - "cover and refrigerate for at least 3 days before tasting."
-  - "enjoy."
+  - "Into a pot, add the 3 cups (720 ml) of water, slice in one onion, and add the collar, tail, or skeleton of the fish. Simmer for 30 min to make your fish stock."
+  - "Once that is cooked, strain it, throw out the onion and bones, and put the broth back into the pot."
+  - "Add the fish fillets and cook for 7 - 10 min (no more). You may have to do this in 2 batches; do not crowd the fish, and let it cook gently so it will not fall apart."
+  - "Slice the remaining onions and line a glass 9x12 pyrex pan with the onions, then place the cooked fish on top of the onions."
+  - "Combine the vinegar, sugar, chili sauce, and strained cooked fish broth, add the spices, and pour over the fish."
+  - "Cover and refrigerate for at least 3 days before tasting."
+  - "Enjoy."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The original post's image was not archived."
 license: "CC-BY-4.0"
@@ -62,9 +63,10 @@ Enjoy!
 
 ## Method
 
-1. Into a pot add the 3 cups (720 ml) of water, slice in one onion, add the collar,  tail or skeleton of the fish simmer for 30 min , you will have your fish stock. once that is cooked strain, throw out onion and bones and put the broth back into the pot.
-2. add  fish fillets and cook for 7 - 10 min, (no More) you may have to do this in 2 batches, do not crowd the fish, let it cook gently so it will not fall apart.
-3. Slice remaining onions and line a glass 9x12 pyrex pan with the onions and cooked fish on top of onions,
-4. Combine vinegar, sugar, chili sauce, strained cooked fish broth, add spices and pour over the fish.
-5. cover and refrigerate for at least 3 days before tasting.
-6. enjoy.
+1. Into a pot, add the 3 cups (720 ml) of water, slice in one onion, and add the collar, tail, or skeleton of the fish. Simmer for 30 min to make your fish stock.
+2. Once that is cooked, strain it, throw out the onion and bones, and put the broth back into the pot.
+3. Add the fish fillets and cook for 7 - 10 min (no more). You may have to do this in 2 batches; do not crowd the fish, and let it cook gently so it will not fall apart.
+4. Slice the remaining onions and line a glass 9x12 pyrex pan with the onions, then place the cooked fish on top of the onions.
+5. Combine the vinegar, sugar, chili sauce, and strained cooked fish broth, add the spices, and pour over the fish.
+6. Cover and refrigerate for at least 3 days before tasting.
+7. Enjoy.

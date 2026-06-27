@@ -24,9 +24,9 @@ ingredients:
   - "1 (16 oz.) log of fresh mozzerella cheese diced"
   - "1/2 teaspoon (2.5 ml) salt, 1/4 ground pepper or to taste"
 steps:
-  - "To make the marinated tomatoes: Cut the tomatoes into 1/2-inch (1 cm) thick slices and arrange them in a single layer in a large, shallow dish."
-  - "In a jar, combine oil, balsamic, honey, onion, garlic, parsley, basil, salt, and pepper. Close the lid and shake vigorously to emulsify and pour over the tomatoes in the dish."
-  - "Cover and marinate for 2 to 3 hours on the counter or more in the refrigerator. Before serving, bring the marinated tomatoes to room temperature and garnish with mozzarella and additional chopped fresh herbs. Enjoy!"
+  - "To make the marinated tomatoes, cut the tomatoes into 1/2-inch (1 cm) thick slices and arrange them in a single layer in a large, shallow dish."
+  - "In a jar, combine the oil, balsamic, honey, onion, garlic, parsley, basil, salt, and pepper. Close the lid and shake vigorously to emulsify, then pour over the tomatoes in the dish."
+  - "Cover and marinate for 2 to 3 hours on the counter, or more in the refrigerator. Before serving, bring the marinated tomatoes to room temperature and garnish with the mozzarella and additional chopped fresh herbs. Enjoy!"
 images:
   - file: "images/perfect-marinated-tomatoes-with-mozzarella-01.webp"
     alt: "Perfect Marinated Tomatoes with Mozzarella"
@@ -67,6 +67,6 @@ Full of summer flavours these healthy tomatoes are soaked up with olive oil, bal
 
 ## Method
 
-1. To make the marinated tomatoes: Cut the tomatoes into 1/2-inch (1 cm) thick slices and arrange them in a single layer in a large, shallow dish.
-2. In a jar, combine oil, balsamic, honey, onion, garlic, parsley, basil, salt, and pepper. Close the lid and shake vigorously to emulsify and pour over the tomatoes in the dish.
-3. Cover and marinate for 2 to 3 hours on the counter or more in the refrigerator. Before serving, bring the marinated tomatoes to room temperature and garnish with mozzarella and additional chopped fresh herbs. Enjoy!
+1. To make the marinated tomatoes, cut the tomatoes into 1/2-inch (1 cm) thick slices and arrange them in a single layer in a large, shallow dish.
+2. In a jar, combine the oil, balsamic, honey, onion, garlic, parsley, basil, salt, and pepper. Close the lid and shake vigorously to emulsify, then pour over the tomatoes in the dish.
+3. Cover and marinate for 2 to 3 hours on the counter, or more in the refrigerator. Before serving, bring the marinated tomatoes to room temperature and garnish with the mozzarella and additional chopped fresh herbs. Enjoy!
