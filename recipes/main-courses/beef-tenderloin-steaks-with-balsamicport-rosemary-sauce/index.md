@@ -25,10 +25,12 @@ ingredients:
   - "3 tablespoons (45 ml) chilled and unsalted butter"
   - "1 teaspoon (5 ml) chopped fresh rosemary or 1/4 teaspoon (1 ml) dried"
 steps:
-  - "FOR SAUCE: Melt butter in heavy large saucepan over medium-high heat. Add shallots and sauté until tender, about 3 minutes. Stir in wine and Port. Boil 5 minutes. Add broth, balsamic vinegar and rosemary sprig and boil until liquid is reduced to 1/3 cup (80 ml), about 12-15 minutes. Strain sauce and set aside. (Can be prepared 1 day ahead. Cover and refrigerate.)"
-  - "FOR STEAKS: Heat oil in heavy large skillet over medium-high heat. Season steaks with salt and pepper. Add steaks to skillet and cook to desired doneness, about 4 minutes per side for medium-rare. Transfer steaks to platter. Tent with foil to keep warm."
-  - "Add sauce to skillet and bring to boil, scraping up any browned bits. Remove from heat. Gradually add butter, whisking just until melted. Stir in chopped rosemary. Season to taste with salt and pepper."
-  - "Spoon sauce over steaks and serve"
+  - "To make the sauce, melt the butter in a heavy large saucepan over medium-high heat. Add the shallots and sauté until tender, about 3 minutes. Stir in the wine and Port and boil 5 minutes."
+  - "Add the broth, balsamic vinegar, and rosemary sprig and boil until the liquid is reduced to 1/3 cup (80 ml), about 12-15 minutes. Strain the sauce and set aside. (Can be prepared 1 day ahead; cover and refrigerate.)"
+  - "To cook the steaks, heat the oil in a heavy large skillet over medium-high heat. Season the steaks with salt and pepper."
+  - "Add the steaks to the skillet and cook to desired doneness, about 4 minutes per side for medium-rare. Transfer the steaks to a platter and tent with foil to keep warm."
+  - "Add the sauce to the skillet and bring to a boil, scraping up any browned bits. Remove from the heat. Gradually add the butter, whisking just until melted. Stir in the chopped rosemary and season to taste with salt and pepper."
+  - "Spoon the sauce over the steaks and serve."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as \"Sauce\" and \"Steaks\"."
 license: "CC-BY-4.0"
@@ -62,7 +64,9 @@ verification:
 
 ## Method
 
-1. FOR SAUCE: Melt butter in heavy large saucepan over medium-high heat. Add shallots and sauté until tender, about 3 minutes. Stir in wine and Port. Boil 5 minutes. Add broth, balsamic vinegar and rosemary sprig and boil until liquid is reduced to 1/3 cup (80 ml), about 12-15 minutes. Strain sauce and set aside. (Can be prepared 1 day ahead. Cover and refrigerate.)
-2. FOR STEAKS: Heat oil in heavy large skillet over medium-high heat. Season steaks with salt and pepper. Add steaks to skillet and cook to desired doneness, about 4 minutes per side for medium-rare. Transfer steaks to platter. Tent with foil to keep warm.
-3. Add sauce to skillet and bring to boil, scraping up any browned bits. Remove from heat. Gradually add butter, whisking just until melted. Stir in chopped rosemary. Season to taste with salt and pepper.
-4. Spoon sauce over steaks and serve
+1. To make the sauce, melt the butter in a heavy large saucepan over medium-high heat. Add the shallots and sauté until tender, about 3 minutes. Stir in the wine and Port and boil 5 minutes.
+2. Add the broth, balsamic vinegar, and rosemary sprig and boil until the liquid is reduced to 1/3 cup (80 ml), about 12-15 minutes. Strain the sauce and set aside. (Can be prepared 1 day ahead; cover and refrigerate.)
+3. To cook the steaks, heat the oil in a heavy large skillet over medium-high heat. Season the steaks with salt and pepper.
+4. Add the steaks to the skillet and cook to desired doneness, about 4 minutes per side for medium-rare. Transfer the steaks to a platter and tent with foil to keep warm.
+5. Add the sauce to the skillet and bring to a boil, scraping up any browned bits. Remove from the heat. Gradually add the butter, whisking just until melted. Stir in the chopped rosemary and season to taste with salt and pepper.
+6. Spoon the sauce over the steaks and serve.

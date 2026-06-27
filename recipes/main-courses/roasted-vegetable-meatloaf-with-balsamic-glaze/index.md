@@ -27,10 +27,12 @@ ingredients:
   - "1 cup (240 ml) ketchup, divided ( one cup into the meat mixture half cup into the glaze for top)"
   - "1 large eggs"
 steps:
-  - "Preheat oven to 450°F (230°C). Combine zucchini, peppers, and onions in medium bowl. Add oil and salt & pepper toss to coat. Spread evenly on rimmed baking sheet; . Roast until vegetables are tender, about 25 minutes. Remove from oven; cool. Transfer to food processor and give the vegetables a buzz around."
-  - "Preheat oven to 375°F (190°C). Mix ground beef, panko, basil, oregano 1 1/2 teaspoons (7.5 ml) salt, 1/2 teaspoon (2.5 ml) pepper, dried crushed pepper, and 1 cup (240 ml) roasted vegetables in large bowl. Whisk 1/2 cup (120 ml) ketchup, eggs, in medium bowl. Add to beef mixture; stir until well incorporated;"
-  - "Form meatloaf on a rimmed baking sheet, I prefer this to 9x5 loaf pan, the fat doesnt sit in the meat."
-  - "Spoon 1/2 cup (120 ml) ketchup plus 1/2 cup (120 ml) of the roasted vegetables over top of loaf. Bake meatloaf until cooked through, juices run clear, and top is browned, about 1 hour. Remove pan from oven; let meatloaf rest 20 minutes."
+  - "Preheat the oven to 450°F (230°C). Combine the zucchini, peppers, and onions in a medium bowl. Add the oil and salt & pepper and toss to coat. Spread evenly on a rimmed baking sheet."
+  - "Roast until the vegetables are tender, about 25 minutes. Remove from the oven and let cool, then transfer to a food processor and give the vegetables a buzz around."
+  - "Preheat the oven to 375°F (190°C). Mix the ground beef, panko, basil, oregano, 1 1/2 teaspoons (7.5 ml) salt, 1/2 teaspoon (2.5 ml) pepper, dried crushed pepper, and 1 cup (240 ml) roasted vegetables in a large bowl."
+  - "Whisk 1/2 cup (120 ml) ketchup and the eggs in a medium bowl. Add to the beef mixture and stir until well incorporated."
+  - "Form the meatloaf on a rimmed baking sheet; I prefer this to a 9x5 loaf pan, as the fat doesnt sit in the meat."
+  - "Spoon 1/2 cup (120 ml) ketchup plus 1/2 cup (120 ml) of the roasted vegetables over the top of the loaf. Bake until cooked through, the juices run clear, and the top is browned, about 1 hour. Remove the pan from the oven and let the meatloaf rest 20 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -64,9 +66,11 @@ verification:
 
 ## Method
 
-1. Preheat oven to 450°F (230°C). Combine zucchini, peppers, and onions in medium bowl. Add oil and salt & pepper toss to coat. Spread evenly on rimmed baking sheet; . Roast until vegetables are tender, about 25 minutes. Remove from oven; cool. Transfer to food processor and give the vegetables a buzz around.
-2. Preheat oven to 375°F (190°C). Mix ground beef, panko, basil, oregano 1 1/2 teaspoons (7.5 ml) salt, 1/2 teaspoon (2.5 ml) pepper, dried crushed pepper, and 1 cup (240 ml) roasted vegetables in large bowl. Whisk 1/2 cup (120 ml) ketchup, eggs, in medium bowl. Add to beef mixture; stir until well incorporated;
-3. Form meatloaf on a rimmed baking sheet, I prefer this to 9x5 loaf pan, the fat doesnt sit in the meat.
-4. Spoon 1/2 cup (120 ml) ketchup plus 1/2 cup (120 ml) of the roasted vegetables over top of loaf. Bake meatloaf until cooked through, juices run clear, and top is browned, about 1 hour. Remove pan from oven; let meatloaf rest 20 minutes.
+1. Preheat the oven to 450°F (230°C). Combine the zucchini, peppers, and onions in a medium bowl. Add the oil and salt & pepper and toss to coat. Spread evenly on a rimmed baking sheet.
+2. Roast until the vegetables are tender, about 25 minutes. Remove from the oven and let cool, then transfer to a food processor and give the vegetables a buzz around.
+3. Preheat the oven to 375°F (190°C). Mix the ground beef, panko, basil, oregano, 1 1/2 teaspoons (7.5 ml) salt, 1/2 teaspoon (2.5 ml) pepper, dried crushed pepper, and 1 cup (240 ml) roasted vegetables in a large bowl.
+4. Whisk 1/2 cup (120 ml) ketchup and the eggs in a medium bowl. Add to the beef mixture and stir until well incorporated.
+5. Form the meatloaf on a rimmed baking sheet; I prefer this to a 9x5 loaf pan, as the fat doesnt sit in the meat.
+6. Spoon 1/2 cup (120 ml) ketchup plus 1/2 cup (120 ml) of the roasted vegetables over the top of the loaf. Bake until cooked through, the juices run clear, and the top is browned, about 1 hour. Remove the pan from the oven and let the meatloaf rest 20 minutes.
 
 Flaky panko crumbs are the best substitute for fresh breadcrumbs in almost anything, including meatloaf. Look for them in the Asian foods section of the supermarket and at Asian markets.

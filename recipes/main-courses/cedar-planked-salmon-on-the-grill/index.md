@@ -19,8 +19,9 @@ ingredients:
   - "Salt and pepper"
   - "Lemon wedges"
 steps:
-  - "Immerse an untreated, 20-inch (51 cm) cedar plank suitable for cooking use in water; soak at least 1 hour or up to 1 day. Place salmon fillet, skin side down, on soaked plank. Sprinkle with lemon zest, dill, salt, and pepper."
-  - "Place planked salmon in center of cooking grate. Grill 25 to 30 minutes or until salmon is opaque in center and flesh flakes easily with a fork. Garnish with lemon wedges."
+  - "Immerse an untreated, 20-inch (51 cm) cedar plank suitable for cooking use in water; soak at least 1 hour or up to 1 day."
+  - "Place the salmon fillet skin side down on the soaked plank. Sprinkle with the lemon zest, dill, salt, and pepper."
+  - "Place the planked salmon in the center of the cooking grate. Grill 25 to 30 minutes, or until the salmon is opaque in the center and the flesh flakes easily with a fork. Garnish with lemon wedges."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -46,7 +47,8 @@ verification:
 
 ## Method
 
-1. Immerse an untreated, 20-inch (51 cm) cedar plank suitable for cooking use in water; soak at least 1 hour or up to 1 day. Place salmon fillet, skin side down, on soaked plank. Sprinkle with lemon zest, dill, salt, and pepper.
-2. Place planked salmon in center of cooking grate. Grill 25 to 30 minutes or until salmon is opaque in center and flesh flakes easily with a fork. Garnish with lemon wedges.
+1. Immerse an untreated, 20-inch (51 cm) cedar plank suitable for cooking use in water; soak at least 1 hour or up to 1 day.
+2. Place the salmon fillet skin side down on the soaked plank. Sprinkle with the lemon zest, dill, salt, and pepper.
+3. Place the planked salmon in the center of the cooking grate. Grill 25 to 30 minutes, or until the salmon is opaque in the center and the flesh flakes easily with a fork. Garnish with lemon wedges.
 
 Note: Make sure the plank you choose is virgin cedar. Buy one specially made for food preparation, usually sold in cookware stores

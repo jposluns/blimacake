@@ -27,9 +27,12 @@ ingredients:
   - "1 tablespoon (15 ml) minced garlic"
   - "Nonstick cooking spray"
 steps:
-  - "Stir the first 7 ingredients and 1 teaspoon (5 ml) red pepper flakes in a large bowl to blend. Whisk in 1 1/2 teaspoons (7.5 ml) of salt and 1/2 teaspoon (2.5 ml) of black pepper. Set the salsa verde aside. Place the lamb in a 15 by 10 by 2-inch (38x25x5 cm) glass baking dish. Rub the minced garlic, remaining 2 teaspoons (10 ml) of salt, 1 teaspoon (5 ml) of black pepper, and remaining 1 teaspoon (5 ml) red pepper flakes all over lamb. Pour 1/2 cup (120 ml) of salsa verde over the lamb, turning the lamb to coat evenly. Use immediately, or cover the dish and remaining salsa verde separately with plastic wrap and refrigerate up to 1 day."
-  - "Spray the grill rack with nonstick spray and prepare the barbecue (medium-high heat). Grill the lamb until a meat thermometer inserted into the thicker parts registers 130 degrees F (55°C) for medium-rare, turning occasionally, about 40 minutes. Transfer the lamb to a work surface and let rest 15 minutes."
-  - "Cut the lamb across grain into thin slices. Arrange the lamb slices on a platter. Serve the remaining salsa verde alongside."
+  - "To make the salsa verde, stir the first 7 ingredients and 1 teaspoon (5 ml) red pepper flakes in a large bowl to blend. Whisk in 1 1/2 teaspoons (7.5 ml) of salt and 1/2 teaspoon (2.5 ml) of black pepper, then set aside."
+  - "Place the lamb in a 15 by 10 by 2-inch (38x25x5 cm) glass baking dish. Rub the minced garlic, remaining 2 teaspoons (10 ml) of salt, 1 teaspoon (5 ml) of black pepper, and remaining 1 teaspoon (5 ml) red pepper flakes all over the lamb."
+  - "Pour 1/2 cup (120 ml) of salsa verde over the lamb, turning the lamb to coat evenly. Use immediately, or cover the dish and remaining salsa verde separately with plastic wrap and refrigerate up to 1 day."
+  - "Spray the grill rack with nonstick spray and prepare the barbecue (medium-high heat). Grill the lamb until a meat thermometer inserted into the thicker parts registers 130 degrees F (55°C) for medium-rare, turning occasionally, about 40 minutes."
+  - "Transfer the lamb to a work surface and let rest 15 minutes."
+  - "Cut the lamb across the grain into thin slices. Arrange the slices on a platter and serve the remaining salsa verde alongside."
 images:
   - file: "images/grilled-lamb-with-salsa-verde-01.jpg"
     alt: "Grilled Lamb with Salsa Verde"
@@ -71,6 +74,9 @@ verification:
 
 ## Method
 
-1. Stir the first 7 ingredients and 1 teaspoon (5 ml) red pepper flakes in a large bowl to blend. Whisk in 1 1/2 teaspoons (7.5 ml) of salt and 1/2 teaspoon (2.5 ml) of black pepper. Set the salsa verde aside. Place the lamb in a 15 by 10 by 2-inch (38x25x5 cm) glass baking dish. Rub the minced garlic, remaining 2 teaspoons (10 ml) of salt, 1 teaspoon (5 ml) of black pepper, and remaining 1 teaspoon (5 ml) red pepper flakes all over lamb. Pour 1/2 cup (120 ml) of salsa verde over the lamb, turning the lamb to coat evenly. Use immediately, or cover the dish and remaining salsa verde separately with plastic wrap and refrigerate up to 1 day.
-2. Spray the grill rack with nonstick spray and prepare the barbecue (medium-high heat). Grill the lamb until a meat thermometer inserted into the thicker parts registers 130 degrees F (55°C) for medium-rare, turning occasionally, about 40 minutes. Transfer the lamb to a work surface and let rest 15 minutes.
-3. Cut the lamb across grain into thin slices. Arrange the lamb slices on a platter. Serve the remaining salsa verde alongside.
+1. To make the salsa verde, stir the first 7 ingredients and 1 teaspoon (5 ml) red pepper flakes in a large bowl to blend. Whisk in 1 1/2 teaspoons (7.5 ml) of salt and 1/2 teaspoon (2.5 ml) of black pepper, then set aside.
+2. Place the lamb in a 15 by 10 by 2-inch (38x25x5 cm) glass baking dish. Rub the minced garlic, remaining 2 teaspoons (10 ml) of salt, 1 teaspoon (5 ml) of black pepper, and remaining 1 teaspoon (5 ml) red pepper flakes all over the lamb.
+3. Pour 1/2 cup (120 ml) of salsa verde over the lamb, turning the lamb to coat evenly. Use immediately, or cover the dish and remaining salsa verde separately with plastic wrap and refrigerate up to 1 day.
+4. Spray the grill rack with nonstick spray and prepare the barbecue (medium-high heat). Grill the lamb until a meat thermometer inserted into the thicker parts registers 130 degrees F (55°C) for medium-rare, turning occasionally, about 40 minutes.
+5. Transfer the lamb to a work surface and let rest 15 minutes.
+6. Cut the lamb across the grain into thin slices. Arrange the slices on a platter and serve the remaining salsa verde alongside.

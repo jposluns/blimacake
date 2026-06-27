@@ -27,13 +27,13 @@ ingredients:
   - "1 teaspoon (5 ml) parsley"
   - "1/2 teaspoon (2.5 ml) dried chili flakes."
 steps:
-  - "Salt and pepper thighs and saute in 1T. olive oil."
-  - "Chop onion, carrot, celery,green pepper and garlic into a fine mince."
-  - "Remove chicken thighs when brown on both sides."
-  - "Add veggies to pan and cook till soft."
-  - "Deglaze pan with red wine and reduce by half."
-  - "Add tomato sauce, diced tomatoes, oregano,basil and parsley"
-  - "Cook till bubbly then add thighs back to the pan."
+  - "Salt and pepper the thighs and sauté in 1T. olive oil."
+  - "Chop the onion, carrot, celery, green pepper, and garlic into a fine mince."
+  - "Remove the chicken thighs when brown on both sides."
+  - "Add the veggies to the pan and cook till soft."
+  - "Deglaze the pan with the red wine and reduce by half."
+  - "Add the tomato sauce, diced tomatoes, oregano, basil, and parsley."
+  - "Cook till bubbly, then add the thighs back to the pan."
   - "Simmer 40-60 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. IMAGE UNAVAILABLE: the post embedded a Flickr photo (http://farm7.static.flickr.com/6099/6241241959_382f2abcf2_k.jpg, \"chicken and cake 001\") that could not be retrieved (download failed / no longer available); no image archived. The source headnote opens with a quotation mark that is never closed; preserved verbatim."
@@ -70,11 +70,11 @@ verification:
 
 ## Method
 
-1. Salt and pepper thighs and saute in 1T. olive oil.
-2. Chop onion, carrot, celery,green pepper and garlic into a fine mince.
-3. Remove chicken thighs when brown on both sides.
-4. Add veggies to pan and cook till soft.
-5. Deglaze pan with red wine and reduce by half.
-6. Add tomato sauce, diced tomatoes, oregano,basil and parsley
-7. Cook till bubbly then add thighs back to the pan.
+1. Salt and pepper the thighs and sauté in 1T. olive oil.
+2. Chop the onion, carrot, celery, green pepper, and garlic into a fine mince.
+3. Remove the chicken thighs when brown on both sides.
+4. Add the veggies to the pan and cook till soft.
+5. Deglaze the pan with the red wine and reduce by half.
+6. Add the tomato sauce, diced tomatoes, oregano, basil, and parsley.
+7. Cook till bubbly, then add the thighs back to the pan.
 8. Simmer 40-60 minutes.

@@ -36,11 +36,13 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) salt"
   - "3 medium bell peppers, red, yellow, orange, or green, cut into 1-inch (3 cm) by 2-inch (5 cm) pieces"
 steps:
-  - "In a large bowl, mix marinade ingredients. Add beef, allow to rest at least 30 minutes."
-  - "Reserve."
-  - "In a small bowl, mix sauce ingredients together and reserve."
-  - "Heat wok over high heat 30 seconds. Add 1 1/2 tablespoons (20 ml) peanut oil, coat wok with spatula. add ginger and salt, stir 30 seconds. Add peppers, stir together, cook for 1 minute. Turn off heat, transfer peppers to a bowl, reserve. Wipe off wok and spatula with paper towels."
-  - "Heat wok over high heat 30 seconds. Add remaining 2 1/2 tablespoons (40 ml) peanut oil, coat wok with spatula. add garlic-black bean paste, stir, cook until paste releases its fragrance, about 30 seconds. Add beef and marinade, spread in a thin layer. Cook for 1 to 2 minutes, tipping wok from side to side and turning beef once, to cook evenly. Add reserved peppers, stir-fry for 2 minutes. Make a well in the center of the mixture, stir sauce, pour in. Stir and cook, until sauce thickens, about 1 to 2 minutes. Transfer to a heated dish and serve immediately with cooked rice."
+  - "To make the marinade, mix the marinade ingredients in a large bowl. Add the beef and allow to rest at least 30 minutes. Reserve."
+  - "To make the sauce, mix the sauce ingredients together in a small bowl and reserve."
+  - "Heat a wok over high heat for 30 seconds. Add 1 1/2 tablespoons (20 ml) peanut oil and coat the wok with a spatula. Add the ginger and salt and stir 30 seconds."
+  - "Add the peppers, stir together, and cook for 1 minute. Turn off the heat, transfer the peppers to a bowl, and reserve. Wipe off the wok and spatula with paper towels."
+  - "Heat the wok over high heat for 30 seconds. Add the remaining 2 1/2 tablespoons (40 ml) peanut oil and coat the wok with the spatula. Add the garlic-black bean paste, stir, and cook until the paste releases its fragrance, about 30 seconds."
+  - "Add the beef and marinade and spread in a thin layer. Cook for 1 to 2 minutes, tipping the wok from side to side and turning the beef once, to cook evenly."
+  - "Add the reserved peppers and stir-fry for 2 minutes. Make a well in the center of the mixture, stir the sauce, and pour it in. Stir and cook until the sauce thickens, about 1 to 2 minutes. Transfer to a heated dish and serve immediately with cooked rice."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as Marinade, Sauce, and Paste."
 license: "CC-BY-4.0"
@@ -89,8 +91,10 @@ verification:
 
 ## Method
 
-1. In a large bowl, mix marinade ingredients. Add beef, allow to rest at least 30 minutes.
-2. Reserve.
-3. In a small bowl, mix sauce ingredients together and reserve.
-4. Heat wok over high heat 30 seconds. Add 1 1/2 tablespoons (20 ml) peanut oil, coat wok with spatula. add ginger and salt, stir 30 seconds. Add peppers, stir together, cook for 1 minute. Turn off heat, transfer peppers to a bowl, reserve. Wipe off wok and spatula with paper towels.
-5. Heat wok over high heat 30 seconds. Add remaining 2 1/2 tablespoons (40 ml) peanut oil, coat wok with spatula. add garlic-black bean paste, stir, cook until paste releases its fragrance, about 30 seconds. Add beef and marinade, spread in a thin layer. Cook for 1 to 2 minutes, tipping wok from side to side and turning beef once, to cook evenly. Add reserved peppers, stir-fry for 2 minutes. Make a well in the center of the mixture, stir sauce, pour in. Stir and cook, until sauce thickens, about 1 to 2 minutes. Transfer to a heated dish and serve immediately with cooked rice.
+1. To make the marinade, mix the marinade ingredients in a large bowl. Add the beef and allow to rest at least 30 minutes. Reserve.
+2. To make the sauce, mix the sauce ingredients together in a small bowl and reserve.
+3. Heat a wok over high heat for 30 seconds. Add 1 1/2 tablespoons (20 ml) peanut oil and coat the wok with a spatula. Add the ginger and salt and stir 30 seconds.
+4. Add the peppers, stir together, and cook for 1 minute. Turn off the heat, transfer the peppers to a bowl, and reserve. Wipe off the wok and spatula with paper towels.
+5. Heat the wok over high heat for 30 seconds. Add the remaining 2 1/2 tablespoons (40 ml) peanut oil and coat the wok with the spatula. Add the garlic-black bean paste, stir, and cook until the paste releases its fragrance, about 30 seconds.
+6. Add the beef and marinade and spread in a thin layer. Cook for 1 to 2 minutes, tipping the wok from side to side and turning the beef once, to cook evenly.
+7. Add the reserved peppers and stir-fry for 2 minutes. Make a well in the center of the mixture, stir the sauce, and pour it in. Stir and cook until the sauce thickens, about 1 to 2 minutes. Transfer to a heated dish and serve immediately with cooked rice.

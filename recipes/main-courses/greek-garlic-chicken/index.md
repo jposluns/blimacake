@@ -22,9 +22,11 @@ ingredients:
   - "1 tablespoon (15 ml) salt"
   - "1/4 cup (60 ml) chopped parsley"
 steps:
-  - "Rinse chicken, pat dry, and pull off and discard lumps of fat. Put legs in a rimmed 12- by 17-inch (43 cm) pan."
-  - "In a bowl, mix minced garlic, lemon juice, olive oil, oregano, pepper, and salt. Smear garlic mixture evenly over chicken, then arrange legs, cut side down, in a single layer."
-  - "BBQ till done."
+  - "Rinse the chicken, pat it dry, and pull off and discard any lumps of fat."
+  - "Put the legs in a rimmed 12- by 17-inch (43 cm) pan."
+  - "In a bowl, mix the minced garlic, lemon juice, olive oil, oregano, pepper, and salt."
+  - "Smear the garlic mixture evenly over the chicken, then arrange the legs, cut side down, in a single layer."
+  - "BBQ until done."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -55,8 +57,10 @@ verification:
 
 ## Method
 
-1. Rinse chicken, pat dry, and pull off and discard lumps of fat. Put legs in a rimmed 12- by 17-inch (43 cm) pan.
-2. In a bowl, mix minced garlic, lemon juice, olive oil, oregano, pepper, and salt. Smear garlic mixture evenly over chicken, then arrange legs, cut side down, in a single layer.
-3. BBQ till done.
+1. Rinse the chicken, pat it dry, and pull off and discard any lumps of fat.
+2. Put the legs in a rimmed 12- by 17-inch (43 cm) pan.
+3. In a bowl, mix the minced garlic, lemon juice, olive oil, oregano, pepper, and salt.
+4. Smear the garlic mixture evenly over the chicken, then arrange the legs, cut side down, in a single layer.
+5. BBQ until done.
 
 Fantastic.

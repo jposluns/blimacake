@@ -332,6 +332,14 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Main Courses (54 recipes).** Rephrased/re-segmented
+  the methods of all 54; run-on steps split, section labels (`FOR SAUCE:`, `Make the
+  chicken:`, `Marinate salmon`, etc.) folded into lead-ins, clear typos fixed
+  ("BBQ till"→"until", "final sevice"→"service", glued "garlic,2 cloves"). All
+  quantities/temps/times verbatim (value guard clean); the curation Source-reference
+  footers and reconstructed-method marker (chicken-with-peppers, puttanesca-pasta,
+  salmon-with-soy-maple-and-wasabi, honey-barbecued-chicken) left intact. Per curation rule 6.
+
 - **Instruction readability pass — Salads (27 recipes).** Rephrased/re-segmented the
   methods of all 27; run-on steps split, section labels folded into lead-ins, mid-sentence
   step openings fixed, small wording glitches smoothed ("with all the with all the…",

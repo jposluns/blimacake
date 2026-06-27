@@ -26,8 +26,9 @@ ingredients:
   - "fresh ground black pepper"
   - "Six 8 oz (225 g) boneless, skinless, fillets of grouper or sea bass or salmon steaks."
 steps:
-  - "In a Non- corrosive saucepan combine the marmalade, horseradish, garlic, parsley, tabasco sauce, lime or lemon juice, pineapple juice, rum and oil, Season with salt and pepper, and marinate the fish in this mixture for 1 1/2 hours/"
-  - "Preheat your grill or broiler. remove the fish from the marinade and transfer the remaining marinade to a small saucepan and bring to a simmer. Grill the fish for 3 - 5 minutes per side, depending upon the thickness. Baste the fish as it cooks with the marinade. Serve the fish with a tablespoon or so of marinade."
+  - "In a non-corrosive saucepan, combine the marmalade, horseradish, garlic, parsley, Tabasco sauce, lime or lemon juice, pineapple juice, rum, and oil. Season with salt and pepper, and marinate the fish in this mixture for 1 1/2 hours."
+  - "Preheat your grill or broiler. Remove the fish from the marinade, transfer the remaining marinade to a small saucepan, and bring to a simmer."
+  - "Grill the fish for 3 - 5 minutes per side, depending upon the thickness, basting the fish as it cooks with the marinade. Serve the fish with a tablespoon or so of marinade."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -62,5 +63,6 @@ verification:
 
 ## Method
 
-1. In a Non- corrosive saucepan combine the marmalade, horseradish, garlic, parsley, tabasco sauce, lime or lemon juice, pineapple juice, rum and oil, Season with salt and pepper, and marinate the fish in this mixture for 1 1/2 hours/
-2. Preheat your grill or broiler. remove the fish from the marinade and transfer the remaining marinade to a small saucepan and bring to a simmer. Grill the fish for 3 - 5 minutes per side, depending upon the thickness. Baste the fish as it cooks with the marinade. Serve the fish with a tablespoon or so of marinade.
+1. In a non-corrosive saucepan, combine the marmalade, horseradish, garlic, parsley, Tabasco sauce, lime or lemon juice, pineapple juice, rum, and oil. Season with salt and pepper, and marinate the fish in this mixture for 1 1/2 hours.
+2. Preheat your grill or broiler. Remove the fish from the marinade, transfer the remaining marinade to a small saucepan, and bring to a simmer.
+3. Grill the fish for 3 - 5 minutes per side, depending upon the thickness, basting the fish as it cooks with the marinade. Serve the fish with a tablespoon or so of marinade.

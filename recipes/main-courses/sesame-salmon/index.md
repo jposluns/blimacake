@@ -24,12 +24,12 @@ ingredients:
   - "2 tsp (10 ml) sesame oil"
   - "1/2 tsp (2.5 ml) sesame seed"
 steps:
-  - "Mix brown sugar, red pepper, and salt & pepper to create rub. Generously rub salmon fillets. Set aside."
-  - "Prepare to sauté. Heat oil in a preheated 12\" stainless steel sauté pan."
-  - "Add ginger, cook for 30 secs."
-  - "Add salmon to pan & turn enough to avoid burning. Cook till done and remove from pan. Plate the fish."
-  - "Add saki, sesame oil and seeds, increase heat and reduce the sauce a bit while scraping the goodness from the bottom of the pan."
-  - "pour sauce over the fish and serve."
+  - "Mix the brown sugar, red pepper, and salt & pepper to create a rub. Generously rub the salmon fillets, then set aside."
+  - "Prepare to sauté: heat the oil in a preheated 12\" stainless steel sauté pan."
+  - "Add the ginger and cook for 30 secs."
+  - "Add the salmon to the pan and turn enough to avoid burning. Cook till done, then remove from the pan and plate the fish."
+  - "Add the saki, sesame oil, and seeds, increase the heat, and reduce the sauce a bit while scraping the goodness from the bottom of the pan."
+  - "Pour the sauce over the fish and serve."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -66,9 +66,9 @@ This recipe is extremely simple using minimal ingredients. The saki creates an a
 
 ## Method
 
-1. Mix brown sugar, red pepper, and salt & pepper to create rub. Generously rub salmon fillets. Set aside.
-2. Prepare to sauté. Heat oil in a preheated 12" stainless steel sauté pan.
-3. Add ginger, cook for 30 secs.
-4. Add salmon to pan & turn enough to avoid burning. Cook till done and remove from pan. Plate the fish.
-5. Add saki, sesame oil and seeds, increase heat and reduce the sauce a bit while scraping the goodness from the bottom of the pan.
-6. pour sauce over the fish and serve.
+1. Mix the brown sugar, red pepper, and salt & pepper to create a rub. Generously rub the salmon fillets, then set aside.
+2. Prepare to sauté: heat the oil in a preheated 12" stainless steel sauté pan.
+3. Add the ginger and cook for 30 secs.
+4. Add the salmon to the pan and turn enough to avoid burning. Cook till done, then remove from the pan and plate the fish.
+5. Add the saki, sesame oil, and seeds, increase the heat, and reduce the sauce a bit while scraping the goodness from the bottom of the pan.
+6. Pour the sauce over the fish and serve.

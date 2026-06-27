@@ -25,9 +25,12 @@ ingredients:
   - "2 handfuls mozzarella cheese"
   - "1/2 cup (120 ml) grated Parmesan divided."
 steps:
-  - "Heat the oven to 450° (230°C). In a large frying pan, heat 3 tablespoons (45 ml) of the oil over moderately high heat. Put the peppers in the pan and cook, stirring occasionally, for 10 minutes. Add the mushrooms and the salt and cook, stirring occasionally, until the mushrooms are golden, about 10 minutes more."
-  - "Meanwhile, oil 2 pizza pans or large baking sheet. Press the pizza dough onto the pan in an approximately 14-inch (36 cm) round or 9-by-13-inch (33 cm) rectangle."
-  - "Spread the peppers and mushrooms on the pizza crust. Bake for 10 minutes. Sprinkle on the garlic,2 cloves for each pie, black pepper, and spinach. Top with the mozzarella and then with the Parmesan. Drizzle with the remaining 3 tablespoons (45 ml) oil. Bake until the cheese is bubbling and beginning to brown, about 5 minutes longer."
+  - "Heat the oven to 450° (230°C). In a large frying pan, heat 3 tablespoons (45 ml) of the oil over moderately high heat."
+  - "Put the peppers in the pan and cook, stirring occasionally, for 10 minutes. Add the mushrooms and the salt and cook, stirring occasionally, until the mushrooms are golden, about 10 minutes more."
+  - "Meanwhile, oil 2 pizza pans or a large baking sheet. Press the pizza dough onto the pan in an approximately 14-inch (36 cm) round or 9-by-13-inch (33 cm) rectangle."
+  - "Spread the peppers and mushrooms on the pizza crust and bake for 10 minutes."
+  - "Sprinkle on the garlic, 2 cloves for each pie, then the black pepper and spinach. Top with the mozzarella and then with the Parmesan. Drizzle with the remaining 3 tablespoons (45 ml) oil."
+  - "Bake until the cheese is bubbling and beginning to brown, about 5 minutes longer."
 images:
   - file: "images/peppers-and-portobella-mushroom-pizza-01.jpg"
     alt: "IMG_4501"
@@ -65,6 +68,9 @@ verification:
 
 ## Method
 
-1. Heat the oven to 450° (230°C). In a large frying pan, heat 3 tablespoons (45 ml) of the oil over moderately high heat. Put the peppers in the pan and cook, stirring occasionally, for 10 minutes. Add the mushrooms and the salt and cook, stirring occasionally, until the mushrooms are golden, about 10 minutes more.
-2. Meanwhile, oil 2 pizza pans or large baking sheet. Press the pizza dough onto the pan in an approximately 14-inch (36 cm) round or 9-by-13-inch (33 cm) rectangle.
-3. Spread the peppers and mushrooms on the pizza crust. Bake for 10 minutes. Sprinkle on the garlic,2 cloves for each pie, black pepper, and spinach. Top with the mozzarella and then with the Parmesan. Drizzle with the remaining 3 tablespoons (45 ml) oil. Bake until the cheese is bubbling and beginning to brown, about 5 minutes longer.
+1. Heat the oven to 450° (230°C). In a large frying pan, heat 3 tablespoons (45 ml) of the oil over moderately high heat.
+2. Put the peppers in the pan and cook, stirring occasionally, for 10 minutes. Add the mushrooms and the salt and cook, stirring occasionally, until the mushrooms are golden, about 10 minutes more.
+3. Meanwhile, oil 2 pizza pans or a large baking sheet. Press the pizza dough onto the pan in an approximately 14-inch (36 cm) round or 9-by-13-inch (33 cm) rectangle.
+4. Spread the peppers and mushrooms on the pizza crust and bake for 10 minutes.
+5. Sprinkle on the garlic, 2 cloves for each pie, then the black pepper and spinach. Top with the mozzarella and then with the Parmesan. Drizzle with the remaining 3 tablespoons (45 ml) oil.
+6. Bake until the cheese is bubbling and beginning to brown, about 5 minutes longer.

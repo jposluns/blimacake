@@ -23,9 +23,9 @@ ingredients:
   - "1 tsp. (5 ml) minced fresh gingerroot"
   - "4 4-oz (115 g) swordfish steaks or other firm white fish ( I used salmon )"
 steps:
-  - "Combine all ingredients except fish in small bowl; mix well."
-  - "Place fish in shallow baking dish; pour marinade over fish. Cover and refrigerate 1 hour."
-  - "Remove fish from marinade. Grill over medium-hot coals or broil fish about 10 minutes per inch of thickness or until fish turns opaque and flakes easily when tested with fork."
+  - "Combine all the ingredients except the fish in a small bowl and mix well."
+  - "Place the fish in a shallow baking dish and pour the marinade over it. Cover and refrigerate 1 hour."
+  - "Remove the fish from the marinade. Grill over medium-hot coals, or broil, about 10 minutes per inch of thickness, until the fish turns opaque and flakes easily when tested with a fork."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -57,8 +57,8 @@ verification:
 
 ## Method
 
-1. Combine all ingredients except fish in small bowl; mix well.
-2. Place fish in shallow baking dish; pour marinade over fish. Cover and refrigerate 1 hour.
-3. Remove fish from marinade. Grill over medium-hot coals or broil fish about 10 minutes per inch of thickness or until fish turns opaque and flakes easily when tested with fork.
+1. Combine all the ingredients except the fish in a small bowl and mix well.
+2. Place the fish in a shallow baking dish and pour the marinade over it. Cover and refrigerate 1 hour.
+3. Remove the fish from the marinade. Grill over medium-hot coals, or broil, about 10 minutes per inch of thickness, until the fish turns opaque and flakes easily when tested with a fork.
 
 fast, easy and very good.

@@ -31,8 +31,10 @@ ingredients:
   - "1 tablespoon (15 ml) toasted sesame seeds"
 steps:
   - "Preheat the oven to 375 degrees F (190°C)."
-  - "In a large saute pan set over medium-high heat, place the orange juice, pineapple juice, orange zest, garlic, ginger, green onion, sesame oil, soy sauce, mirin, sugar and red pepper flakes. Bring the pan to a boil and stir occasionally until the sugar is dissolved and the liquid has reduced to a thick syrup, about 40 minutes."
-  - "Season the drumsticks with the Essence and salt. Place on a sheet pan or casserole and drizzle liberally with the glaze. Place the casserole in the oven, and cook until the chicken is cooked through and caramelized, about 40 to 45 minutes. To serve, garnish with chopped fresh cilantro, and the sesame seeds. Serve with any unused glaze on the side."
+  - "In a large saute pan set over medium-high heat, place the orange juice, pineapple juice, orange zest, garlic, ginger, green onion, sesame oil, soy sauce, mirin, sugar, and red pepper flakes. Bring the pan to a boil and stir occasionally until the sugar is dissolved and the liquid has reduced to a thick syrup, about 40 minutes."
+  - "Season the drumsticks with the Essence and salt. Place on a sheet pan or casserole and drizzle liberally with the glaze."
+  - "Place the casserole in the oven and cook until the chicken is cooked through and caramelized, about 40 to 45 minutes."
+  - "To serve, garnish with chopped fresh cilantro and the sesame seeds. Serve with any unused glaze on the side."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. This page contained more than one recipe; see cross-reference in the body."
 license: "CC-BY-4.0"
@@ -80,5 +82,7 @@ Recipe courtesy Emeril Lagasse,
 ## Method
 
 1. Preheat the oven to 375 degrees F (190°C).
-2. In a large saute pan set over medium-high heat, place the orange juice, pineapple juice, orange zest, garlic, ginger, green onion, sesame oil, soy sauce, mirin, sugar and red pepper flakes. Bring the pan to a boil and stir occasionally until the sugar is dissolved and the liquid has reduced to a thick syrup, about 40 minutes.
-3. Season the drumsticks with the Essence and salt. Place on a sheet pan or casserole and drizzle liberally with the glaze. Place the casserole in the oven, and cook until the chicken is cooked through and caramelized, about 40 to 45 minutes. To serve, garnish with chopped fresh cilantro, and the sesame seeds. Serve with any unused glaze on the side.
+2. In a large saute pan set over medium-high heat, place the orange juice, pineapple juice, orange zest, garlic, ginger, green onion, sesame oil, soy sauce, mirin, sugar, and red pepper flakes. Bring the pan to a boil and stir occasionally until the sugar is dissolved and the liquid has reduced to a thick syrup, about 40 minutes.
+3. Season the drumsticks with the Essence and salt. Place on a sheet pan or casserole and drizzle liberally with the glaze.
+4. Place the casserole in the oven and cook until the chicken is cooked through and caramelized, about 40 to 45 minutes.
+5. To serve, garnish with chopped fresh cilantro and the sesame seeds. Serve with any unused glaze on the side.

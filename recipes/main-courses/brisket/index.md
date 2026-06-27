@@ -27,10 +27,12 @@ ingredients:
   - "1 cup (240 ml) chili sauce"
   - "1 cup (240 ml) brown sugar"
 steps:
-  - "Preheat oven to 500 degrees F (260°C)."
-  - "Using a paring knife and your finger, stuff brisket all over with garlic. Place brisket in a baking dish or casserole and bake until browned on top, remove from oven, turn brisket and return to oven until browned on both sides. Reduce oven temperature to 350 degrees F (175°C). Add enough beef stock to casserole to come up 1 inch (3 cm) on sides, cover with foil and bake one hour."
-  - "While brisket is cooking, heat a large skillet over medium high heat and saute onions in vegetable oil, stirring occasionally, until caramelized and most liquid has evaporated, about 20 minutes. Set aside."
-  - "Remove brisket from oven after one hour and add caramelized onions and all remaining ingredients, moving meat around to combine ingredients. Cover and continue to bake until very tender but not falling apart, another 2 to 3 hours. Remove brisket to a carving board and slice. Strain reserved cooking liquids and pour over sliced brisket. Brisket may be returned to casserole dish and allowed to cool, then served the next day. (Reheated in oven.)"
+  - "Preheat the oven to 500 degrees F (260°C)."
+  - "Using a paring knife and your finger, stuff the brisket all over with garlic. Place the brisket in a baking dish or casserole and bake until browned on top. Remove from the oven, turn the brisket, and return to the oven until browned on both sides."
+  - "Reduce the oven temperature to 350 degrees F (175°C). Add enough beef stock to the casserole to come up 1 inch (3 cm) on the sides, cover with foil, and bake one hour."
+  - "While the brisket is cooking, heat a large skillet over medium-high heat and sauté the onions in the vegetable oil, stirring occasionally, until caramelized and most of the liquid has evaporated, about 20 minutes. Set aside."
+  - "Remove the brisket from the oven after one hour and add the caramelized onions and all remaining ingredients, moving the meat around to combine the ingredients. Cover and continue to bake until very tender but not falling apart, another 2 to 3 hours."
+  - "Remove the brisket to a carving board and slice. Strain the reserved cooking liquids and pour over the sliced brisket. The brisket may be returned to the casserole dish and allowed to cool, then served the next day. (Reheated in the oven.)"
 images:
   - file: "images/brisket-01.jpg"
     alt: "Brisket"
@@ -76,10 +78,12 @@ This recipe is excellent, leftovers make great sandwiches
 
 ## Method
 
-1. Preheat oven to 500 degrees F (260°C).
-2. Using a paring knife and your finger, stuff brisket all over with garlic. Place brisket in a baking dish or casserole and bake until browned on top, remove from oven, turn brisket and return to oven until browned on both sides. Reduce oven temperature to 350 degrees F (175°C). Add enough beef stock to casserole to come up 1 inch (3 cm) on sides, cover with foil and bake one hour.
-3. While brisket is cooking, heat a large skillet over medium high heat and saute onions in vegetable oil, stirring occasionally, until caramelized and most liquid has evaporated, about 20 minutes. Set aside.
-4. Remove brisket from oven after one hour and add caramelized onions and all remaining ingredients, moving meat around to combine ingredients. Cover and continue to bake until very tender but not falling apart, another 2 to 3 hours. Remove brisket to a carving board and slice. Strain reserved cooking liquids and pour over sliced brisket. Brisket may be returned to casserole dish and allowed to cool, then served the next day. (Reheated in oven.)
+1. Preheat the oven to 500 degrees F (260°C).
+2. Using a paring knife and your finger, stuff the brisket all over with garlic. Place the brisket in a baking dish or casserole and bake until browned on top. Remove from the oven, turn the brisket, and return to the oven until browned on both sides.
+3. Reduce the oven temperature to 350 degrees F (175°C). Add enough beef stock to the casserole to come up 1 inch (3 cm) on the sides, cover with foil, and bake one hour.
+4. While the brisket is cooking, heat a large skillet over medium-high heat and sauté the onions in the vegetable oil, stirring occasionally, until caramelized and most of the liquid has evaporated, about 20 minutes. Set aside.
+5. Remove the brisket from the oven after one hour and add the caramelized onions and all remaining ingredients, moving the meat around to combine the ingredients. Cover and continue to bake until very tender but not falling apart, another 2 to 3 hours.
+6. Remove the brisket to a carving board and slice. Strain the reserved cooking liquids and pour over the sliced brisket. The brisket may be returned to the casserole dish and allowed to cool, then served the next day. (Reheated in the oven.)
 
 this is the original recipe, I omitted the ketchup and increased the chili sauce to 2 cups.
 

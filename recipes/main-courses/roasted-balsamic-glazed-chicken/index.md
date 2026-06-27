@@ -24,8 +24,8 @@ ingredients:
 steps:
   - "Preheat the oven to 350 degrees F (175°C)."
   - "Combine the vinegar, oil, salt, garlic, pepper, herbes de Provence, and lemon juice in a bowl, whisking until emulsified."
-  - "Pour over the chicken, taking care to completely coat it."
-  - "bake for 1 hour, basting occasionally."
+  - "Pour the mixture over the chicken, taking care to completely coat it."
+  - "Bake for 1 hour, basting occasionally."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -60,5 +60,5 @@ This chicken gets very dark when roasting. If you're concerned about burning, te
 
 1. Preheat the oven to 350 degrees F (175°C).
 2. Combine the vinegar, oil, salt, garlic, pepper, herbes de Provence, and lemon juice in a bowl, whisking until emulsified.
-3. Pour over the chicken, taking care to completely coat it.
-4. bake for 1 hour, basting occasionally.
+3. Pour the mixture over the chicken, taking care to completely coat it.
+4. Bake for 1 hour, basting occasionally.

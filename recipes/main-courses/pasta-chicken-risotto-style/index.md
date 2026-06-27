@@ -25,11 +25,11 @@ ingredients:
   - "Chopped Italian parsley"
   - "Fresh grated Parm cheese"
 steps:
-  - "Put olive oil into a deep skillet over medium heat. add onion, garlic and mushrooms and cook until mushrooms soften and begin to brown on edges. Stirring occasionally ( 10 min)"
-  - "Add pasta and stir until glossy and coated with oil. ( 2-3 min). Add salt & pepper and wine. Stir and let liquid bubble away."
-  - "Ladle broth into skillet 1/2 cup (120 ml) at a time, stirring after every entry, a minute or so. When liquid is just about evaporated, add another 1/2 cup (120 ml), repeat. Mixture should be neither soupy, nor dry. Keep your heat at a constant medium and stir frequently."
-  - "Begin tasting pasta about 10 minutes in. You are looking for tender, but al dente, to the tooth crunch:) When pasta is on its last liquid addition, add chicken pieces and cook until white inside when cut ( 3-4 min)"
-  - "Adjust seasonings, garnish with parsley, and serve with cheese."
+  - "Put the olive oil into a deep skillet over medium heat. Add the onion, garlic, and mushrooms, and cook, stirring occasionally, until the mushrooms soften and begin to brown on the edges ( 10 min)."
+  - "Add the pasta and stir until glossy and coated with oil ( 2-3 min). Add salt & pepper and the wine, stir, and let the liquid bubble away."
+  - "Ladle the broth into the skillet 1/2 cup (120 ml) at a time, stirring after every addition for a minute or so. When the liquid is just about evaporated, add another 1/2 cup (120 ml) and repeat. The mixture should be neither soupy nor dry. Keep your heat at a constant medium and stir frequently."
+  - "Begin tasting the pasta about 10 minutes in; you are looking for tender, but al dente, to-the-tooth crunch :) When the pasta is on its last liquid addition, add the chicken pieces and cook until white inside when cut ( 3-4 min)."
+  - "Adjust the seasonings, garnish with parsley, and serve with cheese."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): the source's '1/2 dry white wine' was missing its unit; filled to '1/2 cup' by best inference (wine to deglaze a risotto-style pan is measured in cups) at the owner's direction."
 license: "CC-BY-4.0"
@@ -67,10 +67,10 @@ TIP: This can be a meatless side dish if you prefer. Feel free to play with diff
 
 ## Method
 
-1. Put olive oil into a deep skillet over medium heat. add onion, garlic and mushrooms and cook until mushrooms soften and begin to brown on edges. Stirring occasionally ( 10 min)
-2. Add pasta and stir until glossy and coated with oil. ( 2-3 min). Add salt & pepper and wine. Stir and let liquid bubble away.
-3. Ladle broth into skillet 1/2 cup (120 ml) at a time, stirring after every entry, a minute or so. When liquid is just about evaporated, add another 1/2 cup (120 ml), repeat. Mixture should be neither soupy, nor dry. Keep your heat at a constant medium and stir frequently.
-4. Begin tasting pasta about 10 minutes in. You are looking for tender, but al dente, to the tooth crunch:) When pasta is on its last liquid addition, add chicken pieces and cook until white inside when cut ( 3-4 min)
-5. Adjust seasonings, garnish with parsley, and serve with cheese.
+1. Put the olive oil into a deep skillet over medium heat. Add the onion, garlic, and mushrooms, and cook, stirring occasionally, until the mushrooms soften and begin to brown on the edges ( 10 min).
+2. Add the pasta and stir until glossy and coated with oil ( 2-3 min). Add salt & pepper and the wine, stir, and let the liquid bubble away.
+3. Ladle the broth into the skillet 1/2 cup (120 ml) at a time, stirring after every addition for a minute or so. When the liquid is just about evaporated, add another 1/2 cup (120 ml) and repeat. The mixture should be neither soupy nor dry. Keep your heat at a constant medium and stir frequently.
+4. Begin tasting the pasta about 10 minutes in; you are looking for tender, but al dente, to-the-tooth crunch :) When the pasta is on its last liquid addition, add the chicken pieces and cook until white inside when cut ( 3-4 min).
+5. Adjust the seasonings, garnish with parsley, and serve with cheese.
 
 Manja!

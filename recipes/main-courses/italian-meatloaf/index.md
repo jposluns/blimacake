@@ -29,10 +29,13 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) black pepper"
   - "1 cup (240 ml) marinara sauce"
 steps:
-  - "Preheat oven to 350 degrees F (175°C)."
-  - "Heat 1 tablespoon (15 ml) of the olive oil in a medium saute pan over medium heat and add the peppers, onions and garlic. Saute until just soft, remove to a plate and cool."
-  - "When the peppers and onions are cool, combine all of the remaining ingredients together except for the marinara. Pack the meat mixture into an oiled loaf pan, if you do not have a loaf pan, form the meat mixture into a loaf shape on an oiled oven tray or baking dish. Top with the marinara making sure to spread evenly over the top."
-  - "Bake for approximately 50 to 60 minutes or until an instant-read thermometer registers 160 degrees F (70°C) in the middle of the meatloaf. Remove from the oven and let rest for 5 minutes. Slice and serve"
+  - "Preheat the oven to 350 degrees F (175°C)."
+  - "Heat 1 tablespoon (15 ml) of the olive oil in a medium saute pan over medium heat, then add the peppers, onions, and garlic. Saute until just soft, then remove to a plate to cool."
+  - "When the peppers and onions are cool, combine all of the remaining ingredients except for the marinara."
+  - "Pack the meat mixture into an oiled loaf pan. If you do not have a loaf pan, form the mixture into a loaf shape on an oiled oven tray or baking dish."
+  - "Top with the marinara, making sure to spread it evenly over the top."
+  - "Bake for approximately 50 to 60 minutes, or until an instant-read thermometer registers 160 degrees F (70°C) in the middle of the meatloaf."
+  - "Remove from the oven and let rest for 5 minutes. Slice and serve."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -68,7 +71,10 @@ verification:
 
 ## Method
 
-1. Preheat oven to 350 degrees F (175°C).
-2. Heat 1 tablespoon (15 ml) of the olive oil in a medium saute pan over medium heat and add the peppers, onions and garlic. Saute until just soft, remove to a plate and cool.
-3. When the peppers and onions are cool, combine all of the remaining ingredients together except for the marinara. Pack the meat mixture into an oiled loaf pan, if you do not have a loaf pan, form the meat mixture into a loaf shape on an oiled oven tray or baking dish. Top with the marinara making sure to spread evenly over the top.
-4. Bake for approximately 50 to 60 minutes or until an instant-read thermometer registers 160 degrees F (70°C) in the middle of the meatloaf. Remove from the oven and let rest for 5 minutes. Slice and serve
+1. Preheat the oven to 350 degrees F (175°C).
+2. Heat 1 tablespoon (15 ml) of the olive oil in a medium saute pan over medium heat, then add the peppers, onions, and garlic. Saute until just soft, then remove to a plate to cool.
+3. When the peppers and onions are cool, combine all of the remaining ingredients except for the marinara.
+4. Pack the meat mixture into an oiled loaf pan. If you do not have a loaf pan, form the mixture into a loaf shape on an oiled oven tray or baking dish.
+5. Top with the marinara, making sure to spread it evenly over the top.
+6. Bake for approximately 50 to 60 minutes, or until an instant-read thermometer registers 160 degrees F (70°C) in the middle of the meatloaf.
+7. Remove from the oven and let rest for 5 minutes. Slice and serve.

@@ -24,9 +24,10 @@ ingredients:
   - "1 lemon, halved"
   - "Fresh chopped parsley, for serving"
 steps:
-  - "Heat oven to 350 degrees (175°C). Season the chicken thighs with salt and pepper and let rest while you prepare the anchovy-garlic oil. Mince one of the garlic cloves and set it aside for later. In a large, ovenproof skillet over medium-high heat, add the oil. When the oil is hot, add the 5 smashed whole garlic cloves, the anchovies, capers and chile. Let cook, stirring with a wooden spoon to break up the anchovies, until the garlic browns around the edges and the anchovies dissolve, 3 to 5 minutes."
-  - "Add the chicken thighs and cook until nicely browned on one side, 5 to 7 minutes. Flip the thighs, place the pan in the oven and cook another 5 to 10 minutes, until the chicken is cooked through."
-  - "When chicken is done, transfer thighs to a plate (be careful, as the pan handle will be hot). Place skillet back on the heat and add minced garlic and the juice of one lemon half. Cook for about 30 seconds, scraping up the browned bits on the bottom of the pan. Return chicken to the pan and cook it in the sauce for another 15 to 30 seconds."
+  - "Heat the oven to 350 degrees (175°C). Season the chicken thighs with salt and pepper and let rest while you prepare the anchovy-garlic oil. Mince one of the garlic cloves and set it aside for later."
+  - "In a large, ovenproof skillet over medium-high heat, add the oil. When the oil is hot, add the 5 smashed whole garlic cloves, the anchovies, capers, and chile. Let cook, stirring with a wooden spoon to break up the anchovies, until the garlic browns around the edges and the anchovies dissolve, 3 to 5 minutes."
+  - "Add the chicken thighs and cook until nicely browned on one side, 5 to 7 minutes. Flip the thighs, place the pan in the oven, and cook another 5 to 10 minutes, until the chicken is cooked through."
+  - "When the chicken is done, transfer the thighs to a plate (be careful, as the pan handle will be hot). Place the skillet back on the heat and add the minced garlic and the juice of one lemon half. Cook for about 30 seconds, scraping up the browned bits on the bottom of the pan. Return the chicken to the pan and cook it in the sauce for another 15 to 30 seconds."
   - "Transfer everything to a serving platter. Squeeze the remaining lemon half over the chicken and garnish with chopped parsley. Serve."
 images:
   - file: "images/garlicky-chicken-with-lemon-anchovy-sauce-01.webp"
@@ -64,7 +65,8 @@ verification:
 
 ## Method
 
-1. Heat oven to 350 degrees (175°C). Season the chicken thighs with salt and pepper and let rest while you prepare the anchovy-garlic oil. Mince one of the garlic cloves and set it aside for later. In a large, ovenproof skillet over medium-high heat, add the oil. When the oil is hot, add the 5 smashed whole garlic cloves, the anchovies, capers and chile. Let cook, stirring with a wooden spoon to break up the anchovies, until the garlic browns around the edges and the anchovies dissolve, 3 to 5 minutes.
-2. Add the chicken thighs and cook until nicely browned on one side, 5 to 7 minutes. Flip the thighs, place the pan in the oven and cook another 5 to 10 minutes, until the chicken is cooked through.
-3. When chicken is done, transfer thighs to a plate (be careful, as the pan handle will be hot). Place skillet back on the heat and add minced garlic and the juice of one lemon half. Cook for about 30 seconds, scraping up the browned bits on the bottom of the pan. Return chicken to the pan and cook it in the sauce for another 15 to 30 seconds.
-4. Transfer everything to a serving platter. Squeeze the remaining lemon half over the chicken and garnish with chopped parsley. Serve.
+1. Heat the oven to 350 degrees (175°C). Season the chicken thighs with salt and pepper and let rest while you prepare the anchovy-garlic oil. Mince one of the garlic cloves and set it aside for later.
+2. In a large, ovenproof skillet over medium-high heat, add the oil. When the oil is hot, add the 5 smashed whole garlic cloves, the anchovies, capers, and chile. Let cook, stirring with a wooden spoon to break up the anchovies, until the garlic browns around the edges and the anchovies dissolve, 3 to 5 minutes.
+3. Add the chicken thighs and cook until nicely browned on one side, 5 to 7 minutes. Flip the thighs, place the pan in the oven, and cook another 5 to 10 minutes, until the chicken is cooked through.
+4. When the chicken is done, transfer the thighs to a plate (be careful, as the pan handle will be hot). Place the skillet back on the heat and add the minced garlic and the juice of one lemon half. Cook for about 30 seconds, scraping up the browned bits on the bottom of the pan. Return the chicken to the pan and cook it in the sauce for another 15 to 30 seconds.
+5. Transfer everything to a serving platter. Squeeze the remaining lemon half over the chicken and garnish with chopped parsley. Serve.

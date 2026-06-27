@@ -32,8 +32,8 @@ ingredients:
   - "1 tsp. (5 ml) cider vinegar"
   - "1/2 to 1 tsp (2.5–5 ml). Asian chile paste, like Sriracha"
 steps:
-  - "In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, thyme, black pepper, chipotle powder, and garlic. Rub all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours or let sit at room temperature for 30 minutes."
-  - "In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken."
+  - "To make the rub, mix the olive oil, salt, chili powder, paprika, brown sugar, thyme, black pepper, chipotle powder, and garlic in a small bowl. Rub it all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours, or let it sit at room temperature for 30 minutes."
+  - "To make the glaze, mix all the glaze ingredients in a small bowl. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken."
   - "The source post ends here; the following cooking steps are reconstructed from the published original (Fine Cooking, via Use Real Butter) — see the in-page Source reference. Prepare a grill for two-zone cooking: brush the grates clean, oil them lightly, and heat the closed grill to about 450°F (230°C)."
   - "Place the chicken skin-side down over the hotter zone, close the lid, and cook until browned and the chicken releases easily from the grates, 5 to 10 minutes. Adjust the burners to maintain about 350°F (175°C)."
   - "Move the chicken skin-side up to the cooler zone. Brush with some of the glaze, close the lid, and continue cooking, glazing every 5 minutes, until a thermometer reads 165°F (75°C) in the thickest part of the meat (not touching bone), about 25 to 30 minutes."
@@ -84,8 +84,8 @@ we ate it all before I remember to take a picture :))
 
 ## Method
 
-1. In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, thyme, black pepper, chipotle powder, and garlic. Rub all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours or let sit at room temperature for 30 minutes.
-2. In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken.
+1. To make the rub, mix the olive oil, salt, chili powder, paprika, brown sugar, thyme, black pepper, chipotle powder, and garlic in a small bowl. Rub it all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours, or let it sit at room temperature for 30 minutes.
+2. To make the glaze, mix all the glaze ingredients in a small bowl. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken.
 3. The source post ends here; the following cooking steps are reconstructed from the published original (Fine Cooking, via Use Real Butter) — see the in-page Source reference. Prepare a grill for two-zone cooking: brush the grates clean, oil them lightly, and heat the closed grill to about 450°F (230°C).
 4. Place the chicken skin-side down over the hotter zone, close the lid, and cook until browned and the chicken releases easily from the grates, 5 to 10 minutes. Adjust the burners to maintain about 350°F (175°C).
 5. Move the chicken skin-side up to the cooler zone. Brush with some of the glaze, close the lid, and continue cooking, glazing every 5 minutes, until a thermometer reads 165°F (75°C) in the thickest part of the meat (not touching bone), about 25 to 30 minutes.

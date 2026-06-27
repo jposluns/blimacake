@@ -33,21 +33,21 @@ ingredients:
   - "4 Tbsps (60 ml) cut chives"
   - "Salt, pepper"
 steps:
-  - "Season meat with a generous amount of salt and pepper."
-  - "Add oil to pan and allow to heat. Once hot add beef in one even layer and don’t move for 4-5 minutes, controlling the heat at medium high. Stir meat once browned and again don't move until ready. Continue until all sides are golden brown."
-  - "Add onion, garlic, thyme, rosemary and cook until onions are soft and supple, approx. 5 minutes."
-  - "Add tomato and fry for 3-4 minutes. Deglaze with 1/2 bottle of red wine and allow wine to reduce by 75%."
-  - "Add 1 cup (240 ml) of stock and reduce by half, repeat with remaining stock. Simmer slowly until meat is cooked and falling apart. Once completed strain off excess liquid and shred meat into small pieces, and reserve to the side."
-  - "Place liquid back on stove and reduce until approx. 2 cups (480 ml) remain,"
+  - "To make the meat base, season the meat with a generous amount of salt and pepper."
+  - "Add the oil to a pan and allow it to heat. Once hot, add the beef in one even layer and don’t move it for 4-5 minutes, controlling the heat at medium high. Once browned, stir the meat, then again don't move it until ready. Continue until all sides are golden brown."
+  - "Add the onion, garlic, thyme, and rosemary, and cook until the onions are soft and supple, approx. 5 minutes."
+  - "Add the tomato and fry for 3-4 minutes. Deglaze with 1/2 bottle of red wine and allow the wine to reduce by 75%."
+  - "Add 1 cup (240 ml) of the stock and reduce by half, then repeat with the remaining stock. Simmer slowly until the meat is cooked and falling apart. Once done, strain off the excess liquid, shred the meat into small pieces, and reserve to the side."
+  - "Place the liquid back on the stove and reduce until approx. 2 cups (480 ml) remain."
   - "( i didnt get enough liquid to strain I guess I cooked it to long but i wanted the meat very tender)"
-  - "Place carrots and celery on roasted pan drizzle with olive oil, mix well season with salt and pepper and roast in oven until soft and golden brown. Remove from oven and then add to shredded meat."
-  - "Boil potatoes in salted water until tender but well cooked. Once cooked strain carefully and return to pot. Season with salt, pepper, and mash"
-  - "Add ( all your regular fixings to your potatoes or follow this fattening, rich, fabulous recipe."
-  - "1/2 butter, cream and milk and work aggressively with a medium strength whisk for 2 minutes. Taste and adjust seasoning if required. Add remaining butter and 35% cream, whisk hard making sure to incorporate all sides and bottom until potatoes are perfectly fluffy."
-  - "Place meat in small casserole dish the depth of the meat should be about 2\". Add excess sauce evenly over top of meat to moisten nicely but don\"t make the meat wet. Reserve excess for final sevice."
-  - "Spoon mashed on top of meat mixture and spread with a knife, leaving little peaks and valleys."
-  - "Dot with butter and chives and bake in oven at 375° for approx. 20 minutes or until potato is lightly colored."
-  - "Remove and serve immediately with reserved sauce"
+  - "Place the carrots and celery on a roasting pan, drizzle with olive oil, mix well, and season with salt and pepper. Roast in the oven until soft and golden brown. Remove from the oven and add to the shredded meat."
+  - "To make the potatoes, boil them in salted water until tender but well cooked. Once cooked, strain carefully and return to the pot. Season with salt and pepper, then mash."
+  - "Add all your regular fixings to your potatoes, or follow this fattening, rich, fabulous recipe."
+  - "Add 1/2 the butter, the cream, and the milk, and work aggressively with a medium-strength whisk for 2 minutes. Taste and adjust the seasoning if required. Add the remaining butter and the 35% cream, and whisk hard, making sure to incorporate all sides and the bottom, until the potatoes are perfectly fluffy."
+  - "To assemble, place the meat in a small casserole dish; the depth of the meat should be about 2\". Add excess sauce evenly over the top of the meat to moisten it nicely, but don\"t make the meat wet. Reserve the rest for final service."
+  - "Spoon the mashed potatoes on top of the meat mixture and spread with a knife, leaving little peaks and valleys."
+  - "Dot with butter and chives and bake in the oven at 375° for approx. 20 minutes, or until the potato is lightly colored."
+  - "Remove and serve immediately with the reserved sauce."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as \"For the Meat Base\" and \"For the Potatoes\", and the method as Meat Base, Potatoes, and Assembly. The WordPress slug encodes a curly apostrophe; a clean ASCII slug is used and the original source_url is preserved."
 license: "CC-BY-4.0"
@@ -89,18 +89,18 @@ This is the best Sheppard's Pie we ever had, 5 out of 5 forks from this house, w
 
 ## Method
 
-1. Season meat with a generous amount of salt and pepper.
-2. Add oil to pan and allow to heat. Once hot add beef in one even layer and don’t move for 4-5 minutes, controlling the heat at medium high. Stir meat once browned and again don't move until ready. Continue until all sides are golden brown.
-3. Add onion, garlic, thyme, rosemary and cook until onions are soft and supple, approx. 5 minutes.
-4. Add tomato and fry for 3-4 minutes. Deglaze with 1/2 bottle of red wine and allow wine to reduce by 75%.
-5. Add 1 cup (240 ml) of stock and reduce by half, repeat with remaining stock. Simmer slowly until meat is cooked and falling apart. Once completed strain off excess liquid and shred meat into small pieces, and reserve to the side.
-6. Place liquid back on stove and reduce until approx. 2 cups (480 ml) remain,
+1. To make the meat base, season the meat with a generous amount of salt and pepper.
+2. Add the oil to a pan and allow it to heat. Once hot, add the beef in one even layer and don’t move it for 4-5 minutes, controlling the heat at medium high. Once browned, stir the meat, then again don't move it until ready. Continue until all sides are golden brown.
+3. Add the onion, garlic, thyme, and rosemary, and cook until the onions are soft and supple, approx. 5 minutes.
+4. Add the tomato and fry for 3-4 minutes. Deglaze with 1/2 bottle of red wine and allow the wine to reduce by 75%.
+5. Add 1 cup (240 ml) of the stock and reduce by half, then repeat with the remaining stock. Simmer slowly until the meat is cooked and falling apart. Once done, strain off the excess liquid, shred the meat into small pieces, and reserve to the side.
+6. Place the liquid back on the stove and reduce until approx. 2 cups (480 ml) remain.
 7. ( i didnt get enough liquid to strain I guess I cooked it to long but i wanted the meat very tender)
-8. Place carrots and celery on roasted pan drizzle with olive oil, mix well season with salt and pepper and roast in oven until soft and golden brown. Remove from oven and then add to shredded meat.
-9. Boil potatoes in salted water until tender but well cooked. Once cooked strain carefully and return to pot. Season with salt, pepper, and mash
-10. Add ( all your regular fixings to your potatoes or follow this fattening, rich, fabulous recipe.
-11. 1/2 butter, cream and milk and work aggressively with a medium strength whisk for 2 minutes. Taste and adjust seasoning if required. Add remaining butter and 35% cream, whisk hard making sure to incorporate all sides and bottom until potatoes are perfectly fluffy.
-12. Place meat in small casserole dish the depth of the meat should be about 2". Add excess sauce evenly over top of meat to moisten nicely but don"t make the meat wet. Reserve excess for final sevice.
-13. Spoon mashed on top of meat mixture and spread with a knife, leaving little peaks and valleys.
-14. Dot with butter and chives and bake in oven at 375° for approx. 20 minutes or until potato is lightly colored.
-15. Remove and serve immediately with reserved sauce
+8. Place the carrots and celery on a roasting pan, drizzle with olive oil, mix well, and season with salt and pepper. Roast in the oven until soft and golden brown. Remove from the oven and add to the shredded meat.
+9. To make the potatoes, boil them in salted water until tender but well cooked. Once cooked, strain carefully and return to the pot. Season with salt and pepper, then mash.
+10. Add all your regular fixings to your potatoes, or follow this fattening, rich, fabulous recipe.
+11. Add 1/2 the butter, the cream, and the milk, and work aggressively with a medium-strength whisk for 2 minutes. Taste and adjust the seasoning if required. Add the remaining butter and the 35% cream, and whisk hard, making sure to incorporate all sides and the bottom, until the potatoes are perfectly fluffy.
+12. To assemble, place the meat in a small casserole dish; the depth of the meat should be about 2". Add excess sauce evenly over the top of the meat to moisten it nicely, but don"t make the meat wet. Reserve the rest for final service.
+13. Spoon the mashed potatoes on top of the meat mixture and spread with a knife, leaving little peaks and valleys.
+14. Dot with butter and chives and bake in the oven at 375° for approx. 20 minutes, or until the potato is lightly colored.
+15. Remove and serve immediately with the reserved sauce.
