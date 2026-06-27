@@ -21,7 +21,8 @@ ingredients:
   - "1/8 teaspoon (0.5 ml) pepper"
   - "1 green onion, finely chopped"
 steps:
-  - "For dressing, in a small bowl, whisk the oil, orange juice, vinegar, maple syrup,  salt and pepper. Stir in onion."
+  - "For the dressing, in a small bowl, whisk the oil, orange juice, vinegar, maple syrup, salt, and pepper."
+  - "Stir in the onion."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone dressing extracted (a \"fork\") from Quinoa & Spinach Salad; the dressing also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -51,4 +52,5 @@ verification:
 
 ## Method
 
-1. For dressing, in a small bowl, whisk the oil, orange juice, vinegar, maple syrup,  salt and pepper. Stir in onion.
+1. For the dressing, in a small bowl, whisk the oil, orange juice, vinegar, maple syrup, salt, and pepper.
+2. Stir in the onion.

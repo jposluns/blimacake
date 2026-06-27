@@ -22,8 +22,9 @@ ingredients:
   - "1/4 teaspoon (1 ml)  salt"
   - "1/8 teaspoon (0.5 ml) fresh ground black pepper"
 steps:
-  - "Place all ingredients into food processor and process to a fine paste."
-  - "Taste and adjust seasonings and transfer to a glass container and top with a thin coat of olive oil to prevent the top of the pesto from discolouring."
+  - "Place all of the ingredients into a food processor and process to a fine paste."
+  - "Taste and adjust the seasonings."
+  - "Transfer to a glass container and top with a thin coat of olive oil to prevent the top of the pesto from discolouring."
   - "Keeps for weeks in the refrigerator."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone pesto extracted (a \"fork\") from Spinach Pesto with Cherry Tomatoes and Feta Cheese; the pesto also remains inline in the parent recipe(s)."
@@ -55,6 +56,7 @@ verification:
 
 ## Method
 
-1. Place all ingredients into food processor and process to a fine paste.
-2. Taste and adjust seasonings and transfer to a glass container and top with a thin coat of olive oil to prevent the top of the pesto from discolouring.
-3. Keeps for weeks in the refrigerator.
+1. Place all of the ingredients into a food processor and process to a fine paste.
+2. Taste and adjust the seasonings.
+3. Transfer to a glass container and top with a thin coat of olive oil to prevent the top of the pesto from discolouring.
+4. Keeps for weeks in the refrigerator.

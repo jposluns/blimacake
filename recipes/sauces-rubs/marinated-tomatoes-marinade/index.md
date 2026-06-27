@@ -22,7 +22,9 @@ ingredients:
   - "1 tablespoon (15 ml) minced fresh basil  or 1/2 teaspoon (2.5 ml) dried plus additional for garnish"
   - "1/2 teaspoon (2.5 ml) salt, 1/4 ground pepper or to taste"
 steps:
-  - "In a jar, combine oil, balsamic, honey, onion, garlic, parsley, basil, salt, and pepper. Close the lid and shake vigorously to emulsify and pour over the tomatoes in the dish."
+  - "In a jar, combine the oil, balsamic, honey, onion, garlic, parsley, basil, salt, and pepper."
+  - "Close the lid and shake vigorously to emulsify."
+  - "Pour over the tomatoes in the dish."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from Perfect Marinated Tomatoes with Mozzarella; the marinade also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -53,4 +55,6 @@ verification:
 
 ## Method
 
-1. In a jar, combine oil, balsamic, honey, onion, garlic, parsley, basil, salt, and pepper. Close the lid and shake vigorously to emulsify and pour over the tomatoes in the dish.
+1. In a jar, combine the oil, balsamic, honey, onion, garlic, parsley, basil, salt, and pepper.
+2. Close the lid and shake vigorously to emulsify.
+3. Pour over the tomatoes in the dish.

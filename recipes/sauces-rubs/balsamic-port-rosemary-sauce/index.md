@@ -21,7 +21,11 @@ ingredients:
   - "1 sprig fresh rosemary or 1/2 teaspoon (2.5 ml) dried"
   - "3 Tablespoons (45 ml) balsamic Vinegar"
 steps:
-  - "FOR SAUCE: Melt butter in heavy large saucepan over medium-high heat. Add shallots and sauté until tender, about 3 minutes. Stir in wine and Port. Boil 5 minutes. Add broth, balsamic vinegar and rosemary sprig and boil until liquid is reduced to 1/3 cup (80 ml), about 12-15 minutes. Strain sauce and set aside. (Can be prepared 1 day ahead. Cover and refrigerate.)"
+  - "For the sauce, melt the butter in a heavy large saucepan over medium-high heat."
+  - "Add the shallots and sauté until tender, about 3 minutes."
+  - "Stir in the wine and Port and boil 5 minutes."
+  - "Add the broth, balsamic vinegar, and rosemary sprig, and boil until the liquid is reduced to 1/3 cup (80 ml), about 12-15 minutes."
+  - "Strain the sauce and set aside. (It can be prepared 1 day ahead; cover and refrigerate.)"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from BEEF TENDERLOIN STEAKS WITH BALSAMIC,PORT-ROSEMARY SAUCE; the sauce also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -51,4 +55,8 @@ verification:
 
 ## Method
 
-1. FOR SAUCE: Melt butter in heavy large saucepan over medium-high heat. Add shallots and sauté until tender, about 3 minutes. Stir in wine and Port. Boil 5 minutes. Add broth, balsamic vinegar and rosemary sprig and boil until liquid is reduced to 1/3 cup (80 ml), about 12-15 minutes. Strain sauce and set aside. (Can be prepared 1 day ahead. Cover and refrigerate.)
+1. For the sauce, melt the butter in a heavy large saucepan over medium-high heat.
+2. Add the shallots and sauté until tender, about 3 minutes.
+3. Stir in the wine and Port and boil 5 minutes.
+4. Add the broth, balsamic vinegar, and rosemary sprig, and boil until the liquid is reduced to 1/3 cup (80 ml), about 12-15 minutes.
+5. Strain the sauce and set aside. (It can be prepared 1 day ahead; cover and refrigerate.)

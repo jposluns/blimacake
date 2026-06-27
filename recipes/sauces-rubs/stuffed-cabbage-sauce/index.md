@@ -21,7 +21,9 @@ ingredients:
   - "the juice of 1½–2 lemons"
   - "1 teaspoon (5 ml) salt"
 steps:
-  - "To prepare the sauce, in a small saucepan, heat the oil over medium heat and sauté the onion until beginning to brown, about 10 minutes. Add the tomato puree, brown sugar lemon salt and raisins. Bring to a simmer and simmer 5 minutes."
+  - "To prepare the sauce, in a small saucepan, heat the oil over medium heat and sauté the onion until beginning to brown, about 10 minutes."
+  - "Add the tomato puree, brown sugar, lemon, salt, and raisins."
+  - "Bring to a simmer and simmer for 5 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from Stuffed Cabbage; the sauce also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -51,4 +53,6 @@ verification:
 
 ## Method
 
-1. To prepare the sauce, in a small saucepan, heat the oil over medium heat and sauté the onion until beginning to brown, about 10 minutes. Add the tomato puree, brown sugar lemon salt and raisins. Bring to a simmer and simmer 5 minutes.
+1. To prepare the sauce, in a small saucepan, heat the oil over medium heat and sauté the onion until beginning to brown, about 10 minutes.
+2. Add the tomato puree, brown sugar, lemon, salt, and raisins.
+3. Bring to a simmer and simmer for 5 minutes.

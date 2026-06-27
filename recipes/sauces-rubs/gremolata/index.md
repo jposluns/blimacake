@@ -17,7 +17,9 @@ ingredients:
   - "bunch of flat-leaf parsley"
   - "grated zest of 2 lemons"
 steps:
-  - "For the gremolata, chop the garlic; pull parsley leaves from the stems, and chop the leaves together with the garlic. Stir in the grated lemon zest and pile the gremolata in a bowl. It can be served separately from the osso buco, for guests to help themselves, or sprinkled on the dish just before it goes to the table"
+  - "Chop the garlic. Pull the parsley leaves from the stems, then chop the leaves together with the garlic."
+  - "Stir in the grated lemon zest and pile the gremolata in a bowl."
+  - "Serve the gremolata separately from the osso buco, for guests to help themselves, or sprinkle it on the dish just before it goes to the table."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone gremolata extracted (a \"fork\") from CLASSIC OSSO BUCO; the gremolata also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -43,4 +45,6 @@ verification:
 
 ## Method
 
-1. For the gremolata, chop the garlic; pull parsley leaves from the stems, and chop the leaves together with the garlic. Stir in the grated lemon zest and pile the gremolata in a bowl. It can be served separately from the osso buco, for guests to help themselves, or sprinkled on the dish just before it goes to the table
+1. Chop the garlic. Pull the parsley leaves from the stems, then chop the leaves together with the garlic.
+2. Stir in the grated lemon zest and pile the gremolata in a bowl.
+3. Serve the gremolata separately from the osso buco, for guests to help themselves, or sprinkle it on the dish just before it goes to the table.

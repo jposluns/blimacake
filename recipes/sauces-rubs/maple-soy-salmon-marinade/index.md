@@ -16,7 +16,10 @@ ingredients:
   - "3/4 cup (180 ml) maple syrup"
   - "1/4 cup (60 ml) soy sauce"
 steps:
-  - "In a small deep bowl, or a plastic bag, mix maple syrup and soy sauce. Arrange fillets so that marinade completely covers fish. Marinate in a refrigerator for as long as possible (a minimum of 4 hours, but ideally 24 to do it justice). Turn salmon every few hours."
+  - "In a small deep bowl, or a plastic bag, mix the maple syrup and soy sauce."
+  - "Arrange the fillets so that the marinade completely covers the fish."
+  - "Marinate in the refrigerator for as long as possible (a minimum of 4 hours, but ideally 24 to do it justice)."
+  - "Turn the salmon every few hours."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from Pepper-crusted Maple-glazed Salmon; the marinade also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -41,4 +44,7 @@ verification:
 
 ## Method
 
-1. In a small deep bowl, or a plastic bag, mix maple syrup and soy sauce. Arrange fillets so that marinade completely covers fish. Marinate in a refrigerator for as long as possible (a minimum of 4 hours, but ideally 24 to do it justice). Turn salmon every few hours.
+1. In a small deep bowl, or a plastic bag, mix the maple syrup and soy sauce.
+2. Arrange the fillets so that the marinade completely covers the fish.
+3. Marinate in the refrigerator for as long as possible (a minimum of 4 hours, but ideally 24 to do it justice).
+4. Turn the salmon every few hours.

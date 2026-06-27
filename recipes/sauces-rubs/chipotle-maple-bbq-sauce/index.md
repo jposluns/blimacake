@@ -26,7 +26,7 @@ ingredients:
   - "2 teaspoons (10 ml)  salt"
   - "2 teaspoons (10 ml) black pepper"
 steps:
-  - "Combine all of the ingredients in a heavy-bottomed saucepan and stir to combine."
+  - "Combine all of the ingredients in a heavy-bottomed saucepan and stir together."
   - "Bring the sauce to a boil over medium-high heat."
   - "Reduce the heat and simmer until the sauce is thick and reduced by about a quarter, 30 to 35 minutes. Let cool slightly."
   - "The sauce will keep, refrigerated, in an airtight container for up to 2 weeks."
@@ -64,7 +64,7 @@ This sauce has the  sweetness of maple syrup and the  spice of chipotle peppers.
 
 ## Method
 
-1. Combine all of the ingredients in a heavy-bottomed saucepan and stir to combine.
+1. Combine all of the ingredients in a heavy-bottomed saucepan and stir together.
 2. Bring the sauce to a boil over medium-high heat.
 3. Reduce the heat and simmer until the sauce is thick and reduced by about a quarter, 30 to 35 minutes. Let cool slightly.
 4. The sauce will keep, refrigerated, in an airtight container for up to 2 weeks.

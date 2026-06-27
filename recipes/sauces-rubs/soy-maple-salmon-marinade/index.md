@@ -18,7 +18,8 @@ ingredients:
   - "1/4 cup (60 ml) rice vinegar (not seasoned)"
   - "1 tablespoon (15 ml) finely grated peeled fresh ginger"
 steps:
-  - "Marinate salmon:, Stir together mirin, soy sauce, vinegar, and ginger in a shallow dish. Add fish, skin sides up, and marinate, covered, at room temperature 10 minutes."
+  - "Marinate the salmon: stir together the mirin, soy sauce, vinegar, and ginger in a shallow dish."
+  - "Add the fish, skin sides up, and marinate, covered, at room temperature for 10 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from salmon with soy-maple and wasabi; the marinade also remains inline in the parent recipe(s). The first ingredient line reads \"(Japanese sweet rice wine)\" with no name in the source (i.e. mirin); preserved verbatim, as in the parent recipe."
 license: "CC-BY-4.0"
@@ -45,4 +46,5 @@ verification:
 
 ## Method
 
-1. Marinate salmon:, Stir together mirin, soy sauce, vinegar, and ginger in a shallow dish. Add fish, skin sides up, and marinate, covered, at room temperature 10 minutes.
+1. Marinate the salmon: stir together the mirin, soy sauce, vinegar, and ginger in a shallow dish.
+2. Add the fish, skin sides up, and marinate, covered, at room temperature for 10 minutes.

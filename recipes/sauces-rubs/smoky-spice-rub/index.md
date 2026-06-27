@@ -23,7 +23,9 @@ ingredients:
   - "1/4 tsp. (1 ml) chipotle chile powder"
   - "1 clove garlic, minced"
 steps:
-  - "In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, thyme, black pepper, chipotle powder, and garlic. Rub all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours or let sit at room temperature for 30 minutes."
+  - "In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, thyme, black pepper, chipotle powder, and garlic."
+  - "Rub all over the chicken and between the breast meat and skin."
+  - "Cover and refrigerate for up to 24 hours, or let sit at room temperature for 30 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone rub extracted (a \"fork\") from Honey Barbecued Chicken, Grilled Honey Chicken; the rub also remains inline in the parent recipe(s). Grilled Honey Chicken (post 2185) uses the same rub but with \"1 tsp. chopped fresh oregano, I used 1/2 teaspoon dried\" in place of the fresh thyme; this shared recipe follows the Honey Barbecued Chicken wording."
 license: "CC-BY-4.0"
@@ -55,4 +57,6 @@ verification:
 
 ## Method
 
-1. In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, thyme, black pepper, chipotle powder, and garlic. Rub all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours or let sit at room temperature for 30 minutes.
+1. In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, thyme, black pepper, chipotle powder, and garlic.
+2. Rub all over the chicken and between the breast meat and skin.
+3. Cover and refrigerate for up to 24 hours, or let sit at room temperature for 30 minutes.

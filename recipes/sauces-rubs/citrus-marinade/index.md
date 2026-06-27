@@ -25,7 +25,8 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) salt"
   - "fresh ground black pepper"
 steps:
-  - "In a Non- corrosive saucepan combine the marmalade, horseradish, garlic, parsley, tabasco sauce, lime or lemon juice, pineapple juice, rum and oil, Season with salt and pepper, and marinate the fish in this mixture for 1 1/2 hours/"
+  - "In a non-corrosive saucepan, combine the marmalade, horseradish, garlic, parsley, Tabasco sauce, lime or lemon juice, pineapple juice, rum, and oil. Season with salt and pepper."
+  - "Marinate the fish in this mixture for 1 1/2 hours."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from Fish with Citrus Sauce; the marinade also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -59,4 +60,5 @@ verification:
 
 ## Method
 
-1. In a Non- corrosive saucepan combine the marmalade, horseradish, garlic, parsley, tabasco sauce, lime or lemon juice, pineapple juice, rum and oil, Season with salt and pepper, and marinate the fish in this mixture for 1 1/2 hours/
+1. In a non-corrosive saucepan, combine the marmalade, horseradish, garlic, parsley, Tabasco sauce, lime or lemon juice, pineapple juice, rum, and oil. Season with salt and pepper.
+2. Marinate the fish in this mixture for 1 1/2 hours.

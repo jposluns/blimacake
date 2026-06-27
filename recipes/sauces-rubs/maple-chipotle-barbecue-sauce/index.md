@@ -23,7 +23,9 @@ ingredients:
   - "1 tsp. (5 ml) onion powder"
   - "1/2 tsp. (2.5 ml) garlic powder"
 steps:
-  - "In a 1- to 2-quart (1.89 L) saucepan, whisk together the ketchup, maple syrup, molasses, vinegar, chipotles, Worcestershire sauce, dry mustard, onion powder, and garlic powder. Bring to a boil over medium heat, reduce the heat to low, and simmer gently for 15 minutes to meld the flavors. Set aside."
+  - "In a 1- to 2-quart (1.89 L) saucepan, whisk together the ketchup, maple syrup, molasses, vinegar, chipotles, Worcestershire sauce, dry mustard, onion powder, and garlic powder."
+  - "Bring to a boil over medium heat, reduce the heat to low, and simmer gently for 15 minutes to meld the flavors."
+  - "Set aside."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from Maple and Chipotle Broiler-Barbecued Chicken Thighs; the sauce also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -55,4 +57,6 @@ verification:
 
 ## Method
 
-1. In a 1- to 2-quart (1.89 L) saucepan, whisk together the ketchup, maple syrup, molasses, vinegar, chipotles, Worcestershire sauce, dry mustard, onion powder, and garlic powder. Bring to a boil over medium heat, reduce the heat to low, and simmer gently for 15 minutes to meld the flavors. Set aside.
+1. In a 1- to 2-quart (1.89 L) saucepan, whisk together the ketchup, maple syrup, molasses, vinegar, chipotles, Worcestershire sauce, dry mustard, onion powder, and garlic powder.
+2. Bring to a boil over medium heat, reduce the heat to low, and simmer gently for 15 minutes to meld the flavors.
+3. Set aside.

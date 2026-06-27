@@ -22,8 +22,9 @@ ingredients:
   - "1/2 cup (120 ml) olive oil"
   - "1 tablespoon (15 ml) balsamic vinegar, or to taste"
 steps:
-  - "In a blender or food processor purée all ingredients with salt and pepper to taste until smooth.Pesto keeps in a jar with a tight-fitting lid, chilled, up to 1 week."
-  - "Let pesto come to room temperature before using. Makes about 1 cup (240 ml)"
+  - "In a blender or food processor, purée all the ingredients with salt and pepper to taste until smooth."
+  - "The pesto keeps in a jar with a tight-fitting lid, chilled, up to 1 week."
+  - "Let the pesto come to room temperature before using. Makes about 1 cup (240 ml)."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -54,5 +55,6 @@ HERB PESTO (I double and triple the recipes,)
 
 ## Method
 
-1. In a blender or food processor purée all ingredients with salt and pepper to taste until smooth.Pesto keeps in a jar with a tight-fitting lid, chilled, up to 1 week.
-2. Let pesto come to room temperature before using. Makes about 1 cup (240 ml)
+1. In a blender or food processor, purée all the ingredients with salt and pepper to taste until smooth.
+2. The pesto keeps in a jar with a tight-fitting lid, chilled, up to 1 week.
+3. Let the pesto come to room temperature before using. Makes about 1 cup (240 ml).

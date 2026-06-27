@@ -22,7 +22,9 @@ ingredients:
   - "1 cup (240 ml) olive oil, preferably extra-virgin"
   - "2 teaspoons (10 ml) dried crushed red pepper flakes"
 steps:
-  - "Stir the first 7 ingredients and 1 teaspoon (5 ml) red pepper flakes in a large bowl to blend. Whisk in 1 1/2 teaspoons (7.5 ml) of salt and 1/2 teaspoon (2.5 ml) of black pepper. Set the salsa verde aside."
+  - "Stir the first 7 ingredients and 1 teaspoon (5 ml) red pepper flakes in a large bowl to blend."
+  - "Whisk in 1 1/2 teaspoons (7.5 ml) of salt and 1/2 teaspoon (2.5 ml) of black pepper."
+  - "Set the salsa verde aside."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone salsa verde extracted (a \"fork\") from Grilled Lamb with Salsa Verde; the salsa verde also remains inline in the parent recipe(s). The source also seasons the salsa with part of the dish's coarse salt and black pepper (1 1/2 tsp salt and 1/2 tsp black pepper per the method)."
 license: "CC-BY-4.0"
@@ -53,4 +55,6 @@ verification:
 
 ## Method
 
-1. Stir the first 7 ingredients and 1 teaspoon (5 ml) red pepper flakes in a large bowl to blend. Whisk in 1 1/2 teaspoons (7.5 ml) of salt and 1/2 teaspoon (2.5 ml) of black pepper. Set the salsa verde aside.
+1. Stir the first 7 ingredients and 1 teaspoon (5 ml) red pepper flakes in a large bowl to blend.
+2. Whisk in 1 1/2 teaspoons (7.5 ml) of salt and 1/2 teaspoon (2.5 ml) of black pepper.
+3. Set the salsa verde aside.

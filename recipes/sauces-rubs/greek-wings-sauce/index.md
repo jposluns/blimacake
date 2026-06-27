@@ -21,8 +21,10 @@ ingredients:
   - "¼cup (60 ml) chopped parsley"
   - "3oz. (85 g) feta, crumbled"
 steps:
-  - "Whisk oil, lemon juice, garlic, cayenne, and black pepper in a small bowl; season dressing with salt."
-  - "To serve, stir parsley into dressing. Arrange wings on a platter, drizzle dressing over, and scatter feta on top. Garnish with Lemon if desired."
+  - "Whisk the oil, lemon juice, garlic, cayenne, and black pepper in a small bowl, then season the dressing with salt."
+  - "To serve, stir the parsley into the dressing."
+  - "Arrange the wings on a platter, drizzle the dressing over, and scatter the feta on top."
+  - "Garnish with lemon if desired."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from Greek Wings; the sauce also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -52,5 +54,7 @@ verification:
 
 ## Method
 
-1. Whisk oil, lemon juice, garlic, cayenne, and black pepper in a small bowl; season dressing with salt.
-2. To serve, stir parsley into dressing. Arrange wings on a platter, drizzle dressing over, and scatter feta on top. Garnish with Lemon if desired.
+1. Whisk the oil, lemon juice, garlic, cayenne, and black pepper in a small bowl, then season the dressing with salt.
+2. To serve, stir the parsley into the dressing.
+3. Arrange the wings on a platter, drizzle the dressing over, and scatter the feta on top.
+4. Garnish with lemon if desired.

@@ -22,8 +22,9 @@ ingredients:
   - "1/2 - 1 teaspoon (2.5–5 ml) chili sauce"
   - "1 tsp. (5 ml) minced fresh gingerroot"
 steps:
-  - "Combine all ingredients except fish in small bowl; mix well."
-  - "Place fish in shallow baking dish; pour marinade over fish. Cover and refrigerate 1 hour."
+  - "Combine all the ingredients except the fish in a small bowl and mix well."
+  - "Place the fish in a shallow baking dish and pour the marinade over the fish."
+  - "Cover and refrigerate 1 hour."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from Honey-Barbequed Fish - Chinese style; the marinade also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -54,5 +55,6 @@ verification:
 
 ## Method
 
-1. Combine all ingredients except fish in small bowl; mix well.
-2. Place fish in shallow baking dish; pour marinade over fish. Cover and refrigerate 1 hour.
+1. Combine all the ingredients except the fish in a small bowl and mix well.
+2. Place the fish in a shallow baking dish and pour the marinade over the fish.
+3. Cover and refrigerate 1 hour.

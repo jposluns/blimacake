@@ -17,7 +17,8 @@ ingredients:
   - "2 tsp (10 ml) sesame oil"
   - "1/2 tsp (2.5 ml) sesame seed"
 steps:
-  - "Add saki, sesame oil and seeds, increase heat and reduce the sauce a bit while scraping the goodness from the bottom of the pan."
+  - "Add the saki, sesame oil, and seeds, and increase the heat."
+  - "Reduce the sauce a bit while scraping the goodness from the bottom of the pan."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone pan sauce extracted (a \"fork\") from Sesame Salmon; the pan sauce also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -43,4 +44,5 @@ verification:
 
 ## Method
 
-1. Add saki, sesame oil and seeds, increase heat and reduce the sauce a bit while scraping the goodness from the bottom of the pan.
+1. Add the saki, sesame oil, and seeds, and increase the heat.
+2. Reduce the sauce a bit while scraping the goodness from the bottom of the pan.

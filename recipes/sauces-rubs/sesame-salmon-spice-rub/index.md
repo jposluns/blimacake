@@ -18,7 +18,9 @@ ingredients:
   - "1/2 tsp (2.5 ml) salt"
   - "1/4tsp (1 ml) pepper"
 steps:
-  - "Mix brown sugar, red pepper, and salt & pepper to create rub. Generously rub salmon fillets. Set aside."
+  - "Mix the brown sugar, red pepper, and salt and pepper to create the rub."
+  - "Generously rub the salmon fillets."
+  - "Set aside."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone rub extracted (a \"fork\") from Sesame Salmon; the rub also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -45,4 +47,6 @@ verification:
 
 ## Method
 
-1. Mix brown sugar, red pepper, and salt & pepper to create rub. Generously rub salmon fillets. Set aside.
+1. Mix the brown sugar, red pepper, and salt and pepper to create the rub.
+2. Generously rub the salmon fillets.
+3. Set aside.

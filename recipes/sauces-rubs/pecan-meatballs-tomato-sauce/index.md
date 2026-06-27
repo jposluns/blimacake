@@ -20,7 +20,9 @@ ingredients:
   - "kosher salt and black pepper"
   - "1 bunch fresh basil (torn)"
 steps:
-  - "For the Tomato Sauce: in a medium Dutch oven over medium high heat, add olive oil, onions and garlic, cook until soft and translucent, about 3 minutes. Add the crushed tomatoes, and season with salt and pepper. Simmer for 15-20 minutes."
+  - "For the tomato sauce: in a medium Dutch oven over medium-high heat, add the olive oil, onions, and garlic. Cook until soft and translucent, about 3 minutes."
+  - "Add the crushed tomatoes and season with salt and pepper."
+  - "Simmer for 15-20 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone tomato sauce extracted (a \"fork\") from PECAN MEATBALLS; the tomato sauce also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -49,4 +51,6 @@ verification:
 
 ## Method
 
-1. For the Tomato Sauce: in a medium Dutch oven over medium high heat, add olive oil, onions and garlic, cook until soft and translucent, about 3 minutes. Add the crushed tomatoes, and season with salt and pepper. Simmer for 15-20 minutes.
+1. For the tomato sauce: in a medium Dutch oven over medium-high heat, add the olive oil, onions, and garlic. Cook until soft and translucent, about 3 minutes.
+2. Add the crushed tomatoes and season with salt and pepper.
+3. Simmer for 15-20 minutes.

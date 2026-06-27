@@ -19,7 +19,9 @@ ingredients:
   - "1 tsp. (5 ml) onion powder"
   - "1/2 tsp. (2.5 ml) chipotle powder"
 steps:
-  - "In a small bowl, combine the paprika, sugar, garlic powder, onion powder, chipotle powder, 1-1/2 tsp (5–2.5 ml). salt, and 1/2 tsp. (2.5 ml) pepper. Arrange the chicken on a baking sheet, sprinkle both sides with the spice rub, and pat gently. Cover with plastic wrap and refrigerate for 2 to 3 hours."
+  - "In a small bowl, combine the paprika, sugar, garlic powder, onion powder, chipotle powder, 1-1/2 tsp (5–2.5 ml). salt, and 1/2 tsp. (2.5 ml) pepper."
+  - "Arrange the chicken on a baking sheet, sprinkle both sides with the spice rub, and pat gently."
+  - "Cover with plastic wrap and refrigerate for 2 to 3 hours."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone rub extracted (a \"fork\") from Maple and Chipotle Broiler-Barbecued Chicken Thighs; the rub also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -47,4 +49,6 @@ verification:
 
 ## Method
 
-1. In a small bowl, combine the paprika, sugar, garlic powder, onion powder, chipotle powder, 1-1/2 tsp (5–2.5 ml). salt, and 1/2 tsp. (2.5 ml) pepper. Arrange the chicken on a baking sheet, sprinkle both sides with the spice rub, and pat gently. Cover with plastic wrap and refrigerate for 2 to 3 hours.
+1. In a small bowl, combine the paprika, sugar, garlic powder, onion powder, chipotle powder, 1-1/2 tsp (5–2.5 ml). salt, and 1/2 tsp. (2.5 ml) pepper.
+2. Arrange the chicken on a baking sheet, sprinkle both sides with the spice rub, and pat gently.
+3. Cover with plastic wrap and refrigerate for 2 to 3 hours.

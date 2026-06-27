@@ -20,7 +20,9 @@ ingredients:
   - "1 tablespoon (15 ml) Worcestershire sauce"
   - "Pinch red pepper flakes"
 steps:
-  - "Put the orange juice, ketchup, brown sugar, vinegar, Worcestershire sauce and red pepper flakes in a medium saucepan, and bring to a boil over high heat. Reduce the heat to low and simmer, stirring occasionally, until thick, about 15 minutes. Keep about 1/2 cup (120 ml) warm for serving and set aside the rest for glazing."
+  - "Put the orange juice, ketchup, brown sugar, vinegar, Worcestershire sauce, and red pepper flakes in a medium saucepan, and bring to a boil over high heat."
+  - "Reduce the heat to low and simmer, stirring occasionally, until thick, about 15 minutes."
+  - "Keep about 1/2 cup (120 ml) warm for serving and set aside the rest for glazing."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone glaze extracted (a \"fork\") from Sticky Glazed Chicken Thighs in Butter Lettuce; the glaze also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -49,4 +51,6 @@ verification:
 
 ## Method
 
-1. Put the orange juice, ketchup, brown sugar, vinegar, Worcestershire sauce and red pepper flakes in a medium saucepan, and bring to a boil over high heat. Reduce the heat to low and simmer, stirring occasionally, until thick, about 15 minutes. Keep about 1/2 cup (120 ml) warm for serving and set aside the rest for glazing.
+1. Put the orange juice, ketchup, brown sugar, vinegar, Worcestershire sauce, and red pepper flakes in a medium saucepan, and bring to a boil over high heat.
+2. Reduce the heat to low and simmer, stirring occasionally, until thick, about 15 minutes.
+3. Keep about 1/2 cup (120 ml) warm for serving and set aside the rest for glazing.

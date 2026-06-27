@@ -19,7 +19,10 @@ ingredients:
   - "2 TBLSP (30 ml) flour"
   - "2 cups (480 ml) beef broth"
 steps:
-  - "Heat the butter in a saucepan. Add the mushrooms and shallots and cook until limp. Whisk in the flour and cook for 3 minutes. Whisk in the broth, bring to just a boil, reduce heat and simmer 20 minutes."
+  - "Heat the butter in a saucepan."
+  - "Add the mushrooms and shallots and cook until limp."
+  - "Whisk in the flour and cook for 3 minutes."
+  - "Whisk in the broth, bring to just a boil, reduce the heat, and simmer for 20 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from Pan Seared Beef Tenderloin with Wild Mushroom and Shallot Sauce; the sauce also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -47,4 +50,7 @@ verification:
 
 ## Method
 
-1. Heat the butter in a saucepan. Add the mushrooms and shallots and cook until limp. Whisk in the flour and cook for 3 minutes. Whisk in the broth, bring to just a boil, reduce heat and simmer 20 minutes.
+1. Heat the butter in a saucepan.
+2. Add the mushrooms and shallots and cook until limp.
+3. Whisk in the flour and cook for 3 minutes.
+4. Whisk in the broth, bring to just a boil, reduce the heat, and simmer for 20 minutes.

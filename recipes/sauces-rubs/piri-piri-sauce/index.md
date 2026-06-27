@@ -20,8 +20,10 @@ ingredients:
   - "1/4 freshly ground black pepper"
   - "1 1/2 teaspoons (7.5 ml) minced garlic"
 steps:
-  - "Combine all of the ingredients except the garlic in a medium, heavy saucepan over high heat. Cook, stirring, for 4 minutes. Add the garlic, remove from heat, and cool to room temperature. When the mixture is cool, pour into the bowl of a food processor or blender and pulse several times until smooth."
-  - "I used 1 heaping Tablespoon to coat the shrimp in a fry pan,  fry on both sides until done and shrimp are perfectly pink. Excellent on Scallops, Fabulous on Jumbo shrimp."
+  - "Combine all of the ingredients except the garlic in a medium, heavy saucepan over high heat. Cook, stirring, for 4 minutes."
+  - "Add the garlic, remove from the heat, and cool to room temperature."
+  - "When the mixture is cool, pour it into the bowl of a food processor or blender and pulse several times until smooth."
+  - "I used 1 heaping Tablespoon to coat the shrimp in a fry pan, then fried them on both sides until done and the shrimp were perfectly pink. Excellent on scallops, fabulous on jumbo shrimp."
 images:
   - file: "images/piri-piri-sauce-01.jpg"
     alt: "may 3 2011 013"
@@ -54,5 +56,7 @@ verification:
 
 ## Method
 
-1. Combine all of the ingredients except the garlic in a medium, heavy saucepan over high heat. Cook, stirring, for 4 minutes. Add the garlic, remove from heat, and cool to room temperature. When the mixture is cool, pour into the bowl of a food processor or blender and pulse several times until smooth.
-2. I used 1 heaping Tablespoon to coat the shrimp in a fry pan,  fry on both sides until done and shrimp are perfectly pink. Excellent on Scallops, Fabulous on Jumbo shrimp.
+1. Combine all of the ingredients except the garlic in a medium, heavy saucepan over high heat. Cook, stirring, for 4 minutes.
+2. Add the garlic, remove from the heat, and cool to room temperature.
+3. When the mixture is cool, pour it into the bowl of a food processor or blender and pulse several times until smooth.
+4. I used 1 heaping Tablespoon to coat the shrimp in a fry pan, then fried them on both sides until done and the shrimp were perfectly pink. Excellent on scallops, fabulous on jumbo shrimp.

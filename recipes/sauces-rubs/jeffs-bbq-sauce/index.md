@@ -23,7 +23,9 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) chili powder"
   - "1/4 teaspoon (1 ml) cayene powder"
 steps:
-  - "Combine the sauce ingredients in a small saucepan over medium heat. Stir until ingredients are well combined and bring to a boil. Then reduce heat and simmer uncovered for 30 minutes."
+  - "Combine the sauce ingredients in a small saucepan over medium heat."
+  - "Stir until the ingredients are well combined and bring to a boil."
+  - "Reduce the heat and simmer, uncovered, for 30 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -53,6 +55,8 @@ verification:
 
 ## Method
 
-1. Combine the sauce ingredients in a small saucepan over medium heat. Stir until ingredients are well combined and bring to a boil. Then reduce heat and simmer uncovered for 30 minutes.
+1. Combine the sauce ingredients in a small saucepan over medium heat.
+2. Stir until the ingredients are well combined and bring to a boil.
+3. Reduce the heat and simmer, uncovered, for 30 minutes.
 
 Jeff it really doesn't go with Tuna.

@@ -22,7 +22,8 @@ ingredients:
   - "1/8 teaspoon (0.5 ml) white pepper"
   - "2 teaspoons (10 ml) cornstarch"
 steps:
-  - "In a large bowl, mix marinade ingredients. Add beef, allow to rest at least 30 minutes."
+  - "In a large bowl, mix the marinade ingredients."
+  - "Add the beef and allow to rest at least 30 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone marinade extracted (a \"fork\") from Beef with Peppers and Black Bean Sauce; the marinade also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -53,4 +54,5 @@ verification:
 
 ## Method
 
-1. In a large bowl, mix marinade ingredients. Add beef, allow to rest at least 30 minutes.
+1. In a large bowl, mix the marinade ingredients.
+2. Add the beef and allow to rest at least 30 minutes.
