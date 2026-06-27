@@ -23,9 +23,9 @@ ingredients:
   - "Juice of 1/2 lemon"
   - "salt and pepper to taste (lots of fresh black pepper)"
 steps:
-  - "Sprinkle short ribs with salt and pepper, in a fry pan with 2 tablespoons (30 ml) hot oil, sear on all side, remove and place in roasting pan with all other ingredients."
-  - "Cover and cook for 2 hours at 350. Uncover, stir and let brown about 1 hour more."
-  - "If the sauce hasn’t thickened enough add 2 tablespoons (30 ml) of flour to ¼ cup (60 ml) of cold water, stir until smooth, add to tzimmes, mix well and bake for a few minutes more."
+  - "Sprinkle the short ribs with salt and pepper. In a fry pan with 2 tablespoons (30 ml) hot oil, sear on all sides, then remove and place in a roasting pan with all the other ingredients."
+  - "Cover and cook for 2 hours at 350. Uncover, stir, and let brown about 1 hour more."
+  - "If the sauce hasn’t thickened enough, add 2 tablespoons (30 ml) of flour to ¼ cup (60 ml) of cold water and stir until smooth. Add to the tzimmes, mix well, and bake for a few minutes more."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -61,9 +61,9 @@ With love and care from my Bubby, to you and yours. Enjoy
 
 ## Method
 
-1. Sprinkle short ribs with salt and pepper, in a fry pan with 2 tablespoons (30 ml) hot oil, sear on all side, remove and place in roasting pan with all other ingredients.
-2. Cover and cook for 2 hours at 350. Uncover, stir and let brown about 1 hour more.
-3. If the sauce hasn’t thickened enough add 2 tablespoons (30 ml) of flour to ¼ cup (60 ml) of cold water, stir until smooth, add to tzimmes, mix well and bake for a few minutes more.
+1. Sprinkle the short ribs with salt and pepper. In a fry pan with 2 tablespoons (30 ml) hot oil, sear on all sides, then remove and place in a roasting pan with all the other ingredients.
+2. Cover and cook for 2 hours at 350. Uncover, stir, and let brown about 1 hour more.
+3. If the sauce hasn’t thickened enough, add 2 tablespoons (30 ml) of flour to ¼ cup (60 ml) of cold water and stir until smooth. Add to the tzimmes, mix well, and bake for a few minutes more.
 
 Enjoy!
 

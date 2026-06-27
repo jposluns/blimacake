@@ -24,12 +24,12 @@ ingredients:
   - "2 teaspoons (10 ml) wasabi powder"
   - "1 tablespoon (15 ml) water"
 steps:
-  - "Marinate salmon:, Stir together mirin, soy sauce, vinegar, and ginger in a shallow dish. Add fish, skin sides up, and marinate, covered, at room temperature 10 minutes."
-  - "Preheat broiler."
-  - "Make sauces: Boil soy sauce, honey, and lime juice in a small saucepan, stirring frequently, until thickened, about 4 minutes."
-  - "Stir together wasabi powder and water in a small bowl, add to sauce."
-  - "Broil fish, skin sides down, on oiled rack of a broiler pan 5 to 7 inches (18 cm) from heat until fish is just cooked through, about 6 minutes."
-  - "Serve salmon drizzled with sauces"
+  - "To marinate the salmon, stir together the mirin, soy sauce, vinegar, and ginger in a shallow dish. Add the fish, skin sides up, and marinate, covered, at room temperature 10 minutes."
+  - "Preheat the broiler."
+  - "To make the sauces, boil the soy sauce, honey, and lime juice in a small saucepan, stirring frequently, until thickened, about 4 minutes."
+  - "Stir together the wasabi powder and water in a small bowl, then add to the sauce."
+  - "Broil the fish, skin sides down, on the oiled rack of a broiler pan 5 to 7 inches (18 cm) from the heat, until the fish is just cooked through, about 6 minutes."
+  - "Serve the salmon drizzled with the sauces."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as \"For salmon\" and \"For sauces\". CURATION (ADR 0002): one source line read \"1/2 cup (Japanese sweet rice wine)\" with the ingredient name 'mirin' dropped (the method already names mirin). The name was restored from a matching published version (Epicurious/Gourmet, via Love & Olive Oil: '1/2 cup mirin (Japanese sweet rice wine)'), found via an AI web search and used only to fill the gap. See the in-page Source reference."
 license: "CC-BY-4.0"
@@ -64,12 +64,12 @@ verification:
 
 ## Method
 
-1. Marinate salmon:, Stir together mirin, soy sauce, vinegar, and ginger in a shallow dish. Add fish, skin sides up, and marinate, covered, at room temperature 10 minutes.
-2. Preheat broiler.
-3. Make sauces: Boil soy sauce, honey, and lime juice in a small saucepan, stirring frequently, until thickened, about 4 minutes.
-4. Stir together wasabi powder and water in a small bowl, add to sauce.
-5. Broil fish, skin sides down, on oiled rack of a broiler pan 5 to 7 inches (18 cm) from heat until fish is just cooked through, about 6 minutes.
-6. Serve salmon drizzled with sauces
+1. To marinate the salmon, stir together the mirin, soy sauce, vinegar, and ginger in a shallow dish. Add the fish, skin sides up, and marinate, covered, at room temperature 10 minutes.
+2. Preheat the broiler.
+3. To make the sauces, boil the soy sauce, honey, and lime juice in a small saucepan, stirring frequently, until thickened, about 4 minutes.
+4. Stir together the wasabi powder and water in a small bowl, then add to the sauce.
+5. Broil the fish, skin sides down, on the oiled rack of a broiler pan 5 to 7 inches (18 cm) from the heat, until the fish is just cooked through, about 6 minutes.
+6. Serve the salmon drizzled with the sauces.
 
 excellent!!
 

@@ -24,12 +24,12 @@ ingredients:
   - "Kosher salt"
   - "½ cup (120 ml) chopped parsley"
 steps:
-  - "In a large, deep pan, heat a good ¼ cup (60 ml) or so extra virgin olive oil. Warm the oil over medium heat and add the anchovy fillets and red pepper flakes. Cook for about 2 minutes or so, tossing the anchovies around (they will somewhat melt into the oil infusing it with flavor)."
-  - "Add the garlic and cook for a brief 30 seconds until fragrant, then add the tomatoes, ½ of the olives and capers, and the dried oregano. Bring the mixture to a simmer, while using your cooking utensil to break up the tomatoes."
-  - "Lower the heat and cover the pan part-way. Allow the sauce to cook for a good 20 to 30 minutes or until thickened to your liking."
-  - "While the sauce is cooking, cook the pasta in boiling salted water to al dente, according to package instructions"
-  - "When the pasta is ready, transfer it to the pan with the sauce and toss well. If you need to, add a little of the pasta cooking water. Taste and adjust the salt, if needed."
-  - "Garnish with the remaining olives and capers and fresh parsley. Serve!"
+  - "In a large, deep pan, heat a good ¼ cup (60 ml) or so of extra virgin olive oil over medium heat. Add the anchovy fillets and red pepper flakes and cook for about 2 minutes or so, tossing the anchovies around (they will somewhat melt into the oil, infusing it with flavor)."
+  - "Add the garlic and cook for a brief 30 seconds, until fragrant, then add the tomatoes, ½ of the olives and capers, and the dried oregano. Bring the mixture to a simmer, using your cooking utensil to break up the tomatoes."
+  - "Lower the heat and cover the pan part-way. Allow the sauce to cook for a good 20 to 30 minutes, or until thickened to your liking."
+  - "While the sauce is cooking, cook the pasta in boiling salted water to al dente, according to the package instructions."
+  - "When the pasta is ready, transfer it to the pan with the sauce and toss well. If you need to, add a little of the pasta cooking water. Taste and adjust the salt if needed."
+  - "Garnish with the remaining olives and capers and the fresh parsley. Serve!"
 images:
   - file: "images/puttanesca-pasta-01.avif"
     alt: "Puttanesca Pasta"
@@ -66,12 +66,12 @@ verification:
 
 ## Method
 
-1. In a large, deep pan, heat a good ¼ cup (60 ml) or so extra virgin olive oil. Warm the oil over medium heat and add the anchovy fillets and red pepper flakes. Cook for about 2 minutes or so, tossing the anchovies around (they will somewhat melt into the oil infusing it with flavor).
-2. Add the garlic and cook for a brief 30 seconds until fragrant, then add the tomatoes, ½ of the olives and capers, and the dried oregano. Bring the mixture to a simmer, while using your cooking utensil to break up the tomatoes.
-3. Lower the heat and cover the pan part-way. Allow the sauce to cook for a good 20 to 30 minutes or until thickened to your liking.
-4. While the sauce is cooking, cook the pasta in boiling salted water to al dente, according to package instructions
-5. When the pasta is ready, transfer it to the pan with the sauce and toss well. If you need to, add a little of the pasta cooking water. Taste and adjust the salt, if needed.
-6. Garnish with the remaining olives and capers and fresh parsley. Serve!
+1. In a large, deep pan, heat a good ¼ cup (60 ml) or so of extra virgin olive oil over medium heat. Add the anchovy fillets and red pepper flakes and cook for about 2 minutes or so, tossing the anchovies around (they will somewhat melt into the oil, infusing it with flavor).
+2. Add the garlic and cook for a brief 30 seconds, until fragrant, then add the tomatoes, ½ of the olives and capers, and the dried oregano. Bring the mixture to a simmer, using your cooking utensil to break up the tomatoes.
+3. Lower the heat and cover the pan part-way. Allow the sauce to cook for a good 20 to 30 minutes, or until thickened to your liking.
+4. While the sauce is cooking, cook the pasta in boiling salted water to al dente, according to the package instructions.
+5. When the pasta is ready, transfer it to the pan with the sauce and toss well. If you need to, add a little of the pasta cooking water. Taste and adjust the salt if needed.
+6. Garnish with the remaining olives and capers and the fresh parsley. Serve!
 
 <!-- source-reference -->
 ## Source reference

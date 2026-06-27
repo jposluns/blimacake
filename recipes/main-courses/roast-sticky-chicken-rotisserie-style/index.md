@@ -24,9 +24,12 @@ ingredients:
   - "2 onions, quartered"
   - "2 (4 pound) whole chickens"
 steps:
-  - "In a small bowl, mix together salt, paprika, onion powder, thyme, white pepper, black pepper, cayenne pepper, and garlic powder. Remove and discard giblets from chicken. Rinse chicken cavity, and pat dry with paper towel. Rub each chicken inside and out with spice mixture. Place 1 onion into the cavity of each chicken. Place chickens in a resealable bag or double wrap with plastic wrap. Refrigerate overnight, or at least 4 to 6 hours."
-  - "Preheat oven to 250 degrees F (120°C) (120 degrees (50°C) C)."
-  - "Place chickens in a roasting pan. Bake uncovered for 5 hours, to a minimum internal temperature of 180 degrees F (80°C) (85 degrees (30°C) C). Let the chickens stand for 10 minutes before carving"
+  - "In a small bowl, mix together the salt, paprika, onion powder, thyme, white pepper, black pepper, cayenne pepper, and garlic powder."
+  - "Remove and discard the giblets from the chicken. Rinse the chicken cavity and pat dry with a paper towel."
+  - "Rub each chicken inside and out with the spice mixture and place 1 onion into the cavity of each chicken."
+  - "Place the chickens in a resealable bag or double wrap with plastic wrap. Refrigerate overnight, or at least 4 to 6 hours."
+  - "Preheat the oven to 250 degrees F (120°C) (120 degrees (50°C) C)."
+  - "Place the chickens in a roasting pan. Bake uncovered for 5 hours, to a minimum internal temperature of 180 degrees F (80°C) (85 degrees (30°C) C). Let the chickens stand for 10 minutes before carving."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. One source ingredient line glued two items together — \"1 teaspoon white pepper 1/2 teaspoon cayenne pepper\"; separated here, content unchanged."
 license: "CC-BY-4.0"
@@ -59,6 +62,9 @@ verification:
 
 ## Method
 
-1. In a small bowl, mix together salt, paprika, onion powder, thyme, white pepper, black pepper, cayenne pepper, and garlic powder. Remove and discard giblets from chicken. Rinse chicken cavity, and pat dry with paper towel. Rub each chicken inside and out with spice mixture. Place 1 onion into the cavity of each chicken. Place chickens in a resealable bag or double wrap with plastic wrap. Refrigerate overnight, or at least 4 to 6 hours.
-2. Preheat oven to 250 degrees F (120°C) (120 degrees (50°C) C).
-3. Place chickens in a roasting pan. Bake uncovered for 5 hours, to a minimum internal temperature of 180 degrees F (80°C) (85 degrees (30°C) C). Let the chickens stand for 10 minutes before carving
+1. In a small bowl, mix together the salt, paprika, onion powder, thyme, white pepper, black pepper, cayenne pepper, and garlic powder.
+2. Remove and discard the giblets from the chicken. Rinse the chicken cavity and pat dry with a paper towel.
+3. Rub each chicken inside and out with the spice mixture and place 1 onion into the cavity of each chicken.
+4. Place the chickens in a resealable bag or double wrap with plastic wrap. Refrigerate overnight, or at least 4 to 6 hours.
+5. Preheat the oven to 250 degrees F (120°C) (120 degrees (50°C) C).
+6. Place the chickens in a roasting pan. Bake uncovered for 5 hours, to a minimum internal temperature of 180 degrees F (80°C) (85 degrees (30°C) C). Let the chickens stand for 10 minutes before carving.

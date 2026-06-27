@@ -31,10 +31,13 @@ ingredients:
   - "1 tsp. (5 ml) vinegar"
   - "1/2 to 1 tsp (2.5–5 ml). Asian chile paste, like Sriracha"
 steps:
-  - "In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, oregano, black pepper, chipotle powder, and garlic. Rub all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours or let sit at room temperature for 30 minutes. Set aside 1/4 cup (60 ml) of the honey glaze for drizzling over the cooked chicken."
-  - "Heat all burners of a gas grill to medium low. Brush the grill grates with a stiff wire brush and then wipe with a lightly oiled wad of paper towels."
-  - "Set the chicken, skin side down, on the grill, cover, and cook until it’s nicely browned and easily releases from the grates, 5 to 10 minutes. Watch carefully during this stage and if a flare-up occurs, move the chicken away from the flames until they die down. If necessary, squirt the flames with a little water to quench them. Spoon a teaspoon of glaze on each piece. Turn chicken and glaze again, don't forget to save 1/4 cup (60 ml) of glaze for drizzling over the cooked chicken."
-  - "In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken."
+  - "In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, oregano, black pepper, chipotle powder, and garlic."
+  - "Rub the mixture all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours, or let sit at room temperature for 30 minutes."
+  - "Set aside 1/4 cup (60 ml) of the honey glaze for drizzling over the cooked chicken."
+  - "Heat all burners of a gas grill to medium low. Brush the grill grates with a stiff wire brush, then wipe with a lightly oiled wad of paper towels."
+  - "Set the chicken skin side down on the grill, cover, and cook until it is nicely browned and easily releases from the grates, 5 to 10 minutes. Watch carefully during this stage, and if a flare-up occurs, move the chicken away from the flames until they die down. If necessary, squirt the flames with a little water to quench them."
+  - "Spoon a teaspoon of glaze on each piece. Turn the chicken and glaze again, and don't forget to save 1/4 cup (60 ml) of glaze for drizzling over the cooked chicken."
+  - "To make the glaze, mix all the glaze ingredients in a small bowl. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken."
 images:
   - file: "images/2185-01.jpg"
     alt: "IMG_3710"
@@ -86,7 +89,10 @@ It is rubbed with a easy and fabulous spice paste and then basted with a tangy h
 
 ## Method
 
-1. In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, oregano, black pepper, chipotle powder, and garlic. Rub all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours or let sit at room temperature for 30 minutes. Set aside 1/4 cup (60 ml) of the honey glaze for drizzling over the cooked chicken.
-2. Heat all burners of a gas grill to medium low. Brush the grill grates with a stiff wire brush and then wipe with a lightly oiled wad of paper towels.
-3. Set the chicken, skin side down, on the grill, cover, and cook until it’s nicely browned and easily releases from the grates, 5 to 10 minutes. Watch carefully during this stage and if a flare-up occurs, move the chicken away from the flames until they die down. If necessary, squirt the flames with a little water to quench them. Spoon a teaspoon of glaze on each piece. Turn chicken and glaze again, don't forget to save 1/4 cup (60 ml) of glaze for drizzling over the cooked chicken.
-4. In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken.
+1. In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, oregano, black pepper, chipotle powder, and garlic.
+2. Rub the mixture all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours, or let sit at room temperature for 30 minutes.
+3. Set aside 1/4 cup (60 ml) of the honey glaze for drizzling over the cooked chicken.
+4. Heat all burners of a gas grill to medium low. Brush the grill grates with a stiff wire brush, then wipe with a lightly oiled wad of paper towels.
+5. Set the chicken skin side down on the grill, cover, and cook until it is nicely browned and easily releases from the grates, 5 to 10 minutes. Watch carefully during this stage, and if a flare-up occurs, move the chicken away from the flames until they die down. If necessary, squirt the flames with a little water to quench them.
+6. Spoon a teaspoon of glaze on each piece. Turn the chicken and glaze again, and don't forget to save 1/4 cup (60 ml) of glaze for drizzling over the cooked chicken.
+7. To make the glaze, mix all the glaze ingredients in a small bowl. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken.

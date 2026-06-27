@@ -20,8 +20,11 @@ ingredients:
   - "4 salmon fillets, 8 oz. (225 g) each"
   - "2 Tbs (30 ml) canola oil"
 steps:
-  - "Whisk together honey, ancho chili powder and mustard in a small bowl, and season with salt and pepper. Preheat nonstick pan over high heat. Brush salmon with oil on boths sides, and season with salt and pepper. Place salmon in the pan, skin-side down, and cook until golden brown and a crust has formed, about 2 to 3 minutes. Brush the top fo the salmon with some of the glaze, flip over, and contiue cooking about 2 minutes longer, until a crust has formed and the salmon is cooked to medium."
-  - "Remove salmon from the pan, glazed-side up, and brush with some more of the ancho glaze."
+  - "To make the glaze, whisk together the honey, ancho chili powder, and mustard in a small bowl, and season with salt and pepper."
+  - "Preheat a nonstick pan over high heat. Brush the salmon with oil on both sides, and season with salt and pepper."
+  - "Place the salmon in the pan, skin-side down, and cook until golden brown and a crust has formed, about 2 to 3 minutes."
+  - "Brush the top of the salmon with some of the glaze, flip over, and continue cooking about 2 minutes longer, until a crust has formed and the salmon is cooked to medium."
+  - "Remove the salmon from the pan, glazed-side up, and brush with some more of the ancho glaze."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source labels the first group \"Salmon glaze ingredients\"."
 license: "CC-BY-4.0"
@@ -54,5 +57,8 @@ This was so easy and so good. next time I will do this on the BBQ.
 
 ## Method
 
-1. Whisk together honey, ancho chili powder and mustard in a small bowl, and season with salt and pepper. Preheat nonstick pan over high heat. Brush salmon with oil on boths sides, and season with salt and pepper. Place salmon in the pan, skin-side down, and cook until golden brown and a crust has formed, about 2 to 3 minutes. Brush the top fo the salmon with some of the glaze, flip over, and contiue cooking about 2 minutes longer, until a crust has formed and the salmon is cooked to medium.
-2. Remove salmon from the pan, glazed-side up, and brush with some more of the ancho glaze.
+1. To make the glaze, whisk together the honey, ancho chili powder, and mustard in a small bowl, and season with salt and pepper.
+2. Preheat a nonstick pan over high heat. Brush the salmon with oil on both sides, and season with salt and pepper.
+3. Place the salmon in the pan, skin-side down, and cook until golden brown and a crust has formed, about 2 to 3 minutes.
+4. Brush the top of the salmon with some of the glaze, flip over, and continue cooking about 2 minutes longer, until a crust has formed and the salmon is cooked to medium.
+5. Remove the salmon from the pan, glazed-side up, and brush with some more of the ancho glaze.

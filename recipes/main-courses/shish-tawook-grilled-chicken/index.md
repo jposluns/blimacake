@@ -25,8 +25,10 @@ ingredients:
   - "1 large green bell pepper, cut into large chunks"
   - "1 cup (240 ml) chopped fresh flat-leaf parsley"
 steps:
-  - "Whisk together the lemon juice, vegetable oil, plain yogurt, garlic, salt, oregano, pepper, in a large bowl; add the chicken and toss to coat. Transfer the chicken mixture into a large plastic bag; refrigerate at least 4 hours over night is better."
-  - "Preheat an outdoor grill for medium-high heat and lightly oil grate. Thread the chicken, onions, and pepper onto metal skewers if using wood skewers soak them in water for 20 min or they will burn. Cook on preheated grill until the chicken is golden and no longer pink in the center, about 5 minutes each side. Sprinkle the parsley over the skewers."
+  - "Whisk together the lemon juice, vegetable oil, plain yogurt, garlic, salt, oregano, and pepper in a large bowl. Add the chicken and toss to coat."
+  - "Transfer the chicken mixture into a large plastic bag and refrigerate at least 4 hours; overnight is better."
+  - "Preheat an outdoor grill for medium-high heat and lightly oil the grate. Thread the chicken, onions, and pepper onto metal skewers; if using wood skewers, soak them in water for 20 min or they will burn."
+  - "Cook on the preheated grill until the chicken is golden and no longer pink in the center, about 5 minutes each side. Sprinkle the parsley over the skewers."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -64,5 +66,7 @@ for this recipe I used boneless skinless chicken thighs marinated in yogurt, lem
 
 ## Method
 
-1. Whisk together the lemon juice, vegetable oil, plain yogurt, garlic, salt, oregano, pepper, in a large bowl; add the chicken and toss to coat. Transfer the chicken mixture into a large plastic bag; refrigerate at least 4 hours over night is better.
-2. Preheat an outdoor grill for medium-high heat and lightly oil grate. Thread the chicken, onions, and pepper onto metal skewers if using wood skewers soak them in water for 20 min or they will burn. Cook on preheated grill until the chicken is golden and no longer pink in the center, about 5 minutes each side. Sprinkle the parsley over the skewers.
+1. Whisk together the lemon juice, vegetable oil, plain yogurt, garlic, salt, oregano, and pepper in a large bowl. Add the chicken and toss to coat.
+2. Transfer the chicken mixture into a large plastic bag and refrigerate at least 4 hours; overnight is better.
+3. Preheat an outdoor grill for medium-high heat and lightly oil the grate. Thread the chicken, onions, and pepper onto metal skewers; if using wood skewers, soak them in water for 20 min or they will burn.
+4. Cook on the preheated grill until the chicken is golden and no longer pink in the center, about 5 minutes each side. Sprinkle the parsley over the skewers.

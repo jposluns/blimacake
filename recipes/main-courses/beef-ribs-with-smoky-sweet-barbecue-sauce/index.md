@@ -30,9 +30,11 @@ ingredients:
   - "1 1/2 teaspoons (7.5 ml) yellow mustard"
   - "1 1/2 teaspoons (7.5 ml) pure ancho chile powder"
 steps:
-  - "Put the ribs in a very large pot add enough water to just cover. Bring to a boil, skimming off any scum on the surface. Add the peppercorns and 1 tablespoon (15 ml) of salt. Cover and simmer over low heat until the meat is tender but not falling off the bone, 1 1/2 - 2 hours; drain."
-  - "In a medium saucepan, combine all of the ingredients and bring to a boil. Simmer over very low heat, stirring frequently, until thick and glossy, about 15 minutes."
-  - "Light a grill or preheat the broiler, arrange the ribs on baking sheets and brush them with the sauce. Grill the ribs or broil 10 inches (25 cm) from the heat, turning and brushing with sauce, until lightly charred, 10-15 minutes. Serve with the remaining sauce."
+  - "Put the ribs in a very large pot and add enough water to just cover. Bring to a boil, skimming off any scum on the surface."
+  - "Add the peppercorns and 1 tablespoon (15 ml) of salt. Cover and simmer over low heat until the meat is tender but not falling off the bone, 1 1/2 - 2 hours; drain."
+  - "To make the sauce, combine all of the sauce ingredients in a medium saucepan and bring to a boil. Simmer over very low heat, stirring frequently, until thick and glossy, about 15 minutes."
+  - "Light a grill or preheat the broiler, arrange the ribs on baking sheets, and brush them with the sauce."
+  - "Grill the ribs or broil 10 inches (25 cm) from the heat, turning and brushing with sauce, until lightly charred, 10-15 minutes. Serve with the remaining sauce."
 images:
   - file: "images/beef-ribs-with-smoky-sweet-barbecue-sauce-01.jpg"
     alt: "IMG_4200"
@@ -79,6 +81,8 @@ Mike gave this recipe a 5-Star rating. The flavours were fabulous, I would use t
 
 ## Method
 
-1. Put the ribs in a very large pot add enough water to just cover. Bring to a boil, skimming off any scum on the surface. Add the peppercorns and 1 tablespoon (15 ml) of salt. Cover and simmer over low heat until the meat is tender but not falling off the bone, 1 1/2 - 2 hours; drain.
-2. In a medium saucepan, combine all of the ingredients and bring to a boil. Simmer over very low heat, stirring frequently, until thick and glossy, about 15 minutes.
-3. Light a grill or preheat the broiler, arrange the ribs on baking sheets and brush them with the sauce. Grill the ribs or broil 10 inches (25 cm) from the heat, turning and brushing with sauce, until lightly charred, 10-15 minutes. Serve with the remaining sauce.
+1. Put the ribs in a very large pot and add enough water to just cover. Bring to a boil, skimming off any scum on the surface.
+2. Add the peppercorns and 1 tablespoon (15 ml) of salt. Cover and simmer over low heat until the meat is tender but not falling off the bone, 1 1/2 - 2 hours; drain.
+3. To make the sauce, combine all of the sauce ingredients in a medium saucepan and bring to a boil. Simmer over very low heat, stirring frequently, until thick and glossy, about 15 minutes.
+4. Light a grill or preheat the broiler, arrange the ribs on baking sheets, and brush them with the sauce.
+5. Grill the ribs or broil 10 inches (25 cm) from the heat, turning and brushing with sauce, until lightly charred, 10-15 minutes. Serve with the remaining sauce.

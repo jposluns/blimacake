@@ -19,13 +19,13 @@ ingredients:
   - "8 chicken legs an thighs with skin and bones"
   - "1/2 teaspoon (2.5 ml) cayene pepper, black pepper, and your favorite herbs."
 steps:
-  - "add chicken and soak, in a large zip lock bag,chilled, 6 hours, or over night,"
-  - "Remove chicken and pat dry."
-  - "Preheat all burners on high, covered, 10 minutes, then adjust heat to moderately high."
-  - "Cook seared chicken, covered with lid, moving chicken around grill (to avoid flare-ups) and turning over occasionally, until cooked through. Transfer chicken as cooked to bowl with vinaigrette and turn to coat, then transfer to a serving platter and keep warm, loosely covered with foil."
-  - "•To make a Mediterranean vinaigrette for chicken , whisk together 1/4 cup (60 ml) fresh lemon juice, 1 minced large garlic clove, 1 tablespoon (15 ml) chopped fresh rosemary, 1 teaspoon (5 ml) dried hot red pepper flakes, and 1 teaspoon (5 ml) kosher salt, then add 1/3 cup (80 ml) olive oil in a slow stream, whisking."
-  - "•Chicken can be brined 1 day ahead. Remove from brine, pat dry, and chill, covered."
-  - "•If you aren't able to grill, brined chicken can be roasted, starting with skin sides up, in 2 lightly oiled shallow baking pans in upper and lower thirds of a 500°F (260°C) oven, switching position of pans and turning chicken over halfway through roasting, until skin is crisp and chicken is cooked through, 30 to 40 minutes total."
+  - "Add the chicken and soak in a large zip-lock bag, chilled, 6 hours or overnight."
+  - "Remove the chicken and pat dry."
+  - "Preheat all burners on high, covered, 10 minutes, then adjust the heat to moderately high."
+  - "Cook the seared chicken, covered with the lid, moving the chicken around the grill (to avoid flare-ups) and turning over occasionally, until cooked through. Transfer the chicken as cooked to the bowl with the vinaigrette and turn to coat, then transfer to a serving platter and keep warm, loosely covered with foil."
+  - "To make a Mediterranean vinaigrette for the chicken, whisk together 1/4 cup (60 ml) fresh lemon juice, 1 minced large garlic clove, 1 tablespoon (15 ml) chopped fresh rosemary, 1 teaspoon (5 ml) dried hot red pepper flakes, and 1 teaspoon (5 ml) kosher salt, then add 1/3 cup (80 ml) olive oil in a slow stream, whisking."
+  - "The chicken can be brined 1 day ahead. Remove from the brine, pat dry, and chill, covered."
+  - "If you aren't able to grill, the brined chicken can be roasted, starting with skin sides up, in 2 lightly oiled shallow baking pans in the upper and lower thirds of a 500°F (260°C) oven, switching the position of the pans and turning the chicken over halfway through roasting, until the skin is crisp and the chicken is cooked through, 30 to 40 minutes total."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): corrected the misspelled unit '2 tablesdpoons kosher salt' to '2 tablespoons'."
 license: "CC-BY-4.0"
@@ -53,10 +53,10 @@ For the very best results, we brine the chicken before it goes on the grill; sea
 
 ## Method
 
-1. add chicken and soak, in a large zip lock bag,chilled, 6 hours, or over night,
-2. Remove chicken and pat dry.
-3. Preheat all burners on high, covered, 10 minutes, then adjust heat to moderately high.
-4. Cook seared chicken, covered with lid, moving chicken around grill (to avoid flare-ups) and turning over occasionally, until cooked through. Transfer chicken as cooked to bowl with vinaigrette and turn to coat, then transfer to a serving platter and keep warm, loosely covered with foil.
-5. •To make a Mediterranean vinaigrette for chicken , whisk together 1/4 cup (60 ml) fresh lemon juice, 1 minced large garlic clove, 1 tablespoon (15 ml) chopped fresh rosemary, 1 teaspoon (5 ml) dried hot red pepper flakes, and 1 teaspoon (5 ml) kosher salt, then add 1/3 cup (80 ml) olive oil in a slow stream, whisking.
-6. •Chicken can be brined 1 day ahead. Remove from brine, pat dry, and chill, covered.
-7. •If you aren't able to grill, brined chicken can be roasted, starting with skin sides up, in 2 lightly oiled shallow baking pans in upper and lower thirds of a 500°F (260°C) oven, switching position of pans and turning chicken over halfway through roasting, until skin is crisp and chicken is cooked through, 30 to 40 minutes total.
+1. Add the chicken and soak in a large zip-lock bag, chilled, 6 hours or overnight.
+2. Remove the chicken and pat dry.
+3. Preheat all burners on high, covered, 10 minutes, then adjust the heat to moderately high.
+4. Cook the seared chicken, covered with the lid, moving the chicken around the grill (to avoid flare-ups) and turning over occasionally, until cooked through. Transfer the chicken as cooked to the bowl with the vinaigrette and turn to coat, then transfer to a serving platter and keep warm, loosely covered with foil.
+5. To make a Mediterranean vinaigrette for the chicken, whisk together 1/4 cup (60 ml) fresh lemon juice, 1 minced large garlic clove, 1 tablespoon (15 ml) chopped fresh rosemary, 1 teaspoon (5 ml) dried hot red pepper flakes, and 1 teaspoon (5 ml) kosher salt, then add 1/3 cup (80 ml) olive oil in a slow stream, whisking.
+6. The chicken can be brined 1 day ahead. Remove from the brine, pat dry, and chill, covered.
+7. If you aren't able to grill, the brined chicken can be roasted, starting with skin sides up, in 2 lightly oiled shallow baking pans in the upper and lower thirds of a 500°F (260°C) oven, switching the position of the pans and turning the chicken over halfway through roasting, until the skin is crisp and the chicken is cooked through, 30 to 40 minutes total.

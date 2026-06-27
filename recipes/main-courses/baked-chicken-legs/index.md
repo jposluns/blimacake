@@ -23,12 +23,12 @@ ingredients:
   - "½ tsp (2.5 ml) ground black pepper"
   - "½ tsp (2.5 ml) dried ground mustard"
 steps:
-  - "Preheat oven to 350 °(F)"
-  - "Pat chicken legs dry with a paper towel and trim any excess skin"
-  - "Place chicken legs in a large ziptop bag and add all the spices . Close bag and shake to coat chicken well"
+  - "Preheat the oven to 350 °(F)."
+  - "Pat the chicken legs dry with a paper towel and trim any excess skin."
+  - "Place the chicken legs in a large zip-top bag and add all the spices. Close the bag and shake to coat the chicken well."
   - "Line a baking sheet with foil and spray with non-stick cooking spray."
-  - "Place chicken legs on baking sheet and place on middle rack of oven for 45 - 50 minutes, turning halfway."
-  - "Chicken must have internal temperature of at least 165°(F), but 185-195°(F) is ideal for best results."
+  - "Place the chicken legs on the baking sheet and place on the middle rack of the oven for 45 - 50 minutes, turning halfway."
+  - "The chicken must have an internal temperature of at least 165°(F), but 185-195°(F) is ideal for best results."
   - "Let rest for several minutes before serving."
 images:
   - file: "images/baked-chicken-legs-01.webp"
@@ -67,10 +67,10 @@ verification:
 
 ## Method
 
-1. Preheat oven to 350 °(F)
-2. Pat chicken legs dry with a paper towel and trim any excess skin
-3. Place chicken legs in a large ziptop bag and add all the spices . Close bag and shake to coat chicken well
+1. Preheat the oven to 350 °(F).
+2. Pat the chicken legs dry with a paper towel and trim any excess skin.
+3. Place the chicken legs in a large zip-top bag and add all the spices. Close the bag and shake to coat the chicken well.
 4. Line a baking sheet with foil and spray with non-stick cooking spray.
-5. Place chicken legs on baking sheet and place on middle rack of oven for 45 - 50 minutes, turning halfway.
-6. Chicken must have internal temperature of at least 165°(F), but 185-195°(F) is ideal for best results.
+5. Place the chicken legs on the baking sheet and place on the middle rack of the oven for 45 - 50 minutes, turning halfway.
+6. The chicken must have an internal temperature of at least 165°(F), but 185-195°(F) is ideal for best results.
 7. Let rest for several minutes before serving.

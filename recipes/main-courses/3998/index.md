@@ -24,7 +24,11 @@ ingredients:
   - "1 (15-ounce) can whole baby clams, with their juice"
   - "Handful flat-leaf parsley, chopped"
 steps:
-  - "Bring a large pot of water to a boil. Add salt and the linguini and cook to an extra chewy al dente, 7 minutes or so. The linguini will continue to cook in sauce, later. To a large skillet heated over medium heat, add oil, anchovies, garlic, thyme and red pepper flakes. Cook together until anchovies melt into oil and break up completely. Add wine to the pan and give the pan a shake. Add clams and their juice. Drain pasta and add it to the clam sauce. Toss and coat the pasta in sauce with clams until the pasta absorbs the flavor and juices, 2 to 3 minutes. Remove from heat and season with salt, add parsley and serve."
+  - "Bring a large pot of water to a boil. Add salt and the linguini, and cook to an extra-chewy al dente, 7 minutes or so. The linguini will continue to cook in the sauce later."
+  - "To a large skillet heated over medium heat, add the oil, anchovies, garlic, thyme, and red pepper flakes. Cook together until the anchovies melt into the oil and break up completely."
+  - "Add the wine to the pan and give the pan a shake. Add the clams and their juice."
+  - "Drain the pasta and add it to the clam sauce. Toss and coat the pasta in the sauce with the clams until the pasta absorbs the flavor and juices, 2 to 3 minutes."
+  - "Remove from the heat, season with salt, add the parsley, and serve."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -57,4 +61,8 @@ verification:
 
 ## Method
 
-1. Bring a large pot of water to a boil. Add salt and the linguini and cook to an extra chewy al dente, 7 minutes or so. The linguini will continue to cook in sauce, later. To a large skillet heated over medium heat, add oil, anchovies, garlic, thyme and red pepper flakes. Cook together until anchovies melt into oil and break up completely. Add wine to the pan and give the pan a shake. Add clams and their juice. Drain pasta and add it to the clam sauce. Toss and coat the pasta in sauce with clams until the pasta absorbs the flavor and juices, 2 to 3 minutes. Remove from heat and season with salt, add parsley and serve.
+1. Bring a large pot of water to a boil. Add salt and the linguini, and cook to an extra-chewy al dente, 7 minutes or so. The linguini will continue to cook in the sauce later.
+2. To a large skillet heated over medium heat, add the oil, anchovies, garlic, thyme, and red pepper flakes. Cook together until the anchovies melt into the oil and break up completely.
+3. Add the wine to the pan and give the pan a shake. Add the clams and their juice.
+4. Drain the pasta and add it to the clam sauce. Toss and coat the pasta in the sauce with the clams until the pasta absorbs the flavor and juices, 2 to 3 minutes.
+5. Remove from the heat, season with salt, add the parsley, and serve.

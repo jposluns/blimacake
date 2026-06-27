@@ -24,8 +24,9 @@ ingredients:
   - "Salt and freshly ground black pepper"
   - "8 salmon fillets, 6 ounces (170 g) each"
 steps:
-  - "On the side burner, melt the brown sugar, honey and butter in a small saute pan over medium-high heat. Remove from the heat and whisk in the mustard, soy sauce, olive oil and ginger. Let cool."
-  - "Preheat grill to medium heat. Brush salmon with vegetable oil and season with salt and pepper to taste. Place the salmon skin side down on the grill. Coat the flesh of the salmon fillets with the brown sugar mixture. Grill for 6 to 8 minutes to medium doneness, turning once after 5 to 6 minutes."
+  - "On the side burner, melt the brown sugar, honey, and butter in a small saute pan over medium-high heat. Remove from the heat and whisk in the mustard, soy sauce, olive oil, and ginger. Let cool."
+  - "Preheat the grill to medium heat. Brush the salmon with vegetable oil and season with salt and pepper to taste."
+  - "Place the salmon skin side down on the grill and coat the flesh of the fillets with the brown sugar mixture. Grill for 6 to 8 minutes to medium doneness, turning once after 5 to 6 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -58,5 +59,6 @@ verification:
 
 ## Method
 
-1. On the side burner, melt the brown sugar, honey and butter in a small saute pan over medium-high heat. Remove from the heat and whisk in the mustard, soy sauce, olive oil and ginger. Let cool.
-2. Preheat grill to medium heat. Brush salmon with vegetable oil and season with salt and pepper to taste. Place the salmon skin side down on the grill. Coat the flesh of the salmon fillets with the brown sugar mixture. Grill for 6 to 8 minutes to medium doneness, turning once after 5 to 6 minutes.
+1. On the side burner, melt the brown sugar, honey, and butter in a small saute pan over medium-high heat. Remove from the heat and whisk in the mustard, soy sauce, olive oil, and ginger. Let cool.
+2. Preheat the grill to medium heat. Brush the salmon with vegetable oil and season with salt and pepper to taste.
+3. Place the salmon skin side down on the grill and coat the flesh of the fillets with the brown sugar mixture. Grill for 6 to 8 minutes to medium doneness, turning once after 5 to 6 minutes.

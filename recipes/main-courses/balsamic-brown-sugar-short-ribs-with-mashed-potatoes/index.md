@@ -29,10 +29,15 @@ ingredients:
   - "1/4 cup (60 ml) milk"
   - "1/2 cup (120 ml) sour cream"
 steps:
-  - "Adjust oven rack to lower-middle position and preheat oven to 325°F (165°C). Coat a large Dutch oven with olive oil and bring to high heat. Season meat with salt and pepper. Working in batches to avoid overcrowding, add short ribs and cook without moving until well browned on first side, about 4 minutes. Flip short ribs and add onions and garlic. Continue cooking, stirring occasionally, until short ribs are browned on second side and onions and garlic are softened but not completely browned, 2 to 3 minutes longer."
-  - "Add red wine to pan. Bring to a boil and let it simmer for a minute before adding beef broth, Worcestershire, vinegar, brown sugar and orange zest. Return to a boil, cover, and transfer to the oven to cook until meat is fork-tender and sauce is rich and full of depth, 2 1/2 to 3 hours total, flipping meat once during cooking."
-  - "While the meat is cooking, bring potatoes to a boil in a large pot over medium-high heat. Cook until tender when pierced with a fork, 20 to 25 minutes. Drain, return to pot and add butter, milk and sour cream. Season with salt and pepper, and mash with a potato masher or a fork."
-  - "When short ribs are done cooking, discard orange zest. Season salt to taste with salt and pepper. To plate, place a mound of mashed potatoes on each of four individual plates. Top with a short rib, and spoon with sauce. Serve immediately."
+  - "Adjust the oven rack to the lower-middle position and preheat the oven to 325°F (165°C). Coat a large Dutch oven with olive oil and bring to high heat."
+  - "Season the meat with salt and pepper. Working in batches to avoid overcrowding, add the short ribs and cook without moving until well browned on the first side, about 4 minutes."
+  - "Flip the short ribs and add the onions and garlic. Continue cooking, stirring occasionally, until the short ribs are browned on the second side and the onions and garlic are softened but not completely browned, 2 to 3 minutes longer."
+  - "Add the red wine to the pan. Bring to a boil and let it simmer for a minute before adding the beef broth, Worcestershire, vinegar, brown sugar, and orange zest."
+  - "Return to a boil, cover, and transfer to the oven to cook until the meat is fork-tender and the sauce is rich and full of depth, 2 1/2 to 3 hours total, flipping the meat once during cooking."
+  - "While the meat is cooking, bring the potatoes to a boil in a large pot over medium-high heat. Cook until tender when pierced with a fork, 20 to 25 minutes."
+  - "Drain, return to the pot, and add the butter, milk, and sour cream. Season with salt and pepper, and mash with a potato masher or a fork."
+  - "When the short ribs are done cooking, discard the orange zest. Season to taste with salt and pepper."
+  - "To plate, place a mound of mashed potatoes on each of four individual plates. Top with a short rib and spoon with sauce. Serve immediately."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/PrEqnB) that is not an embedded image; not archived. Ingredient groupings: source groups ingredients as \"For the Short Ribs\" and \"For the Potatoes\"."
 license: "CC-BY-4.0"
@@ -70,9 +75,14 @@ Short ribs braised in red wine, balsamic vinegar and brown sugar get a nice, ric
 
 ## Method
 
-1. Adjust oven rack to lower-middle position and preheat oven to 325°F (165°C). Coat a large Dutch oven with olive oil and bring to high heat. Season meat with salt and pepper. Working in batches to avoid overcrowding, add short ribs and cook without moving until well browned on first side, about 4 minutes. Flip short ribs and add onions and garlic. Continue cooking, stirring occasionally, until short ribs are browned on second side and onions and garlic are softened but not completely browned, 2 to 3 minutes longer.
-2. Add red wine to pan. Bring to a boil and let it simmer for a minute before adding beef broth, Worcestershire, vinegar, brown sugar and orange zest. Return to a boil, cover, and transfer to the oven to cook until meat is fork-tender and sauce is rich and full of depth, 2 1/2 to 3 hours total, flipping meat once during cooking.
-3. While the meat is cooking, bring potatoes to a boil in a large pot over medium-high heat. Cook until tender when pierced with a fork, 20 to 25 minutes. Drain, return to pot and add butter, milk and sour cream. Season with salt and pepper, and mash with a potato masher or a fork.
-4. When short ribs are done cooking, discard orange zest. Season salt to taste with salt and pepper. To plate, place a mound of mashed potatoes on each of four individual plates. Top with a short rib, and spoon with sauce. Serve immediately.
+1. Adjust the oven rack to the lower-middle position and preheat the oven to 325°F (165°C). Coat a large Dutch oven with olive oil and bring to high heat.
+2. Season the meat with salt and pepper. Working in batches to avoid overcrowding, add the short ribs and cook without moving until well browned on the first side, about 4 minutes.
+3. Flip the short ribs and add the onions and garlic. Continue cooking, stirring occasionally, until the short ribs are browned on the second side and the onions and garlic are softened but not completely browned, 2 to 3 minutes longer.
+4. Add the red wine to the pan. Bring to a boil and let it simmer for a minute before adding the beef broth, Worcestershire, vinegar, brown sugar, and orange zest.
+5. Return to a boil, cover, and transfer to the oven to cook until the meat is fork-tender and the sauce is rich and full of depth, 2 1/2 to 3 hours total, flipping the meat once during cooking.
+6. While the meat is cooking, bring the potatoes to a boil in a large pot over medium-high heat. Cook until tender when pierced with a fork, 20 to 25 minutes.
+7. Drain, return to the pot, and add the butter, milk, and sour cream. Season with salt and pepper, and mash with a potato masher or a fork.
+8. When the short ribs are done cooking, discard the orange zest. Season to taste with salt and pepper.
+9. To plate, place a mound of mashed potatoes on each of four individual plates. Top with a short rib and spoon with sauce. Serve immediately.
 
 enjoy!

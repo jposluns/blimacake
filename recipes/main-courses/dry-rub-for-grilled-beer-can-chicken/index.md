@@ -26,16 +26,15 @@ ingredients:
   - "Olive oil"
   - "1 (12oz) can beer of your choice,"
 steps:
-  - "Mix all dry ingredients together."
-  - "Preheat gas grill."
-  - "Wash & pat dry the chicken with a paper towel."
-  - "Brush the chicken with olive oil, and rub the dry rub all over the chicken. If there's extra rub, pour remaining rub inside the chicken's cavity."
-  - "Set aside."
+  - "Mix all the dry ingredients together."
+  - "Preheat the gas grill."
+  - "Wash and pat dry the chicken with a paper towel."
+  - "Brush the chicken with olive oil and rub the dry rub all over the chicken. If there's extra rub, pour the remaining rub inside the chicken's cavity. Set aside."
   - "Open the beer, pour (or drink) out about 1/4 cup (60 ml), and punch another hole in the top."
-  - "Carefully place the beer can in the center of the grill over indirect medium heat and place the chicken cavity over the can(bottom end down)"
-  - "Close grill lid & cook 1-1/4 to 1-1/2 hours, or until a thermometer reads 165 degrees (75°C) in the breast."
-  - "Carefully remove the chicken & can from grill using a pair of tongs(to hold the chicken) and a spatula to go underneath the beer can."
-  - "Transfer chicken to a cutting board and let rest for 10 minutes before carving"
+  - "Carefully place the beer can in the center of the grill over indirect medium heat and place the chicken cavity over the can (bottom end down)."
+  - "Close the grill lid and cook 1-1/4 to 1-1/2 hours, or until a thermometer reads 165 degrees (75°C) in the breast."
+  - "Carefully remove the chicken and can from the grill using a pair of tongs (to hold the chicken) and a spatula to go underneath the beer can."
+  - "Transfer the chicken to a cutting board and let rest for 10 minutes before carving."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -68,15 +67,14 @@ verification:
 
 ## Method
 
-1. Mix all dry ingredients together.
-2. Preheat gas grill.
-3. Wash & pat dry the chicken with a paper towel.
-4. Brush the chicken with olive oil, and rub the dry rub all over the chicken. If there's extra rub, pour remaining rub inside the chicken's cavity.
-5. Set aside.
-6. Open the beer, pour (or drink) out about 1/4 cup (60 ml), and punch another hole in the top.
-7. Carefully place the beer can in the center of the grill over indirect medium heat and place the chicken cavity over the can(bottom end down)
-8. Close grill lid & cook 1-1/4 to 1-1/2 hours, or until a thermometer reads 165 degrees (75°C) in the breast.
-9. Carefully remove the chicken & can from grill using a pair of tongs(to hold the chicken) and a spatula to go underneath the beer can.
-10. Transfer chicken to a cutting board and let rest for 10 minutes before carving
+1. Mix all the dry ingredients together.
+2. Preheat the gas grill.
+3. Wash and pat dry the chicken with a paper towel.
+4. Brush the chicken with olive oil and rub the dry rub all over the chicken. If there's extra rub, pour the remaining rub inside the chicken's cavity. Set aside.
+5. Open the beer, pour (or drink) out about 1/4 cup (60 ml), and punch another hole in the top.
+6. Carefully place the beer can in the center of the grill over indirect medium heat and place the chicken cavity over the can (bottom end down).
+7. Close the grill lid and cook 1-1/4 to 1-1/2 hours, or until a thermometer reads 165 degrees (75°C) in the breast.
+8. Carefully remove the chicken and can from the grill using a pair of tongs (to hold the chicken) and a spatula to go underneath the beer can.
+9. Transfer the chicken to a cutting board and let rest for 10 minutes before carving.
 
 I tried this Rub on chicken split in half in the oven, on the lowest rake broiled for 30 min each side,at 350 deg f. careful cause the sugar burns fast. It was very good.

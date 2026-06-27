@@ -28,7 +28,9 @@ ingredients:
   - "1 1/2 teaspoons (7.5 ml) dried oregano leaves"
 steps:
   - "Sprinkle the chicken pieces with 1 teaspoon (5 ml) of each salt and pepper. Dredge the chicken pieces in the flour to coat lightly."
-  - "In a large heavy saute pan, heat the oil over a medium-high flame. Add the chicken pieces to the pan and saute just until brown, about 5 minutes per side. If all the chicken does not fit in the pan, saute it in 2 batches. Transfer the chicken to a plate and set aside. Add the bell pepper, onion and garlic to the same pan and saute over medium heat until the onion is tender, about 5 minutes. Season with salt and pepper. Add the wine and simmer until reduced by half, about 3 minutes. Add the tomatoes with their juice, broth, and oregano. Return the chicken pieces to the pan and turn them to coat in the sauce. Bring the sauce to a simmer. Continue simmering over medium-low heat until the chicken is just cooked through, about 45 minutes."
+  - "In a large heavy sauté pan, heat the oil over a medium-high flame. Add the chicken pieces to the pan and sauté just until brown, about 5 minutes per side. If all the chicken does not fit in the pan, sauté it in 2 batches. Transfer the chicken to a plate and set aside."
+  - "Add the bell pepper, onion, and garlic to the same pan and sauté over medium heat until the onion is tender, about 5 minutes. Season with salt and pepper. Add the wine and simmer until reduced by half, about 3 minutes."
+  - "Add the tomatoes with their juice, the broth, and the oregano. Return the chicken pieces to the pan and turn them to coat in the sauce. Bring the sauce to a simmer. Continue simmering over medium-low heat until the chicken is just cooked through, about 45 minutes."
   - "Using tongs, transfer the chicken to a platter. If necessary, boil the sauce until it thickens slightly, about 3 minutes. Spoon off any excess fat from atop the sauce. Spoon the sauce over the chicken and enjoy!"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
@@ -64,5 +66,7 @@ verification:
 ## Method
 
 1. Sprinkle the chicken pieces with 1 teaspoon (5 ml) of each salt and pepper. Dredge the chicken pieces in the flour to coat lightly.
-2. In a large heavy saute pan, heat the oil over a medium-high flame. Add the chicken pieces to the pan and saute just until brown, about 5 minutes per side. If all the chicken does not fit in the pan, saute it in 2 batches. Transfer the chicken to a plate and set aside. Add the bell pepper, onion and garlic to the same pan and saute over medium heat until the onion is tender, about 5 minutes. Season with salt and pepper. Add the wine and simmer until reduced by half, about 3 minutes. Add the tomatoes with their juice, broth, and oregano. Return the chicken pieces to the pan and turn them to coat in the sauce. Bring the sauce to a simmer. Continue simmering over medium-low heat until the chicken is just cooked through, about 45 minutes.
-3. Using tongs, transfer the chicken to a platter. If necessary, boil the sauce until it thickens slightly, about 3 minutes. Spoon off any excess fat from atop the sauce. Spoon the sauce over the chicken and enjoy!
+2. In a large heavy sauté pan, heat the oil over a medium-high flame. Add the chicken pieces to the pan and sauté just until brown, about 5 minutes per side. If all the chicken does not fit in the pan, sauté it in 2 batches. Transfer the chicken to a plate and set aside.
+3. Add the bell pepper, onion, and garlic to the same pan and sauté over medium heat until the onion is tender, about 5 minutes. Season with salt and pepper. Add the wine and simmer until reduced by half, about 3 minutes.
+4. Add the tomatoes with their juice, the broth, and the oregano. Return the chicken pieces to the pan and turn them to coat in the sauce. Bring the sauce to a simmer. Continue simmering over medium-low heat until the chicken is just cooked through, about 45 minutes.
+5. Using tongs, transfer the chicken to a platter. If necessary, boil the sauce until it thickens slightly, about 3 minutes. Spoon off any excess fat from atop the sauce. Spoon the sauce over the chicken and enjoy!
