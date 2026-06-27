@@ -25,8 +25,10 @@ ingredients:
   - "½ cup (120 ml) honey or maple syrup"
   - "¼ cup (60 ml) vegetable oil."
 steps:
-  - "Combine all ingredients except dried fruit, oil and honey in a large bowl"
-  - "Heat honey and oil together till warm, Not hot and pour over mixture, mix well, spread on a parchment lined cookie sheet and bake @ 325 deg (165°C) until toasted, 15 – 20 min depending on your oven. Stir every 10 min,  when done add the dried fruit."
+  - "Combine all the ingredients except the dried fruit, oil, and honey in a large bowl."
+  - "Heat the honey and oil together until warm, not hot, then pour over the mixture and mix well."
+  - "Spread on a parchment-lined cookie sheet and bake at 325 deg (165°C) until toasted, 15 – 20 min depending on your oven, stirring every 10 min."
+  - "When done, add the dried fruit."
 images:
   - file: "images/moms-granola-01.jpg"
     alt: "Granola"
@@ -64,5 +66,7 @@ verification:
 
 ## Method
 
-1. Combine all ingredients except dried fruit, oil and honey in a large bowl
-2. Heat honey and oil together till warm, Not hot and pour over mixture, mix well, spread on a parchment lined cookie sheet and bake @ 325 deg (165°C) until toasted, 15 – 20 min depending on your oven. Stir every 10 min,  when done add the dried fruit.
+1. Combine all the ingredients except the dried fruit, oil, and honey in a large bowl.
+2. Heat the honey and oil together until warm, not hot, then pour over the mixture and mix well.
+3. Spread on a parchment-lined cookie sheet and bake at 325 deg (165°C) until toasted, 15 – 20 min depending on your oven, stirring every 10 min.
+4. When done, add the dried fruit.

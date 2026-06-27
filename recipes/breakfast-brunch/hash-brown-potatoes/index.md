@@ -22,7 +22,10 @@ ingredients:
   - "2 tablespoons (30 ml) minced fresh flat-leaf parsley"
   - "2 tablespoons (30 ml) minced scallions (white and green parts)"
 steps:
-  - "Melt the butter with olive oil in a large (10 to 12-inch (30 cm)) saute pan. Add the potatoes, onions, salt, and pepper and cook over medium-low heat for  25 minutes, turning occasionally with a flat spatula, until the potatoes are evenly browned and cooked through. (Allow the potatoes to cook for 5 minutes before turning.) Turn off the heat and add the parsley and scallions. Serve hot."
+  - "Melt the butter with the olive oil in a large (10 to 12-inch (30 cm)) saute pan."
+  - "Add the potatoes, onions, salt, and pepper, and cook over medium-low heat for 25 minutes, turning occasionally with a flat spatula, until the potatoes are evenly browned and cooked through. Allow the potatoes to cook for 5 minutes before turning."
+  - "Turn off the heat and add the parsley and scallions."
+  - "Serve hot."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/GZzr3N) that is not an embedded image; not archived."
 license: "CC-BY-4.0"
@@ -51,4 +54,7 @@ verification:
 
 ## Method
 
-1. Melt the butter with olive oil in a large (10 to 12-inch (30 cm)) saute pan. Add the potatoes, onions, salt, and pepper and cook over medium-low heat for  25 minutes, turning occasionally with a flat spatula, until the potatoes are evenly browned and cooked through. (Allow the potatoes to cook for 5 minutes before turning.) Turn off the heat and add the parsley and scallions. Serve hot.
+1. Melt the butter with the olive oil in a large (10 to 12-inch (30 cm)) saute pan.
+2. Add the potatoes, onions, salt, and pepper, and cook over medium-low heat for 25 minutes, turning occasionally with a flat spatula, until the potatoes are evenly browned and cooked through. Allow the potatoes to cook for 5 minutes before turning.
+3. Turn off the heat and add the parsley and scallions.
+4. Serve hot.

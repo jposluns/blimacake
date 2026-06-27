@@ -23,13 +23,13 @@ ingredients:
   - "1/4 cup (60 ml) melted unsalted butter, plus some for frying"
   - "1 cup (240 ml) blueberries, fresh or frozen"
 steps:
-  - "In a large bowl sift together the flour, sugar, baking powder, baking soda and salt."
+  - "In a large bowl, sift together the flour, sugar, baking powder, baking soda, and salt."
   - "Beat the eggs with the buttermilk and melted butter."
   - "Combine the dry and the wet ingredients into a lumpy batter, being careful not to overmix."
   - "Heat some butter in a skillet."
   - "Spoon 1/3 cup (80 ml) of batter into the skillet and sprinkle the top with some of the blueberries."
   - "Cook for 2 to 3 minutes on each side."
-  - "Serve with your favorite topping and maple syrup"
+  - "Serve with your favorite topping and maple syrup."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -59,10 +59,10 @@ verification:
 
 ## Method
 
-1. In a large bowl sift together the flour, sugar, baking powder, baking soda and salt.
+1. In a large bowl, sift together the flour, sugar, baking powder, baking soda, and salt.
 2. Beat the eggs with the buttermilk and melted butter.
 3. Combine the dry and the wet ingredients into a lumpy batter, being careful not to overmix.
 4. Heat some butter in a skillet.
 5. Spoon 1/3 cup (80 ml) of batter into the skillet and sprinkle the top with some of the blueberries.
 6. Cook for 2 to 3 minutes on each side.
-7. Serve with your favorite topping and maple syrup
+7. Serve with your favorite topping and maple syrup.

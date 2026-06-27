@@ -332,6 +332,12 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Breakfast & Brunch (7 recipes).** Rephrased/
+  re-segmented the methods of all 7 (`blueberry-buttermilk-pancakes`, `ginger-lemon-jam`,
+  `hash-brown-potatoes`, `hot-pepper-jelly`, `moms-granola`, `perfect-pancakes`,
+  `sticky-cinnamon-buns`); run-on steps split, typos fixed (e.g. "yougurt"→"yogurt").
+  All quantities/temps/times/sizes verbatim (value guard clean). Per curation rule 6.
+
 - **Instruction readability pass — Muffins (4 recipes).** Rephrased/re-segmented the
   methods of `apple-muffins-2`, `blueberry-muffins`, `morning-glory-muffins`, and
   `sour-cream-bran-muffins` (run-on steps split into discrete steps); all

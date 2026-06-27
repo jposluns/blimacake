@@ -18,10 +18,13 @@ ingredients:
   - "Juice and zest from 2 lemons"
   - "2 cups (480 ml) sugar"
 steps:
-  - "Wash, peel, and grate ginger into fine threads.  Peeling ginger is easiest with the edge of a spoon. Place ginger into a heavy bottomed 2 quart (1.89 L) saucepan."
-  - "Add water, lemon juice and zest.  Stir in sugar until it is fully dissolved."
-  - "Put pan over medium heat and  bring to a rapid boil.   Cook till jam reaches 220°F (105°C) on a candy thermometer."
-  - "Remove from heat and skim off any foam, until the surface of the jam is clear."
+  - "Wash, peel, and grate the ginger into fine threads. Peeling ginger is easiest with the edge of a spoon."
+  - "Place the ginger into a heavy-bottomed 2 quart (1.89 L) saucepan."
+  - "Add the water, lemon juice, and zest."
+  - "Stir in the sugar until it is fully dissolved."
+  - "Put the pan over medium heat and bring to a rapid boil."
+  - "Cook until the jam reaches 220°F (105°C) on a candy thermometer."
+  - "Remove from the heat and skim off any foam, until the surface of the jam is clear."
 images:
   - file: "images/ginger-lemon-jam-01.jpg"
     alt: "Ginger &amp; Lemon Jam"
@@ -54,7 +57,10 @@ A sweet and spicy jam that is perfect with savory dishes.
 
 ## Method
 
-1. Wash, peel, and grate ginger into fine threads.  Peeling ginger is easiest with the edge of a spoon. Place ginger into a heavy bottomed 2 quart (1.89 L) saucepan.
-2. Add water, lemon juice and zest.  Stir in sugar until it is fully dissolved.
-3. Put pan over medium heat and  bring to a rapid boil.   Cook till jam reaches 220°F (105°C) on a candy thermometer.
-4. Remove from heat and skim off any foam, until the surface of the jam is clear.
+1. Wash, peel, and grate the ginger into fine threads. Peeling ginger is easiest with the edge of a spoon.
+2. Place the ginger into a heavy-bottomed 2 quart (1.89 L) saucepan.
+3. Add the water, lemon juice, and zest.
+4. Stir in the sugar until it is fully dissolved.
+5. Put the pan over medium heat and bring to a rapid boil.
+6. Cook until the jam reaches 220°F (105°C) on a candy thermometer.
+7. Remove from the heat and skim off any foam, until the surface of the jam is clear.

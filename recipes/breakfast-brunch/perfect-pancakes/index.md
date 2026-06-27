@@ -24,8 +24,14 @@ ingredients:
   - "Unsalted butter"
   - "Pure maple syrup"
 steps:
-  - "In a medium bowl, sift together the flour, sugar, baking powder, and salt. Whisk together the yougurt, milk, eggs and vanilla. Add the wet ingredients to the dry ones, mixing only until combined."
-  - "Melt 1 tablespoon (15 ml) of butter in a large skillet over medium-low heat until it bubbles. Ladle the pancake batter into the pan. Cook for 2 to 3 minutes, until bubbles appear on top and the underside is nicely browned. Flip the pancakes and then cook for another minute, until browned. Wipe out the pan with a paper towel, add more butter to the pan, and continue cooking pancakes until all the batter is used. Serve with maple syrup."
+  - "In a medium bowl, sift together the flour, sugar, baking powder, and salt."
+  - "Whisk together the yogurt, milk, eggs, and vanilla."
+  - "Add the wet ingredients to the dry ones, mixing only until combined."
+  - "Melt 1 tablespoon (15 ml) of butter in a large skillet over medium-low heat until it bubbles."
+  - "Ladle the pancake batter into the pan and cook for 2 to 3 minutes, until bubbles appear on top and the underside is nicely browned."
+  - "Flip the pancakes and cook for another minute, until browned."
+  - "Wipe out the pan with a paper towel, add more butter to the pan, and continue cooking pancakes until all the batter is used."
+  - "Serve with maple syrup."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -56,5 +62,11 @@ verification:
 
 ## Method
 
-1. In a medium bowl, sift together the flour, sugar, baking powder, and salt. Whisk together the yougurt, milk, eggs and vanilla. Add the wet ingredients to the dry ones, mixing only until combined.
-2. Melt 1 tablespoon (15 ml) of butter in a large skillet over medium-low heat until it bubbles. Ladle the pancake batter into the pan. Cook for 2 to 3 minutes, until bubbles appear on top and the underside is nicely browned. Flip the pancakes and then cook for another minute, until browned. Wipe out the pan with a paper towel, add more butter to the pan, and continue cooking pancakes until all the batter is used. Serve with maple syrup.
+1. In a medium bowl, sift together the flour, sugar, baking powder, and salt.
+2. Whisk together the yogurt, milk, eggs, and vanilla.
+3. Add the wet ingredients to the dry ones, mixing only until combined.
+4. Melt 1 tablespoon (15 ml) of butter in a large skillet over medium-low heat until it bubbles.
+5. Ladle the pancake batter into the pan and cook for 2 to 3 minutes, until bubbles appear on top and the underside is nicely browned.
+6. Flip the pancakes and cook for another minute, until browned.
+7. Wipe out the pan with a paper towel, add more butter to the pan, and continue cooking pancakes until all the batter is used.
+8. Serve with maple syrup.
