@@ -348,6 +348,20 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **Reconciled two recipes' ingredient/method mismatches against their published
+  originals (curation phase).** `pear-cranberry-crumble`'s filling step calls for
+  nutmeg but the ingredient list omitted it; added `1/4 teaspoon ground nutmeg` (after
+  cinnamon) from the Leite's Culinaria original, so the list matches the method.
+  `brownie-bottom-cherry-cheesecake-squares`'s drizzle step calls for shortening (as
+  does the Ghirardelli original, "Black Bottom Cherry Cheesecake Bars"), but the list's
+  lone fat line read `1 teaspoon butter` — the outlier next to the separate `1/2 cup
+  unsalted butter`; aligned it to `1 teaspoon shortening` to match the method and the
+  original (quantity unchanged). Each carries an in-page **Source reference** disclosing
+  the AI web search used. Nutmeg inserted via `tools/fix_structural_defects.py` (anchored
+  on the cinnamon+sugar pair so re-runs don't duplicate it); shortening via
+  `tools/fix_measurement_defects.py` line-mode. `review-todo.md` and
+  `hallucination-metrics.md` updated.
+
 - **Reconstructed two recipes' garbled/fragmented ingredient lines (curation
   phase).** `peach-blueberry-cake` had its peach line's words out of order in the
   source (`… sliced lengthwise, and sliced into 8 or 10  pitted`); reordered using

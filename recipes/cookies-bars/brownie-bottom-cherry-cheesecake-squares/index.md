@@ -26,7 +26,7 @@ ingredients:
   - "1 cup (240 ml) cherry preserves"
   - "1⁄2 teaspoon (2.5 ml) almond extract"
   - "2 large eggs, lightly beaten"
-  - "1 teaspoon (5 ml) butter"
+  - "1 teaspoon (5 ml) shortening"
 steps:
   - "In a medium saucepan, heat and stir the 3/4 cup (180 ml) Bittersweet Chocolate Baking Chips and the butter over very low heat until melted and smooth. Remove from heat; cool."
   - "Preheat oven to 350°F (175°C). Line a 9x9x2-inch (23x23x5 cm) baking pan with foil, extending the foil over the edges of the pan. Coat with nonstick cooking spray; set aside."
@@ -38,7 +38,7 @@ steps:
   - "In a small microwave-safe bowl, combine the 1/4 cup (60 ml) Ghirardelli 60% Cacao Bittersweet Chocolate Baking Chips and the shortening. Microwave on medium power (50 percent) for 1 minute. Remove and stir. If chocolate is not melted, return to microwave and repeat heating step, stirring every 30 seconds to avoid scorching. Drizzle bars with melted chocolate mixture."
   - "Enjoy immediately, refrigerate in an airtight container for up to 3 days, or freeze for up to 3 months."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Source inconsistency (flagged, not corrected): the final drizzle step calls for \"shortening\", which is not in the ingredient list (the list has \"1 teaspoon butter\"); preserved verbatim."
+notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): the final drizzle step — and the Ghirardelli original this recipe follows ('Black Bottom Cherry Cheesecake Bars') — call for shortening, but the ingredient list's lone fat line read '1 teaspoon butter', the outlier (the recipe's main butter is the separate '1/2 cup unsalted butter'). The list line was aligned to '1 teaspoon shortening' to match the method and the original; quantity unchanged. See the in-page Source reference."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -69,7 +69,7 @@ verification:
 - 1 cup (240 ml) cherry preserves
 - 1⁄2 teaspoon (2.5 ml) almond extract
 - 2 large eggs, lightly beaten
-- 1 teaspoon (5 ml) butter
+- 1 teaspoon (5 ml) shortening
 
 ## Method
 
@@ -86,3 +86,8 @@ verification:
 *Using sharp knife, cut into bars. Wipe blade clean after each cut.
 
 Fantastic!!!
+
+<!-- source-reference -->
+## Source reference
+
+*Curation note (AI-assisted defect fix): this recipe is archived from blimacake.com and kept as its own version. The drizzle method calls for “shortening,” but the ingredient list’s lone fat line read “1 teaspoon butter” (the recipe’s main butter is the separate “1/2 cup unsalted butter”). During curation an AI web search confirmed the recipe is Ghirardelli’s “Black Bottom Cherry Cheesecake Bars” (ghirardelli.com), whose drizzle uses shortening — so the list line was aligned to “1 teaspoon shortening” to match the method and the original (quantity unchanged). Nothing else was changed.*

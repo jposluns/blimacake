@@ -83,6 +83,24 @@ REFERENCES = [
      "corroborated this reading against the same-titled published recipe "
      "(Food.com #409984) and the standard giardiniera form. Nothing else was "
      "changed.*"),
+    ("recipes/cakes/pear-cranberry-crumble/index.md",
+     "*Curation note (AI-assisted gap fix): this recipe is archived from "
+     "blimacake.com and kept as its own version. The filling method calls for nutmeg "
+     "(“…cinnamon, nutmeg, sugar…”) but the ingredient list omitted it. During "
+     "curation an AI web search located the published recipe this one follows — "
+     "[Leite’s Culinaria: Pear-Cranberry Crumble](https://leitesculinaria.com/4188/recipes-pear-cranberry-crumble.html), "
+     "which lists “1/4 teaspoon nutmeg” — and that quantity was added to the list so "
+     "it matches the method. Nothing else was changed.*"),
+    ("recipes/cookies-bars/brownie-bottom-cherry-cheesecake-squares/index.md",
+     "*Curation note (AI-assisted defect fix): this recipe is archived from "
+     "blimacake.com and kept as its own version. The drizzle method calls for "
+     "“shortening,” but the ingredient list’s lone fat line read “1 teaspoon butter” "
+     "(the recipe’s main butter is the separate “1/2 cup unsalted butter”). During "
+     "curation an AI web search confirmed the recipe is Ghirardelli’s "
+     "“Black Bottom Cherry Cheesecake Bars” (ghirardelli.com), "
+     "whose drizzle uses shortening — so the list line was aligned to “1 teaspoon "
+     "shortening” to match the method and the original (quantity unchanged). Nothing "
+     "else was changed.*"),
 ]
 
 

@@ -68,6 +68,23 @@ FIXES = [
      "\n\n> Note: the olive ingredients above are garbled in the original post and have\n> been preserved exactly as published; see frontmatter `notes`.",
      "",
      "Remove the in-body garble note now that the olive lines are reconstructed."),
+
+    # pear-cranberry-crumble — the filling STEP uses nutmeg ("…cinnamon, nutmeg,
+    # sugar…") but the ingredient list omitted it. Insert a nutmeg line between the
+    # cinnamon and sugar lines, quantity from the Leite's Culinaria original
+    # ("1/4 teaspoon nutmeg"; filling order vanilla, cinnamon, nutmeg, sugar). The
+    # cinnamon+sugar adjacency is the match anchor, so re-runs don't duplicate it.
+    # (frontmatter + body)
+    ("recipes/cakes/pear-cranberry-crumble/index.md",
+     '  - "1/2 teaspoon (2.5 ml) ground cinnamon"\n  - "1/2 cup (120 ml) sugar"',
+     '  - "1/2 teaspoon (2.5 ml) ground cinnamon"\n  - "1/4 teaspoon (1 ml) ground nutmeg"\n  - "1/2 cup (120 ml) sugar"',
+     "Filling step uses nutmeg but the list omitted it; inserted '1/4 teaspoon "
+     "ground nutmeg' from the Leite's Culinaria original (order: cinnamon, nutmeg, "
+     "sugar)."),
+    ("recipes/cakes/pear-cranberry-crumble/index.md",
+     '- 1/2 teaspoon (2.5 ml) ground cinnamon\n- 1/2 cup (120 ml) sugar',
+     '- 1/2 teaspoon (2.5 ml) ground cinnamon\n- 1/4 teaspoon (1 ml) ground nutmeg\n- 1/2 cup (120 ml) sugar',
+     "(body copy of the inserted nutmeg line)"),
 ]
 
 

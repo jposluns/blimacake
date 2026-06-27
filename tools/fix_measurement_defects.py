@@ -159,6 +159,19 @@ FIXES = [
      "Name 'cocoa powder' from the published original (Rodelle Kitchen: '3/4 cup + "
      "1 TBSP cocoa powder'); a Rodelle cocoa recipe whose method sifts 'dry ingredients'.",
      "line"),
+
+    # --- Ingredient-name correction to match the method + published original (2026-06-27) ---
+    # brownie-bottom-cherry-cheesecake-squares: the drizzle STEP and the Ghirardelli
+    # original ("Black Bottom Cherry Cheesecake Bars") both call for shortening, but
+    # the ingredient list's lone fat line read "1 teaspoon butter" — the outlier
+    # (the recipe's main butter is the separate "1/2 cup unsalted butter"). Align
+    # the list to the method/original; quantity unchanged.
+    ("recipes/cookies-bars/brownie-bottom-cherry-cheesecake-squares/index.md",
+     "1 teaspoon (5 ml) butter", "1 teaspoon (5 ml) shortening",
+     "Drizzle step and the Ghirardelli original use shortening; the list's lone "
+     "'1 teaspoon butter' was the inconsistent outlier. Aligned to shortening "
+     "(quantity unchanged).",
+     "line"),
 ]
 
 
