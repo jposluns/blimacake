@@ -31,8 +31,11 @@ ingredients:
   - "1 cup (240 ml) white vinegar"
   - "1 cup (240 ml) veg oil"
 steps:
-  - "Place into a bowl the green and red peppers, jalapenos, celery, carrots, onion, and cauliflower. Stir in salt, and fill with enough cold water to cover. Place plastic wrap or aluminum foil over the bowl, and refrigerate overnight."
-  - "The next day, drain salty water, and rinse vegetables. In a bowl, mix together garlic, oregano, red pepper flakes, black pepper, and olives. Pour in vinegar and oil, and mix well. Combine with vegetable mixture, cover, and refrigerate for 2 days before using"
+  - "Place the green and red peppers, jalapenos, celery, carrots, onion, and cauliflower into a bowl. Stir in the salt and fill with enough cold water to cover."
+  - "Cover the bowl with plastic wrap or aluminum foil and refrigerate overnight."
+  - "The next day, drain the salty water and rinse the vegetables."
+  - "In a bowl, mix together the garlic, oregano, red pepper flakes, black pepper, and olives. Pour in the vinegar and oil and mix well."
+  - "Combine with the vegetable mixture, cover, and refrigerate for 2 days before using."
 images:
   - file: "images/hot-italian-giardiniera-01.jpg"
     alt: "spicy Italian vegtable mix"
@@ -76,8 +79,11 @@ verification:
 
 ## Method
 
-1. Place into a bowl the green and red peppers, jalapenos, celery, carrots, onion, and cauliflower. Stir in salt, and fill with enough cold water to cover. Place plastic wrap or aluminum foil over the bowl, and refrigerate overnight.
-2. The next day, drain salty water, and rinse vegetables. In a bowl, mix together garlic, oregano, red pepper flakes, black pepper, and olives. Pour in vinegar and oil, and mix well. Combine with vegetable mixture, cover, and refrigerate for 2 days before using
+1. Place the green and red peppers, jalapenos, celery, carrots, onion, and cauliflower into a bowl. Stir in the salt and fill with enough cold water to cover.
+2. Cover the bowl with plastic wrap or aluminum foil and refrigerate overnight.
+3. The next day, drain the salty water and rinse the vegetables.
+4. In a bowl, mix together the garlic, oregano, red pepper flakes, black pepper, and olives. Pour in the vinegar and oil and mix well.
+5. Combine with the vegetable mixture, cover, and refrigerate for 2 days before using.
 
 ![spicy Italian vegtable mix](images/hot-italian-giardiniera-01.jpg)
 

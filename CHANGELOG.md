@@ -332,6 +332,13 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Salads (27 recipes).** Rephrased/re-segmented the
+  methods of all 27; run-on steps split, section labels folded into lead-ins, mid-sentence
+  step openings fixed, small wording glitches smoothed ("with all the with all the…",
+  tense). All quantities/temps/times verbatim (value guard clean). The two recipes with
+  curation Source-reference footers (`grilled-italian-vegetables`, `hot-italian-giardiniera`)
+  left intact. Per curation rule 6.
+
 - **Instruction readability pass — Passover (21 recipes).** Rephrased/re-segmented the
   methods of all 21; run-on steps split, section lead-ins folded into a flat list, typos
   fixed ("Poor schmaltz"→"Pour the schmaltz", "refrigerator overnight"→"refrigerate

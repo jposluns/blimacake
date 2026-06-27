@@ -19,8 +19,11 @@ ingredients:
   - "¾ cup (180 ml) crumbled feta cheese or more to taste"
   - "Freshly ground black pepper to taste"
 steps:
-  - "To make the pasta: Heat a large pot of salted water to a boil. Stir in the pasta and cook, stirring occasionally, until al dente, about 10 minutes. Drain,  Shake the pasta around to get rid of as much water as you can."
-  - "Dump the pasta into a large serving bowl. Stir in the pesto until the pasta is coated. Toss in the cherry tomatoes and crumbled feta. Taste the salad and season it as you like with salt and pepper. You can make the salad up to about an hour before you serve it. Check out the salt and pepper just before you serve the salad. If it’s looking a little dry, add some olive oil and stir it around."
+  - "To make the pasta, heat a large pot of salted water to a boil. Stir in the pasta and cook, stirring occasionally, until al dente, about 10 minutes."
+  - "Drain the pasta and shake it around to get rid of as much water as you can."
+  - "Dump the pasta into a large serving bowl. Stir in the pesto until the pasta is coated, then toss in the cherry tomatoes and crumbled feta."
+  - "Taste the salad and season it as you like with salt and pepper. You can make the salad up to about an hour before you serve it."
+  - "Check the salt and pepper just before you serve the salad. If it’s looking a little dry, add some olive oil and stir it around."
 images:
   - file: "images/spinach-pesto-with-cherry-tomatoes-and-feta-cheese-01.jpg"
     alt: "IMG_4770"
@@ -56,5 +59,8 @@ The pesto coats the warm pasta to make a creamy, rich sauce, which is accented b
 
 ## Method
 
-1. To make the pasta: Heat a large pot of salted water to a boil. Stir in the pasta and cook, stirring occasionally, until al dente, about 10 minutes. Drain,  Shake the pasta around to get rid of as much water as you can.
-2. Dump the pasta into a large serving bowl. Stir in the pesto until the pasta is coated. Toss in the cherry tomatoes and crumbled feta. Taste the salad and season it as you like with salt and pepper. You can make the salad up to about an hour before you serve it. Check out the salt and pepper just before you serve the salad. If it’s looking a little dry, add some olive oil and stir it around.
+1. To make the pasta, heat a large pot of salted water to a boil. Stir in the pasta and cook, stirring occasionally, until al dente, about 10 minutes.
+2. Drain the pasta and shake it around to get rid of as much water as you can.
+3. Dump the pasta into a large serving bowl. Stir in the pesto until the pasta is coated, then toss in the cherry tomatoes and crumbled feta.
+4. Taste the salad and season it as you like with salt and pepper. You can make the salad up to about an hour before you serve it.
+5. Check the salt and pepper just before you serve the salad. If it’s looking a little dry, add some olive oil and stir it around.

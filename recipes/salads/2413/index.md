@@ -23,11 +23,11 @@ ingredients:
   - "1 finely grated garlic clove"
   - "salt and pepper to taste"
 steps:
-  - "Heat oven to 425, for the grapes spread them on a baking sheet drizzled with olive oil, roasted them for about 15 minutes, occasionally shaking the pan until they start to slightly burst. Set aside to cool."
-  - "Roast the diced butternut squash, on a separate baking sheet, same temp until golden. Let cool."
-  - "Cook barley according to package and cool down."
-  - "Assemble your salad on a platter with all the with all the ingredients."
-  - "Spoon the lemon and olive oil dressing all around, just a few tablespoons did the trick."
+  - "Heat the oven to 425. For the grapes, spread them on a baking sheet drizzled with olive oil and roast them for about 15 minutes, occasionally shaking the pan, until they start to slightly burst. Set aside to cool."
+  - "Roast the diced butternut squash on a separate baking sheet at the same temperature until golden. Let cool."
+  - "Cook the barley according to the package and cool down."
+  - "Assemble your salad on a platter with all of the ingredients."
+  - "Spoon the lemon and olive oil dressing all around; just a few tablespoons did the trick."
 images:
   - file: "images/2413-01.jpg"
     alt: "IMG_4481"
@@ -65,11 +65,11 @@ verification:
 
 ## Method
 
-1. Heat oven to 425, for the grapes spread them on a baking sheet drizzled with olive oil, roasted them for about 15 minutes, occasionally shaking the pan until they start to slightly burst. Set aside to cool.
-2. Roast the diced butternut squash, on a separate baking sheet, same temp until golden. Let cool.
-3. Cook barley according to package and cool down.
-4. Assemble your salad on a platter with all the with all the ingredients.
-5. Spoon the lemon and olive oil dressing all around, just a few tablespoons did the trick.
+1. Heat the oven to 425. For the grapes, spread them on a baking sheet drizzled with olive oil and roast them for about 15 minutes, occasionally shaking the pan, until they start to slightly burst. Set aside to cool.
+2. Roast the diced butternut squash on a separate baking sheet at the same temperature until golden. Let cool.
+3. Cook the barley according to the package and cool down.
+4. Assemble your salad on a platter with all of the ingredients.
+5. Spoon the lemon and olive oil dressing all around; just a few tablespoons did the trick.
 
 LEMON DRESSING
 

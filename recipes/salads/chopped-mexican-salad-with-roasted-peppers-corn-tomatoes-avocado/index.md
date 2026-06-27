@@ -32,10 +32,15 @@ ingredients:
   - "1 15-oz. (430 g) can black beans, drained and rinsed (or 1-1/2 cups (240–120 ml) home-cooked black beans)"
   - "1/4 cup (60 ml) coarsely chopped fresh cilantro"
 steps:
-  - "Position a rack in the center of the oven and heat the oven to 425ºF. Line a heavy-duty rimmed baking sheet with foil. Cut the peppers in half lengthwise and remove the stem, seed core, and ribs. Put the pepper halves on the baking sheet cut side down. Husk the corn and put the ears on the baking sheet. Drizzle the oil over the peppers and corn and rub it around to coat the pepper skins and corn kernels evenly. Sprinkle the corn with salt and pepper. Roast in the oven until the peppers are soft and slightly shriveled and browned and the corn kernels are lightly browned in a few spots, about 20 minutes (rotate the corn occasionally as it roasts)."
-  - "When the vegetables are done, let them rest until cool enough to handle. Scrape away the pepper skin and cut the flesh into 1/2-inch (1 cm) dice. Cut the corn kernels from the cob. You should have about 1-1/2 cups (240–120 ml) kernels."
-  - "Mince and mash the garlic to a paste with 1/4 tsp. (1 ml) kosher salt. In a medium bowl, whisk the garlic paste with the lime and orange juices, shallot, honey, and toasted ground cumin. Slowly add the oil in a thin stream, whisking until well blended. Season to taste with black pepper and more salt and honey, if you like."
-  - "Artfully arrange the corn, tomatoes, peppers, jícama, avocado, and black beans in stripes or piles on a small platter or other wide, shallow serving dish. Sprinkle with the chopped cilantro. Serve the vinaigrette in a pitcher. Encourage guests to spoon elements of the salad onto their plates and drizzle on some of the vinaigrette. Or drizzle the vinaigrette over the salad platter just before serving."
+  - "To roast the peppers and corn, position a rack in the center of the oven and heat the oven to 425ºF. Line a heavy-duty rimmed baking sheet with foil."
+  - "Cut the peppers in half lengthwise and remove the stem, seed core, and ribs. Put the pepper halves on the baking sheet cut side down. Husk the corn and put the ears on the baking sheet."
+  - "Drizzle the oil over the peppers and corn and rub it around to coat the pepper skins and corn kernels evenly. Sprinkle the corn with salt and pepper."
+  - "Roast in the oven until the peppers are soft and slightly shriveled and browned and the corn kernels are lightly browned in a few spots, about 20 minutes, rotating the corn occasionally as it roasts."
+  - "When the vegetables are done, let them rest until cool enough to handle. Scrape away the pepper skin and cut the flesh into 1/2-inch (1 cm) dice. Cut the corn kernels from the cob; you should have about 1-1/2 cups (240–120 ml) kernels."
+  - "To make the vinaigrette, mince and mash the garlic to a paste with 1/4 tsp. (1 ml) kosher salt. In a medium bowl, whisk the garlic paste with the lime and orange juices, shallot, honey, and toasted ground cumin."
+  - "Slowly add the oil in a thin stream, whisking until well blended. Season to taste with black pepper and more salt and honey, if you like."
+  - "To assemble, artfully arrange the corn, tomatoes, peppers, jícama, avocado, and black beans in stripes or piles on a small platter or other wide, shallow serving dish. Sprinkle with the chopped cilantro."
+  - "Serve the vinaigrette in a pitcher and encourage guests to spoon elements of the salad onto their plates and drizzle on some of the vinaigrette. Alternatively, drizzle the vinaigrette over the salad platter just before serving."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/Tpwj6j) that is not an embedded image; not archived. Ingredient groupings: For the peppers and corn; For the honey-lime-cumin vinaigrette; To assemble."
 license: "CC-BY-4.0"
@@ -78,10 +83,15 @@ Chopped salads are a beautiful way to show of summer's terrific produce. Each in
 
 ## Method
 
-1. Position a rack in the center of the oven and heat the oven to 425ºF. Line a heavy-duty rimmed baking sheet with foil. Cut the peppers in half lengthwise and remove the stem, seed core, and ribs. Put the pepper halves on the baking sheet cut side down. Husk the corn and put the ears on the baking sheet. Drizzle the oil over the peppers and corn and rub it around to coat the pepper skins and corn kernels evenly. Sprinkle the corn with salt and pepper. Roast in the oven until the peppers are soft and slightly shriveled and browned and the corn kernels are lightly browned in a few spots, about 20 minutes (rotate the corn occasionally as it roasts).
-2. When the vegetables are done, let them rest until cool enough to handle. Scrape away the pepper skin and cut the flesh into 1/2-inch (1 cm) dice. Cut the corn kernels from the cob. You should have about 1-1/2 cups (240–120 ml) kernels.
-3. Mince and mash the garlic to a paste with 1/4 tsp. (1 ml) kosher salt. In a medium bowl, whisk the garlic paste with the lime and orange juices, shallot, honey, and toasted ground cumin. Slowly add the oil in a thin stream, whisking until well blended. Season to taste with black pepper and more salt and honey, if you like.
-4. Artfully arrange the corn, tomatoes, peppers, jícama, avocado, and black beans in stripes or piles on a small platter or other wide, shallow serving dish. Sprinkle with the chopped cilantro. Serve the vinaigrette in a pitcher. Encourage guests to spoon elements of the salad onto their plates and drizzle on some of the vinaigrette. Or drizzle the vinaigrette over the salad platter just before serving.
+1. To roast the peppers and corn, position a rack in the center of the oven and heat the oven to 425ºF. Line a heavy-duty rimmed baking sheet with foil.
+2. Cut the peppers in half lengthwise and remove the stem, seed core, and ribs. Put the pepper halves on the baking sheet cut side down. Husk the corn and put the ears on the baking sheet.
+3. Drizzle the oil over the peppers and corn and rub it around to coat the pepper skins and corn kernels evenly. Sprinkle the corn with salt and pepper.
+4. Roast in the oven until the peppers are soft and slightly shriveled and browned and the corn kernels are lightly browned in a few spots, about 20 minutes, rotating the corn occasionally as it roasts.
+5. When the vegetables are done, let them rest until cool enough to handle. Scrape away the pepper skin and cut the flesh into 1/2-inch (1 cm) dice. Cut the corn kernels from the cob; you should have about 1-1/2 cups (240–120 ml) kernels.
+6. To make the vinaigrette, mince and mash the garlic to a paste with 1/4 tsp. (1 ml) kosher salt. In a medium bowl, whisk the garlic paste with the lime and orange juices, shallot, honey, and toasted ground cumin.
+7. Slowly add the oil in a thin stream, whisking until well blended. Season to taste with black pepper and more salt and honey, if you like.
+8. To assemble, artfully arrange the corn, tomatoes, peppers, jícama, avocado, and black beans in stripes or piles on a small platter or other wide, shallow serving dish. Sprinkle with the chopped cilantro.
+9. Serve the vinaigrette in a pitcher and encourage guests to spoon elements of the salad onto their plates and drizzle on some of the vinaigrette. Alternatively, drizzle the vinaigrette over the salad platter just before serving.
 
 Make Ahead Tips
 

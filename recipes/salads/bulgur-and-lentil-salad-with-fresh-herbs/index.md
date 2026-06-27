@@ -32,10 +32,11 @@ ingredients:
   - "1/2 c (120 ml)  black olives"
   - "1 tomato, diced"
 steps:
-  - "Wash lentils. Place in a medium-sized saucepan, cover with water, and bring just to the boiling point. Turn the heat down, partially cover, and allow to simmer without stirring for 20 minutes or until tender but not mushy. Drain well, and then transfer to a large bowl."
-  - "While the lentils are cooking, place the bulgur in a small bowl. Add boiling water, cover with a plate, and let stand 10 to 15 minutes."
-  - "Add everything to the lentils,  Mix gently but thoroughly. Cover tightly and refrigerate."
-  - "Just before serving,top with feta, if desired."
+  - "Wash the lentils. Place them in a medium-sized saucepan, cover with water, and bring just to the boiling point."
+  - "Turn the heat down, partially cover, and allow to simmer without stirring for 20 minutes, or until tender but not mushy. Drain well, then transfer to a large bowl."
+  - "While the lentils are cooking, place the bulgur in a small bowl. Add the boiling water, cover with a plate, and let stand 10 to 15 minutes."
+  - "Add everything to the lentils and mix gently but thoroughly. Cover tightly and refrigerate."
+  - "Just before serving, top with the feta, if desired."
 images:
   - file: "images/bulgur-and-lentil-salad-with-fresh-herbs-01.jpg"
     alt: "IMG_4277"
@@ -82,7 +83,8 @@ This salad is even better the longer it sits in the fridge.
 
 ## Method
 
-1. Wash lentils. Place in a medium-sized saucepan, cover with water, and bring just to the boiling point. Turn the heat down, partially cover, and allow to simmer without stirring for 20 minutes or until tender but not mushy. Drain well, and then transfer to a large bowl.
-2. While the lentils are cooking, place the bulgur in a small bowl. Add boiling water, cover with a plate, and let stand 10 to 15 minutes.
-3. Add everything to the lentils,  Mix gently but thoroughly. Cover tightly and refrigerate.
-4. Just before serving,top with feta, if desired.
+1. Wash the lentils. Place them in a medium-sized saucepan, cover with water, and bring just to the boiling point.
+2. Turn the heat down, partially cover, and allow to simmer without stirring for 20 minutes, or until tender but not mushy. Drain well, then transfer to a large bowl.
+3. While the lentils are cooking, place the bulgur in a small bowl. Add the boiling water, cover with a plate, and let stand 10 to 15 minutes.
+4. Add everything to the lentils and mix gently but thoroughly. Cover tightly and refrigerate.
+5. Just before serving, top with the feta, if desired.

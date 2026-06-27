@@ -26,7 +26,11 @@ ingredients:
   - "3 tablespoons (45 ml) chopped fresh flat-leaf parsley"
   - "3 tablespoons (45 ml) chopped fresh mint"
 steps:
-  - "Spread pita pieces on a cookie sheet and bake at 400 degrees F (205°C) until crisp and beginning to brown, five to seven minutes, then cool. Mash garlic and salt in a salad bowl with the back of a knife or a spoon until it becomes a paste. Add lemon juice and whisk to blend. Add oil in a slow, steady stream, whisking constantly. Season with pepper. Combine beans, tomatoes and cucumber in the bowl. Add pita, lettuce, feta, parsley and mint, tossing to mix. Season with pepper to taste. Serve at once"
+  - "Spread the pita pieces on a cookie sheet and bake at 400 degrees F (205°C) until crisp and beginning to brown, five to seven minutes, then cool."
+  - "Mash the garlic and salt in a salad bowl with the back of a knife or a spoon until it becomes a paste."
+  - "Add the lemon juice and whisk to blend. Add the oil in a slow, steady stream, whisking constantly, then season with pepper."
+  - "Combine the beans, tomatoes, and cucumber in the bowl. Add the pita, lettuce, feta, parsley, and mint, tossing to mix."
+  - "Season with pepper to taste. Serve at once."
 images:
   - file: "images/pita-and-bean-salad-01.jpg"
     alt: "salad and ch bars 002"
@@ -67,6 +71,10 @@ Toast the pita ahead but mix up the salad at the last minute or you'll end up wi
 
 ## Method
 
-1. Spread pita pieces on a cookie sheet and bake at 400 degrees F (205°C) until crisp and beginning to brown, five to seven minutes, then cool. Mash garlic and salt in a salad bowl with the back of a knife or a spoon until it becomes a paste. Add lemon juice and whisk to blend. Add oil in a slow, steady stream, whisking constantly. Season with pepper. Combine beans, tomatoes and cucumber in the bowl. Add pita, lettuce, feta, parsley and mint, tossing to mix. Season with pepper to taste. Serve at once
+1. Spread the pita pieces on a cookie sheet and bake at 400 degrees F (205°C) until crisp and beginning to brown, five to seven minutes, then cool.
+2. Mash the garlic and salt in a salad bowl with the back of a knife or a spoon until it becomes a paste.
+3. Add the lemon juice and whisk to blend. Add the oil in a slow, steady stream, whisking constantly, then season with pepper.
+4. Combine the beans, tomatoes, and cucumber in the bowl. Add the pita, lettuce, feta, parsley, and mint, tossing to mix.
+5. Season with pepper to taste. Serve at once.
 
 I took a shortcut and used our favorite Italian Dressing.

@@ -25,8 +25,10 @@ ingredients:
   - "1/3 cup (80 ml) toasted almond slices"
   - "juice of 1/2 lemon, salt and pepper to taste ( I used Italian dressing )"
 steps:
-  - "roast about 1/2 of the tomatoes. Preheat the oven to 350°F (175°C), and adjust the oven rack to the top third of the oven. Toss the tomatoes you will be roasting gently in a bowl with the olive oil, sugar, and salt. Arrange them in a single layer, cut side up, on a rimmed baking sheet. Bake, without stirring, until the tomatoes shrink a bit and start to caramelize around the edges, 45 to 60 minutes. Set aside to cool."
-  - "When ready to serve, gently toss the roasted and raw tomatoes, the almonds, the mozzarella, or goat cheese and the lettuce. Taste and season with a bit more salt if needed. Serve topped with the almonds"
+  - "Roast about 1/2 of the tomatoes. Preheat the oven to 350°F (175°C) and adjust the oven rack to the top third of the oven."
+  - "Gently toss the tomatoes you will be roasting in a bowl with the olive oil, sugar, and salt. Arrange them in a single layer, cut side up, on a rimmed baking sheet."
+  - "Bake, without stirring, until the tomatoes shrink a bit and start to caramelize around the edges, 45 to 60 minutes. Set aside to cool."
+  - "When ready to serve, gently toss the roasted and raw tomatoes, the almonds, the mozzarella or goat cheese, and the lettuce. Taste and season with a bit more salt if needed. Serve topped with the almonds."
 images:
   - file: "images/roasted-tomato-salad-01.jpg"
     alt: "roasted tomato salad 002"
@@ -64,5 +66,7 @@ verification:
 
 ## Method
 
-1. roast about 1/2 of the tomatoes. Preheat the oven to 350°F (175°C), and adjust the oven rack to the top third of the oven. Toss the tomatoes you will be roasting gently in a bowl with the olive oil, sugar, and salt. Arrange them in a single layer, cut side up, on a rimmed baking sheet. Bake, without stirring, until the tomatoes shrink a bit and start to caramelize around the edges, 45 to 60 minutes. Set aside to cool.
-2. When ready to serve, gently toss the roasted and raw tomatoes, the almonds, the mozzarella, or goat cheese and the lettuce. Taste and season with a bit more salt if needed. Serve topped with the almonds
+1. Roast about 1/2 of the tomatoes. Preheat the oven to 350°F (175°C) and adjust the oven rack to the top third of the oven.
+2. Gently toss the tomatoes you will be roasting in a bowl with the olive oil, sugar, and salt. Arrange them in a single layer, cut side up, on a rimmed baking sheet.
+3. Bake, without stirring, until the tomatoes shrink a bit and start to caramelize around the edges, 45 to 60 minutes. Set aside to cool.
+4. When ready to serve, gently toss the roasted and raw tomatoes, the almonds, the mozzarella or goat cheese, and the lettuce. Taste and season with a bit more salt if needed. Serve topped with the almonds.

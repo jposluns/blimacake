@@ -28,7 +28,7 @@ ingredients:
   - "1 tablespoons (15 ml) salt"
   - "1/2 teaspoon (2.5 ml) black pepper"
 steps:
-  - "Mix all ingredients in a bowl and refrigerate for 1 hour"
+  - "Mix all of the ingredients in a bowl and refrigerate for 1 hour."
 images:
   - file: "images/black-bean-salad-with-pineapple-01.jpg"
     alt: "bean salad"
@@ -71,6 +71,6 @@ very healthy and very yummy!
 
 ## Method
 
-1. Mix all ingredients in a bowl and refrigerate for 1 hour
+1. Mix all of the ingredients in a bowl and refrigerate for 1 hour.
 
 ![bean salad](images/black-bean-salad-with-pineapple-01.jpg)

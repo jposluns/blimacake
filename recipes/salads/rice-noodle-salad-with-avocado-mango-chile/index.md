@@ -26,9 +26,11 @@ ingredients:
   - "1/3 cup (80 ml) salted dry-roasted peanuts, chopped"
   - "1 lime, cut into wedges, for serving"
 steps:
-  - "In a small bowl, whisk the olive oil, lime juice, mirin, sesame oil, chile, and 1 tsp. (5 ml) salt."
-  - "Prepare the noodles according to package directions, drain, and rinse with cold water."
-  - "In a medium bowl, gently toss the avocados, mango, and basil with enough of the vinaigrette to coat lightly. In a large bowl, toss the noodles with enough of the remaining vinaigrette to moisten well. Serve the noodles topped with the avocado mixture, peanuts, and basil. Pass the lime wedges and any remaining vinaigrette at the table."
+  - "To make the vinaigrette, whisk the olive oil, lime juice, mirin, sesame oil, chile, and 1 tsp. (5 ml) salt in a small bowl."
+  - "Prepare the noodles according to the package directions, then drain and rinse with cold water."
+  - "In a medium bowl, gently toss the avocados, mango, and basil with enough of the vinaigrette to coat lightly."
+  - "In a large bowl, toss the noodles with enough of the remaining vinaigrette to moisten well."
+  - "Serve the noodles topped with the avocado mixture, peanuts, and basil. Pass the lime wedges and any remaining vinaigrette at the table."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/UMC2H3) that is not an embedded image; not archived."
 license: "CC-BY-4.0"
@@ -63,6 +65,8 @@ verification:
 
 ## Method
 
-1. In a small bowl, whisk the olive oil, lime juice, mirin, sesame oil, chile, and 1 tsp. (5 ml) salt.
-2. Prepare the noodles according to package directions, drain, and rinse with cold water.
-3. In a medium bowl, gently toss the avocados, mango, and basil with enough of the vinaigrette to coat lightly. In a large bowl, toss the noodles with enough of the remaining vinaigrette to moisten well. Serve the noodles topped with the avocado mixture, peanuts, and basil. Pass the lime wedges and any remaining vinaigrette at the table.
+1. To make the vinaigrette, whisk the olive oil, lime juice, mirin, sesame oil, chile, and 1 tsp. (5 ml) salt in a small bowl.
+2. Prepare the noodles according to the package directions, then drain and rinse with cold water.
+3. In a medium bowl, gently toss the avocados, mango, and basil with enough of the vinaigrette to coat lightly.
+4. In a large bowl, toss the noodles with enough of the remaining vinaigrette to moisten well.
+5. Serve the noodles topped with the avocado mixture, peanuts, and basil. Pass the lime wedges and any remaining vinaigrette at the table.

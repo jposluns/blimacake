@@ -21,8 +21,9 @@ ingredients:
   - "¼ teaspoon (1 ml) fine sea salt, to taste"
   - "Freshly ground black pepper, to taste"
 steps:
-  - "In a liquid measuring cup or bowl, combine all of the ingredients. Stir well with a small whisk or a fork until the ingredients are completely mixed together."
-  - "Taste, and adjust as necessary. If the mixture is too acidic, thin it out with a bit more olive oil or balance the flavors with a little more maple syrup or honey. If the mixture is a little blah, add another pinch or two of salt. If it doesn’t have enough zing, add vinegar by the teaspoon."
+  - "In a liquid measuring cup or bowl, combine all of the ingredients."
+  - "Stir well with a small whisk or a fork until the ingredients are completely mixed together."
+  - "Taste and adjust as necessary. If the mixture is too acidic, thin it out with a bit more olive oil or balance the flavors with a little more maple syrup or honey. If the mixture is a little blah, add another pinch or two of salt. If it doesn’t have enough zing, add vinegar by the teaspoon."
 images:
   - file: "images/salad-dressing-01.jpg"
     alt: "Salad Dressing"
@@ -56,5 +57,6 @@ verification:
 
 ## Method
 
-1. In a liquid measuring cup or bowl, combine all of the ingredients. Stir well with a small whisk or a fork until the ingredients are completely mixed together.
-2. Taste, and adjust as necessary. If the mixture is too acidic, thin it out with a bit more olive oil or balance the flavors with a little more maple syrup or honey. If the mixture is a little blah, add another pinch or two of salt. If it doesn’t have enough zing, add vinegar by the teaspoon.
+1. In a liquid measuring cup or bowl, combine all of the ingredients.
+2. Stir well with a small whisk or a fork until the ingredients are completely mixed together.
+3. Taste and adjust as necessary. If the mixture is too acidic, thin it out with a bit more olive oil or balance the flavors with a little more maple syrup or honey. If the mixture is a little blah, add another pinch or two of salt. If it doesn’t have enough zing, add vinegar by the teaspoon.

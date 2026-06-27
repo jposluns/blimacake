@@ -25,9 +25,12 @@ ingredients:
   - "1/4 cup (60 ml) chopped fresh parsley"
   - "1 1/3 cups (320 ml) coarsely grated Asiago or Parmesan cheese (about 4 ounces (115 g))"
 steps:
-  - "Combine minced anchovy fillets, fresh lemon juice, Dijon mustard and minced garlic in small bowl. Gradually whisk in 1/2 cup (120 ml) olive oil. Combine romaine lettuce and radicchio in large bowl."
-  - "Heat remaining 3 tablespoons (45 ml) oil in heavy large skillet over medium heat. Add flattened garlic to skillet and cook until brown, about 4 minutes. Discard garlic. Increase heat to medium-high. Add mushrooms and sauté until brown, about 4 minutes per side. Remove from heat. Season mushrooms with salt and pepper. Sprinkle with parsley."
-  - "Add dressing to salad and toss to coat. Mix in cheese. Season salad to taste with salt and pepper. Divide salad among plates. Top with mushrooms and serve immediately."
+  - "To make the dressing, combine the minced anchovy fillets, fresh lemon juice, Dijon mustard, and minced garlic in a small bowl. Gradually whisk in 1/2 cup (120 ml) olive oil."
+  - "Combine the romaine lettuce and radicchio in a large bowl."
+  - "Heat the remaining 3 tablespoons (45 ml) oil in a heavy, large skillet over medium heat. Add the flattened garlic and cook until brown, about 4 minutes, then discard the garlic."
+  - "Increase the heat to medium-high. Add the mushrooms and sauté until brown, about 4 minutes per side. Remove from the heat, season the mushrooms with salt and pepper, and sprinkle with the parsley."
+  - "Add the dressing to the salad and toss to coat. Mix in the cheese and season to taste with salt and pepper."
+  - "Divide the salad among plates. Top with the mushrooms and serve immediately."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/VCUoyA) that is not an embedded image; not archived."
 license: "CC-BY-4.0"
@@ -61,6 +64,9 @@ verification:
 
 ## Method
 
-1. Combine minced anchovy fillets, fresh lemon juice, Dijon mustard and minced garlic in small bowl. Gradually whisk in 1/2 cup (120 ml) olive oil. Combine romaine lettuce and radicchio in large bowl.
-2. Heat remaining 3 tablespoons (45 ml) oil in heavy large skillet over medium heat. Add flattened garlic to skillet and cook until brown, about 4 minutes. Discard garlic. Increase heat to medium-high. Add mushrooms and sauté until brown, about 4 minutes per side. Remove from heat. Season mushrooms with salt and pepper. Sprinkle with parsley.
-3. Add dressing to salad and toss to coat. Mix in cheese. Season salad to taste with salt and pepper. Divide salad among plates. Top with mushrooms and serve immediately.
+1. To make the dressing, combine the minced anchovy fillets, fresh lemon juice, Dijon mustard, and minced garlic in a small bowl. Gradually whisk in 1/2 cup (120 ml) olive oil.
+2. Combine the romaine lettuce and radicchio in a large bowl.
+3. Heat the remaining 3 tablespoons (45 ml) oil in a heavy, large skillet over medium heat. Add the flattened garlic and cook until brown, about 4 minutes, then discard the garlic.
+4. Increase the heat to medium-high. Add the mushrooms and sauté until brown, about 4 minutes per side. Remove from the heat, season the mushrooms with salt and pepper, and sprinkle with the parsley.
+5. Add the dressing to the salad and toss to coat. Mix in the cheese and season to taste with salt and pepper.
+6. Divide the salad among plates. Top with the mushrooms and serve immediately.

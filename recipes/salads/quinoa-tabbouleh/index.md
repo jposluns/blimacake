@@ -25,9 +25,9 @@ ingredients:
   - "2 carrots, grated"
   - "1 cup (240 ml) fresh parsley, chopped"
 steps:
-  - "Rinse Quinoa in cold water and drain."
-  - "In a saucepan bring water to a boil. Add quinoa and a pinch of salt. Reduce heat to low, cover and simmer for 15 minutes. Allow to cool to room temperature; fluff with a fork."
-  - "Meanwhile, in a large bowl, combine olive oil, sea salt, lemon juice, tomatoes, cucumber, green onions, carrots and parsley. Stir in cooled quinoa"
+  - "Rinse the quinoa in cold water and drain."
+  - "In a saucepan, bring the water to a boil. Add the quinoa and a pinch of salt, reduce the heat to low, cover, and simmer for 15 minutes. Allow to cool to room temperature, then fluff with a fork."
+  - "Meanwhile, in a large bowl, combine the olive oil, sea salt, lemon juice, tomatoes, cucumber, green onions, carrots, and parsley. Stir in the cooled quinoa."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -61,6 +61,6 @@ verification:
 
 ## Method
 
-1. Rinse Quinoa in cold water and drain.
-2. In a saucepan bring water to a boil. Add quinoa and a pinch of salt. Reduce heat to low, cover and simmer for 15 minutes. Allow to cool to room temperature; fluff with a fork.
-3. Meanwhile, in a large bowl, combine olive oil, sea salt, lemon juice, tomatoes, cucumber, green onions, carrots and parsley. Stir in cooled quinoa
+1. Rinse the quinoa in cold water and drain.
+2. In a saucepan, bring the water to a boil. Add the quinoa and a pinch of salt, reduce the heat to low, cover, and simmer for 15 minutes. Allow to cool to room temperature, then fluff with a fork.
+3. Meanwhile, in a large bowl, combine the olive oil, sea salt, lemon juice, tomatoes, cucumber, green onions, carrots, and parsley. Stir in the cooled quinoa.

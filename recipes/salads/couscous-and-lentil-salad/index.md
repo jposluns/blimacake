@@ -26,11 +26,14 @@ ingredients:
   - "1 green onion small dice"
   - "1/2 cup (120 ml) sliced olives"
 steps:
-  - "In a small saucepan simmer lentils in water to cover by 2 inches (5 cm) until tender but not falling apart, 15 to 20 minutes, and drain well. Transfer hot lentils to a bowl and stir in 1 tablespoon (15 ml) lemon juice and salt and pepper to taste. Cool lentils completely, stirring occasionally."
-  - "In a saucepan bring water to a boil and add couscous and salt. Remove pan from heat and let couscous stand, covered, 5 minutes. Fluff couscous with a fork and transfer to a large bowl. Stir in 1 tablespoon (15 ml) oil and cool completely, stirring occasionally."
-  - "If using Israeli couscous, follow instructions on package."
-  - "In a small bowl whisk together garlic paste, remaining 2 tablespoons (30 ml) lemon juice, remaining 3 tablespoons (45 ml) oil, and salt and pepper to taste. Stir lentils and dressing into couscous. Chill salad, covered, at least 3 hours and up to 24."
-  - "Just before serving, stir in remaining ingredients and season with salt and pepper"
+  - "In a small saucepan, simmer the lentils in water to cover by 2 inches (5 cm) until tender but not falling apart, 15 to 20 minutes, then drain well."
+  - "Transfer the hot lentils to a bowl and stir in 1 tablespoon (15 ml) lemon juice and salt and pepper to taste. Cool the lentils completely, stirring occasionally."
+  - "In a saucepan, bring the water to a boil and add the couscous and salt. Remove the pan from the heat and let the couscous stand, covered, 5 minutes."
+  - "Fluff the couscous with a fork and transfer it to a large bowl. Stir in 1 tablespoon (15 ml) oil and cool completely, stirring occasionally."
+  - "If using Israeli couscous, follow the instructions on the package."
+  - "In a small bowl, whisk together the garlic paste, the remaining 2 tablespoons (30 ml) lemon juice, the remaining 3 tablespoons (45 ml) oil, and salt and pepper to taste."
+  - "Stir the lentils and dressing into the couscous. Chill the salad, covered, at least 3 hours and up to 24."
+  - "Just before serving, stir in the remaining ingredients and season with salt and pepper."
 images:
   - file: "images/couscous-and-lentil-salad-01.jpg"
     alt: "IMG_4479"
@@ -69,8 +72,11 @@ verification:
 
 ## Method
 
-1. In a small saucepan simmer lentils in water to cover by 2 inches (5 cm) until tender but not falling apart, 15 to 20 minutes, and drain well. Transfer hot lentils to a bowl and stir in 1 tablespoon (15 ml) lemon juice and salt and pepper to taste. Cool lentils completely, stirring occasionally.
-2. In a saucepan bring water to a boil and add couscous and salt. Remove pan from heat and let couscous stand, covered, 5 minutes. Fluff couscous with a fork and transfer to a large bowl. Stir in 1 tablespoon (15 ml) oil and cool completely, stirring occasionally.
-3. If using Israeli couscous, follow instructions on package.
-4. In a small bowl whisk together garlic paste, remaining 2 tablespoons (30 ml) lemon juice, remaining 3 tablespoons (45 ml) oil, and salt and pepper to taste. Stir lentils and dressing into couscous. Chill salad, covered, at least 3 hours and up to 24.
-5. Just before serving, stir in remaining ingredients and season with salt and pepper
+1. In a small saucepan, simmer the lentils in water to cover by 2 inches (5 cm) until tender but not falling apart, 15 to 20 minutes, then drain well.
+2. Transfer the hot lentils to a bowl and stir in 1 tablespoon (15 ml) lemon juice and salt and pepper to taste. Cool the lentils completely, stirring occasionally.
+3. In a saucepan, bring the water to a boil and add the couscous and salt. Remove the pan from the heat and let the couscous stand, covered, 5 minutes.
+4. Fluff the couscous with a fork and transfer it to a large bowl. Stir in 1 tablespoon (15 ml) oil and cool completely, stirring occasionally.
+5. If using Israeli couscous, follow the instructions on the package.
+6. In a small bowl, whisk together the garlic paste, the remaining 2 tablespoons (30 ml) lemon juice, the remaining 3 tablespoons (45 ml) oil, and salt and pepper to taste.
+7. Stir the lentils and dressing into the couscous. Chill the salad, covered, at least 3 hours and up to 24.
+8. Just before serving, stir in the remaining ingredients and season with salt and pepper.

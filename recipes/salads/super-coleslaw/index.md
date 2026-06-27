@@ -24,10 +24,13 @@ ingredients:
   - "1 tsp. (5 ml) salt"
   - "1/4 tsp. (1 ml) pepper"
 steps:
-  - "Slicer: Discard soft, outer leaves. Cut cabbage into wedges to fit feed tube. Discard core. Slice, using very light pressure. If too thick, chop in batches on the Steel Blade, using quick on/off pulses. Slice green pepper, using medium pressure. Empty into a large bowl."
-  - "Grater: Use the mini tube if your machine has one. Grate carrots, using firm pressure. Add to cabbage."
-  - "Steel Blade: Drop garlic and green onions through feed tube while machine is running; process until minced. Add to cabbage."
-  - "Combine ingredients for marinade in a saucepan or microsafe bowl. Heat until almost boiling (2 to 3 minutes on HIGH in the microwave), stirring occasionally. Pour hot marinade over coleslaw mixture and mix well. Refrigerate."
+  - "Using the Slicer, discard the soft, outer leaves of the cabbage. Cut the cabbage into wedges to fit the feed tube and discard the core."
+  - "Slice the cabbage using very light pressure. If it is too thick, chop it in batches on the Steel Blade, using quick on/off pulses."
+  - "Slice the green pepper using medium pressure. Empty into a large bowl."
+  - "Using the Grater, grate the carrots with firm pressure, using the mini tube if your machine has one. Add to the cabbage."
+  - "Using the Steel Blade, drop the garlic and green onions through the feed tube while the machine is running and process until minced. Add to the cabbage."
+  - "To make the marinade, combine the marinade ingredients in a saucepan or microwave-safe bowl. Heat until almost boiling, 2 to 3 minutes on HIGH in the microwave, stirring occasionally."
+  - "Pour the hot marinade over the coleslaw mixture, mix well, and refrigerate."
 images:
   - file: "images/super-coleslaw-01.jpg"
     alt: "Super Coleslaw"
@@ -68,9 +71,12 @@ I’ve made this family favorite for years – it’s a winner! The hot marinade
 
 ## Method
 
-1. Slicer: Discard soft, outer leaves. Cut cabbage into wedges to fit feed tube. Discard core. Slice, using very light pressure. If too thick, chop in batches on the Steel Blade, using quick on/off pulses. Slice green pepper, using medium pressure. Empty into a large bowl.
-2. Grater: Use the mini tube if your machine has one. Grate carrots, using firm pressure. Add to cabbage.
-3. Steel Blade: Drop garlic and green onions through feed tube while machine is running; process until minced. Add to cabbage.
-4. Combine ingredients for marinade in a saucepan or microsafe bowl. Heat until almost boiling (2 to 3 minutes on HIGH in the microwave), stirring occasionally. Pour hot marinade over coleslaw mixture and mix well. Refrigerate.
+1. Using the Slicer, discard the soft, outer leaves of the cabbage. Cut the cabbage into wedges to fit the feed tube and discard the core.
+2. Slice the cabbage using very light pressure. If it is too thick, chop it in batches on the Steel Blade, using quick on/off pulses.
+3. Slice the green pepper using medium pressure. Empty into a large bowl.
+4. Using the Grater, grate the carrots with firm pressure, using the mini tube if your machine has one. Add to the cabbage.
+5. Using the Steel Blade, drop the garlic and green onions through the feed tube while the machine is running and process until minced. Add to the cabbage.
+6. To make the marinade, combine the marinade ingredients in a saucepan or microwave-safe bowl. Heat until almost boiling, 2 to 3 minutes on HIGH in the microwave, stirring occasionally.
+7. Pour the hot marinade over the coleslaw mixture, mix well, and refrigerate.
 
 Broccoli Cole Slaw: Replace cabbage with packaged broccoli slaw, or shred peeled broccoli stems on the Grater, using firm pressure. Add a handful of raisins or dried cranberries, if desired.
