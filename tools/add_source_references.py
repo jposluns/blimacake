@@ -119,6 +119,26 @@ REFERENCES = [
      "recipes consistently use oregano and basil — matching this recipe’s own "
      "ingredient list — so the method’s stray “thyme” was reconciled to the listed "
      "herbs (“oregano and basil”). Nothing else was changed.*"),
+    ("recipes/main-courses/honey-barbecued-chicken/index.md",
+     "*Curation note (AI-assisted reconstruction): this recipe is archived from "
+     "blimacake.com and kept as its own version. The source post gave the spice rub "
+     "and the Honey Glaze but truncated before the grilling method. During curation an "
+     "AI web search located the recipe’s published original — “Honey Barbecued "
+     "Chicken” (Fine Cooking, as published on Use Real Butter) — and the missing "
+     "cooking steps were reconstructed from it: two-zone grilling at about 450°F, then "
+     "about 350°F while glazing every 5 minutes until the chicken reaches 165°F, with "
+     "a 5-minute rest. The reconstructed steps are labeled as such in the method; the "
+     "rub and glaze are unchanged.*"),
+    ("recipes/cakes/prune-cake/index.md",
+     "*Curation note (AI-assisted gap fix): this recipe is archived from blimacake.com "
+     "and kept as its own version. Two things were missing from the source: cinnamon "
+     "(named in the dry-ingredients step but absent from the list) and the method for "
+     "the listed Honey Glaze. During curation an AI web search identified the recipe’s "
+     "published original — Ricardo’s “Prune Cake” (ricardocuisine.com) — which lists "
+     "“1/4 teaspoon ground cinnamon” and a glaze method (boil the honey, icing sugar "
+     "and butter until the sugar dissolves; cool about 10 minutes; pour over the cooled "
+     "cake). The cinnamon was added to the list and the glaze step reconstructed and "
+     "labeled; nothing else was changed.*"),
 ]
 
 

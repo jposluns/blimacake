@@ -34,8 +34,12 @@ ingredients:
 steps:
   - "In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, thyme, black pepper, chipotle powder, and garlic. Rub all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours or let sit at room temperature for 30 minutes."
   - "In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken."
+  - "The source post ends here; the following cooking steps are reconstructed from the published original (Fine Cooking, via Use Real Butter) — see the in-page Source reference. Prepare a grill for two-zone cooking: brush the grates clean, oil them lightly, and heat the closed grill to about 450°F (230°C)."
+  - "Place the chicken skin-side down over the hotter zone, close the lid, and cook until browned and the chicken releases easily from the grates, 5 to 10 minutes. Adjust the burners to maintain about 350°F (175°C)."
+  - "Move the chicken skin-side up to the cooler zone. Brush with some of the glaze, close the lid, and continue cooking, glazing every 5 minutes, until a thermometer reads 165°F (75°C) in the thickest part of the meat (not touching bone), about 25 to 30 minutes."
+  - "Let rest for 5 minutes, then serve with the reserved glaze."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: ingredients cover the spice rub plus a Honey Barbecue Glaze (the source notes the glaze yields about 1/2 cup). The source gives the rub and glaze; explicit grilling steps are not spelled out (the headnote covers basting the glaze on near the end).."
+notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: ingredients cover the spice rub plus a Honey Barbecue Glaze (the source notes the glaze yields about 1/2 cup). CURATION (ADR 0002): the source gave the spice rub and the Honey Glaze but truncated before the grilling method. The cooking steps (two-zone grill ~450°F sear, then ~350°F glazing every 5 minutes to 165°F, rest 5 minutes) were reconstructed from the recipe's published original (Fine Cooking, via Use Real Butter) and are explicitly marked as reconstructed in the method and in the in-page Source reference; the rub and glaze remain as imported."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -82,3 +86,12 @@ we ate it all before I remember to take a picture :))
 
 1. In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, thyme, black pepper, chipotle powder, and garlic. Rub all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours or let sit at room temperature for 30 minutes.
 2. In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken.
+3. The source post ends here; the following cooking steps are reconstructed from the published original (Fine Cooking, via Use Real Butter) — see the in-page Source reference. Prepare a grill for two-zone cooking: brush the grates clean, oil them lightly, and heat the closed grill to about 450°F (230°C).
+4. Place the chicken skin-side down over the hotter zone, close the lid, and cook until browned and the chicken releases easily from the grates, 5 to 10 minutes. Adjust the burners to maintain about 350°F (175°C).
+5. Move the chicken skin-side up to the cooler zone. Brush with some of the glaze, close the lid, and continue cooking, glazing every 5 minutes, until a thermometer reads 165°F (75°C) in the thickest part of the meat (not touching bone), about 25 to 30 minutes.
+6. Let rest for 5 minutes, then serve with the reserved glaze.
+
+<!-- source-reference -->
+## Source reference
+
+*Curation note (AI-assisted reconstruction): this recipe is archived from blimacake.com and kept as its own version. The source post gave the spice rub and the Honey Glaze but truncated before the grilling method. During curation an AI web search located the recipe’s published original — “Honey Barbecued Chicken” (Fine Cooking, as published on Use Real Butter) — and the missing cooking steps were reconstructed from it: two-zone grilling at about 450°F, then about 350°F while glazing every 5 minutes until the chicken reaches 165°F, with a 5-minute rest. The reconstructed steps are labeled as such in the method; the rub and glaze are unchanged.*

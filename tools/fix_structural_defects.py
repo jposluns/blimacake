@@ -85,6 +85,52 @@ FIXES = [
      '- 1/2 teaspoon (2.5 ml) ground cinnamon\n- 1/2 cup (120 ml) sugar',
      '- 1/2 teaspoon (2.5 ml) ground cinnamon\n- 1/4 teaspoon (1 ml) ground nutmeg\n- 1/2 cup (120 ml) sugar',
      "(body copy of the inserted nutmeg line)"),
+
+    # honey-barbecued-chicken — the source gives the spice rub and the Honey Glaze but
+    # truncates before the grilling method. Reconstruct the cooking steps from the
+    # published original (Fine Cooking, via Use Real Butter). °F left bare so
+    # add_measurements.py adds the metric in its canonical format. (frontmatter + body)
+    ("recipes/main-courses/honey-barbecued-chicken/index.md",
+     '  - "In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken."\nimages: []',
+     '  - "In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken."\n'
+     '  - "The source post ends here; the following cooking steps are reconstructed from the published original (Fine Cooking, via Use Real Butter) — see the in-page Source reference. Prepare a grill for two-zone cooking: brush the grates clean, oil them lightly, and heat the closed grill to about 450°F (230°C)."\n'
+     '  - "Place the chicken skin-side down over the hotter zone, close the lid, and cook until browned and the chicken releases easily from the grates, 5 to 10 minutes. Adjust the burners to maintain about 350°F (175°C)."\n'
+     '  - "Move the chicken skin-side up to the cooler zone. Brush with some of the glaze, close the lid, and continue cooking, glazing every 5 minutes, until a thermometer reads 165°F (75°C) in the thickest part of the meat (not touching bone), about 25 to 30 minutes."\n'
+     '  - "Let rest for 5 minutes, then serve with the reserved glaze."\nimages: []',
+     "Reconstruct the missing grilling method from the published original (Fine Cooking). "
+     "Metric (°C) baked in to match add_measurements output so the tool stays idempotent."),
+    ("recipes/main-courses/honey-barbecued-chicken/index.md",
+     '2. In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken.',
+     '2. In a small bowl, mix all the ingredients. Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken.\n'
+     '3. The source post ends here; the following cooking steps are reconstructed from the published original (Fine Cooking, via Use Real Butter) — see the in-page Source reference. Prepare a grill for two-zone cooking: brush the grates clean, oil them lightly, and heat the closed grill to about 450°F (230°C).\n'
+     '4. Place the chicken skin-side down over the hotter zone, close the lid, and cook until browned and the chicken releases easily from the grates, 5 to 10 minutes. Adjust the burners to maintain about 350°F (175°C).\n'
+     '5. Move the chicken skin-side up to the cooler zone. Brush with some of the glaze, close the lid, and continue cooking, glazing every 5 minutes, until a thermometer reads 165°F (75°C) in the thickest part of the meat (not touching bone), about 25 to 30 minutes.\n'
+     '6. Let rest for 5 minutes, then serve with the reserved glaze.',
+     "(body copy of the reconstructed grilling steps; °C baked in for idempotency)"),
+
+    # prune-cake — (a) the dry-ingredients step lists cinnamon but the ingredient list
+    # omitted it; insert "1/4 teaspoon ground cinnamon" (Ricardo original) after salt.
+    # (b) the glaze ingredients are listed but the glaze method step is missing; append
+    # it from the Ricardo original. (frontmatter + body for each)
+    ("recipes/cakes/prune-cake/index.md",
+     '  - "1/4 teaspoon (1 ml) salt"\n  - "1 cup (240 ml) prune purée"',
+     '  - "1/4 teaspoon (1 ml) salt"\n  - "1/4 teaspoon (1 ml) ground cinnamon"\n  - "1 cup (240 ml) prune purée"',
+     "Dry-ingredients step lists cinnamon but the list omitted it; inserted "
+     "'1/4 teaspoon ground cinnamon' from the Ricardo original."),
+    ("recipes/cakes/prune-cake/index.md",
+     '- 1/4 teaspoon (1 ml) salt\n- 1 cup (240 ml) prune purée',
+     '- 1/4 teaspoon (1 ml) salt\n- 1/4 teaspoon (1 ml) ground cinnamon\n- 1 cup (240 ml) prune purée',
+     "(body copy of the inserted cinnamon line)"),
+    ("recipes/cakes/prune-cake/index.md",
+     '  - "In a blender, purée the prunes with the water."\nimages: []',
+     '  - "In a blender, purée the prunes with the water."\n'
+     '  - "Make the honey glaze (method reconstructed from the published original, Ricardo — the source listed the glaze ingredients but omitted this step; see the in-page Source reference): in a small saucepan or microwave, bring the honey, icing sugar, and butter to a boil, stirring until the sugar has dissolved. Let cool for about 10 minutes, then pour over the cooled cake."\nimages: []',
+     "Append the missing honey-glaze method step from the Ricardo original."),
+    ("recipes/cakes/prune-cake/index.md",
+     '6. In a blender, purée the prunes with the water.',
+     '6. In a blender, purée the prunes with the water.\n'
+     '7. Make the honey glaze (method reconstructed from the published original, Ricardo — the source listed the glaze ingredients but omitted this step; see the in-page Source reference): in a small saucepan or microwave, bring the honey, icing sugar, and butter to a boil, stirring until the sugar has dissolved. Let cool for about 10 minutes, then pour over the cooled cake.',
+     "(body copy of the appended honey-glaze step)"),
 ]
 
 
@@ -94,8 +140,10 @@ def main():
     for rel, old, new, reason in FIXES:
         p = REPO / rel
         text = p.read_text()
-        if old not in text:
-            continue  # idempotent: already applied (or never present)
+        if old not in text or new in text:
+            # idempotent: `old` gone means never-present/already-applied; `new`
+            # present covers append-style fixes where `old` survives inside `new`.
+            continue
         cnt = text.count(old)
         total += cnt
         print(f"{'would fix' if check else 'fixed'} {rel}: ({cnt}x) — {reason}")
