@@ -1,13 +1,13 @@
 <!-- meta: title="Session resume — Blima Cake recipe archive" | type="working-log" | archive="blimacake" -->
 # Session resume — Blima Cake recipe archive
 
-**Last session ended:** 2026-06-23.
+**Last session ended:** 2026-06-27.
 **Read this first, then `CLAUDE.md` + `.claude/rules/`.** This is the authoritative
 handoff. Work on `claude/<topic>` branches; **never commit to `main`**.
 
 ---
 
-## ✅ STATE: import complete + curation phase complete (2026-06-23)
+## ✅ STATE: import + curation + instruction-readability pass all complete (2026-06-27)
 
 Everything the owner asked for is merged to `main`. **487 recipes**, all four CI
 gates green (Frontmatter & images, Markdown lint, Link check, Secret scan).
@@ -37,6 +37,36 @@ complete, a defined set of post-import edits became sanctioned. All shipped:
 | #28 | **HTML-comment doc metadata** on every non-recipe doc — `tools/add_doc_metadata.py` (owner chose invisible comment over YAML frontmatter) |
 | #29 | Missing units filled from **published originals** (Maialino, Momofuku, Toll House) + recipe-internal evidence — `tools/fix_measurement_defects.py` |
 | #30 | Last 3 undeterminable units filled by **owner-approved inference**, labelled `Inference:` (not source-verified) |
+
+### Source-defect editorial pass (DONE, PRs #32–#38) + readability pass (DONE)
+
+After curation, two more owner-directed efforts shipped:
+
+- **Source-defect fixes (PRs #32–#38)** — gaps/garbles/truncations filled from the
+  published original located by **AI web search**, each with an on-page **Source
+  reference** footer disclosing the AI-assisted fix (and stating the archived recipe
+  remains its own version, not a copy). New re-runnable tools:
+  `tools/fix_structural_defects.py`, `tools/add_source_references.py`; and
+  `tools/fix_measurement_defects.py` gained an exact-line mode + ingredient-name fills.
+  See "What REMAINS" below for the one honestly-flagged exception (`almond-cookies-2`).
+
+- **Instruction-readability pass (DONE 2026-06-27) — ALL 16 categories merged.**
+  Owner-sanctioned **curation rule 6** ([`import-fidelity.md`](../.claude/rules/import-fidelity.md),
+  added this effort): a full **rephrase + re-segmentation of recipe *instructions***
+  for grammar/flow/consistency, explicitly overriding "preserve voice" **for the
+  method/steps only**. Done **one PR per category** (small categories whole, large
+  ones split into halves via subagents), self-merged on green CI. Hard guardrail held:
+  **no cook-from value changed** — every quantity, unit, temp, time, yield, pan size
+  and inline metric conversion stayed verbatim, enforced by a new deterministic guard
+  `tools/check_step_values.py` (compares the multiset of value tokens in each recipe's
+  `steps:` between `main` and the working tree; CI cannot see meaning, so this guard
+  does). `###` method sub-headings were flattened into a single numbered list with
+  "To make the …" lead-ins, and body numbered lists were kept byte-identical to the
+  frontmatter `steps:`. Per-category PRs: Seafood #?, Drinks, Muffins, Breakfast &
+  Brunch, Pies, Breads, Soups, Side Dishes, Appetizers, Passover, Salads, Main Courses,
+  Cookies & Bars, Sauces & Rubs, **Cakes #57**, **Desserts #58** (the last two this
+  session). Headnotes/tails, ingredients, notes, Source-reference footers, and
+  cross-links were left untouched.
 
 ---
 
@@ -83,6 +113,17 @@ complete, a defined set of post-import edits became sanctioned. All shipped:
    truncation block fixes, idempotent), `tools/add_source_references.py` (in-page
    AI-assist disclosure footers); `tools/fix_measurement_defects.py` gained an
    exact-line match mode and now also does ingredient-name fills/corrections.
+   **The readability pass surfaced more verbatim source defects** (all left
+   flag-don't-fix, logged in `review-todo.md`): truncated/incomplete methods
+   (`toasted-israeli-couscous`, `passover-raspberry-cookies`, `raspberry-oat-squares`),
+   ingredient/step mismatches (`vegetable-soup` thyme/oregano, passover
+   `fresh-fruit-tart` cream-cheese/mascarpone, `coffee-cake-walnut-filling` "raisons",
+   `brownie-bottom-cherry-cheesecake-filling` orphan "remaining" eggs,
+   `sour-cherry-crisp-topping` incomplete "whisk … topping"), interleaved
+   Joy-of-Cooking cues (`peanut-butter-chocolate-cookies`), and measurement-conversion
+   defects (`passover-linzer-torte` wrong `(180 ml)`, `sweet-and-tangy-bbq-sauce` bare
+   "350", `hawaiian-tart` "275 F", `lemon-pudding-cake` nested conversion). These need
+   either an owner source or a deliberate measurement/structural-defect fix PR.
 
 2. **Verification flip:** every recipe's `verification.verified_by` still reads
    `"… ; pending owner review"`. An owner spot-check can flip these.
