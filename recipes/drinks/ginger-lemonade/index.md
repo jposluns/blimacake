@@ -20,8 +20,10 @@ ingredients:
   - "7 cups (1.68 L) water"
   - "16 leaves fresh mint, crushed"
 steps:
-  - "Place ginger into a blender, cover with 1 1/2 cup (360 ml) water, and blend until ginger is thick and pasty. Strain and squeeze juice from ginger pulp into a 2-quart (1.89 L) pitcher, squeezing ginger mixture as dry as possible."
-  - "Stir lemon juice and sugar into ginger juice until sugar has dissolved. Pour 7 cups (1.68 L) water into mixture, stir to combine, and serve garnished with crushed mint leaves."
+  - "Place the ginger in a blender, cover with 1 1/2 cups (360 ml) water, and blend until thick and pasty."
+  - "Strain the mixture into a 2-quart (1.89 L) pitcher, squeezing the ginger pulp as dry as possible."
+  - "Stir the lemon juice and sugar into the ginger juice until the sugar has dissolved."
+  - "Pour in 7 cups (1.68 L) water, stir to combine, and serve garnished with crushed mint leaves."
   - "A splash of vodka would only make it better."
 images:
   - file: "images/ginger-lemonade-01.jpg"
@@ -56,9 +58,11 @@ A spicy ginger lemonade.
 
 ## Directions
 
-1. Place ginger into a blender, cover with 1 1/2 cup (360 ml) water, and blend until ginger is thick and pasty. Strain and squeeze juice from ginger pulp into a 2-quart (1.89 L) pitcher, squeezing ginger mixture as dry as possible.
-2. Stir lemon juice and sugar into ginger juice until sugar has dissolved. Pour 7 cups (1.68 L) water into mixture, stir to combine, and serve garnished with crushed mint leaves.
-3. A splash of vodka would only make it better.
+1. Place the ginger in a blender, cover with 1 1/2 cups (360 ml) water, and blend until thick and pasty.
+2. Strain the mixture into a 2-quart (1.89 L) pitcher, squeezing the ginger pulp as dry as possible.
+3. Stir the lemon juice and sugar into the ginger juice until the sugar has dissolved.
+4. Pour in 7 cups (1.68 L) water, stir to combine, and serve garnished with crushed mint leaves.
+5. A splash of vodka would only make it better.
 
 enjoy!
 

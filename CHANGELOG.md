@@ -332,6 +332,11 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Drinks (3 recipes).** Rephrased/re-segmented the
+  methods of `ginger-lemonade`, `sour-cherry-vodka-vishnyovka`, and
+  `this-is-what-sunshine-tastes-like` for grammar and clear step separation; all
+  quantities/times verbatim (value guard clean). Per curation rule 6.
+
 - **Instruction readability pass — Seafood (1 recipe).** Rephrased and re-segmented the
   method of `salmon-with-capers-and-dill` (two run-on steps → six clear steps); grammar
   and flow polished, all quantities/times/sizes (incl. `1/3 cup (80 ml)`, `9x12 pan`,

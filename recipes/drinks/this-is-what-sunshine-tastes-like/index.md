@@ -18,8 +18,9 @@ ingredients:
   - "3/4 cups (180 ml) sugar"
   - "1/3 cup (80 ml) plus 2 tablespoons (30 ml) lemon juice"
 steps:
-  - "Bring the water to a boil, add tea bags, take off the heat and Steep tea bags in a covered container for 1 hour."
-  - "Remove tea bags. Stir in sugar and lemon juice. Chill."
+  - "Bring the water to a boil and add the tea bags, then take off the heat."
+  - "Steep the tea bags in a covered container for 1 hour."
+  - "Remove the tea bags, stir in the sugar and lemon juice, and chill."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The post title in the archive uses the WordPress slug's display title ('Snapple-type iced tea'); the author's full headnote is preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -54,5 +55,6 @@ here's one for Snapple-type iced tea. Not surprisingly, it's a lot of sugar but 
 
 ## Method
 
-1. Bring the water to a boil, add tea bags, take off the heat and Steep tea bags in a covered container for 1 hour.
-2. Remove tea bags. Stir in sugar and lemon juice. Chill.
+1. Bring the water to a boil and add the tea bags, then take off the heat.
+2. Steep the tea bags in a covered container for 1 hour.
+3. Remove the tea bags, stir in the sugar and lemon juice, and chill.
