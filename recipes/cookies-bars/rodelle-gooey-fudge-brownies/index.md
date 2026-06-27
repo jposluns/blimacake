@@ -16,9 +16,9 @@ ingredients:
   - "1 cup (240 ml) + 2 tbsp (30 ml) butter"
   - "2 1/4 cup (540 ml) sugar"
   - "5 eggs"
-  - "1/2 tbsp (7.5 ml)"
+  - "1/2 tbsp (7.5 ml) vanilla extract"
   - "3/4 cup (180 ml) + 1 tbsp (15 ml) flour"
-  - "3/4 cup (180 ml) + 1 tbsp (15 ml)"
+  - "3/4 cup (180 ml) + 1 tbsp (15 ml) cocoa powder"
   - "3/4 tsp (4 ml) salt"
   - "1/2 cup (120 ml) semisweet chocolate chips (add 1/4 cups (60 ml) more if you want a chocolatier brownie!)"
   - "3/4 cup (180 ml) chopped nuts (optional"
@@ -35,7 +35,7 @@ steps:
   - "Turn onto a surface and peel parchment paper off."
   - "Cut into squares and enjoy!"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Source defects (flagged, not corrected): two ingredient lines have no name in the source — \"1/2 tbsp\" and \"3/4 cup + 1 tbsp\" (likely vanilla/baking-related and cocoa, given the steps reference \"Vanilla Extract\" and sifting \"dry ingredients\"); preserved verbatim. The third-party image is referenced for attribution only and not stored (per NOTICE.md)."
+notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): two source lines had the ingredient name dropped — \"1/2 tbsp\" and \"3/4 cup + 1 tbsp\". The names were restored to 'vanilla extract' and 'cocoa powder' from the recipe's published original (Rodelle Kitchen: '1/2 TBSP vanilla extract'; '3/4 cup + 1 TBSP cocoa powder'), found via an AI web search and used only to fill the gaps; the method references \"Vanilla Extract\" and sifting \"dry ingredients\". See the in-page Source reference. The third-party image is referenced for attribution only and not stored (per NOTICE.md)."
 license: "CC-BY-4.0"
 rights:
   status: "adapted"
@@ -60,9 +60,9 @@ Tip – make a regular batch and then make a batch with walnuts or even pecans! 
 - 1 cup (240 ml) + 2 tbsp (30 ml) butter
 - 2 1/4 cup (540 ml) sugar
 - 5 eggs
-- 1/2 tbsp (7.5 ml)
+- 1/2 tbsp (7.5 ml) vanilla extract
 - 3/4 cup (180 ml) + 1 tbsp (15 ml) flour
-- 3/4 cup (180 ml) + 1 tbsp (15 ml)
+- 3/4 cup (180 ml) + 1 tbsp (15 ml) cocoa powder
 - 3/4 tsp (4 ml) salt
 - 1/2 cup (120 ml) semisweet chocolate chips (add 1/4 cups (60 ml) more if you want a chocolatier brownie!)
 - 3/4 cup (180 ml) chopped nuts (optional
@@ -84,3 +84,8 @@ Tip – make a regular batch and then make a batch with walnuts or even pecans! 
 If you don't have butter on hand or are looking for a higher rise brownie with crispier/crunchier edges - try using a neutral oil like canola or vegetable. It's a 1:1 ratio!
 
 For a more gooey brownie, bake batter at 325 degrees F for same duration of time
+
+<!-- source-reference -->
+## Source reference
+
+*Curation note (AI-assisted gap fix): this recipe is archived from blimacake.com and kept as its own version. The source post left two ingredient lines as bare quantities with the names dropped (“1/2 tbsp” and “3/4 cup + 1 tbsp”); the method references “Vanilla Extract” and sifting “dry ingredients.” During curation an AI web search located the recipe’s published original — Rodelle Kitchen’s “Rodelle Gooey Fudge Brownies” (rodellekitchen.com), which lists “1/2 TBSP vanilla extract” and “3/4 cup + 1 TBSP cocoa powder” — and that was used only to restore the two missing ingredient names. Nothing else was changed.*

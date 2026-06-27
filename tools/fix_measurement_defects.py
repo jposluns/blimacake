@@ -21,9 +21,21 @@ Two kinds of correction, both EVIDENCE-BACKED — nothing is invented:
 Truly indeterminate quantities (a missing number, a garbled line) are still left
 flagged in `.working/review-todo.md`, untouched (Rule 3, flag-don't-fix).
 
+  4. Missing ingredient-NAME fills, confirmed by published original — an ingredient
+     line that has a quantity/unit but no name in the WXR source, where the name is
+     confirmed by the recipe's published original (cited in the reason, the recipe
+     notes, and an in-page source reference added by tools/add_source_references.py).
+     Same evidence bar as a missing-unit fill: taken from a source, not guessed.
+
 Each correction is an explicit allowlist entry (file, old, new, reason) applied as
 a literal string replacement to every occurrence (frontmatter + body), so the change
 is auditable and the tool is idempotent (a second run is a no-op).
+
+An entry may carry an optional 5th element, mode="line", which matches ONLY an
+ingredient/step line whose value is EXACTLY `old` (after stripping the bullet/number
+prefix and any surrounding quotes). Use it when `old` is a prefix of another line in
+the same recipe (e.g. an unnamed "3/4 cup + 1 tbsp" sitting above a "3/4 cup + 1 tbsp
+flour" line) so the fill lands on the intended line only.
 
 After running this, re-run `tools/add_measurements.py` on the affected recipes so the
 now-recognisable units get their metric conversions added.
@@ -121,6 +133,32 @@ FIXES = [
      "1/2 dry white wine ( or water if u like, but why?)",
      "1/2 cup dry white wine ( or water if u like, but why?)",
      "Inference: wine to deglaze a risotto-style pan -> cup."),
+
+    # --- Missing ingredient-NAME fills, confirmed by published original (2026-06-27) ---
+    # Tier A of the review-todo source-defect queue. Each name was absent in the WXR
+    # source but is confirmed by the recipe's published original (also cited in the
+    # recipe notes and an in-page source reference). mode="line" matches the full
+    # ingredient value so a fill never lands on a longer line sharing the prefix.
+    ("recipes/main-courses/puttanesca-pasta/index.md",
+     "2 teaspoons (10 ml)", "2 teaspoons (10 ml) dried oregano",
+     "Name 'dried oregano' from the published original (The Mediterranean Dish, "
+     "Pasta Puttanesca: '2 teaspoons dried oregano'); the method already names it.",
+     "line"),
+    ("recipes/main-courses/salmon-with-soy-maple-and-wasabi/index.md",
+     "1/2 cup (Japanese sweet rice wine)", "1/2 cup mirin (Japanese sweet rice wine)",
+     "Name 'mirin' from the published original (Epicurious/Gourmet, via Love & Olive "
+     "Oil: '1/2 cup mirin (Japanese sweet rice wine)'); the method already names mirin.",
+     "line"),
+    ("recipes/cookies-bars/rodelle-gooey-fudge-brownies/index.md",
+     "1/2 tbsp (7.5 ml)", "1/2 tbsp (7.5 ml) vanilla extract",
+     "Name 'vanilla extract' from the published original (Rodelle Kitchen: "
+     "'1/2 TBSP vanilla extract'); method step 5 says 'Add Vanilla Extract'.",
+     "line"),
+    ("recipes/cookies-bars/rodelle-gooey-fudge-brownies/index.md",
+     "3/4 cup (180 ml) + 1 tbsp (15 ml)", "3/4 cup (180 ml) + 1 tbsp (15 ml) cocoa powder",
+     "Name 'cocoa powder' from the published original (Rodelle Kitchen: '3/4 cup + "
+     "1 TBSP cocoa powder'); a Rodelle cocoa recipe whose method sifts 'dry ingredients'.",
+     "line"),
 ]
 
 
@@ -134,10 +172,23 @@ import re
 INGREDIENT_LINE = re.compile(r'^\s*(?:-\s|\d+\.\s)')
 
 
-def apply_to_ingredient_lines(text, old, new):
+def apply_to_ingredient_lines(text, old, new, mode="substring"):
     out, n = [], 0
     for ln in text.split("\n"):
-        if INGREDIENT_LINE.match(ln) and old in ln:
+        m = INGREDIENT_LINE.match(ln)
+        if not m:
+            out.append(ln)
+            continue
+        if mode == "line":
+            # Match only when the line's VALUE is exactly `old` (after the bullet/
+            # number prefix and any wrapping quotes). Guards against a fill landing
+            # on a longer line that merely shares `old` as a prefix.
+            core = ln[m.end():].strip()
+            inner = core[1:-1] if len(core) >= 2 and core[0] == '"' == core[-1] else core
+            if inner == old:
+                n += 1
+                ln = ln.replace(old, new)
+        elif old in ln:
             n += ln.count(old)
             ln = ln.replace(old, new)
         out.append(ln)
@@ -147,10 +198,12 @@ def apply_to_ingredient_lines(text, old, new):
 def main():
     check = "--check" in sys.argv
     total = 0
-    for rel, old, new, reason in FIXES:
+    for entry in FIXES:
+        rel, old, new, reason = entry[:4]
+        mode = entry[4] if len(entry) > 4 else "substring"
         p = REPO / rel
         text = p.read_text()
-        new_text, n = apply_to_ingredient_lines(text, old, new)
+        new_text, n = apply_to_ingredient_lines(text, old, new, mode)
         if n == 0:
             # Already corrected — the `old` text is gone from ingredient lines
             # (idempotent). Silent skip; `--check` shows what is still pending.
