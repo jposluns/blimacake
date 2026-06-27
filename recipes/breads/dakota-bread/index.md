@@ -26,12 +26,18 @@ ingredients:
   - "1teaspoon (5 ml) poppy seeds"
   - "1large egg, lightly beaten"
 steps:
-  - "Grease large bowl. Line rimmed baking sheet with parchment paper. In bowl of stand mixer, combine water, cereal, honey, and oil and let sit for 10 minutes."
-  - "Add flour, salt, and yeast to cereal mixture. Fit stand mixer with dough hook and knead on low speed until dough is smooth and elastic, 4 to 6 minutes. Add 2 tablespoons (30 ml) pepitas and 2 tablespoons (30 ml) sunflower seeds to dough and knead for 1 minute longer. Turn out dough onto lightly floured counter and knead until seeds are evenly distributed, about 2 minutes."
-  - "Transfer dough to greased bowl and cover with plastic wrap. Let dough rise at room temperature until almost doubled in size and fingertip depression in dough springs back slowly, 60 to 90 minutes."
-  - "Gently press down on center of dough to deflate. Transfer dough to lightly floured counter and shape into tight round ball. Place dough on prepared sheet. Cover dough loosely with plastic and let rise at room temperature until almost doubled in size, 60 to 90 minutes."
-  - "Adjust oven racks to upper-middle and lowest positions and heat oven to 425 degrees (220°C). Combine remaining 1 tablespoon (15 ml) pepitas, remaining 1 tablespoon (15 ml) sunflower seeds, sesame seeds, and poppy seeds in small bowl. Using sharp knife, make ¼-inch (1 cm)-deep cross, 5 inches (13 cm) long, on top of loaf. Brush loaf with egg and sprinkle seed mixture evenly over top."
-  - "Place 8½ by 4½-inch (22x11 cm) loaf pan on lowest oven rack and fill with 1 cup (240 ml) boiling water. Place baking sheet with dough on upper-middle rack and reduce oven to 375 degrees (190°C). Bake until crust is dark brown and bread registers 200 degrees (95°C), 40 to 50 minutes. Transfer loaf to wire rack and let cool completely, about 2 hours. Serve."
+  - "Grease a large bowl and line a rimmed baking sheet with parchment paper. In the bowl of a stand mixer, combine the water, cereal, honey, and oil, and let sit for 10 minutes."
+  - "Add the flour, salt, and yeast to the cereal mixture. Fit the stand mixer with the dough hook and knead on low speed until the dough is smooth and elastic, 4 to 6 minutes."
+  - "Add 2 tablespoons (30 ml) pepitas and 2 tablespoons (30 ml) sunflower seeds to the dough and knead for 1 minute longer. Turn the dough out onto a lightly floured counter and knead until the seeds are evenly distributed, about 2 minutes."
+  - "Transfer the dough to the greased bowl and cover with plastic wrap. Let the dough rise at room temperature until almost doubled in size and a fingertip depression in the dough springs back slowly, 60 to 90 minutes."
+  - "Gently press down on the center of the dough to deflate it. Transfer the dough to a lightly floured counter and shape into a tight round ball."
+  - "Place the dough on the prepared sheet. Cover loosely with plastic and let rise at room temperature until almost doubled in size, 60 to 90 minutes."
+  - "Adjust the oven racks to the upper-middle and lowest positions and heat the oven to 425 degrees (220°C)."
+  - "Combine the remaining 1 tablespoon (15 ml) pepitas, remaining 1 tablespoon (15 ml) sunflower seeds, sesame seeds, and poppy seeds in a small bowl."
+  - "Using a sharp knife, make a ¼-inch (1 cm)-deep cross, 5 inches (13 cm) long, on top of the loaf. Brush the loaf with egg and sprinkle the seed mixture evenly over the top."
+  - "Place an 8½ by 4½-inch (22x11 cm) loaf pan on the lowest oven rack and fill with 1 cup (240 ml) boiling water. Place the baking sheet with the dough on the upper-middle rack and reduce the oven to 375 degrees (190°C)."
+  - "Bake until the crust is dark brown and the bread registers 200 degrees (95°C), 40 to 50 minutes."
+  - "Transfer the loaf to a wire rack and let cool completely, about 2 hours. Serve."
 images:
   - file: "images/dakota-bread-01.jpg"
     alt: "IMG_4363"
@@ -76,12 +82,18 @@ Be sure to use hot cereal mix, not boxed cold breakfast cereals, which may also 
 
 ## Method
 
-1. Grease large bowl. Line rimmed baking sheet with parchment paper. In bowl of stand mixer, combine water, cereal, honey, and oil and let sit for 10 minutes.
-2. Add flour, salt, and yeast to cereal mixture. Fit stand mixer with dough hook and knead on low speed until dough is smooth and elastic, 4 to 6 minutes. Add 2 tablespoons (30 ml) pepitas and 2 tablespoons (30 ml) sunflower seeds to dough and knead for 1 minute longer. Turn out dough onto lightly floured counter and knead until seeds are evenly distributed, about 2 minutes.
-3. Transfer dough to greased bowl and cover with plastic wrap. Let dough rise at room temperature until almost doubled in size and fingertip depression in dough springs back slowly, 60 to 90 minutes.
-4. Gently press down on center of dough to deflate. Transfer dough to lightly floured counter and shape into tight round ball. Place dough on prepared sheet. Cover dough loosely with plastic and let rise at room temperature until almost doubled in size, 60 to 90 minutes.
-5. Adjust oven racks to upper-middle and lowest positions and heat oven to 425 degrees (220°C). Combine remaining 1 tablespoon (15 ml) pepitas, remaining 1 tablespoon (15 ml) sunflower seeds, sesame seeds, and poppy seeds in small bowl. Using sharp knife, make ¼-inch (1 cm)-deep cross, 5 inches (13 cm) long, on top of loaf. Brush loaf with egg and sprinkle seed mixture evenly over top.
-6. Place 8½ by 4½-inch (22x11 cm) loaf pan on lowest oven rack and fill with 1 cup (240 ml) boiling water. Place baking sheet with dough on upper-middle rack and reduce oven to 375 degrees (190°C). Bake until crust is dark brown and bread registers 200 degrees (95°C), 40 to 50 minutes. Transfer loaf to wire rack and let cool completely, about 2 hours. Serve.
+1. Grease a large bowl and line a rimmed baking sheet with parchment paper. In the bowl of a stand mixer, combine the water, cereal, honey, and oil, and let sit for 10 minutes.
+2. Add the flour, salt, and yeast to the cereal mixture. Fit the stand mixer with the dough hook and knead on low speed until the dough is smooth and elastic, 4 to 6 minutes.
+3. Add 2 tablespoons (30 ml) pepitas and 2 tablespoons (30 ml) sunflower seeds to the dough and knead for 1 minute longer. Turn the dough out onto a lightly floured counter and knead until the seeds are evenly distributed, about 2 minutes.
+4. Transfer the dough to the greased bowl and cover with plastic wrap. Let the dough rise at room temperature until almost doubled in size and a fingertip depression in the dough springs back slowly, 60 to 90 minutes.
+5. Gently press down on the center of the dough to deflate it. Transfer the dough to a lightly floured counter and shape into a tight round ball.
+6. Place the dough on the prepared sheet. Cover loosely with plastic and let rise at room temperature until almost doubled in size, 60 to 90 minutes.
+7. Adjust the oven racks to the upper-middle and lowest positions and heat the oven to 425 degrees (220°C).
+8. Combine the remaining 1 tablespoon (15 ml) pepitas, remaining 1 tablespoon (15 ml) sunflower seeds, sesame seeds, and poppy seeds in a small bowl.
+9. Using a sharp knife, make a ¼-inch (1 cm)-deep cross, 5 inches (13 cm) long, on top of the loaf. Brush the loaf with egg and sprinkle the seed mixture evenly over the top.
+10. Place an 8½ by 4½-inch (22x11 cm) loaf pan on the lowest oven rack and fill with 1 cup (240 ml) boiling water. Place the baking sheet with the dough on the upper-middle rack and reduce the oven to 375 degrees (190°C).
+11. Bake until the crust is dark brown and the bread registers 200 degrees (95°C), 40 to 50 minutes.
+12. Transfer the loaf to a wire rack and let cool completely, about 2 hours. Serve.
 
 ![IMG_4363](images/dakota-bread-01.jpg)
 

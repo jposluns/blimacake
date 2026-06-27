@@ -23,8 +23,10 @@ ingredients:
   - "2 tablespoons (30 ml) sesame seeds, toasted"
   - "2 tablespoons (30 ml) za'atar"
 steps:
-  - "In a food processor, combine the flour, yeast, and salt, then process until combined, about 5 seconds. Add the yogurt, honey, and 1/4 cup (60 ml) water. Process until the mixture forms a ball, about 30 seconds; the dough should be tacky to the touch and should stick slightly to the sides of the bowl. If it feels too dry, add more water, 1 tablespoon (15 ml) at a time, and process until incorporated. Continue to process until the dough is shiny and elastic, about 1 minute."
-  - "Transfer the dough to a lightly floured counter. Flour your hands and knead the dough a few times, until it forms a smooth ball. Divide the dough in half and form each half into a taut ball by rolling it against the counter in a circular motion under a cupped hand. Space the balls about 6 inches (15 cm) apart on a lightly floured counter, then cover with plastic wrap. Let rise until doubled in volume, 1 to 1 1/2 hours."
+  - "In a food processor, combine the flour, yeast, and salt, then process until combined, about 5 seconds."
+  - "Add the yogurt, honey, and 1/4 cup (60 ml) water. Process until the mixture forms a ball, about 30 seconds; the dough should be tacky to the touch and should stick slightly to the sides of the bowl. If it feels too dry, add more water, 1 tablespoon (15 ml) at a time, and process until incorporated. Continue to process until the dough is shiny and elastic, about 1 minute."
+  - "Transfer the dough to a lightly floured counter. Flour your hands and knead the dough a few times, until it forms a smooth ball."
+  - "Divide the dough in half and form each half into a taut ball by rolling it against the counter in a circular motion under a cupped hand. Space the balls about 6 inches (15 cm) apart on a lightly floured counter, then cover with plastic wrap. Let rise until doubled in volume, 1 to 1 1/2 hours."
   - "Heat the oven to 500°F (260°C) with a baking steel or stone on the upper-middle rack. Working one at a time, gently stretch each ball on a lightly floured counter to an oval approximately 6 inches (15 cm) wide and 12 inches (30 cm) long. The dough is now ready to top and bake."
   - "In a small bowl, stir together the oil, sesame seeds, and za'atar."
   - "Transfer one portion of the shaped dough to the peel and, if needed, reshape into a 6-by-12-inch (30 cm) oval. Spoon half of the oil mixture evenly over the entire surface of the dough. Slide the dough onto the baking steel and bake until the edges are golden brown, 7 to 9 minutes."
@@ -71,11 +73,13 @@ This versatile dough is a breeze to make in a food processor and can be used for
 
 ## Directions
 
-1. In a food processor, combine the flour, yeast, and salt, then process until combined, about 5 seconds. Add the yogurt, honey, and 1/4 cup (60 ml) water. Process until the mixture forms a ball, about 30 seconds; the dough should be tacky to the touch and should stick slightly to the sides of the bowl. If it feels too dry, add more water, 1 tablespoon (15 ml) at a time, and process until incorporated. Continue to process until the dough is shiny and elastic, about 1 minute.
-2. Transfer the dough to a lightly floured counter. Flour your hands and knead the dough a few times, until it forms a smooth ball. Divide the dough in half and form each half into a taut ball by rolling it against the counter in a circular motion under a cupped hand. Space the balls about 6 inches (15 cm) apart on a lightly floured counter, then cover with plastic wrap. Let rise until doubled in volume, 1 to 1 1/2 hours.
-3. Heat the oven to 500°F (260°C) with a baking steel or stone on the upper-middle rack. Working one at a time, gently stretch each ball on a lightly floured counter to an oval approximately 6 inches (15 cm) wide and 12 inches (30 cm) long. The dough is now ready to top and bake.
-4. In a small bowl, stir together the oil, sesame seeds, and za'atar.
-5. Transfer one portion of the shaped dough to the peel and, if needed, reshape into a 6-by-12-inch (30 cm) oval. Spoon half of the oil mixture evenly over the entire surface of the dough. Slide the dough onto the baking steel and bake until the edges are golden brown, 7 to 9 minutes.
-6. Using the peel, transfer the baked flatbread to a wire rack. Let cool for about 10 minutes. Meanwhile, top and bake the second portion of dough in the same way. Serve warm.
+1. In a food processor, combine the flour, yeast, and salt, then process until combined, about 5 seconds.
+2. Add the yogurt, honey, and 1/4 cup (60 ml) water. Process until the mixture forms a ball, about 30 seconds; the dough should be tacky to the touch and should stick slightly to the sides of the bowl. If it feels too dry, add more water, 1 tablespoon (15 ml) at a time, and process until incorporated. Continue to process until the dough is shiny and elastic, about 1 minute.
+3. Transfer the dough to a lightly floured counter. Flour your hands and knead the dough a few times, until it forms a smooth ball.
+4. Divide the dough in half and form each half into a taut ball by rolling it against the counter in a circular motion under a cupped hand. Space the balls about 6 inches (15 cm) apart on a lightly floured counter, then cover with plastic wrap. Let rise until doubled in volume, 1 to 1 1/2 hours.
+5. Heat the oven to 500°F (260°C) with a baking steel or stone on the upper-middle rack. Working one at a time, gently stretch each ball on a lightly floured counter to an oval approximately 6 inches (15 cm) wide and 12 inches (30 cm) long. The dough is now ready to top and bake.
+6. In a small bowl, stir together the oil, sesame seeds, and za'atar.
+7. Transfer one portion of the shaped dough to the peel and, if needed, reshape into a 6-by-12-inch (30 cm) oval. Spoon half of the oil mixture evenly over the entire surface of the dough. Slide the dough onto the baking steel and bake until the edges are golden brown, 7 to 9 minutes.
+8. Using the peel, transfer the baked flatbread to a wire rack. Let cool for about 10 minutes. Meanwhile, top and bake the second portion of dough in the same way. Serve warm.
 
 ![Za'atar flatbread](images/zaatar-flatbreads-2-01.jpg)
