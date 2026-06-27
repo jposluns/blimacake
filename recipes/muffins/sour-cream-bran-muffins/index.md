@@ -24,7 +24,13 @@ ingredients:
   - "1/4 teaspoon (1 ml) salt"
   - "1 cup (240 ml) bran cereal"
 steps:
-  - "In a large bowl with an electric mixer cream together the butter and the brown sugar until the mixture is light and fluffy, beat in the egg, the sour cream, and the molasses, and stir in the raisins. In a bowl whisk together the flour, the baking soda, the salt, and the bran, add the mixture to the sour cream mixture, and stir the batter until it is just combined. (The batter will be lumpy.) Spoon the batter into 12 well-buttered 1/3-cup (80 ml) muffin tins and bake the muffins in the middle of a preheated 400°F (205°C). oven for 15 to 20 minutes, or until they are golden brown and springy to the touch. Turn the muffins out onto a rack and let them cool."
+  - "In a large bowl with an electric mixer, cream together the butter and the brown sugar until the mixture is light and fluffy."
+  - "Beat in the egg, the sour cream, and the molasses, then stir in the raisins."
+  - "In a separate bowl, whisk together the flour, the baking soda, the salt, and the bran."
+  - "Add the flour mixture to the sour cream mixture and stir the batter until it is just combined. (The batter will be lumpy.)"
+  - "Spoon the batter into 12 well-buttered 1/3-cup (80 ml) muffin tins."
+  - "Bake the muffins in the middle of a preheated 400°F (205°C) oven for 15 to 20 minutes, or until they are golden brown and springy to the touch."
+  - "Turn the muffins out onto a rack and let them cool."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. No image in source."
 license: "CC-BY-4.0"
@@ -57,4 +63,10 @@ This is the Rolls-Royce of bran muffin recipes.
 
 ## Method
 
-1. In a large bowl with an electric mixer cream together the butter and the brown sugar until the mixture is light and fluffy, beat in the egg, the sour cream, and the molasses, and stir in the raisins. In a bowl whisk together the flour, the baking soda, the salt, and the bran, add the mixture to the sour cream mixture, and stir the batter until it is just combined. (The batter will be lumpy.) Spoon the batter into 12 well-buttered 1/3-cup (80 ml) muffin tins and bake the muffins in the middle of a preheated 400°F (205°C). oven for 15 to 20 minutes, or until they are golden brown and springy to the touch. Turn the muffins out onto a rack and let them cool.
+1. In a large bowl with an electric mixer, cream together the butter and the brown sugar until the mixture is light and fluffy.
+2. Beat in the egg, the sour cream, and the molasses, then stir in the raisins.
+3. In a separate bowl, whisk together the flour, the baking soda, the salt, and the bran.
+4. Add the flour mixture to the sour cream mixture and stir the batter until it is just combined. (The batter will be lumpy.)
+5. Spoon the batter into 12 well-buttered 1/3-cup (80 ml) muffin tins.
+6. Bake the muffins in the middle of a preheated 400°F (205°C) oven for 15 to 20 minutes, or until they are golden brown and springy to the touch.
+7. Turn the muffins out onto a rack and let them cool.

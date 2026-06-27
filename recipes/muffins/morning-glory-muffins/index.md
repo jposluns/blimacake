@@ -26,9 +26,15 @@ ingredients:
   - "3 eggs"
   - "1/2 teaspoon (2.5 ml) vanilla"
 steps:
-  - "Line eighteen 2-1/2-inch (1 cm) muffin cups with paper bake cups; set aside."
-  - "In a large bowl combine flour, baking soda, cinnamon, and salt; stir in brown sugar. Stir in apples, carrots, and raisins. In a medium bowl combine undrained pineapple, oil, eggs, and vanilla. Add pineapple mixture to flour mixture; stir just until moistened."
-  - "Spoon batter into prepared muffin cups. Bake in a 375 degree F (190°C) oven about 18 minutes or until a wooden toothpick inserted in centers comes out clean. Cool in muffin cups on wire rack for 5 minutes. Remove from muffin cups; serve warm. Makes 18 muffins"
+  - "Line eighteen 2-1/2-inch (1 cm) muffin cups with paper bake cups, then set them aside."
+  - "In a large bowl, combine the flour, baking soda, cinnamon, and salt, then stir in the brown sugar."
+  - "Stir in the apples, carrots, and raisins."
+  - "In a medium bowl, combine the undrained pineapple, oil, eggs, and vanilla."
+  - "Add the pineapple mixture to the flour mixture and stir just until moistened."
+  - "Spoon the batter into the prepared muffin cups."
+  - "Bake in a 375 degree F (190°C) oven about 18 minutes, or until a wooden toothpick inserted in the centers comes out clean."
+  - "Cool in the muffin cups on a wire rack for 5 minutes."
+  - "Remove from the muffin cups and serve warm. Makes 18 muffins."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. No image in source."
 license: "CC-BY-4.0"
@@ -65,6 +71,12 @@ Bake: 18 minutes
 
 ## Directions
 
-1. Line eighteen 2-1/2-inch (1 cm) muffin cups with paper bake cups; set aside.
-2. In a large bowl combine flour, baking soda, cinnamon, and salt; stir in brown sugar. Stir in apples, carrots, and raisins. In a medium bowl combine undrained pineapple, oil, eggs, and vanilla. Add pineapple mixture to flour mixture; stir just until moistened.
-3. Spoon batter into prepared muffin cups. Bake in a 375 degree F (190°C) oven about 18 minutes or until a wooden toothpick inserted in centers comes out clean. Cool in muffin cups on wire rack for 5 minutes. Remove from muffin cups; serve warm. Makes 18 muffins
+1. Line eighteen 2-1/2-inch (1 cm) muffin cups with paper bake cups, then set them aside.
+2. In a large bowl, combine the flour, baking soda, cinnamon, and salt, then stir in the brown sugar.
+3. Stir in the apples, carrots, and raisins.
+4. In a medium bowl, combine the undrained pineapple, oil, eggs, and vanilla.
+5. Add the pineapple mixture to the flour mixture and stir just until moistened.
+6. Spoon the batter into the prepared muffin cups.
+7. Bake in a 375 degree F (190°C) oven about 18 minutes, or until a wooden toothpick inserted in the centers comes out clean.
+8. Cool in the muffin cups on a wire rack for 5 minutes.
+9. Remove from the muffin cups and serve warm. Makes 18 muffins.

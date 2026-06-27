@@ -332,6 +332,11 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Muffins (4 recipes).** Rephrased/re-segmented the
+  methods of `apple-muffins-2`, `blueberry-muffins`, `morning-glory-muffins`, and
+  `sour-cream-bran-muffins` (run-on steps split into discrete steps); all
+  quantities/temps/times/sizes verbatim (value guard clean). Per curation rule 6.
+
 - **Instruction readability pass — Drinks (3 recipes).** Rephrased/re-segmented the
   methods of `ginger-lemonade`, `sour-cherry-vodka-vishnyovka`, and
   `this-is-what-sunshine-tastes-like` for grammar and clear step separation; all
