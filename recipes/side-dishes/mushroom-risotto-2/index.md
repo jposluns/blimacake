@@ -26,8 +26,12 @@ ingredients:
   - "1/2 cup (120 ml) grated Parmesan cheese"
   - "Additional grated Parmesan cheese"
 steps:
-  - "Bring broth to simmer in heavy medium saucepan. Add porcini and simmer until just tender, about 2 minutes. Using slotted spoon, transfer mushrooms to plate. Cool mushrooms and chop finely. Cover broth and keep warm over very low heat."
-  - "Add oil in heavy large saucepan over medium heat. Add onions; sauté until tender, about 10 minutes. Add mushrooms; sauté until tender, about 8 minutes. Add porcini, garlic and both herbs; sauté 4 minutes. Add rice; stir 2 minutes. Add wine; cook until liquid is absorbed, stirring often, about 3 minutes. Add 1 cup (240 ml) hot broth; simmer until liquid is absorbed, stirring often, about 8 minutes. Continue to cook until rice is just tender and mixture is creamy, adding more broth by cupfuls and stirring often, about 30 minutes. Mix in 1/2 cup (120 ml) cheese. Season with salt and pepper. Serve, passing additional cheese separately."
+  - "Bring the broth to a simmer in a heavy medium saucepan. Add the porcini and simmer until just tender, about 2 minutes."
+  - "Using a slotted spoon, transfer the mushrooms to a plate. Cool the mushrooms and chop finely. Cover the broth and keep warm over very low heat."
+  - "Heat the oil in a heavy large saucepan over medium heat. Add the onions and sauté until tender, about 10 minutes. Add the mushrooms and sauté until tender, about 8 minutes."
+  - "Add the porcini, garlic, and both herbs and sauté for 4 minutes. Add the rice and stir for 2 minutes. Add the wine and cook until the liquid is absorbed, stirring often, about 3 minutes."
+  - "Add 1 cup (240 ml) hot broth and simmer until the liquid is absorbed, stirring often, about 8 minutes. Continue to cook until the rice is just tender and the mixture is creamy, adding more broth by cupfuls and stirring often, about 30 minutes."
+  - "Mix in 1/2 cup (120 ml) cheese. Season with salt and pepper. Serve, passing additional cheese separately."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -60,7 +64,11 @@ verification:
 
 ## Method
 
-1. Bring broth to simmer in heavy medium saucepan. Add porcini and simmer until just tender, about 2 minutes. Using slotted spoon, transfer mushrooms to plate. Cool mushrooms and chop finely. Cover broth and keep warm over very low heat.
-2. Add oil in heavy large saucepan over medium heat. Add onions; sauté until tender, about 10 minutes. Add mushrooms; sauté until tender, about 8 minutes. Add porcini, garlic and both herbs; sauté 4 minutes. Add rice; stir 2 minutes. Add wine; cook until liquid is absorbed, stirring often, about 3 minutes. Add 1 cup (240 ml) hot broth; simmer until liquid is absorbed, stirring often, about 8 minutes. Continue to cook until rice is just tender and mixture is creamy, adding more broth by cupfuls and stirring often, about 30 minutes. Mix in 1/2 cup (120 ml) cheese. Season with salt and pepper. Serve, passing additional cheese separately.
+1. Bring the broth to a simmer in a heavy medium saucepan. Add the porcini and simmer until just tender, about 2 minutes.
+2. Using a slotted spoon, transfer the mushrooms to a plate. Cool the mushrooms and chop finely. Cover the broth and keep warm over very low heat.
+3. Heat the oil in a heavy large saucepan over medium heat. Add the onions and sauté until tender, about 10 minutes. Add the mushrooms and sauté until tender, about 8 minutes.
+4. Add the porcini, garlic, and both herbs and sauté for 4 minutes. Add the rice and stir for 2 minutes. Add the wine and cook until the liquid is absorbed, stirring often, about 3 minutes.
+5. Add 1 cup (240 ml) hot broth and simmer until the liquid is absorbed, stirring often, about 8 minutes. Continue to cook until the rice is just tender and the mixture is creamy, adding more broth by cupfuls and stirring often, about 30 minutes.
+6. Mix in 1/2 cup (120 ml) cheese. Season with salt and pepper. Serve, passing additional cheese separately.
 
 *Porcini are available at Italian markets and many supermarkets

@@ -23,11 +23,12 @@ ingredients:
   - "½ cup (120 ml) frozen petite peas (optional)"
   - "2 tablespoons (30 ml) chopped fresh parsley"
 steps:
-  - "In a 5- to 6-quart (5.68 L) pan over medium heat, melt 4 tablespoons (60 ml) butter. Break or crush the vermicelli into 1-inch (3 cm) lengths. Add the pasta and rice to the butter and stir often until golden, about 5-8 minutes, being careful not to burn the vermicelli."
-  - "Add the broth, salt and pepper. Bring to a full boil over high heat, then cover, reduce heat to low, and simmer until rice is tender to bite, about 20 minutes."
-  - "Meanwhile, in a sauté pan over medium heat, melt remaining 1 or 2 tablespoons (30 ml) butter. Add the almonds and stir often until golden, about 5 minutes. Add the raisins and stir until they puff, about 2 minutes. Remove from heat."
-  - "Stir peas if using and parsley into rice. Cover and simmer until peas are hot, about 3-4 minutes."
-  - "Pour pilaf into a serving bowl or on a platter and sprinkle with the raisin and nut mixture over the top. (Diced dried dates, figs, apricots or chopped walnuts may also be used in this topping.)"
+  - "In a 5- to 6-quart (5.68 L) pan over medium heat, melt 4 tablespoons (60 ml) butter. Break or crush the vermicelli into 1-inch (3 cm) lengths."
+  - "Add the pasta and rice to the butter and stir often until golden, about 5-8 minutes, being careful not to burn the vermicelli."
+  - "Add the broth, salt, and pepper. Bring to a full boil over high heat, then cover, reduce the heat to low, and simmer until the rice is tender to the bite, about 20 minutes."
+  - "Meanwhile, in a sauté pan over medium heat, melt the remaining 1 or 2 tablespoons (30 ml) butter. Add the almonds and stir often until golden, about 5 minutes. Add the raisins and stir until they puff, about 2 minutes. Remove from the heat."
+  - "Stir the peas, if using, and the parsley into the rice. Cover and simmer until the peas are hot, about 3-4 minutes."
+  - "Pour the pilaf into a serving bowl or onto a platter and sprinkle the raisin and nut mixture over the top. (Diced dried dates, figs, apricots, or chopped walnuts may also be used in this topping.)"
 images:
   - file: "images/rice-pilaf-with-raisins-and-almonds-01.jpg"
     alt: "IMG_5233"
@@ -65,8 +66,9 @@ verification:
 
 ## Method
 
-1. In a 5- to 6-quart (5.68 L) pan over medium heat, melt 4 tablespoons (60 ml) butter. Break or crush the vermicelli into 1-inch (3 cm) lengths. Add the pasta and rice to the butter and stir often until golden, about 5-8 minutes, being careful not to burn the vermicelli.
-2. Add the broth, salt and pepper. Bring to a full boil over high heat, then cover, reduce heat to low, and simmer until rice is tender to bite, about 20 minutes.
-3. Meanwhile, in a sauté pan over medium heat, melt remaining 1 or 2 tablespoons (30 ml) butter. Add the almonds and stir often until golden, about 5 minutes. Add the raisins and stir until they puff, about 2 minutes. Remove from heat.
-4. Stir peas if using and parsley into rice. Cover and simmer until peas are hot, about 3-4 minutes.
-5. Pour pilaf into a serving bowl or on a platter and sprinkle with the raisin and nut mixture over the top. (Diced dried dates, figs, apricots or chopped walnuts may also be used in this topping.)
+1. In a 5- to 6-quart (5.68 L) pan over medium heat, melt 4 tablespoons (60 ml) butter. Break or crush the vermicelli into 1-inch (3 cm) lengths.
+2. Add the pasta and rice to the butter and stir often until golden, about 5-8 minutes, being careful not to burn the vermicelli.
+3. Add the broth, salt, and pepper. Bring to a full boil over high heat, then cover, reduce the heat to low, and simmer until the rice is tender to the bite, about 20 minutes.
+4. Meanwhile, in a sauté pan over medium heat, melt the remaining 1 or 2 tablespoons (30 ml) butter. Add the almonds and stir often until golden, about 5 minutes. Add the raisins and stir until they puff, about 2 minutes. Remove from the heat.
+5. Stir the peas, if using, and the parsley into the rice. Cover and simmer until the peas are hot, about 3-4 minutes.
+6. Pour the pilaf into a serving bowl or onto a platter and sprinkle the raisin and nut mixture over the top. (Diced dried dates, figs, apricots, or chopped walnuts may also be used in this topping.)

@@ -27,9 +27,11 @@ ingredients:
   - "1 cup (240 ml) canned tomato sauce"
   - "1 cup (240 ml) low-sodium chicken broth"
 steps:
-  - "In a very large skillet, cook the spinach over high heat just until wilted, about 1 minute. Drain and press out all of the water. Coarsely chop the spinach. Rinse out and dry the pan."
-  - "In a large bowl, knead the chopped bread with the milk, egg and cheese to form a paste. Knead in the pine nuts, onion, sausage and spinach and season lightly with salt and pepper. Using lightly moistened hands, divide the mixture among the pepper halves and lightly pack it in."
-  - "In the skillet, heat the olive oil until shimmering. Add the stuffed peppers, filling side down, and cook over high heat until well-browned, about 4 minutes. Turn the peppers and cook until the skins are browned and blistered, about 4 minutes longer. Add the tomato sauce and chicken broth, cover and simmer until the sausage filling is cooked through and the peppers are tender, 5 to 6 minutes. Transfer to plates and serve right away."
+  - "In a very large skillet, cook the spinach over high heat just until wilted, about 1 minute. Drain and press out all of the water, then coarsely chop the spinach. Rinse out and dry the pan."
+  - "In a large bowl, knead the chopped bread with the milk, egg, and cheese to form a paste. Knead in the pine nuts, onion, sausage, and spinach and season lightly with salt and pepper."
+  - "Using lightly moistened hands, divide the mixture among the pepper halves and lightly pack it in."
+  - "In the skillet, heat the olive oil until shimmering. Add the stuffed peppers, filling side down, and cook over high heat until well-browned, about 4 minutes. Turn the peppers and cook until the skins are browned and blistered, about 4 minutes longer."
+  - "Add the tomato sauce and chicken broth, cover, and simmer until the sausage filling is cooked through and the peppers are tender, 5 to 6 minutes. Transfer to plates and serve right away."
 images:
   - file: "images/spinach-and-sausage-stuffed-peppers-01.jpg"
     alt: "sausage and cherry squares 001"
@@ -71,9 +73,11 @@ verification:
 
 ## Method
 
-1. In a very large skillet, cook the spinach over high heat just until wilted, about 1 minute. Drain and press out all of the water. Coarsely chop the spinach. Rinse out and dry the pan.
-2. In a large bowl, knead the chopped bread with the milk, egg and cheese to form a paste. Knead in the pine nuts, onion, sausage and spinach and season lightly with salt and pepper. Using lightly moistened hands, divide the mixture among the pepper halves and lightly pack it in.
-3. In the skillet, heat the olive oil until shimmering. Add the stuffed peppers, filling side down, and cook over high heat until well-browned, about 4 minutes. Turn the peppers and cook until the skins are browned and blistered, about 4 minutes longer. Add the tomato sauce and chicken broth, cover and simmer until the sausage filling is cooked through and the peppers are tender, 5 to 6 minutes. Transfer to plates and serve right away.
+1. In a very large skillet, cook the spinach over high heat just until wilted, about 1 minute. Drain and press out all of the water, then coarsely chop the spinach. Rinse out and dry the pan.
+2. In a large bowl, knead the chopped bread with the milk, egg, and cheese to form a paste. Knead in the pine nuts, onion, sausage, and spinach and season lightly with salt and pepper.
+3. Using lightly moistened hands, divide the mixture among the pepper halves and lightly pack it in.
+4. In the skillet, heat the olive oil until shimmering. Add the stuffed peppers, filling side down, and cook over high heat until well-browned, about 4 minutes. Turn the peppers and cook until the skins are browned and blistered, about 4 minutes longer.
+5. Add the tomato sauce and chicken broth, cover, and simmer until the sausage filling is cooked through and the peppers are tender, 5 to 6 minutes. Transfer to plates and serve right away.
 
 MAKE AHEAD
 

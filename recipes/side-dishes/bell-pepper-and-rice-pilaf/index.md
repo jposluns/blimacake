@@ -22,7 +22,10 @@ ingredients:
   - "1/2 cup (120 ml) chopped fresh cilantro"
   - "1 cup (240 ml) toasted pecans."
 steps:
-  - "Melt butter in heavy large pot over medium heat. Add onion and bell peppers and sauté until tender, about 12 minutes. Add rice, stir 1 minute. Add broth and bring to boil, stirring occasionally. Cover pot. Reduce heat to medium-low and simmer until rice si tender and broth is absorbed, about 25 minutes. Season pilaf to taste with salt and pepper. Sprinkle with cilantro and pecans serve."
+  - "Melt the butter in a heavy large pot over medium heat. Add the onion and bell peppers and sauté until tender, about 12 minutes."
+  - "Add the rice and stir for 1 minute. Add the broth and bring to a boil, stirring occasionally."
+  - "Cover the pot, reduce the heat to medium-low, and simmer until the rice is tender and the broth is absorbed, about 25 minutes."
+  - "Season the pilaf to taste with salt and pepper. Sprinkle with the cilantro and pecans, then serve."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -51,4 +54,7 @@ verification:
 
 ## Method
 
-1. Melt butter in heavy large pot over medium heat. Add onion and bell peppers and sauté until tender, about 12 minutes. Add rice, stir 1 minute. Add broth and bring to boil, stirring occasionally. Cover pot. Reduce heat to medium-low and simmer until rice si tender and broth is absorbed, about 25 minutes. Season pilaf to taste with salt and pepper. Sprinkle with cilantro and pecans serve.
+1. Melt the butter in a heavy large pot over medium heat. Add the onion and bell peppers and sauté until tender, about 12 minutes.
+2. Add the rice and stir for 1 minute. Add the broth and bring to a boil, stirring occasionally.
+3. Cover the pot, reduce the heat to medium-low, and simmer until the rice is tender and the broth is absorbed, about 25 minutes.
+4. Season the pilaf to taste with salt and pepper. Sprinkle with the cilantro and pecans, then serve.

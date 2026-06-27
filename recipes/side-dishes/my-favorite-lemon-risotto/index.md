@@ -24,7 +24,12 @@ ingredients:
   - "2 tablespoons (30 ml) fresh lemon juice"
   - "4 teaspoons (20 ml) grated lemon peel"
 steps:
-  - "Bring broth to simmer in large saucepan over medium heat. Reduce heat to low; cover to keep warm. Melt 1 1/2 tablespoons (20 ml) butter with oil in heavy large saucepan over medium heat. Add shallots and sauté until tender, about 6 minutes. Add rice; stir 1 minute. Add wine and stir until evaporated, about 30 seconds. Add 1 1/2 cups (360 ml) hot broth; simmer until absorbed, stirring frequently. Add remaining broth 1/2 cup (120 ml) at a time, allowing broth to be absorbed before adding more and stirring frequently until rice is creamy and tender, about 35 minutes. Stir in cheese and remaining 2 tablespoons (30 ml) butter. Stir in parsley, lemon juice, and lemon peel. Season risotto with salt and pepper. Transfer to bowl and serve"
+  - "Bring the broth to a simmer in a large saucepan over medium heat. Reduce the heat to low and cover to keep warm."
+  - "Melt 1 1/2 tablespoons (20 ml) butter with the oil in a heavy large saucepan over medium heat. Add the shallots and sauté until tender, about 6 minutes."
+  - "Add the rice and stir for 1 minute. Add the wine and stir until evaporated, about 30 seconds."
+  - "Add 1 1/2 cups (360 ml) hot broth and simmer until absorbed, stirring frequently. Add the remaining broth 1/2 cup (120 ml) at a time, allowing the broth to be absorbed before adding more and stirring frequently, until the rice is creamy and tender, about 35 minutes."
+  - "Stir in the cheese and the remaining 2 tablespoons (30 ml) butter. Stir in the parsley, lemon juice, and lemon peel."
+  - "Season the risotto with salt and pepper. Transfer to a bowl and serve."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -57,4 +62,9 @@ Lemon juice and peel offer a double punch of flavor in this delicious dish. Serv
 
 ## Method
 
-1. Bring broth to simmer in large saucepan over medium heat. Reduce heat to low; cover to keep warm. Melt 1 1/2 tablespoons (20 ml) butter with oil in heavy large saucepan over medium heat. Add shallots and sauté until tender, about 6 minutes. Add rice; stir 1 minute. Add wine and stir until evaporated, about 30 seconds. Add 1 1/2 cups (360 ml) hot broth; simmer until absorbed, stirring frequently. Add remaining broth 1/2 cup (120 ml) at a time, allowing broth to be absorbed before adding more and stirring frequently until rice is creamy and tender, about 35 minutes. Stir in cheese and remaining 2 tablespoons (30 ml) butter. Stir in parsley, lemon juice, and lemon peel. Season risotto with salt and pepper. Transfer to bowl and serve
+1. Bring the broth to a simmer in a large saucepan over medium heat. Reduce the heat to low and cover to keep warm.
+2. Melt 1 1/2 tablespoons (20 ml) butter with the oil in a heavy large saucepan over medium heat. Add the shallots and sauté until tender, about 6 minutes.
+3. Add the rice and stir for 1 minute. Add the wine and stir until evaporated, about 30 seconds.
+4. Add 1 1/2 cups (360 ml) hot broth and simmer until absorbed, stirring frequently. Add the remaining broth 1/2 cup (120 ml) at a time, allowing the broth to be absorbed before adding more and stirring frequently, until the rice is creamy and tender, about 35 minutes.
+5. Stir in the cheese and the remaining 2 tablespoons (30 ml) butter. Stir in the parsley, lemon juice, and lemon peel.
+6. Season the risotto with salt and pepper. Transfer to a bowl and serve.

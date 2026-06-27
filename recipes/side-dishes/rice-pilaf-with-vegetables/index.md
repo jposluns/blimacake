@@ -28,8 +28,10 @@ ingredients:
   - "1/4 cup (60 ml) chopped fresh parsley"
   - "1/4 cup (60 ml) slivered almonds, toasted"
 steps:
-  - "Heat oil and butter in a deep 12-inch (30 cm) heavy skillet over moderately high heat until foam subsides, then sauté orzo, stirring constantly, until golden brown, about 1 minute. Add onion, carrots, celery, garlic, salt, and pepper and sauté, stirring occasionally, until onion is lightly browned, about 5 minutes. Add rice and sauté, stirring, until coated with oil and butter."
-  - "Add broth and bring to a boil. Reduce heat to low and cook, covered, until liquid is absorbed,  15- 20 minutes. Remove from heat and quickly stir in frozen peas, then let stand, covered, 5 minutes.  Stir in parsley and serve sprinkled with almonds."
+  - "Heat the oil and butter in a deep 12-inch (30 cm) heavy skillet over moderately high heat until the foam subsides, then sauté the orzo, stirring constantly, until golden brown, about 1 minute."
+  - "Add the onion, carrots, celery, garlic, salt, and pepper and sauté, stirring occasionally, until the onion is lightly browned, about 5 minutes. Add the rice and sauté, stirring, until coated with the oil and butter."
+  - "Add the broth and bring to a boil. Reduce the heat to low and cook, covered, until the liquid is absorbed, 15-20 minutes."
+  - "Remove from the heat and quickly stir in the frozen peas, then let stand, covered, for 5 minutes. Stir in the parsley and serve sprinkled with the almonds."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -64,5 +66,7 @@ verification:
 
 ## Method
 
-1. Heat oil and butter in a deep 12-inch (30 cm) heavy skillet over moderately high heat until foam subsides, then sauté orzo, stirring constantly, until golden brown, about 1 minute. Add onion, carrots, celery, garlic, salt, and pepper and sauté, stirring occasionally, until onion is lightly browned, about 5 minutes. Add rice and sauté, stirring, until coated with oil and butter.
-2. Add broth and bring to a boil. Reduce heat to low and cook, covered, until liquid is absorbed,  15- 20 minutes. Remove from heat and quickly stir in frozen peas, then let stand, covered, 5 minutes.  Stir in parsley and serve sprinkled with almonds.
+1. Heat the oil and butter in a deep 12-inch (30 cm) heavy skillet over moderately high heat until the foam subsides, then sauté the orzo, stirring constantly, until golden brown, about 1 minute.
+2. Add the onion, carrots, celery, garlic, salt, and pepper and sauté, stirring occasionally, until the onion is lightly browned, about 5 minutes. Add the rice and sauté, stirring, until coated with the oil and butter.
+3. Add the broth and bring to a boil. Reduce the heat to low and cook, covered, until the liquid is absorbed, 15-20 minutes.
+4. Remove from the heat and quickly stir in the frozen peas, then let stand, covered, for 5 minutes. Stir in the parsley and serve sprinkled with the almonds.
