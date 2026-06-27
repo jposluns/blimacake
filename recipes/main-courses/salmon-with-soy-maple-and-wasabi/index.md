@@ -13,7 +13,7 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1/2 cup (Japanese sweet rice wine)"
+  - "1/2 cup (120 ml) mirin (Japanese sweet rice wine)"
   - "2 tablespoons (30 ml) soy sauce"
   - "1/4 cup (60 ml) rice vinegar (not seasoned)"
   - "1 tablespoon (15 ml) finely grated peeled fresh ginger"
@@ -31,7 +31,7 @@ steps:
   - "Broil fish, skin sides down, on oiled rack of a broiler pan 5 to 7 inches (18 cm) from heat until fish is just cooked through, about 6 minutes."
   - "Serve salmon drizzled with sauces"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as \"For salmon\" and \"For sauces\". One ingredient line reads \"1/2 cup (Japanese sweet rice wine)\" — the word \"mirin\" is missing from the source (the method does call for mirin); preserved verbatim.."
+notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as \"For salmon\" and \"For sauces\". CURATION (ADR 0002): one source line read \"1/2 cup (Japanese sweet rice wine)\" with the ingredient name 'mirin' dropped (the method already names mirin). The name was restored from a matching published version (Epicurious/Gourmet, via Love & Olive Oil: '1/2 cup mirin (Japanese sweet rice wine)'), found via an AI web search and used only to fill the gap. See the in-page Source reference."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -51,7 +51,7 @@ verification:
 
 ## Ingredients
 
-- 1/2 cup (Japanese sweet rice wine)
+- 1/2 cup (120 ml) mirin (Japanese sweet rice wine)
 - 2 tablespoons (30 ml) soy sauce
 - 1/4 cup (60 ml) rice vinegar (not seasoned)
 - 1 tablespoon (15 ml) finely grated peeled fresh ginger
@@ -72,3 +72,8 @@ verification:
 6. Serve salmon drizzled with sauces
 
 excellent!!
+
+<!-- source-reference -->
+## Source reference
+
+*Curation note (AI-assisted gap fix): this recipe is archived from blimacake.com and kept as its own version. The source post left one marinade line as “1/2 cup (Japanese sweet rice wine)” with the ingredient name dropped; the method still calls for “mirin.” During curation an AI web search located a matching published version — [Salmon with Soy-Honey Glaze and Wasabi (from Epicurious/Gourmet), via Love & Olive Oil](https://www.loveandoliveoil.com/2007/10/salmon-with-soy-honey-glaze-and-wasabi.html), whose line reads “1/2 cup mirin (Japanese sweet rice wine)” — and that was used only to restore the missing ingredient name. Nothing else was changed.*

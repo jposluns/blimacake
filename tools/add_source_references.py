@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Append an in-page "Source reference" footer to recipes whose gaps/defects were
+resolved with the help of an AI web search (curation phase, ADR 0002).
+
+Why this exists
+---------------
+Some imported recipes had a genuine gap or error in the WXR source — a missing
+ingredient name, a missing unit, a garbled or truncated line. When such a gap is
+filled using an *external* recipe found by an AI web search (as opposed to
+recipe-internal evidence), the owner's curation rule is to disclose it ON THE PAGE,
+honestly and without overclaiming:
+
+  * the blimacake recipe is its own version, archived from blimacake.com;
+  * a like-for-like published recipe, located by an AI web search, was used ONLY to
+    correct a specific error or fill a specific gap;
+  * we never imply the blimacake version is a copy of that source.
+
+Each footer is an explicit allowlist entry, appended after a stable HTML-comment
+marker so the tool is idempotent (a second run is a no-op) and auditable. The footer
+text is authored per-recipe (the gap and the source differ), but the FORMAT is fixed.
+
+  python3 tools/add_source_references.py            # apply
+  python3 tools/add_source_references.py --check     # report only
+"""
+import sys
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+
+MARKER = "<!-- source-reference -->"
+
+# (relative path, footer paragraph in Markdown). The paragraph is the disclosure
+# text; keep it honest and specific (what was missing, what was consulted, that it
+# was used only to fill the gap). Links are inline Markdown.
+REFERENCES = [
+    ("recipes/main-courses/puttanesca-pasta/index.md",
+     "*Curation note (AI-assisted gap fix): this recipe is archived from "
+     "blimacake.com and kept as its own version. The source post left one ingredient "
+     "line as a bare quantity (“2 teaspoons”) with the name dropped; the method "
+     "still calls for “the dried oregano.” During curation an AI web search located a "
+     "closely matching published recipe — "
+     "[The Mediterranean Dish: Pasta Puttanesca](https://www.themediterraneandish.com/pasta-puttanesca/), "
+     "which lists “2 teaspoons dried oregano” — and that was used only to restore the "
+     "missing ingredient name. Nothing else was changed.*"),
+    ("recipes/main-courses/salmon-with-soy-maple-and-wasabi/index.md",
+     "*Curation note (AI-assisted gap fix): this recipe is archived from "
+     "blimacake.com and kept as its own version. The source post left one marinade "
+     "line as “1/2 cup (Japanese sweet rice wine)” with the ingredient name dropped; "
+     "the method still calls for “mirin.” During curation an AI web search located a "
+     "matching published version — "
+     "[Salmon with Soy-Honey Glaze and Wasabi (from Epicurious/Gourmet), via Love & Olive Oil](https://www.loveandoliveoil.com/2007/10/salmon-with-soy-honey-glaze-and-wasabi.html), "
+     "whose line reads “1/2 cup mirin (Japanese sweet rice wine)” — and that was used "
+     "only to restore the missing ingredient name. Nothing else was changed.*"),
+    ("recipes/cookies-bars/rodelle-gooey-fudge-brownies/index.md",
+     "*Curation note (AI-assisted gap fix): this recipe is archived from "
+     "blimacake.com and kept as its own version. The source post left two ingredient "
+     "lines as bare quantities with the names dropped (“1/2 tbsp” and "
+     "“3/4 cup + 1 tbsp”); the method references “Vanilla Extract” and sifting "
+     "“dry ingredients.” During curation an AI web search located the recipe’s "
+     "published original — Rodelle Kitchen’s “Rodelle Gooey Fudge Brownies” "
+     "(rodellekitchen.com), which lists “1/2 TBSP vanilla extract” and "
+     "“3/4 cup + 1 TBSP cocoa powder” — and that was used only to restore the two "
+     "missing ingredient names. Nothing else was changed.*"),
+]
+
+
+def main():
+    check = "--check" in sys.argv
+    n = 0
+    for rel, para in REFERENCES:
+        p = REPO / rel
+        text = p.read_text()
+        if MARKER in text:
+            continue  # already has a source-reference footer — idempotent skip
+        n += 1
+        print(f"{'would add' if check else 'added'} source reference -> {rel}")
+        if not check:
+            footer = f"\n{MARKER}\n## Source reference\n\n{para}\n"
+            # ensure exactly one trailing newline before we append
+            p.write_text(text.rstrip("\n") + "\n" + footer)
+    print(f"\n{'would add' if check else 'added'} {n} source reference(s) "
+          f"({len(REFERENCES) - n} already present).")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

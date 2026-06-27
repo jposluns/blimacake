@@ -348,6 +348,20 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **Restored three recipes' dropped ingredient names from published originals
+  (curation phase).** Three imported recipes had an ingredient line whose name was
+  missing in the WXR source — `puttanesca-pasta` (`2 teaspoons` → `2 teaspoons dried
+  oregano`), `salmon-with-soy-maple-and-wasabi` (`1/2 cup (Japanese sweet rice wine)`
+  → `1/2 cup mirin …`), and `rodelle-gooey-fudge-brownies` (`1/2 tbsp` → vanilla
+  extract; `3/4 cup + 1 tbsp` → cocoa powder). Each name was confirmed against a
+  closely matching published recipe located by AI web search (The Mediterranean Dish;
+  Epicurious/Gourmet via Love & Olive Oil; Rodelle Kitchen) and used only to fill the
+  gap — the archived recipes remain their own versions. Each carries an in-page
+  **Source reference** disclosing the AI-assisted fill (new idempotent tool
+  `tools/add_source_references.py`); fills applied by `tools/fix_measurement_defects.py`
+  (extended with an exact-line match mode so a fill never lands on a longer line
+  sharing the same prefix). `review-todo.md` and `hallucination-metrics.md` updated.
+
 - **Filled the last missing units by owner-approved inference (curation phase).**
   The three missing-unit ingredients with no confirmable original and no
   recipe-internal anchor were filled with the conventional unit at the owner's

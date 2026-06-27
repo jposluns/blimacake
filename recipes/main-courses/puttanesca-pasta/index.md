@@ -20,7 +20,7 @@ ingredients:
   - "1 28- ounce (790 g) can whole peeled tomatoes"
   - "½ cup (120 ml) Pitted kalamata olives sliced"
   - "3 tablespoons (45 ml) capers"
-  - "2 teaspoons (10 ml)"
+  - "2 teaspoons (10 ml) dried oregano"
   - "Kosher salt"
   - "½ cup (120 ml) chopped parsley"
 steps:
@@ -35,7 +35,7 @@ images:
     alt: "Puttanesca Pasta"
     caption: ""
     source_url: "https://blimacake.com/wp-content/uploads/2025/08/pasta-puttanesca-lead-67c0885beeb88.avif"
-notes: "Imported from the WXR export and quote-verified against source. Image is a WordPress upload (descriptive alt supplied for accessibility; source had none). Ingredient groupings: source labels the ingredient group \"For the sauce\". Source defect (flagged, not corrected): one ingredient line reads \"▢2 teaspoons\" with no ingredient name (the method calls for \"the dried oregano\", so this is likely dried oregano); the checkbox glyph was removed and the line preserved otherwise verbatim."
+notes: "Imported from the WXR export and quote-verified against source. Image is a WordPress upload (descriptive alt supplied for accessibility; source had none). Ingredient groupings: source labels the ingredient group \"For the sauce\". CURATION (ADR 0002): one source line read \"▢2 teaspoons\" with the ingredient name dropped (the checkbox glyph was removed on import). The name was restored to 'dried oregano' from a closely matching published recipe (The Mediterranean Dish, Pasta Puttanesca: '2 teaspoons dried oregano'), found via an AI web search and used only to fill the gap; the method already names 'the dried oregano'. See the in-page Source reference."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -60,7 +60,7 @@ verification:
 - 1 28- ounce (790 g) can whole peeled tomatoes
 - ½ cup (120 ml) Pitted kalamata olives sliced
 - 3 tablespoons (45 ml) capers
-- 2 teaspoons (10 ml)
+- 2 teaspoons (10 ml) dried oregano
 - Kosher salt
 - ½ cup (120 ml) chopped parsley
 
@@ -72,3 +72,8 @@ verification:
 4. While the sauce is cooking, cook the pasta in boiling salted water to al dente, according to package instructions
 5. When the pasta is ready, transfer it to the pan with the sauce and toss well. If you need to, add a little of the pasta cooking water. Taste and adjust the salt, if needed.
 6. Garnish with the remaining olives and capers and fresh parsley. Serve!
+
+<!-- source-reference -->
+## Source reference
+
+*Curation note (AI-assisted gap fix): this recipe is archived from blimacake.com and kept as its own version. The source post left one ingredient line as a bare quantity (“2 teaspoons”) with the name dropped; the method still calls for “the dried oregano.” During curation an AI web search located a closely matching published recipe — [The Mediterranean Dish: Pasta Puttanesca](https://www.themediterraneandish.com/pasta-puttanesca/), which lists “2 teaspoons dried oregano” — and that was used only to restore the missing ingredient name. Nothing else was changed.*
