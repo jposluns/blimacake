@@ -24,7 +24,10 @@ ingredients:
   - "1 pound (450 g) dried split green peas"
   - "8 cups (1.92 L) chicken stock or water"
 steps:
-  - "In a 4-quart (3.78 L) stockpot on medium heat, saute the onions and garlic with the olive oil, oregano, salt, and pepper until the onions are translucent, 10 to 15 minutes. Add the carrots, potatoes, 1/2 pound (225 g) of split peas, and chicken stock. Bring to a boil, then simmer uncovered for 40 minutes. Skim off the foam while cooking. Add the remaining split peas and continue to simmer for another 40 minutes, or until all the peas are soft. Stir frequently to keep the solids from burning on the bottom. Taste for salt and pepper. Serve hot"
+  - "In a 4-quart (3.78 L) stockpot over medium heat, sauté the onions and garlic with the olive oil, oregano, salt, and pepper until the onions are translucent, 10 to 15 minutes."
+  - "Add the carrots, potatoes, 1/2 pound (225 g) of split peas, and chicken stock. Bring to a boil, then simmer uncovered for 40 minutes, skimming off the foam while cooking."
+  - "Add the remaining split peas and continue to simmer for another 40 minutes, or until all the peas are soft, stirring frequently to keep the solids from burning on the bottom."
+  - "Taste for salt and pepper. Serve hot."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -55,4 +58,7 @@ verification:
 
 ## Method
 
-1. In a 4-quart (3.78 L) stockpot on medium heat, saute the onions and garlic with the olive oil, oregano, salt, and pepper until the onions are translucent, 10 to 15 minutes. Add the carrots, potatoes, 1/2 pound (225 g) of split peas, and chicken stock. Bring to a boil, then simmer uncovered for 40 minutes. Skim off the foam while cooking. Add the remaining split peas and continue to simmer for another 40 minutes, or until all the peas are soft. Stir frequently to keep the solids from burning on the bottom. Taste for salt and pepper. Serve hot
+1. In a 4-quart (3.78 L) stockpot over medium heat, sauté the onions and garlic with the olive oil, oregano, salt, and pepper until the onions are translucent, 10 to 15 minutes.
+2. Add the carrots, potatoes, 1/2 pound (225 g) of split peas, and chicken stock. Bring to a boil, then simmer uncovered for 40 minutes, skimming off the foam while cooking.
+3. Add the remaining split peas and continue to simmer for another 40 minutes, or until all the peas are soft, stirring frequently to keep the solids from burning on the bottom.
+4. Taste for salt and pepper. Serve hot.

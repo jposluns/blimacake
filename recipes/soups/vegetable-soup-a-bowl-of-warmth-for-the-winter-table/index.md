@@ -25,10 +25,11 @@ ingredients:
   - "2 cups (480 ml) diced zucchini"
   - "Salt and pepper"
 steps:
-  - "Heat a medium, heavy-bottom pot over medium heat until hot. Add the oil, then add the carrots, onions, bell pepper, thyme and barley. Cook, stirring occasionally, until the vegetables are golden-brown, about 15 minutes, taking care that the barley does not burn."
+  - "Heat a medium, heavy-bottom pot over medium heat until hot. Add the oil, then add the carrots, onions, bell pepper, thyme, and barley. Cook, stirring occasionally, until the vegetables are golden-brown, about 15 minutes, taking care that the barley does not burn."
   - "Stir in the vegetable broth and marinara. Cover and bring to a boil over high heat, then reduce the heat to a gentle simmer."
-  - "Cook until the barley is al dente,10 minutes. Stir in the mushrooms and zucchini, and season to taste with salt and pepper (the amount of seasoning needed will vary depending on the vegetable broth and marinara used). Cover and continue to simmer until the mushrooms and zucchini are just tender 10 minutes"
-  - "Remove from heat, thin if desired, and season again to taste, and serve. This makes about 2 1/2 quarts (2.37 L) of soup"
+  - "Cook until the barley is al dente, 10 minutes. Stir in the mushrooms and zucchini, and season to taste with salt and pepper (the amount of seasoning needed will vary depending on the vegetable broth and marinara used)."
+  - "Cover and continue to simmer until the mushrooms and zucchini are just tender, 10 minutes."
+  - "Remove from the heat, thin if desired, season again to taste, and serve. This makes about 2 1/2 quarts (2.37 L) of soup."
 images:
   - file: "images/vegetable-soup-a-bowl-of-warmth-for-the-winter-table-01.jpg"
     alt: "vegetable soup"
@@ -66,9 +67,10 @@ verification:
 
 ## Method
 
-1. Heat a medium, heavy-bottom pot over medium heat until hot. Add the oil, then add the carrots, onions, bell pepper, thyme and barley. Cook, stirring occasionally, until the vegetables are golden-brown, about 15 minutes, taking care that the barley does not burn.
+1. Heat a medium, heavy-bottom pot over medium heat until hot. Add the oil, then add the carrots, onions, bell pepper, thyme, and barley. Cook, stirring occasionally, until the vegetables are golden-brown, about 15 minutes, taking care that the barley does not burn.
 2. Stir in the vegetable broth and marinara. Cover and bring to a boil over high heat, then reduce the heat to a gentle simmer.
-3. Cook until the barley is al dente,10 minutes. Stir in the mushrooms and zucchini, and season to taste with salt and pepper (the amount of seasoning needed will vary depending on the vegetable broth and marinara used). Cover and continue to simmer until the mushrooms and zucchini are just tender 10 minutes
-4. Remove from heat, thin if desired, and season again to taste, and serve. This makes about 2 1/2 quarts (2.37 L) of soup
+3. Cook until the barley is al dente, 10 minutes. Stir in the mushrooms and zucchini, and season to taste with salt and pepper (the amount of seasoning needed will vary depending on the vegetable broth and marinara used).
+4. Cover and continue to simmer until the mushrooms and zucchini are just tender, 10 minutes.
+5. Remove from the heat, thin if desired, season again to taste, and serve. This makes about 2 1/2 quarts (2.37 L) of soup.
 
 Mike gave this soup a 7/10, pretty good:)

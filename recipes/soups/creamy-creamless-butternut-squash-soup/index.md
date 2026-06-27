@@ -23,8 +23,9 @@ ingredients:
   - "1 teaspoons (5 ml) salt"
   - "4 cups (960 ml) boiling water ( I USE ONE BOX OF CHICKEN SOUP OR 4 CUPS (960 ml))"
 steps:
-  - "Cook celery, carrot, and onion in 2 tablespoons (30 ml) oil in a 3-quart (2.84 L) heavy saucepan over low heat, stirring occasionally, until tender but not browned, 10 to 12 minutes. Add squash, potatoes, pepper flakes and salt. Stir in 4 cups (960 ml) boiling water or broth and simmer, covered, until vegetables are very tender, about 20 minutes."
-  - "Purée soup in batches in a blender (use caution when blending hot liquids), adding water to thin to desired consistency."
+  - "Cook the celery, carrot, and onion in 2 tablespoons (30 ml) oil in a 3-quart (2.84 L) heavy saucepan over low heat, stirring occasionally, until tender but not browned, 10 to 12 minutes."
+  - "Add the squash, potatoes, pepper flakes, and salt. Stir in 4 cups (960 ml) boiling water or broth and simmer, covered, until the vegetables are very tender, about 20 minutes."
+  - "Purée the soup in batches in a blender (use caution when blending hot liquids), adding water to thin to the desired consistency."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -54,5 +55,6 @@ verification:
 
 ## Method
 
-1. Cook celery, carrot, and onion in 2 tablespoons (30 ml) oil in a 3-quart (2.84 L) heavy saucepan over low heat, stirring occasionally, until tender but not browned, 10 to 12 minutes. Add squash, potatoes, pepper flakes and salt. Stir in 4 cups (960 ml) boiling water or broth and simmer, covered, until vegetables are very tender, about 20 minutes.
-2. Purée soup in batches in a blender (use caution when blending hot liquids), adding water to thin to desired consistency.
+1. Cook the celery, carrot, and onion in 2 tablespoons (30 ml) oil in a 3-quart (2.84 L) heavy saucepan over low heat, stirring occasionally, until tender but not browned, 10 to 12 minutes.
+2. Add the squash, potatoes, pepper flakes, and salt. Stir in 4 cups (960 ml) boiling water or broth and simmer, covered, until the vegetables are very tender, about 20 minutes.
+3. Purée the soup in batches in a blender (use caution when blending hot liquids), adding water to thin to the desired consistency.

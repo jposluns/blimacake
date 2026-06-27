@@ -25,8 +25,9 @@ ingredients:
   - "Salt and freshly ground pepper"
   - "1 pound (450 g) baby spinach"
 steps:
-  - "In a large pot, heat the oil. Add the onion, leeks and garlic and cook over moderate heat, stirring occasionally, until tender, about 5 minutes. Stir in the barley. Add the vegetable broth and water and bring to a boil. Add the celery root and parsnips and season with salt and pepper. Simmer over moderately low heat until the barley and root vegetables are tender, about 40 minutes."
-  - "Stir in the spinach  and simmer for 5 minutes. Season the soup with salt and pepper  serve and enjoy."
+  - "In a large pot, heat the oil. Add the onion, leeks, and garlic and cook over moderate heat, stirring occasionally, until tender, about 5 minutes. Stir in the barley."
+  - "Add the vegetable broth and water and bring to a boil. Add the celery root and parsnips and season with salt and pepper. Simmer over moderately low heat until the barley and root vegetables are tender, about 40 minutes."
+  - "Stir in the spinach and simmer for 5 minutes. Season the soup with salt and pepper, then serve and enjoy."
 images:
   - file: "images/vegetable-root-soup-with-barley-and-spinach-01.jpg"
     alt: "IMG_3841"
@@ -64,5 +65,6 @@ verification:
 
 ## Method
 
-1. In a large pot, heat the oil. Add the onion, leeks and garlic and cook over moderate heat, stirring occasionally, until tender, about 5 minutes. Stir in the barley. Add the vegetable broth and water and bring to a boil. Add the celery root and parsnips and season with salt and pepper. Simmer over moderately low heat until the barley and root vegetables are tender, about 40 minutes.
-2. Stir in the spinach  and simmer for 5 minutes. Season the soup with salt and pepper  serve and enjoy.
+1. In a large pot, heat the oil. Add the onion, leeks, and garlic and cook over moderate heat, stirring occasionally, until tender, about 5 minutes. Stir in the barley.
+2. Add the vegetable broth and water and bring to a boil. Add the celery root and parsnips and season with salt and pepper. Simmer over moderately low heat until the barley and root vegetables are tender, about 40 minutes.
+3. Stir in the spinach and simmer for 5 minutes. Season the soup with salt and pepper, then serve and enjoy.

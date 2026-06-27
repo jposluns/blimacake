@@ -20,8 +20,12 @@ ingredients:
   - "5 cups (1.2 L)  chicken stock or canned low-salt broth"
   - "2 tablespoons (30 ml) chopped fresh chives"
 steps:
-  - "Melt butter in heavy large saucepan add olive oil over medium heat. Add leeks; stir to coat with butter. Cover saucepan; cook until leeks are tender, stirring often, about 10 minutes. Add potatoes. Cover and cook until potatoes begin to soften but do not brown, stirring often, about 10 minutes. Add  stock. Bring to boil. Reduce heat, cover and simmer until vegetables are very tender, about 30 minutes."
-  - "Puree soup in batches in processor until smooth. Return to saucepan. Thin with additional stock if soup is too thick. Season with salt and pepper. (Can be prepared 1 day ahead. Cover and refrigerate.) Bring soup to simmer. Ladle into bowls. Garnish with chives and serve."
+  - "Melt the butter with the olive oil in a heavy large saucepan over medium heat. Add the leeks and stir to coat with the butter."
+  - "Cover the saucepan and cook until the leeks are tender, stirring often, about 10 minutes."
+  - "Add the potatoes. Cover and cook until the potatoes begin to soften but do not brown, stirring often, about 10 minutes."
+  - "Add the stock and bring to a boil. Reduce the heat, cover, and simmer until the vegetables are very tender, about 30 minutes."
+  - "Puree the soup in batches in a processor until smooth, then return it to the saucepan. Thin with additional stock if the soup is too thick. Season with salt and pepper. (Can be prepared 1 day ahead. Cover and refrigerate.)"
+  - "Bring the soup to a simmer. Ladle into bowls, garnish with the chives, and serve."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/GzLmfz) that is not an embedded image; not archived."
 license: "CC-BY-4.0"
@@ -48,5 +52,9 @@ verification:
 
 ## Method
 
-1. Melt butter in heavy large saucepan add olive oil over medium heat. Add leeks; stir to coat with butter. Cover saucepan; cook until leeks are tender, stirring often, about 10 minutes. Add potatoes. Cover and cook until potatoes begin to soften but do not brown, stirring often, about 10 minutes. Add  stock. Bring to boil. Reduce heat, cover and simmer until vegetables are very tender, about 30 minutes.
-2. Puree soup in batches in processor until smooth. Return to saucepan. Thin with additional stock if soup is too thick. Season with salt and pepper. (Can be prepared 1 day ahead. Cover and refrigerate.) Bring soup to simmer. Ladle into bowls. Garnish with chives and serve.
+1. Melt the butter with the olive oil in a heavy large saucepan over medium heat. Add the leeks and stir to coat with the butter.
+2. Cover the saucepan and cook until the leeks are tender, stirring often, about 10 minutes.
+3. Add the potatoes. Cover and cook until the potatoes begin to soften but do not brown, stirring often, about 10 minutes.
+4. Add the stock and bring to a boil. Reduce the heat, cover, and simmer until the vegetables are very tender, about 30 minutes.
+5. Puree the soup in batches in a processor until smooth, then return it to the saucepan. Thin with additional stock if the soup is too thick. Season with salt and pepper. (Can be prepared 1 day ahead. Cover and refrigerate.)
+6. Bring the soup to a simmer. Ladle into bowls, garnish with the chives, and serve.

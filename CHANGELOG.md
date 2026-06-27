@@ -332,6 +332,13 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Soups (14 recipes).** Rephrased/re-segmented the
+  methods of all 14; run-on steps split, typos fixed ("sace"→"sauce"), an empty
+  "Add ," placeholder removed (no ingredient invented), second-component labels folded
+  into lead-ins. All quantities/temps/times verbatim (value guard clean). A discovered
+  herb mismatch (`vegetable-soup…` step "thyme" vs listed "oregano") was left verbatim
+  and flagged in `review-todo.md`. Per curation rule 6.
+
 - **Instruction readability pass — Breads (9 recipes).** Rephrased/re-segmented the
   methods of all 9; run-on steps split, stray punctuation artifacts removed, a
   fragment bake-continuation merged into its bake step (pizza dough). All
