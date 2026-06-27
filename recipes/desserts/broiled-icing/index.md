@@ -19,7 +19,8 @@ ingredients:
   - "3/4 cup (180 ml) sweetened, shredded coconut"
   - "3/4 cup (180 ml) chopped pecans"
 steps:
-  - "In a medium bowl, whisk brown sugar, melted butter, and milk together; stir in coconut and pecans. Spread mixture evenly over warm cake. Broil until topping is bubbling and golden, 2 to 5 minutes."
+  - "In a medium bowl, whisk the brown sugar, melted butter, and milk together, then stir in the coconut and pecans."
+  - "Spread the mixture evenly over the warm cake. Broil until the topping is bubbling and golden, 2 to 5 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone icing extracted (a \"fork\") from Oatmeal Cake with Broiled Icing; the icing also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -47,4 +48,5 @@ verification:
 
 ## Method
 
-1. In a medium bowl, whisk brown sugar, melted butter, and milk together; stir in coconut and pecans. Spread mixture evenly over warm cake. Broil until topping is bubbling and golden, 2 to 5 minutes.
+1. In a medium bowl, whisk the brown sugar, melted butter, and milk together, then stir in the coconut and pecans.
+2. Spread the mixture evenly over the warm cake. Broil until the topping is bubbling and golden, 2 to 5 minutes.

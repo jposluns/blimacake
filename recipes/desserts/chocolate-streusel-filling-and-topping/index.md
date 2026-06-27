@@ -21,7 +21,9 @@ ingredients:
   - "1/4 cup (60 ml) unsweetened cocoa powder"
   - "4 tablespoons (60 ml) unsalted butter"
 steps:
-  - "Place sugar, pecans and cinnamon in food processor. Cover and pulse until nuts are coarsely chopped. Transfer 3/4 cup (180 ml) of mixture to small bowl and stir in chocolate for filling. To remaining mixture in food processor add flour, cocoa powder and butter and pulse until mixture is crumbly for topping."
+  - "Place the sugar, pecans, and cinnamon in a food processor. Cover and pulse until the nuts are coarsely chopped."
+  - "For the filling, transfer 3/4 cup (180 ml) of the mixture to a small bowl and stir in the chocolate."
+  - "For the topping, add the flour, cocoa powder, and butter to the remaining mixture in the food processor and pulse until crumbly."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone streusel extracted (a \"fork\") from Chocolate Swirl Coffee Cake; the streusel also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -51,4 +53,6 @@ verification:
 
 ## Method
 
-1. Place sugar, pecans and cinnamon in food processor. Cover and pulse until nuts are coarsely chopped. Transfer 3/4 cup (180 ml) of mixture to small bowl and stir in chocolate for filling. To remaining mixture in food processor add flour, cocoa powder and butter and pulse until mixture is crumbly for topping.
+1. Place the sugar, pecans, and cinnamon in a food processor. Cover and pulse until the nuts are coarsely chopped.
+2. For the filling, transfer 3/4 cup (180 ml) of the mixture to a small bowl and stir in the chocolate.
+3. For the topping, add the flour, cocoa powder, and butter to the remaining mixture in the food processor and pulse until crumbly.

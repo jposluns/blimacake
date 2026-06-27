@@ -17,7 +17,8 @@ ingredients:
   - "1 cup (250 ml) 35% cream"
   - "1/4 cup (55 g) unsalted butter, softened"
 steps:
-  - "In a small pot, bring the cream to a boil. Pour over the chocolate and let melt for 2 minutes without stirring. With a whisk, mix until the ganache is smooth. Whisk in the butter. Cover and refrigerate for 1 hour or just until the ganache is spreadable."
+  - "In a small pot, bring the cream to a boil. Pour it over the chocolate and let melt for 2 minutes without stirring. With a whisk, mix until the ganache is smooth, then whisk in the butter."
+  - "Cover and refrigerate for 1 hour, or just until the ganache is spreadable."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone ganache extracted (a \"fork\") from Four Layer Chocolate Log; the ganache also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -43,4 +44,5 @@ verification:
 
 ## Method
 
-1. In a small pot, bring the cream to a boil. Pour over the chocolate and let melt for 2 minutes without stirring. With a whisk, mix until the ganache is smooth. Whisk in the butter. Cover and refrigerate for 1 hour or just until the ganache is spreadable.
+1. In a small pot, bring the cream to a boil. Pour it over the chocolate and let melt for 2 minutes without stirring. With a whisk, mix until the ganache is smooth, then whisk in the butter.
+2. Cover and refrigerate for 1 hour, or just until the ganache is spreadable.

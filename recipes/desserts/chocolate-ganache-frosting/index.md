@@ -19,7 +19,8 @@ ingredients:
   - "2 tablespoons (30 ml) light corn syrup"
   - "1/2 stick (1/4 cup (960 ml)) unsalted butter"
 steps:
-  - "Make frosting: Finely chop chocolate. In a 1 1/2- to 2-quart (1.89 L) saucepan bring cream, sugar, and corn syrup to a boil over moderately low heat, whisking until sugar is dissolved. Remove pan from heat and add chocolate, whisking until chocolate is melted. Cut butter into pieces and add to frosting, whisking until smooth."
+  - "To make the frosting, finely chop the chocolate. In a 1 1/2- to 2-quart (1.89 L) saucepan, bring the cream, sugar, and corn syrup to a boil over moderately low heat, whisking until the sugar is dissolved."
+  - "Remove the pan from the heat and add the chocolate, whisking until the chocolate is melted. Cut the butter into pieces and add it to the frosting, whisking until smooth."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone frosting extracted (a \"fork\") from Double Chocolate Layer Cake; the frosting also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -47,4 +48,5 @@ verification:
 
 ## Method
 
-1. Make frosting: Finely chop chocolate. In a 1 1/2- to 2-quart (1.89 L) saucepan bring cream, sugar, and corn syrup to a boil over moderately low heat, whisking until sugar is dissolved. Remove pan from heat and add chocolate, whisking until chocolate is melted. Cut butter into pieces and add to frosting, whisking until smooth.
+1. To make the frosting, finely chop the chocolate. In a 1 1/2- to 2-quart (1.89 L) saucepan, bring the cream, sugar, and corn syrup to a boil over moderately low heat, whisking until the sugar is dissolved.
+2. Remove the pan from the heat and add the chocolate, whisking until the chocolate is melted. Cut the butter into pieces and add it to the frosting, whisking until smooth.

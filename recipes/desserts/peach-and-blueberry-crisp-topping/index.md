@@ -21,7 +21,7 @@ ingredients:
   - "6 tablespoons (90 ml) cold unsalted butter, cut into bits"
   - "3/4 cup (180 ml) coarsely chopped lightly toasted pecans"
 steps:
-  - "In a small bowl stir together the flour, the brown sugar, the oats, the salt,and the cinnamon,add the butter, blending the mixture until it resembles coarse meal, and stir in the pecans."
+  - "In a small bowl, stir together the flour, brown sugar, oats, salt, and cinnamon. Add the butter and blend until the mixture resembles coarse meal, then stir in the pecans."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone crumble topping extracted (a \"fork\") from Peach and Blueberry Crisp; the crumble topping also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -51,4 +51,4 @@ verification:
 
 ## Method
 
-1. In a small bowl stir together the flour, the brown sugar, the oats, the salt,and the cinnamon,add the butter, blending the mixture until it resembles coarse meal, and stir in the pecans.
+1. In a small bowl, stir together the flour, brown sugar, oats, salt, and cinnamon. Add the butter and blend until the mixture resembles coarse meal, then stir in the pecans.

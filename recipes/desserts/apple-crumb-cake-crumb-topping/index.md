@@ -20,7 +20,8 @@ ingredients:
   - "1/4 teaspoon (1 ml) kosher salt"
   - "1 1/3 cups (320 ml) all-purpose flour"
 steps:
-  - "Make crumbs: Whisk butter, sugars, cinnamon, and salt together until evenly mixed. Add flour and mix until it disappears. It’s going to be very thick; set it it aside."
+  - "To make the crumbs, whisk the butter, sugars, cinnamon, and salt together until evenly mixed."
+  - "Add the flour and mix until it disappears. The mixture will be very thick; set it aside."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone crumb topping extracted (a \"fork\") from Apple Crumb Cake; the crumb topping also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -49,4 +50,5 @@ verification:
 
 ## Method
 
-1. Make crumbs: Whisk butter, sugars, cinnamon, and salt together until evenly mixed. Add flour and mix until it disappears. It’s going to be very thick; set it it aside.
+1. To make the crumbs, whisk the butter, sugars, cinnamon, and salt together until evenly mixed.
+2. Add the flour and mix until it disappears. The mixture will be very thick; set it aside.

@@ -20,7 +20,8 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) vanilla extract"
   - "1/2 teaspoon (2.5 ml) salt"
 steps:
-  - "While the cake is baking, make the caramel-almond topping by melting the butter in the saucepan along with the brown sugar, milk, vanilla, and salt. Bring the mixture to a boil and cook for 2 minutes, or sooner, until it starts to thicken. Remove from heat and stir in the toasted almonds."
+  - "While the cake is baking, make the caramel-almond topping: melt the butter in the saucepan along with the brown sugar, milk, vanilla, and salt."
+  - "Bring the mixture to a boil and cook for 2 minutes, or sooner, until it starts to thicken. Remove from the heat and stir in the toasted almonds."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone topping extracted (a \"fork\") from Caramelized Almond Cake; the topping also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -49,4 +50,5 @@ verification:
 
 ## Method
 
-1. While the cake is baking, make the caramel-almond topping by melting the butter in the saucepan along with the brown sugar, milk, vanilla, and salt. Bring the mixture to a boil and cook for 2 minutes, or sooner, until it starts to thicken. Remove from heat and stir in the toasted almonds.
+1. While the cake is baking, make the caramel-almond topping: melt the butter in the saucepan along with the brown sugar, milk, vanilla, and salt.
+2. Bring the mixture to a boil and cook for 2 minutes, or sooner, until it starts to thicken. Remove from the heat and stir in the toasted almonds.

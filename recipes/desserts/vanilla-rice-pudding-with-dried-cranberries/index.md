@@ -20,8 +20,8 @@ ingredients:
   - "¼ teaspoon (1 ml) salt"
   - "1 tablespoon (15 ml) vanilla"
 steps:
-  - "In a 4 quart (3.78 L) saucepan, add milk and sugar heat to a boil over medium high heat, stirring occasionally. Stir in rice, bring to a boil. Reduce heat to low, cover and simmer for 1 ¼ hours or until very creamy and slightly thickened, stirring occasionally."
-  - "Remove pan from heat, stir in cranberries, vanilla and salt. Cover and refrigerate at least 6 hours"
+  - "In a 4 quart (3.78 L) saucepan, add the milk and sugar and heat to a boil over medium-high heat, stirring occasionally. Stir in the rice and bring to a boil. Reduce the heat to low, cover, and simmer for 1 ¼ hours, or until very creamy and slightly thickened, stirring occasionally."
+  - "Remove the pan from the heat and stir in the cranberries, vanilla, and salt. Cover and refrigerate at least 6 hours."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The WXR stored the fraction characters as mojibake (e.g. 'Â¾', 'Â¼' — UTF-8 double-encoding corruption); decoded here to the intended ¾/½/¼. Logged in .working/review-todo.md. No image in source."
 license: "CC-BY-4.0"
@@ -48,5 +48,5 @@ verification:
 
 ## Method
 
-1. In a 4 quart (3.78 L) saucepan, add milk and sugar heat to a boil over medium high heat, stirring occasionally. Stir in rice, bring to a boil. Reduce heat to low, cover and simmer for 1 ¼ hours or until very creamy and slightly thickened, stirring occasionally.
-2. Remove pan from heat, stir in cranberries, vanilla and salt. Cover and refrigerate at least 6 hours
+1. In a 4 quart (3.78 L) saucepan, add the milk and sugar and heat to a boil over medium-high heat, stirring occasionally. Stir in the rice and bring to a boil. Reduce the heat to low, cover, and simmer for 1 ¼ hours, or until very creamy and slightly thickened, stirring occasionally.
+2. Remove the pan from the heat and stir in the cranberries, vanilla, and salt. Cover and refrigerate at least 6 hours.

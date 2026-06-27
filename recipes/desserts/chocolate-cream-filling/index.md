@@ -20,7 +20,8 @@ ingredients:
   - "3 tablespoons (45 ml) confectioners' sugar"
   - "1 teaspoon (5 ml) pure vanilla extract"
 steps:
-  - "In a small saucepan, combine the chocolate with the butter and water. Cook over very low heat, stirring constantly, until melted and shiny. Scrape into a bowl and let cool. Using an electric mixer, beat the cream with the confectioners' sugar and vanilla until firm. Using a rubber spatula, fold in the cooled chocolate."
+  - "In a small saucepan, combine the chocolate with the butter and water. Cook over very low heat, stirring constantly, until melted and shiny. Scrape into a bowl and let cool."
+  - "Using an electric mixer, beat the cream with the confectioners' sugar and vanilla until firm. Using a rubber spatula, fold in the cooled chocolate."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone filling extracted (a \"fork\") from Chocolate Cream Squares; the filling also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -49,4 +50,5 @@ verification:
 
 ## Method
 
-1. In a small saucepan, combine the chocolate with the butter and water. Cook over very low heat, stirring constantly, until melted and shiny. Scrape into a bowl and let cool. Using an electric mixer, beat the cream with the confectioners' sugar and vanilla until firm. Using a rubber spatula, fold in the cooled chocolate.
+1. In a small saucepan, combine the chocolate with the butter and water. Cook over very low heat, stirring constantly, until melted and shiny. Scrape into a bowl and let cool.
+2. Using an electric mixer, beat the cream with the confectioners' sugar and vanilla until firm. Using a rubber spatula, fold in the cooled chocolate.

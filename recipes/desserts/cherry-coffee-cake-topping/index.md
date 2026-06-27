@@ -19,7 +19,8 @@ ingredients:
   - "1 teaspoon (5 ml) ground cinnamon"
   - "3 tablespoons (45 ml) Butter"
 steps:
-  - "Stir together 1/4 cup (60 ml) flour, 1/4 cup (60 ml) sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons (45 ml) butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown."
+  - "Stir together 1/4 cup (60 ml) flour, 1/4 cup (60 ml) sugar, the pecans, and the cinnamon in a medium bowl. Cut in 3 tablespoons (45 ml) butter until the mixture resembles coarse crumbs."
+  - "Sprinkle over the batter. Bake for 45 to 50 minutes, until a toothpick inserted in the center comes out clean and the topping is dark golden brown."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone topping extracted (a \"fork\") from CHERRY COFFEE CAKE; the topping also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -47,4 +48,5 @@ verification:
 
 ## Method
 
-1. Stir together 1/4 cup (60 ml) flour, 1/4 cup (60 ml) sugar, pecans and cinnamon in medium bowl . Cut in 3 tablespoons (45 ml) butter until mixture resembles coarse crumbs. Sprinkle over batter. Bake for 45 to 50 minutes until toothpick inserted in center comes out clean and topping is dark golden brown.
+1. Stir together 1/4 cup (60 ml) flour, 1/4 cup (60 ml) sugar, the pecans, and the cinnamon in a medium bowl. Cut in 3 tablespoons (45 ml) butter until the mixture resembles coarse crumbs.
+2. Sprinkle over the batter. Bake for 45 to 50 minutes, until a toothpick inserted in the center comes out clean and the topping is dark golden brown.

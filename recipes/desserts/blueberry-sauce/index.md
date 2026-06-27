@@ -19,7 +19,8 @@ ingredients:
   - "1/2 vanilla bean, seeded"
   - "2 teaspoons (10 ml) lemon juice"
 steps:
-  - "Sauce: In a saucepan over medium low heat add blueberries, sugar mixed with cornstarch, vanilla bean seeds and lemon juice. Heat to a boil, stirring occasionally. Cool completely. Serve with cake, over ice cream"
+  - "To make the sauce, add the blueberries, the sugar mixed with cornstarch, the vanilla bean seeds, and the lemon juice to a saucepan over medium-low heat. Heat to a boil, stirring occasionally."
+  - "Cool completely. Serve with cake or over ice cream."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone sauce extracted (a \"fork\") from Blueberry Lemon Crumble Cake; the sauce also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -47,4 +48,5 @@ verification:
 
 ## Method
 
-1. Sauce: In a saucepan over medium low heat add blueberries, sugar mixed with cornstarch, vanilla bean seeds and lemon juice. Heat to a boil, stirring occasionally. Cool completely. Serve with cake, over ice cream
+1. To make the sauce, add the blueberries, the sugar mixed with cornstarch, the vanilla bean seeds, and the lemon juice to a saucepan over medium-low heat. Heat to a boil, stirring occasionally.
+2. Cool completely. Serve with cake or over ice cream.

@@ -20,7 +20,8 @@ ingredients:
   - "1 ounce (30 g) unsweetened chocolate, finely chopped"
   - "1 teaspoon (5 ml) pure vanilla extract"
 steps:
-  - "In a small saucepan, combine the shortening with the granulated sugar and water and bring to a simmer. Off the heat, add the bittersweet and unsweetened chocolate and let stand until melted, 2 minutes. Whisk in the vanilla. Let the glaze cool until slightly thickened, about 30 minutes."
+  - "In a small saucepan, combine the shortening with the granulated sugar and water and bring to a simmer. Off the heat, add the bittersweet and unsweetened chocolate and let stand until melted, 2 minutes."
+  - "Whisk in the vanilla. Let the glaze cool until slightly thickened, about 30 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone glaze extracted (a \"fork\") from Chocolate Cream Squares; the glaze also remains inline in the parent recipe(s). The method refers to \"the shortening\" while the ingredient list specifies \"1 tablespoon butter\"; preserved verbatim from the source."
 license: "CC-BY-4.0"
@@ -49,4 +50,5 @@ verification:
 
 ## Method
 
-1. In a small saucepan, combine the shortening with the granulated sugar and water and bring to a simmer. Off the heat, add the bittersweet and unsweetened chocolate and let stand until melted, 2 minutes. Whisk in the vanilla. Let the glaze cool until slightly thickened, about 30 minutes.
+1. In a small saucepan, combine the shortening with the granulated sugar and water and bring to a simmer. Off the heat, add the bittersweet and unsweetened chocolate and let stand until melted, 2 minutes.
+2. Whisk in the vanilla. Let the glaze cool until slightly thickened, about 30 minutes.

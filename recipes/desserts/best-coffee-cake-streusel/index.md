@@ -19,7 +19,8 @@ ingredients:
   - "1  cups (240 ml) coarsely chopped pecans"
   - "1 cup (240 ml)  semisweet chocolate chips"
 steps:
-  - "For streusel: Whisk brown sugar and cinnamon in medium bowl to blend. Add butter and rub in with fingertips until mixture holds together in small, moist clumps. Mix in pecans and chocolate chips. (Can be made up to 3 days ahead. Cover and refrigerate.)"
+  - "To make the streusel, whisk the brown sugar and cinnamon in a medium bowl to blend. Add the butter and rub it in with your fingertips until the mixture holds together in small, moist clumps. Mix in the pecans and chocolate chips."
+  - "The streusel can be made up to 3 days ahead; cover and refrigerate."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone streusel extracted (a \"fork\") from Best Coffee Cake; the streusel also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -47,4 +48,5 @@ verification:
 
 ## Method
 
-1. For streusel: Whisk brown sugar and cinnamon in medium bowl to blend. Add butter and rub in with fingertips until mixture holds together in small, moist clumps. Mix in pecans and chocolate chips. (Can be made up to 3 days ahead. Cover and refrigerate.)
+1. To make the streusel, whisk the brown sugar and cinnamon in a medium bowl to blend. Add the butter and rub it in with your fingertips until the mixture holds together in small, moist clumps. Mix in the pecans and chocolate chips.
+2. The streusel can be made up to 3 days ahead; cover and refrigerate.
