@@ -22,8 +22,12 @@ ingredients:
   - "1 side of atlantic salmon or fillets, skin on"
   - "lemon wedges, to serve"
 steps:
-  - "Combine oil, garlic, 1/3 cup (80 ml) lemon juice, capers and dill  in a 9x12 pan . Season with sea salt and pepper. Place salmon, in a single layer . Pour over half the marinade. Turn salmon over and pour over remaining marinade. Cover. Refrigerate for 2 to 4 hours to marinate. Remove from fridge 30 minutes before cooking."
-  - "Preheat a greased barbecue plate on medium-high heat. Barbecue salmon, skin side up, for 3 minutes. Turn and barbecue, brushing occasionally with marinade, for 4 to 6 minutes (depending on thickness) or until just cooked through. Serve with lemon wedges."
+  - "In a 9x12 pan, combine the oil, garlic, 1/3 cup (80 ml) lemon juice, capers, and dill, and season with sea salt and pepper."
+  - "Lay the salmon in the pan in a single layer and pour half the marinade over it. Turn the salmon over and pour the remaining marinade over the other side."
+  - "Cover and refrigerate to marinate for 2 to 4 hours, then remove from the fridge 30 minutes before cooking."
+  - "Preheat a greased barbecue plate over medium-high heat."
+  - "Barbecue the salmon, skin side up, for 3 minutes. Turn it and barbecue, brushing occasionally with the marinade, for 4 to 6 minutes (depending on thickness), or until just cooked through."
+  - "Serve with lemon wedges."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The source post contained a Flickr short link (no embedded image), so no image is archived. No binary stored."
 license: "CC-BY-4.0"
@@ -54,5 +58,9 @@ verification:
 
 ## Method
 
-1. Combine oil, garlic, 1/3 cup (80 ml) lemon juice, capers and dill  in a 9x12 pan . Season with sea salt and pepper. Place salmon, in a single layer . Pour over half the marinade. Turn salmon over and pour over remaining marinade. Cover. Refrigerate for 2 to 4 hours to marinate. Remove from fridge 30 minutes before cooking.
-2. Preheat a greased barbecue plate on medium-high heat. Barbecue salmon, skin side up, for 3 minutes. Turn and barbecue, brushing occasionally with marinade, for 4 to 6 minutes (depending on thickness) or until just cooked through. Serve with lemon wedges.
+1. In a 9x12 pan, combine the oil, garlic, 1/3 cup (80 ml) lemon juice, capers, and dill, and season with sea salt and pepper.
+2. Lay the salmon in the pan in a single layer and pour half the marinade over it. Turn the salmon over and pour the remaining marinade over the other side.
+3. Cover and refrigerate to marinate for 2 to 4 hours, then remove from the fridge 30 minutes before cooking.
+4. Preheat a greased barbecue plate over medium-high heat.
+5. Barbecue the salmon, skin side up, for 3 minutes. Turn it and barbecue, brushing occasionally with the marinade, for 4 to 6 minutes (depending on thickness), or until just cooked through.
+6. Serve with lemon wedges.
