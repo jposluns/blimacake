@@ -348,6 +348,19 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **Reconstructed two recipes' truncated/incomplete methods from their published
+  originals (curation phase).** `honey-barbecued-chicken` gave the spice rub and Honey
+  Glaze but truncated before the grilling method; the cooking steps (two-zone grill
+  ~450°F sear, then ~350°F glazing every 5 min to 165°F, 5-min rest) were reconstructed
+  from the Fine Cooking original (via Use Real Butter). `prune-cake` was missing cinnamon
+  (named in a step but absent from the list — added `1/4 teaspoon ground cinnamon`) and
+  the method for its listed Honey Glaze (appended: boil honey/icing sugar/butter, cool
+  ~10 min, pour over the cooled cake) — both from the Ricardo original. Added steps are
+  explicitly labeled as reconstructed in-recipe and in an in-page **Source reference**.
+  Applied via `tools/fix_structural_defects.py` (now idempotent for append-style fixes
+  via a new-content guard); `°F` values converted by `add_measurements.py`.
+  `review-todo.md` and `hallucination-metrics.md` updated.
+
 - **Corrected garbled/mismatched words inside two recipes' steps (curation phase).**
   `chicken-with-peppers` had two step defects: the source glued "about" onto "Remove"
   (losing the peppers' rest time) and dropped the word "juices". Restored `about 30
