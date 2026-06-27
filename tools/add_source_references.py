@@ -97,7 +97,7 @@ REFERENCES = [
      "“shortening,” but the ingredient list’s lone fat line read “1 teaspoon butter” "
      "(the recipe’s main butter is the separate “1/2 cup unsalted butter”). During "
      "curation an AI web search confirmed the recipe is Ghirardelli’s "
-     "[Black Bottom Cherry Cheesecake Bars](https://www.ghirardelli.com/recipes/black-bottom-cherry-cheesecake-bars-rec1005), "
+     "“Black Bottom Cherry Cheesecake Bars” (ghirardelli.com), "
      "whose drizzle uses shortening — so the list line was aligned to “1 teaspoon "
      "shortening” to match the method and the original (quantity unchanged). Nothing "
      "else was changed.*"),
