@@ -203,6 +203,24 @@ FIXES = [
      "Combine oil, garlic, oregano and basil, and salt and pepper",
      "Method's lone 'thyme' conflicted with the listed herbs; reconciled to the "
      "recipe's own ingredient list (oregano + basil). No external original confirmed."),
+
+    # --- Truncated/missing ingredient-line completions, confirmed/inferred (2026-06-27) ---
+    # ottolenghi grilled-pepper salad: a truncated ingredient read just "¾ tsp" with no
+    # item; the serving step calls for "the urfa chilli". The Guardian original lists
+    # "¾ tsp urfa chilli". (line-mode: exact ingredient value)
+    ("recipes/appetizers/yotam-ottolenghis-grilled-pepper-salad-with-cucumber-and-herbs/index.md",
+     "¾ tsp (4 ml)", "¾ tsp (4 ml) urfa chilli",
+     "Truncated ingredient '¾ tsp' completed to 'urfa chilli' from the Guardian "
+     "original; the serving step calls for the urfa chilli.",
+     "line"),
+    # berry-brownie-wedgies: the cream-cheese-filling egg line lacked a quantity. The
+    # singular "large egg" implies one, and a cream-cheese filling of this size (8 oz
+    # cream cheese) standardly uses 1 egg. Filled to "1 large egg" (inferred).
+    ("recipes/cookies-bars/berry-brownie-wedgies/index.md",
+     "large egg, lightly beaten", "1 large egg, lightly beaten",
+     "Inference: missing quantity; singular 'large egg' implies one, and a "
+     "cream-cheese filling of this size standardly uses 1 egg.",
+     "line"),
 ]
 
 

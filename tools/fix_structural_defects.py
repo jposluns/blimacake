@@ -131,6 +131,21 @@ FIXES = [
      '6. In a blender, purée the prunes with the water.\n'
      '7. Make the honey glaze (method reconstructed from the published original, Ricardo — the source listed the glaze ingredients but omitted this step; see the in-page Source reference): in a small saucepan or microwave, bring the honey, icing sugar, and butter to a boil, stirring until the sugar has dissolved. Let cool for about 10 minutes, then pour over the cooled cake.',
      "(body copy of the appended honey-glaze step)"),
+
+    # mango-swirl-cheesecake: the post is truncated mid-word in the final step ("To se").
+    # The recipe's published original (The Avid Baker, "Mango Swirl Cheesecake", which
+    # matches this recipe word-for-word) ends "To serve, run a paring knife around the
+    # edge of the cheesecake and remove ring." Complete the truncated step from it,
+    # clearly marked. (frontmatter + body)
+    ("recipes/cakes/mango-swirl-cheesecake/index.md",
+     '  - "To se"',
+     '  - "To serve, run a paring knife around the edge of the cheesecake and remove the ring. (This final step was truncated in the source and completed from the recipe’s published original — see the in-page Source reference.)"',
+     "Complete the source's truncated final step ('To se') from the published "
+     "original (The Avid Baker), which matches this recipe word-for-word."),
+    ("recipes/cakes/mango-swirl-cheesecake/index.md",
+     '5. To se',
+     '5. To serve, run a paring knife around the edge of the cheesecake and remove the ring. (This final step was truncated in the source and completed from the recipe’s published original — see the in-page Source reference.)',
+     "(body copy of the completed final step)"),
 ]
 
 
