@@ -324,6 +324,15 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Sanctioned an instruction-readability pass (owner decision).** Recorded in
+  `.claude/rules/import-fidelity.md` (new curation rule 6): the owner approved a full
+  rephrase + re-segmentation of recipe **instructions** for readability/grammar/
+  consistency, which overrides Rule 4 (preserve voice) for the method/steps only and is
+  an explicit exception to the "re-runnable tools" rule (per-recipe editorial work,
+  one PR per category). Hard guardrail: **no cook-from value changes** — quantities,
+  units, temps, times, yields, sizes, and inline conversions stay verbatim. The
+  per-category rephrasing PRs follow.
+
 - Updated `.working/resume.md`: the source-defect editorial queue is resolved
   (PRs #32–#38) except `almond-cookies-2` (flagged — no confirmable original); noted
   the AI-web-search-with-disclosure workflow and the new curation tools.

@@ -73,3 +73,16 @@ never hand-typed recipe-by-recipe.
 5. **Log every content edit.** Measurement conversions, corrections, and
    re-categorizations are recorded (CHANGELOG + the relevant `.working/` log) so
    the curation trail stays auditable.
+
+6. **Instruction readability pass (owner decision, 2026-06-27).** The owner has
+   sanctioned a full **rephrase + re-segmentation of recipe instructions** for
+   readability, grammar, and consistency across the archive. This deliberately
+   **overrides Rule 4 (preserve voice) for the method/steps only**, and — because
+   good rephrasing is per-recipe judgment — is an explicit, sanctioned exception to
+   the "re-runnable tools, never hand-typed" rule above (it is editorial work, done
+   per recipe, reviewed in **one PR per category**). The hard guardrail still holds:
+   **never change a cook-from value.** Every quantity, unit, temperature, time,
+   yield, pan/equipment size, and the inline metric/imperial conversions stay
+   **verbatim**; only wording, grammar, flow, and step separation change, and no
+   step's actions are added or dropped. Headnotes/tails are left as the author wrote
+   them; this pass is scoped to the instructions.
