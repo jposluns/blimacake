@@ -324,6 +324,11 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Seafood (1 recipe).** Rephrased and re-segmented the
+  method of `salmon-with-capers-and-dill` (two run-on steps → six clear steps); grammar
+  and flow polished, all quantities/times/sizes (incl. `1/3 cup (80 ml)`, `9x12 pan`,
+  `2 to 4 hours`, `3 minutes`, `4 to 6 minutes`) verbatim. Per curation rule 6.
+
 - **Sanctioned an instruction-readability pass (owner decision).** Recorded in
   `.claude/rules/import-fidelity.md` (new curation rule 6): the owner approved a full
   rephrase + re-segmentation of recipe **instructions** for readability/grammar/
