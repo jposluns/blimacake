@@ -61,6 +61,28 @@ REFERENCES = [
      "(rodellekitchen.com), which lists “1/2 TBSP vanilla extract” and "
      "“3/4 cup + 1 TBSP cocoa powder” — and that was used only to restore the two "
      "missing ingredient names. Nothing else was changed.*"),
+    ("recipes/cakes/peach-blueberry-cake/index.md",
+     "*Curation note (AI-assisted defect fix): this recipe is archived from "
+     "blimacake.com and kept as its own version. One ingredient line had its words "
+     "out of order in the source (“6 - 8 firm-ripe peaches sliced lengthwise, and "
+     "sliced into 8 or 10  pitted”). During curation an AI web search located the "
+     "published recipe this one follows — "
+     "[Gourmet: Peach Blueberry Cake (Aug 2005)](http://www.gourmet.com.s3-website-us-east-1.amazonaws.com/recipes/2000s/2005/08/peachberrycake.html), "
+     "whose peach line reads “halved lengthwise, pitted, and each half cut lengthwise "
+     "into fourths or fifths” — which confirmed the intended reading. The line was "
+     "reordered using the post’s own words into “6 - 8 firm-ripe peaches, pitted and "
+     "sliced lengthwise into 8 or 10 slices each”; no quantity was changed and "
+     "nothing else was altered.*"),
+    ("recipes/salads/hot-italian-giardiniera/index.md",
+     "*Curation note (defect fix, AI-corroborated): this recipe is archived from "
+     "blimacake.com and kept as its own version. The olive lines were fragmented in "
+     "the source — an incomplete “1  jar pimento-stuffed” and an orphaned "
+     "“green olives, chopped” split apart by the black-olive line. They were rejoined "
+     "using the post’s OWN words into “1 jar pimento-stuffed green olives, chopped” "
+     "(the black-olive line unchanged); no external text was added. An AI web search "
+     "corroborated this reading against the same-titled published recipe "
+     "(Food.com #409984) and the standard giardiniera form. Nothing else was "
+     "changed.*"),
 ]
 
 

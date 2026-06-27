@@ -23,7 +23,7 @@ ingredients:
   - "1/2 cup (120 ml) sugar"
   - "2 tablespoons (30 ml) all-purpose flour"
   - "1 tablespoon (15 ml) corn starch"
-  - "6 - 8 firm-ripe peaches sliced lengthwise, and sliced into 8 or 10  pitted"
+  - "6 - 8 firm-ripe peaches, pitted and sliced lengthwise into 8 or 10 slices each"
   - "1 1/2 cup (360 ml) blueberries"
   - "1 tablespoon (15 ml) fresh lemon juice"
 steps:
@@ -35,7 +35,7 @@ steps:
   - "Cool cake to barely warm or room temperature, then cut into thick wedges with a sharp knife before serving."
   - "serve with vanilla ice cream :)"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredient list preserves the source's two groupings (pastry; filling). SOURCE DEFECT (flagged, not corrected): the peach line reads '6 - 8 firm-ripe peaches sliced lengthwise, and sliced into 8 or 10  pitted', which is garbled in the original. Confirmed garbled on the public blimacake.com page too (not an export artifact); preserved verbatim and queued in .working/review-todo.md for the owner to correct. IMAGE UNAVAILABLE: the post embedded a Flickr photo (http://www.flickr.com/photos/8542000@N02/9678418557/, 'IMG_3430') that no longer exists on Flickr (the photo page returns 404 / is private), so no image could be archived (can be added later if a copy surfaces). Equipment noted in source: a 9--inch springform pan."
+notes: "Imported from the WXR export and quote-verified against source. Ingredient list preserves the source's two groupings (pastry; filling). CURATION (ADR 0002): the source's peach line was garbled in word order — '6 - 8 firm-ripe peaches sliced lengthwise, and sliced into 8 or 10  pitted' (confirmed garbled on the public blimacake.com page too, not an export artifact). Its own words were reordered into the intended instruction ('6 - 8 firm-ripe peaches, pitted and sliced lengthwise into 8 or 10 slices each'), confirmed by the Gourmet Aug 2005 original this recipe follows ('pitted, and each half cut lengthwise into fourths or fifths' = 8 or 10 wedges per peach); no quantity changed. See the in-page Source reference. IMAGE UNAVAILABLE: the post embedded a Flickr photo (http://www.flickr.com/photos/8542000@N02/9678418557/, 'IMG_3430') that no longer exists on Flickr (the photo page returns 404 / is private), so no image could be archived (can be added later if a copy surfaces). Equipment noted in source: a 9--inch springform pan."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -68,7 +68,7 @@ This cake bakes for a long time at a moderate temperature, which helps keep the 
 - 1/2 cup (120 ml) sugar
 - 2 tablespoons (30 ml) all-purpose flour
 - 1 tablespoon (15 ml) corn starch
-- 6 - 8 firm-ripe peaches sliced lengthwise, and sliced into 8 or 10  pitted
+- 6 - 8 firm-ripe peaches, pitted and sliced lengthwise into 8 or 10 slices each
 - 1 1/2 cup (360 ml) blueberries
 - 1 tablespoon (15 ml) fresh lemon juice
 
@@ -86,3 +86,8 @@ Equipment: a 9--inch springform pan
 
 > Note: the original post's photo is no longer available on Flickr, so no image
 > is archived for this recipe. See frontmatter `notes`.
+
+<!-- source-reference -->
+## Source reference
+
+*Curation note (AI-assisted defect fix): this recipe is archived from blimacake.com and kept as its own version. One ingredient line had its words out of order in the source (“6 - 8 firm-ripe peaches sliced lengthwise, and sliced into 8 or 10  pitted”). During curation an AI web search located the published recipe this one follows — [Gourmet: Peach Blueberry Cake (Aug 2005)](http://www.gourmet.com.s3-website-us-east-1.amazonaws.com/recipes/2000s/2005/08/peachberrycake.html), whose peach line reads “halved lengthwise, pitted, and each half cut lengthwise into fourths or fifths” — which confirmed the intended reading. The line was reordered using the post’s own words into “6 - 8 firm-ripe peaches, pitted and sliced lengthwise into 8 or 10 slices each”; no quantity was changed and nothing else was altered.*

@@ -348,6 +348,21 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **Reconstructed two recipes' garbled/fragmented ingredient lines (curation
+  phase).** `peach-blueberry-cake` had its peach line's words out of order in the
+  source (`… sliced lengthwise, and sliced into 8 or 10  pitted`); reordered using
+  the post's own words to `6 - 8 firm-ripe peaches, pitted and sliced lengthwise into
+  8 or 10 slices each`, confirmed by the Gourmet Aug 2005 original (no quantity
+  changed). `hot-italian-giardiniera` had its olive lines fragmented (an incomplete
+  `1  jar pimento-stuffed` and an orphaned `green olives, chopped` split apart by the
+  black-olive line); rejoined from the post's own words into `1 jar pimento-stuffed
+  green olives, chopped` (black-olive line preserved, no external text added),
+  corroborated by the same-titled Food.com recipe. Each carries an in-page **Source
+  reference** disclosing the AI web search used to confirm the reading. New
+  re-runnable `tools/fix_structural_defects.py` (block replacement scoped by bullet
+  structure, so it never rewrites `notes` prose that quotes a defect string).
+  `review-todo.md` and `hallucination-metrics.md` updated.
+
 - **Restored three recipes' dropped ingredient names from published originals
   (curation phase).** Three imported recipes had an ingredient line whose name was
   missing in the WXR source — `puttanesca-pasta` (`2 teaspoons` → `2 teaspoons dried
