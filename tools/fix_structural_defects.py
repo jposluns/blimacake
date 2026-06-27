@@ -146,6 +146,25 @@ FIXES = [
      '5. To se',
      '5. To serve, run a paring knife around the edge of the cheesecake and remove the ring. (This final step was truncated in the source and completed from the recipe’s published original — see the in-page Source reference.)',
      "(body copy of the completed final step)"),
+
+    # chocolate-chunk-cookies — truncated: step 4 was just "BitterSweet Chocolate Chips"
+    # with no verb, and the chips/oatmeal/pecans are never folded in and there is no
+    # shaping/baking step. (a) Complete the fold-in from the recipe's OWN ingredient list
+    # (determinable). (b) No published original could be located, so a CONVENTIONAL drop-
+    # cookie bake step is added and explicitly labeled as inference, NOT from the source
+    # (owner-approved best inference). °F carries the metric add_measurements would add,
+    # for idempotency. (frontmatter + body)
+    ("recipes/cookies-bars/chocolate-chunk-cookies-everyones-favorite/index.md",
+     '  - "BitterSweet Chocolate Chips"',
+     '  - "Stir in the chocolate chips, oatmeal, and pecans."\n'
+     '  - "No baking instructions were given in the source and no published original could be located; the following is a conventional method for drop cookies of this type, inferred — not from the blimacake source. See the in-page Source reference. Drop rounded spoonfuls of dough, spaced well apart, onto an ungreased or parchment-lined baking sheet and bake at 350°F (175°C) until the edges are golden, about 10 to 12 minutes. Let cool on the sheet for a few minutes, then transfer to a rack."',
+     "Complete the fold-in (chips/oatmeal/pecans) from the recipe's own ingredients; "
+     "add a conventional drop-cookie bake step labeled as inference (no original found)."),
+    ("recipes/cookies-bars/chocolate-chunk-cookies-everyones-favorite/index.md",
+     '4. BitterSweet Chocolate Chips',
+     '4. Stir in the chocolate chips, oatmeal, and pecans.\n'
+     '5. No baking instructions were given in the source and no published original could be located; the following is a conventional method for drop cookies of this type, inferred — not from the blimacake source. See the in-page Source reference. Drop rounded spoonfuls of dough, spaced well apart, onto an ungreased or parchment-lined baking sheet and bake at 350°F (175°C) until the edges are golden, about 10 to 12 minutes. Let cool on the sheet for a few minutes, then transfer to a rack.',
+     "(body copy of the completed fold-in + inferred bake step)"),
 ]
 
 
