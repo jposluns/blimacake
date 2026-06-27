@@ -25,7 +25,7 @@ ingredients:
 steps:
   - "Heat butter, corn syrup, and 1⁄4 cup (60 ml) water in a medium saucepan over medium-low heat, stirring constantly, until butter has melted."
   - "Stir in granulated sugar and brown sugar; scrape down sides of pan with a rubber spatula. Bring mixture to a boil over medium heat, without stirring. Cook until light brown and a candy thermometer inserted in sauce reads 245° (120°C), 6–8 minutes."
-  - "Remove from heat; carefully add heavy cream, rum, vanilla extract, salt, and lemon juice; stir to combine. Let sauce cool to room temperature. Serve over ice cream"
+  - "Remove from the heat; carefully add the heavy cream, rum, vanilla extract, salt, and lemon juice, and stir to combine. Let the sauce cool to room temperature. Serve over ice cream."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -59,4 +59,4 @@ Cooking butter with sugar causes milk solids to caramelize, giving butterscotch 
 
 1. Heat butter, corn syrup, and 1⁄4 cup (60 ml) water in a medium saucepan over medium-low heat, stirring constantly, until butter has melted.
 2. Stir in granulated sugar and brown sugar; scrape down sides of pan with a rubber spatula. Bring mixture to a boil over medium heat, without stirring. Cook until light brown and a candy thermometer inserted in sauce reads 245° (120°C), 6–8 minutes.
-3. Remove from heat; carefully add heavy cream, rum, vanilla extract, salt, and lemon juice; stir to combine. Let sauce cool to room temperature. Serve over ice cream
+3. Remove from the heat; carefully add the heavy cream, rum, vanilla extract, salt, and lemon juice, and stir to combine. Let the sauce cool to room temperature. Serve over ice cream.

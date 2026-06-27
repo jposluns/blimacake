@@ -19,7 +19,7 @@ ingredients:
   - "1 1/2 teaspoons (7.5 ml) cinnamon"
   - "1/2 cup (120 ml) unsalted butter, chilled"
 steps:
-  - "For Streusel: Combine sugars, flour and cinnamon in a bowl. Cut in chilled butter with a pastry blender until mixture resembles coarse crumbs. You can also use an electric mixer with a paddle attachment. *You will have some extra streusel--keep in freezer for quick fruit tart another day!*"
+  - "To make the streusel, combine the sugars, flour, and cinnamon in a bowl. Cut in the chilled butter with a pastry blender until the mixture resembles coarse crumbs. You can also use an electric mixer with a paddle attachment. *You will have some extra streusel--keep in freezer for quick fruit tart another day!*"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone streusel extracted (a \"fork\") from Blueberry Lemon Crumble Cake; the streusel also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -47,4 +47,4 @@ verification:
 
 ## Method
 
-1. For Streusel: Combine sugars, flour and cinnamon in a bowl. Cut in chilled butter with a pastry blender until mixture resembles coarse crumbs. You can also use an electric mixer with a paddle attachment. *You will have some extra streusel--keep in freezer for quick fruit tart another day!*
+1. To make the streusel, combine the sugars, flour, and cinnamon in a bowl. Cut in the chilled butter with a pastry blender until the mixture resembles coarse crumbs. You can also use an electric mixer with a paddle attachment. *You will have some extra streusel--keep in freezer for quick fruit tart another day!*

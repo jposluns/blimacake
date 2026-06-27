@@ -18,7 +18,8 @@ ingredients:
   - "3 Tbs. (45 ml) water"
   - "1-1/4 cups (240–60 ml) toasted assorted unsalted nuts (see note above)"
 steps:
-  - "In a small saucepan, combine the brown sugar, butter, and water. Cook over medium heat, stirring often, until the butter is melted and the mixture is smooth. Bring to a boil and pour into the prepared pan, swirling to coat the bottom evenly. Scatter in the nuts evenly and gently press them in."
+  - "In a small saucepan, combine the brown sugar, butter, and water. Cook over medium heat, stirring often, until the butter is melted and the mixture is smooth."
+  - "Bring to a boil and pour into the prepared pan, swirling to coat the bottom evenly. Scatter the nuts in evenly and gently press them in."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone topping extracted (a \"fork\") from Chocolate Nut Upside-Down Cake; the topping also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -45,4 +46,5 @@ verification:
 
 ## Method
 
-1. In a small saucepan, combine the brown sugar, butter, and water. Cook over medium heat, stirring often, until the butter is melted and the mixture is smooth. Bring to a boil and pour into the prepared pan, swirling to coat the bottom evenly. Scatter in the nuts evenly and gently press them in.
+1. In a small saucepan, combine the brown sugar, butter, and water. Cook over medium heat, stirring often, until the butter is melted and the mixture is smooth.
+2. Bring to a boil and pour into the prepared pan, swirling to coat the bottom evenly. Scatter the nuts in evenly and gently press them in.

@@ -18,8 +18,8 @@ ingredients:
   - "1 cup (240 ml) chocolate chips"
   - "1 teaspoon (5 ml) vanilla"
 steps:
-  - "Make filling by creaming together, cream cheese with sugar and vanilla."
-  - "Mix in chocolate chips and set aside."
+  - "Make the filling by creaming together the cream cheese, sugar, and vanilla."
+  - "Mix in the chocolate chips and set aside."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone filling extracted (a \"fork\") from Heavenly Chocolate Raspberry Bundt Cake; the filling also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -46,5 +46,5 @@ verification:
 
 ## Method
 
-1. Make filling by creaming together, cream cheese with sugar and vanilla.
-2. Mix in chocolate chips and set aside.
+1. Make the filling by creaming together the cream cheese, sugar, and vanilla.
+2. Mix in the chocolate chips and set aside.

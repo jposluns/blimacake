@@ -21,7 +21,8 @@ ingredients:
   - "½ cup (120 ml) lemon juice"
   - "4 eggs"
 steps:
-  - "In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1cup (240 ml) of sugar, the flour, lemon zest and baking powder and blend. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust."
+  - "In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1 cup (240 ml) of sugar, the flour, lemon zest, and baking powder and blend."
+  - "Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone lemon cream-cheese filling extracted (a \"fork\") from Creamy Lemon Squares; the lemon cream-cheese filling also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -51,4 +52,5 @@ verification:
 
 ## Method
 
-1. In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1cup (240 ml) of sugar, the flour, lemon zest and baking powder and blend. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust.
+1. In the food processor, pulse the cream cheese with ½ of the sugar until smooth. Add the remaining 1 cup (240 ml) of sugar, the flour, lemon zest, and baking powder and blend.
+2. Add the lemon juice and eggs and blend until smooth, scraping down the sides of the processor once or twice. Pour the filling over the cooled crust.

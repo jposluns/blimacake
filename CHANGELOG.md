@@ -332,6 +332,22 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Desserts (90 recipes; 52 edited).** Rephrased/
+  re-segmented the methods across the category (two halves); run-on steps split,
+  glued words/typos fixed ("set it it aside", "1cup", "bowl of sand mixer",
+  "small pot the place"), comma-splices repaired, and `###` method sub-headings
+  flattened into a single numbered list with folded "To make the …" lead-ins
+  (e.g. lemon-pudding-cake). 38 already-clean single-step component forks were
+  left as-is. All quantities/temps/times/sizes and inline metric conversions
+  verbatim (value guard clean across all 90); cross-link footers to parent
+  recipes, Source-reference blocks, notes, and source typos left intact. Several
+  source defects left verbatim and flagged in `review-todo.md`
+  (sour-cherry-crisp-topping "whisk together all the crumble topping";
+  brownie-bottom-cherry-cheesecake-filling orphan "remaining" eggs;
+  coffee-cake-walnut-filling "raisons"; hawaiian-tart "275 F"; lemon-pudding-cake
+  nested conversion). Per curation rule 6. This completes the readability pass
+  across every recipe category in the archive.
+
 - **Instruction readability pass — Cakes (91 recipes).** Rephrased/re-segmented the
   methods across the whole category (worked in two halves); run-on steps split,
   `###` method sub-headings flattened into a single numbered list with "To make

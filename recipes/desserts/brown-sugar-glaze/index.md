@@ -20,7 +20,9 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) fresh lemon juice"
   - "1/4 teaspoon (1 ml) salt"
 steps:
-  - "Meanwhile, prepare glaze: Stir all ingredients in small nonstick skillet over medium-high heat until sugar dissolves and mixture comes to boil. Reduce heat to medium; whisk until glaze is smooth, about 1 minute. Remove from heat. Invert cake onto rack set over baking sheet. Using small skewer, pierce holes all over top of warm cake. Pour glaze over top, allowing it to be absorbed before adding more. Cool cake 30 minutes. Serve warm or at room temperature"
+  - "Meanwhile, prepare the glaze: stir all the ingredients in a small nonstick skillet over medium-high heat until the sugar dissolves and the mixture comes to a boil. Reduce the heat to medium and whisk until the glaze is smooth, about 1 minute. Remove from the heat."
+  - "Invert the cake onto a rack set over a baking sheet. Using a small skewer, pierce holes all over the top of the warm cake. Pour the glaze over the top, allowing it to be absorbed before adding more."
+  - "Cool the cake 30 minutes. Serve warm or at room temperature."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone glaze extracted (a \"fork\") from APPLE SPICE CAKE WITH BROWN SUGAR GLAZE; the glaze also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -49,4 +51,6 @@ verification:
 
 ## Method
 
-1. Meanwhile, prepare glaze: Stir all ingredients in small nonstick skillet over medium-high heat until sugar dissolves and mixture comes to boil. Reduce heat to medium; whisk until glaze is smooth, about 1 minute. Remove from heat. Invert cake onto rack set over baking sheet. Using small skewer, pierce holes all over top of warm cake. Pour glaze over top, allowing it to be absorbed before adding more. Cool cake 30 minutes. Serve warm or at room temperature
+1. Meanwhile, prepare the glaze: stir all the ingredients in a small nonstick skillet over medium-high heat until the sugar dissolves and the mixture comes to a boil. Reduce the heat to medium and whisk until the glaze is smooth, about 1 minute. Remove from the heat.
+2. Invert the cake onto a rack set over a baking sheet. Using a small skewer, pierce holes all over the top of the warm cake. Pour the glaze over the top, allowing it to be absorbed before adding more.
+3. Cool the cake 30 minutes. Serve warm or at room temperature.

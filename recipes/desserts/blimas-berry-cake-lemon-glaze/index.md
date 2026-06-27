@@ -16,7 +16,9 @@ ingredients:
   - "1/3 cup (80 ml) fresh lemon juice"
   - "1/2 cup (120 ml) sugar"
 steps:
-  - "For syrup, stir lemon juice and sugar in a small saucepot over medium heat until sugar is dissolved. As soon as cake comes out of the oven, pierce holes in it with a skewer and brush with half of the syrup. Allow cake to cool for 20 minutes, then turn it out onto a plate. Poke top of cake with more holes and brush with remaining syrup. Allow to cool before slicing"
+  - "To make the syrup, stir the lemon juice and sugar in a small saucepot over medium heat until the sugar dissolves."
+  - "As soon as the cake comes out of the oven, pierce holes in it with a skewer and brush it with half of the syrup."
+  - "Let the cake cool for 20 minutes, then turn it out onto a plate. Poke more holes in the top of the cake and brush it with the remaining syrup. Let cool before slicing."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone glaze extracted (a \"fork\") from Blima's Berry Cake; the glaze also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -41,4 +43,6 @@ verification:
 
 ## Method
 
-1. For syrup, stir lemon juice and sugar in a small saucepot over medium heat until sugar is dissolved. As soon as cake comes out of the oven, pierce holes in it with a skewer and brush with half of the syrup. Allow cake to cool for 20 minutes, then turn it out onto a plate. Poke top of cake with more holes and brush with remaining syrup. Allow to cool before slicing
+1. To make the syrup, stir the lemon juice and sugar in a small saucepot over medium heat until the sugar dissolves.
+2. As soon as the cake comes out of the oven, pierce holes in it with a skewer and brush it with half of the syrup.
+3. Let the cake cool for 20 minutes, then turn it out onto a plate. Poke more holes in the top of the cake and brush it with the remaining syrup. Let cool before slicing.

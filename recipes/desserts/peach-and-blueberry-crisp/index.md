@@ -27,7 +27,11 @@ ingredients:
   - "3/4 cup (180 ml) coarsely chopped lightly toasted pecans"
   - "vanilla cream"
 steps:
-  - "In a large bowl toss the peaches and the berries gently with the cornstarch, the lemon juice, and the granulated sugar until the mixture is combined well. In a small bowl stir together the flour, the brown sugar, the oats, the salt,and the cinnamon,add the butter, blending the mixture until it resembles coarse meal, and stir in the pecans. Spread the peach mixture in a  3 quart (2.84 L) baking dish, sprinkle the pecan mixture evenly over it, and bake the crisp in the middle of a preheated 350°F (175°C). oven for 45  minutes, or until the top is golden. Serve the crisp with the ice cream."
+  - "In a large bowl, gently toss the peaches and berries with the cornstarch, lemon juice, and granulated sugar until well combined."
+  - "In a small bowl, stir together the flour, brown sugar, oats, salt, and cinnamon. Add the butter and blend until the mixture resembles coarse meal, then stir in the pecans."
+  - "Spread the peach mixture in a 3 quart (2.84 L) baking dish and sprinkle the pecan mixture evenly over it."
+  - "Bake the crisp in the middle of a preheated 350°F (175°C) oven for 45  minutes, or until the top is golden."
+  - "Serve the crisp with the ice cream."
 images:
   - file: "images/peach-and-blueberry-crisp-01.jpg"
     alt: "IMG_4155"
@@ -67,6 +71,10 @@ verification:
 
 ## Preparation
 
-1. In a large bowl toss the peaches and the berries gently with the cornstarch, the lemon juice, and the granulated sugar until the mixture is combined well. In a small bowl stir together the flour, the brown sugar, the oats, the salt,and the cinnamon,add the butter, blending the mixture until it resembles coarse meal, and stir in the pecans. Spread the peach mixture in a  3 quart (2.84 L) baking dish, sprinkle the pecan mixture evenly over it, and bake the crisp in the middle of a preheated 350°F (175°C). oven for 45  minutes, or until the top is golden. Serve the crisp with the ice cream.
+1. In a large bowl, gently toss the peaches and berries with the cornstarch, lemon juice, and granulated sugar until well combined.
+2. In a small bowl, stir together the flour, brown sugar, oats, salt, and cinnamon. Add the butter and blend until the mixture resembles coarse meal, then stir in the pecans.
+3. Spread the peach mixture in a 3 quart (2.84 L) baking dish and sprinkle the pecan mixture evenly over it.
+4. Bake the crisp in the middle of a preheated 350°F (175°C) oven for 45  minutes, or until the top is golden.
+5. Serve the crisp with the ice cream.
 
 ![IMG_4155](images/peach-and-blueberry-crisp-01.jpg)

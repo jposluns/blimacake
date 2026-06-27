@@ -19,7 +19,7 @@ ingredients:
   - "1/2 cup (120 ml) strawberry jam"
   - "1 tablespoon (15 ml) of lemon juice"
 steps:
-  - "For the Topping: Toss the berries, sugar, and salt in a medium bowl and let stand until the berries have released some juice and the sugar has dissolved, about 30 minutes, tossing occasionally to combine."
+  - "To make the topping, toss the berries, sugar, and salt in a medium bowl and let stand until the berries have released some juice and the sugar has dissolved, about 30 minutes, tossing occasionally to combine."
   - "Process the jam in a food processor until smooth, about 8 seconds. Transfer the jam to a small saucepan and bring to a simmer over medium-high heat. Simmer, stirring frequently, until dark and no longer frothy, about 3 minutes. Stir in 1 tablespoon (15 ml) of lemon juice, then gently stir the warm jam into the strawberries. Cover with plastic wrap and refrigerate until cold, at least 2 hours or up to 12. To serve, spoon a portion of sauce over individual slices of cheesecake."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone topping extracted (a \"fork\") from Light Cheesecake; the topping also remains inline in the parent recipe(s)."
@@ -48,5 +48,5 @@ verification:
 
 ## Method
 
-1. For the Topping: Toss the berries, sugar, and salt in a medium bowl and let stand until the berries have released some juice and the sugar has dissolved, about 30 minutes, tossing occasionally to combine.
+1. To make the topping, toss the berries, sugar, and salt in a medium bowl and let stand until the berries have released some juice and the sugar has dissolved, about 30 minutes, tossing occasionally to combine.
 2. Process the jam in a food processor until smooth, about 8 seconds. Transfer the jam to a small saucepan and bring to a simmer over medium-high heat. Simmer, stirring frequently, until dark and no longer frothy, about 3 minutes. Stir in 1 tablespoon (15 ml) of lemon juice, then gently stir the warm jam into the strawberries. Cover with plastic wrap and refrigerate until cold, at least 2 hours or up to 12. To serve, spoon a portion of sauce over individual slices of cheesecake.

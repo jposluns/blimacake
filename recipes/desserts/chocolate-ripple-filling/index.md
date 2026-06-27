@@ -17,7 +17,7 @@ ingredients:
   - "2 tablespoons (30 ml) baking cocoa"
   - "2-3 teaspoons (10–15 ml) cinnamon"
 steps:
-  - "Spoon 1/3 of the batter in a  bundt pan that is sprayed with Pam, alternated with the cinnamon mixture, marble gently with a knife."
+  - "Spoon 1/3 of the batter into a bundt pan sprayed with Pam, alternating with the cinnamon mixture, then marble gently with a knife."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone filling extracted (a \"fork\") from Chocolate Ripple Orange Cake; the filling also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -43,4 +43,4 @@ verification:
 
 ## Method
 
-1. Spoon 1/3 of the batter in a  bundt pan that is sprayed with Pam, alternated with the cinnamon mixture, marble gently with a knife.
+1. Spoon 1/3 of the batter into a bundt pan sprayed with Pam, alternating with the cinnamon mixture, then marble gently with a knife.

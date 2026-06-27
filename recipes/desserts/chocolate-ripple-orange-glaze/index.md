@@ -16,7 +16,7 @@ ingredients:
   - "1/3 cup (80 ml) concentrated orange juice"
   - "1/3 cup (80 ml) sugar"
 steps:
-  - "brush on glaze while warm."
+  - "Brush on the glaze while warm."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone glaze extracted (a \"fork\") from Chocolate Ripple Orange Cake; the glaze also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -41,4 +41,4 @@ verification:
 
 ## Method
 
-1. brush on glaze while warm.
+1. Brush on the glaze while warm.

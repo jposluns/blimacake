@@ -16,7 +16,7 @@ ingredients:
   - "1 cup (240 ml) heavy cream"
   - "1 Tbsp. (15 ml) sugar"
 steps:
-  - "In chilled mixing bowl, whisk  heavy cream, and sugar until just thickened to spreading consistency. Do not overbeat."
+  - "In a chilled mixing bowl, whisk the heavy cream and sugar until just thickened to a spreading consistency. Do not overbeat."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone whipped cream extracted (a \"fork\") from Blueberry Ice Cream Pie; the whipped cream also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -41,4 +41,4 @@ verification:
 
 ## Method
 
-1. In chilled mixing bowl, whisk  heavy cream, and sugar until just thickened to spreading consistency. Do not overbeat.
+1. In a chilled mixing bowl, whisk the heavy cream and sugar until just thickened to a spreading consistency. Do not overbeat.

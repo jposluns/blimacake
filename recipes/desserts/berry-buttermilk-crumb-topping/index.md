@@ -18,7 +18,8 @@ ingredients:
   - "1/4 tsp. (1 ml) kosher salt"
   - "1/4 cup (60 ml) unsalted butter, chilled"
 steps:
-  - "Mix the flour, brown sugar, and salt in a medium bowl. Cut the butter into chunks and add to the dry mixture. Rub the flour and butter between your fingers until the mixture just comes together and has a nice crumbly texture."
+  - "Mix the flour, brown sugar, and salt in a medium bowl."
+  - "Cut the butter into chunks and add it to the dry mixture. Rub the flour and butter between your fingers until the mixture just comes together and has a nice crumbly texture."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone crumb topping extracted (a \"fork\") from Berry Buttermilk Cake; the crumb topping also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -45,4 +46,5 @@ verification:
 
 ## Method
 
-1. Mix the flour, brown sugar, and salt in a medium bowl. Cut the butter into chunks and add to the dry mixture. Rub the flour and butter between your fingers until the mixture just comes together and has a nice crumbly texture.
+1. Mix the flour, brown sugar, and salt in a medium bowl.
+2. Cut the butter into chunks and add it to the dry mixture. Rub the flour and butter between your fingers until the mixture just comes together and has a nice crumbly texture.

@@ -18,7 +18,7 @@ ingredients:
   - "1 tbsp (15 ml) cinnamon"
   - "1 cup (240 ml) pecans or walnuts"
 steps:
-  - "Combine butter, sugar and cinnamon . Chop pecans and add to mixture."
+  - "Combine the butter, sugar, and cinnamon. Chop the pecans and add to the mixture."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone filling extracted (a \"fork\") from Sticky Cinnamon Buns; the filling also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -45,4 +45,4 @@ verification:
 
 ## Method
 
-1. Combine butter, sugar and cinnamon . Chop pecans and add to mixture.
+1. Combine the butter, sugar, and cinnamon. Chop the pecans and add to the mixture.

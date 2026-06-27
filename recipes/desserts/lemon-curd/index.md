@@ -19,9 +19,9 @@ ingredients:
   - "2 large egg yolks"
   - "1 Tbsp. (15 ml) lemon zest, plus 1 cup (240 ml) fresh juice (about 6 large lemons)"
 steps:
-  - "Make curd Beat butter and sugar with an electric mixer on medium speed until blended, about 45 seconds. Add eggs and egg yolks, 1 at a time, beating just until blended after each addition. Gradually add lemon juice to butter mixture, beating at low speed just until blended. Stir in zest. (Mixture will look curdled.)"
-  - "Cook curd Transfer mixture to a heavy 4-quart (3.78 L) saucepan, and cook, whisking constantly, over medium-low until mixture thickens and coats the back of a spoon, 10 to 14 minutes."
-  - "Chill curd Transfer curd to a bowl, and place plastic wrap directly on warm curd (to prevent a film from forming). Chill until firm, about 4 hours. Refrigerate in an airtight container up to 2 weeks."
+  - "Make the curd: beat the butter and sugar with an electric mixer on medium speed until blended, about 45 seconds. Add the eggs and egg yolks, 1 at a time, beating just until blended after each addition. Gradually add the lemon juice to the butter mixture, beating at low speed just until blended. Stir in the zest. (The mixture will look curdled.)"
+  - "Cook the curd: transfer the mixture to a heavy 4-quart (3.78 L) saucepan and cook, whisking constantly, over medium-low heat until the mixture thickens and coats the back of a spoon, 10 to 14 minutes."
+  - "Chill the curd: transfer it to a bowl and place plastic wrap directly on the warm curd (to prevent a film from forming). Chill until firm, about 4 hours. Refrigerate in an airtight container for up to 2 weeks."
 images:
   - file: "images/lemon-curd-01.jpg"
     alt: "Lemon curd"
@@ -53,8 +53,8 @@ Keep a jar of lemon curd in the fridge for biscuits, oatmeal, ice cream, cheesec
 
 ## Directions
 
-1. Make curd Beat butter and sugar with an electric mixer on medium speed until blended, about 45 seconds. Add eggs and egg yolks, 1 at a time, beating just until blended after each addition. Gradually add lemon juice to butter mixture, beating at low speed just until blended. Stir in zest. (Mixture will look curdled.)
-2. Cook curd Transfer mixture to a heavy 4-quart (3.78 L) saucepan, and cook, whisking constantly, over medium-low until mixture thickens and coats the back of a spoon, 10 to 14 minutes.
-3. Chill curd Transfer curd to a bowl, and place plastic wrap directly on warm curd (to prevent a film from forming). Chill until firm, about 4 hours. Refrigerate in an airtight container up to 2 weeks.
+1. Make the curd: beat the butter and sugar with an electric mixer on medium speed until blended, about 45 seconds. Add the eggs and egg yolks, 1 at a time, beating just until blended after each addition. Gradually add the lemon juice to the butter mixture, beating at low speed just until blended. Stir in the zest. (The mixture will look curdled.)
+2. Cook the curd: transfer the mixture to a heavy 4-quart (3.78 L) saucepan and cook, whisking constantly, over medium-low heat until the mixture thickens and coats the back of a spoon, 10 to 14 minutes.
+3. Chill the curd: transfer it to a bowl and place plastic wrap directly on the warm curd (to prevent a film from forming). Chill until firm, about 4 hours. Refrigerate in an airtight container for up to 2 weeks.
 
 ![Lemon curd](images/lemon-curd-01.jpg)

@@ -18,7 +18,8 @@ ingredients:
   - "4 oz. (115 g) semisweet chocolate, chopped"
   - "Pinch of salt"
 steps:
-  - "Meanwhile, make the glaze: In a small saucepan over medium heat, combine the cream and espresso powder and heat, stirring, just until the powder is dissolved and bubbles start to appear around the pan edges. Add the chocolate and salt, remove from the heat and stir just until the chocolate is melted. Let cool to room temperature."
+  - "Meanwhile, make the glaze: in a small saucepan over medium heat, combine the cream and espresso powder and heat, stirring, just until the powder is dissolved and bubbles start to appear around the edges of the pan."
+  - "Add the chocolate and salt, remove from the heat, and stir just until the chocolate is melted. Let cool to room temperature."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone glaze extracted (a \"fork\") from Chocolate Idiot Cake; the glaze also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -45,4 +46,5 @@ verification:
 
 ## Method
 
-1. Meanwhile, make the glaze: In a small saucepan over medium heat, combine the cream and espresso powder and heat, stirring, just until the powder is dissolved and bubbles start to appear around the pan edges. Add the chocolate and salt, remove from the heat and stir just until the chocolate is melted. Let cool to room temperature.
+1. Meanwhile, make the glaze: in a small saucepan over medium heat, combine the cream and espresso powder and heat, stirring, just until the powder is dissolved and bubbles start to appear around the edges of the pan.
+2. Add the chocolate and salt, remove from the heat, and stir just until the chocolate is melted. Let cool to room temperature.

@@ -19,7 +19,7 @@ ingredients:
   - "3/4 cup (180 ml) plus 6 tablespoons (90 ml) chilled unsalted butter, cut into 1/2-inch (1 cm) cubes"
   - "6 ounces (170 g) pecans, coarsely chopped"
 steps:
-  - "Bring 6 tablespoons (90 ml) butter, 2/3 cup (160 ml) sugar, cream and honey to boil in heavy small saucepan, stirring until sugar dissolves and butter melts. Boil until about 8 minutes or until golden. Stir in nuts."
+  - "Bring 6 tablespoons (90 ml) butter, 2/3 cup (160 ml) sugar, the cream, and the honey to a boil in a heavy small saucepan, stirring until the sugar dissolves and the butter melts. Boil for about 8 minutes, or until golden. Stir in the nuts."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone caramel-pecan topping extracted (a \"fork\") from Chocolate Pecan Caramel Squares; the caramel-pecan topping also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -47,4 +47,4 @@ verification:
 
 ## Method
 
-1. Bring 6 tablespoons (90 ml) butter, 2/3 cup (160 ml) sugar, cream and honey to boil in heavy small saucepan, stirring until sugar dissolves and butter melts. Boil until about 8 minutes or until golden. Stir in nuts.
+1. Bring 6 tablespoons (90 ml) butter, 2/3 cup (160 ml) sugar, the cream, and the honey to a boil in a heavy small saucepan, stirring until the sugar dissolves and the butter melts. Boil for about 8 minutes, or until golden. Stir in the nuts.

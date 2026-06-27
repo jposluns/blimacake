@@ -20,8 +20,8 @@ ingredients:
   - "1/4 teaspoon (1 ml) salt"
   - "cinnamon for sprinkling ontop if desired."
 steps:
-  - "using a 4 litre saucepan add milk, vanilla and sugar, heat to boiling over medium heat stirring occasionally. Stir in rice, bring to boil, reduce heat to low, cover and simmer for 1 1/4 hours or until very creamy and slightly thickened, stirred occasionally."
-  - "Remove from heat and add salt. Transfer to a large bowl and cool, cover with plastic wrap touching the rice pudding so a milk skin does not form. cover and refrigerate for 6 hours."
+  - "Using a 4 litre saucepan, add the milk, vanilla, and sugar and heat to boiling over medium heat, stirring occasionally. Stir in the rice and bring to a boil, then reduce the heat to low, cover, and simmer for 1 1/4 hours, or until very creamy and slightly thickened, stirring occasionally."
+  - "Remove from the heat and add the salt. Transfer to a large bowl and cool, covering with plastic wrap touching the rice pudding so a milk skin does not form. Cover and refrigerate for 6 hours."
 images:
   - file: "images/vanilla-rice-pudding-01.jpg"
     alt: "IMG_3717"
@@ -52,7 +52,7 @@ verification:
 
 ## Method
 
-1. using a 4 litre saucepan add milk, vanilla and sugar, heat to boiling over medium heat stirring occasionally. Stir in rice, bring to boil, reduce heat to low, cover and simmer for 1 1/4 hours or until very creamy and slightly thickened, stirred occasionally.
-2. Remove from heat and add salt. Transfer to a large bowl and cool, cover with plastic wrap touching the rice pudding so a milk skin does not form. cover and refrigerate for 6 hours.
+1. Using a 4 litre saucepan, add the milk, vanilla, and sugar and heat to boiling over medium heat, stirring occasionally. Stir in the rice and bring to a boil, then reduce the heat to low, cover, and simmer for 1 1/4 hours, or until very creamy and slightly thickened, stirring occasionally.
+2. Remove from the heat and add the salt. Transfer to a large bowl and cool, covering with plastic wrap touching the rice pudding so a milk skin does not form. Cover and refrigerate for 6 hours.
 
 ![IMG_3717](images/vanilla-rice-pudding-01.jpg)

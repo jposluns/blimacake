@@ -26,10 +26,11 @@ ingredients:
   - "1 cup (240 ml) confectioners' sugar"
   - "2 tablespoons (30 ml) freshly squeezed lemon juice"
 steps:
-  - "Preheat the oven to 350 degrees F (175°C). Grease an 9 by 5 by 2 1/2-inch (23x13x6 cm) loaf pan. Grease and flour the pan."
-  - "Sift together the flour, baking powder, and salt into 1 bowl. In another bowl, whisk together the yogurt, 1 cup (240 ml) sugar, the eggs, the oil ,lemon zest, and vanilla. add the dry ingredients into the wet ingredients. . Pour the batter into the prepared pan and bake for about 50 minutes, or until a cake tester placed in the center of the loaf comes out clean."
+  - "Preheat the oven to 350 degrees F (175°C). Grease and flour a 9 by 5 by 2 1/2-inch (23x13x6 cm) loaf pan."
+  - "Sift together the flour, baking powder, and salt into 1 bowl. In another bowl, whisk together the yogurt, 1 cup (240 ml) sugar, the eggs, the oil, lemon zest, and vanilla. Add the dry ingredients to the wet ingredients."
+  - "Pour the batter into the prepared pan and bake for about 50 minutes, or until a cake tester placed in the center of the loaf comes out clean."
   - "Meanwhile, cook the 1/3 cup (80 ml) lemon juice and remaining 1/3 cup (80 ml) sugar in a small pan until the sugar dissolves and the mixture is clear. Set aside."
-  - "When the cake is done, allow it to cool in the pan for 10 minutes. Carefully place on a baking rack over a sheet pan. While the cake is still warm, pour the lemon-sugar mixture over the cake and allow it to soak in. Cool."
+  - "When the cake is done, allow it to cool in the pan for 10 minutes. Carefully place it on a baking rack over a sheet pan. While the cake is still warm, pour the lemon-sugar mixture over it and allow it to soak in. Let cool."
   - "For the glaze, combine the confectioners' sugar and lemon juice and pour over the cake."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. The 'For the glaze' grouping is preserved in the body, and the author's note about doubling/freezing is kept. No image in source."
@@ -68,10 +69,11 @@ verification:
 
 ## Method
 
-1. Preheat the oven to 350 degrees F (175°C). Grease an 9 by 5 by 2 1/2-inch (23x13x6 cm) loaf pan. Grease and flour the pan.
-2. Sift together the flour, baking powder, and salt into 1 bowl. In another bowl, whisk together the yogurt, 1 cup (240 ml) sugar, the eggs, the oil ,lemon zest, and vanilla. add the dry ingredients into the wet ingredients. . Pour the batter into the prepared pan and bake for about 50 minutes, or until a cake tester placed in the center of the loaf comes out clean.
-3. Meanwhile, cook the 1/3 cup (80 ml) lemon juice and remaining 1/3 cup (80 ml) sugar in a small pan until the sugar dissolves and the mixture is clear. Set aside.
-4. When the cake is done, allow it to cool in the pan for 10 minutes. Carefully place on a baking rack over a sheet pan. While the cake is still warm, pour the lemon-sugar mixture over the cake and allow it to soak in. Cool.
-5. For the glaze, combine the confectioners' sugar and lemon juice and pour over the cake.
+1. Preheat the oven to 350 degrees F (175°C). Grease and flour a 9 by 5 by 2 1/2-inch (23x13x6 cm) loaf pan.
+2. Sift together the flour, baking powder, and salt into 1 bowl. In another bowl, whisk together the yogurt, 1 cup (240 ml) sugar, the eggs, the oil, lemon zest, and vanilla. Add the dry ingredients to the wet ingredients.
+3. Pour the batter into the prepared pan and bake for about 50 minutes, or until a cake tester placed in the center of the loaf comes out clean.
+4. Meanwhile, cook the 1/3 cup (80 ml) lemon juice and remaining 1/3 cup (80 ml) sugar in a small pan until the sugar dissolves and the mixture is clear. Set aside.
+5. When the cake is done, allow it to cool in the pan for 10 minutes. Carefully place it on a baking rack over a sheet pan. While the cake is still warm, pour the lemon-sugar mixture over it and allow it to soak in. Let cool.
+6. For the glaze, combine the confectioners' sugar and lemon juice and pour over the cake.
 
 I double the recipe and made two, freezes well.

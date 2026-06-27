@@ -23,10 +23,10 @@ ingredients:
   - "1/2 cup (120 ml) sugar"
   - "Juice of 2 lemons"
 steps:
-  - "preheat oven to 350 deg (175°C). spray a 9x12 pyrex casserole with Pam. combine ingred. for crust and mix well. reserve 1/3 cup (80 ml) of mixture for topping. press remainder into the bottom of pan and bake for 5 to 7 min. Let cool."
-  - "Place can of milk in the refrigerator 24 hours in advance. Mix jello, boiling water and sugar with the juice of one lemon. refrigerate until thick but not set, about 45 min."
-  - "In a mixmaster beat chilled milk with the juice of a lemon untill soft peaks form, about 5 min."
-  - "In another bowl using mixmaster beat up jello mixture until light and blended. Pour jello mixture into bowl of whipped milk mixture and fold together well using mixmaster at low speed untill all blended, pour over crumb base. Sprinkle with reserved crumbs. refrigerate for 6 to 8 hours before serving."
+  - "Preheat the oven to 350 deg (175°C) and spray a 9x12 pyrex casserole with Pam. Combine the crust ingredients and mix well. Reserve 1/3 cup (80 ml) of the mixture for the topping, then press the remainder into the bottom of the pan and bake for 5 to 7 min. Let cool."
+  - "Place the can of milk in the refrigerator 24 hours in advance. Mix the jello, boiling water, and sugar with the juice of one lemon. Refrigerate until thick but not set, about 45 min."
+  - "In a mixmaster, beat the chilled milk with the juice of a lemon until soft peaks form, about 5 min."
+  - "In another bowl, use the mixmaster to beat the jello mixture until light and blended. Pour the jello mixture into the bowl of whipped milk mixture and fold together well using the mixmaster at low speed until all blended, then pour over the crumb base. Sprinkle with the reserved crumbs. Refrigerate for 6 to 8 hours before serving."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Graham Wafer Crust; Mousse Mixture). CURATION (ADR 0002): the source's '1 1/2 graham cracker crumbs' was missing its unit; filled to '1 1/2 cups' by best inference (graham-cracker crumbs for a crust are measured in cups) at the owner's direction — no published original was available to cross-reference. The author's closing remarks are preserved in the body. No image in source."
 license: "CC-BY-4.0"
@@ -61,10 +61,10 @@ verification:
 
 ## Method
 
-1. preheat oven to 350 deg (175°C). spray a 9x12 pyrex casserole with Pam. combine ingred. for crust and mix well. reserve 1/3 cup (80 ml) of mixture for topping. press remainder into the bottom of pan and bake for 5 to 7 min. Let cool.
-2. Place can of milk in the refrigerator 24 hours in advance. Mix jello, boiling water and sugar with the juice of one lemon. refrigerate until thick but not set, about 45 min.
-3. In a mixmaster beat chilled milk with the juice of a lemon untill soft peaks form, about 5 min.
-4. In another bowl using mixmaster beat up jello mixture until light and blended. Pour jello mixture into bowl of whipped milk mixture and fold together well using mixmaster at low speed untill all blended, pour over crumb base. Sprinkle with reserved crumbs. refrigerate for 6 to 8 hours before serving.
+1. Preheat the oven to 350 deg (175°C) and spray a 9x12 pyrex casserole with Pam. Combine the crust ingredients and mix well. Reserve 1/3 cup (80 ml) of the mixture for the topping, then press the remainder into the bottom of the pan and bake for 5 to 7 min. Let cool.
+2. Place the can of milk in the refrigerator 24 hours in advance. Mix the jello, boiling water, and sugar with the juice of one lemon. Refrigerate until thick but not set, about 45 min.
+3. In a mixmaster, beat the chilled milk with the juice of a lemon until soft peaks form, about 5 min.
+4. In another bowl, use the mixmaster to beat the jello mixture until light and blended. Pour the jello mixture into the bowl of whipped milk mixture and fold together well using the mixmaster at low speed until all blended, then pour over the crumb base. Sprinkle with the reserved crumbs. Refrigerate for 6 to 8 hours before serving.
 
 serves 2 - 18, depending on how much you love this. does not freeze.
 enjoy, one of my families favorites

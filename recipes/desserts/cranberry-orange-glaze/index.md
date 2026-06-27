@@ -16,7 +16,8 @@ ingredients:
   - "1 cup (240 ml) confectioners' sugar"
   - "1-1/2 Tablespoons (15–7.5 ml) orange juice"
 steps:
-  - "When cake is cool, whisk together confectioners' sugar and juice until glaze is smooth and has desired consistency (add more juice or sugar if too thick or thin). Drizzle glaze over cake. Let stand until glaze sets, about 10 minutes."
+  - "When the cake is cool, whisk together the confectioners' sugar and juice until the glaze is smooth and has the desired consistency (add more juice or sugar if too thick or thin)."
+  - "Drizzle the glaze over the cake. Let stand until the glaze sets, about 10 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone glaze extracted (a \"fork\") from Cranberry-Orange Coffee Cake; the glaze also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -41,4 +42,5 @@ verification:
 
 ## Method
 
-1. When cake is cool, whisk together confectioners' sugar and juice until glaze is smooth and has desired consistency (add more juice or sugar if too thick or thin). Drizzle glaze over cake. Let stand until glaze sets, about 10 minutes.
+1. When the cake is cool, whisk together the confectioners' sugar and juice until the glaze is smooth and has the desired consistency (add more juice or sugar if too thick or thin).
+2. Drizzle the glaze over the cake. Let stand until the glaze sets, about 10 minutes.

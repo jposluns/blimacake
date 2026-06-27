@@ -16,7 +16,8 @@ ingredients:
   - "1 cup (240 ml) whipping cream"
   - "3 tbsp. (45 ml) sugar"
 steps:
-  - "Whip cream with sugar until soft peaks form. Spread over top of cake, covering preserves, shortly before serving."
+  - "Whip the cream with the sugar until soft peaks form."
+  - "Shortly before serving, spread it over the top of the cake, covering the preserves."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone whipped cream extracted (a \"fork\") from EASY FLOURLESS CHOCOLATE CAKE; the whipped cream also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -41,4 +42,5 @@ verification:
 
 ## Method
 
-1. Whip cream with sugar until soft peaks form. Spread over top of cake, covering preserves, shortly before serving.
+1. Whip the cream with the sugar until soft peaks form.
+2. Shortly before serving, spread it over the top of the cake, covering the preserves.

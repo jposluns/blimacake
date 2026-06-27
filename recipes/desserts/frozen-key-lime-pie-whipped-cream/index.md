@@ -17,7 +17,8 @@ ingredients:
   - "1/4 cup (60 ml) sugar"
   - "1/4 teaspoon (1 ml) pure vanilla extract"
 steps:
-  - "For the decoration, beat the heavy cream on high speed in the bowl of an electric mixer fitted with the whisk attachment until soft peaks form. Add the sugar and vanilla and beat until firm. Spoon or pipe decoratively onto the pie and decorate with lime. Freeze for several hours or overnight."
+  - "For the decoration, beat the heavy cream on high speed in the bowl of an electric mixer fitted with the whisk attachment until soft peaks form. Add the sugar and vanilla and beat until firm."
+  - "Spoon or pipe decoratively onto the pie and decorate with lime. Freeze for several hours or overnight."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone whipped cream extracted (a \"fork\") from Frozen Key Lime Pie; the whipped cream also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -43,4 +44,5 @@ verification:
 
 ## Method
 
-1. For the decoration, beat the heavy cream on high speed in the bowl of an electric mixer fitted with the whisk attachment until soft peaks form. Add the sugar and vanilla and beat until firm. Spoon or pipe decoratively onto the pie and decorate with lime. Freeze for several hours or overnight.
+1. For the decoration, beat the heavy cream on high speed in the bowl of an electric mixer fitted with the whisk attachment until soft peaks form. Add the sugar and vanilla and beat until firm.
+2. Spoon or pipe decoratively onto the pie and decorate with lime. Freeze for several hours or overnight.
