@@ -27,14 +27,19 @@ ingredients:
   - "1 tbsp (15 ml) cinnamon"
   - "1 cup (240 ml) pecans or walnuts"
 steps:
-  - "Using a mixer, dissolve yeast in water and allow to sit for 5 minutes."
-  - "Add milk, egg and sugar and blend. Add flour and salt and mix for 1 minute to combine. Add butter and cream cheese and knead for 5 minutes on medium speed."
-  - "Place dough in a lightly oiled bowl, cover and let rest 1 hour."
-  - "Combine butter, sugar and cinnamon . Chop pecans and add to mixture."
+  - "Using a mixer, dissolve the yeast in the water and allow to sit for 5 minutes."
+  - "Add the milk, egg, and sugar, and blend."
+  - "Add the flour and salt and mix for 1 minute to combine."
+  - "Add the butter and cream cheese and knead for 5 minutes on medium speed."
+  - "Place the dough in a lightly oiled bowl, cover, and let rest 1 hour."
+  - "Combine the butter, sugar, and cinnamon. Chop the pecans and add to the mixture."
   - "Spread half of the filling in a 9-by-13 inch (33 cm) baking pan."
-  - "Preheat oven to 350 F."
-  - "On a lightly floured surface, roll out dough into a rectangle 1/2- inch (1 cm) thick."
-  - "Spread remaining filling over the dough and roll up lengthwise. Slice dough into 12 equal portions and arrange them in baking pan, leaving some room between buns. Allow to rise for 1/2 hour. Bake 30 minutes."
+  - "Preheat the oven to 350 F."
+  - "On a lightly floured surface, roll out the dough into a rectangle 1/2-inch (1 cm) thick."
+  - "Spread the remaining filling over the dough and roll up lengthwise."
+  - "Slice the dough into 12 equal portions and arrange them in the baking pan, leaving some room between buns."
+  - "Allow to rise for 1/2 hour."
+  - "Bake 30 minutes."
 images:
   - file: "images/sticky-cinnamon-buns-02.jpg"
     alt: "IMG_3787"
@@ -76,11 +81,16 @@ verification:
 
 ## Method
 
-1. Using a mixer, dissolve yeast in water and allow to sit for 5 minutes.
-2. Add milk, egg and sugar and blend. Add flour and salt and mix for 1 minute to combine. Add butter and cream cheese and knead for 5 minutes on medium speed.
-3. Place dough in a lightly oiled bowl, cover and let rest 1 hour.
-4. Combine butter, sugar and cinnamon . Chop pecans and add to mixture.
-5. Spread half of the filling in a 9-by-13 inch (33 cm) baking pan.
-6. Preheat oven to 350 F.
-7. On a lightly floured surface, roll out dough into a rectangle 1/2- inch (1 cm) thick.
-8. Spread remaining filling over the dough and roll up lengthwise. Slice dough into 12 equal portions and arrange them in baking pan, leaving some room between buns. Allow to rise for 1/2 hour. Bake 30 minutes.
+1. Using a mixer, dissolve the yeast in the water and allow to sit for 5 minutes.
+2. Add the milk, egg, and sugar, and blend.
+3. Add the flour and salt and mix for 1 minute to combine.
+4. Add the butter and cream cheese and knead for 5 minutes on medium speed.
+5. Place the dough in a lightly oiled bowl, cover, and let rest 1 hour.
+6. Combine the butter, sugar, and cinnamon. Chop the pecans and add to the mixture.
+7. Spread half of the filling in a 9-by-13 inch (33 cm) baking pan.
+8. Preheat the oven to 350 F.
+9. On a lightly floured surface, roll out the dough into a rectangle 1/2-inch (1 cm) thick.
+10. Spread the remaining filling over the dough and roll up lengthwise.
+11. Slice the dough into 12 equal portions and arrange them in the baking pan, leaving some room between buns.
+12. Allow to rise for 1/2 hour.
+13. Bake 30 minutes.

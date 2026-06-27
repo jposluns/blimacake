@@ -20,7 +20,13 @@ ingredients:
   - "2 teaspoon (10 ml) dried hot red pepper flakes"
   - "9 ounces (260 g) liquid pectin"
 steps:
-  - "Cut the bell peppers into 1-inch (3 cm) pieces and in a food processor chop them vety fine. Transfer the chopped peppers to a deep kettle, ad the sugar, the vinegar, and the red pepper flakes, and bring the mixture to a boil, stirring until the sugar is dissolved. Stir in the pectin and boil the mixture over moderately high heat, stirring, until it reaches the jelly stage (222°F (105°C). on a candy thermometer). Transfer the jelly to sterilizes Mason-type jars (sterilizing procedure below), filling the jars to within 1/4 inch (1 cm) of the tops, wipe the rims with a dampened towel, and seal the jars. The jelly keeps, sealed, in a cool dark place indefinitely. Serve the jelly as a condiment with grilled meats or with cream cheese on crackers."
+  - "Cut the bell peppers into 1-inch (3 cm) pieces and, in a food processor, chop them very fine."
+  - "Transfer the chopped peppers to a deep kettle, add the sugar, the vinegar, and the red pepper flakes, and bring the mixture to a boil, stirring until the sugar is dissolved."
+  - "Stir in the pectin and boil the mixture over moderately high heat, stirring, until it reaches the jelly stage (222°F (105°C) on a candy thermometer)."
+  - "Transfer the jelly to sterilized Mason-type jars (sterilizing procedure below), filling the jars to within 1/4 inch (1 cm) of the tops."
+  - "Wipe the rims with a dampened towel and seal the jars."
+  - "The jelly keeps, sealed, in a cool dark place indefinitely."
+  - "Serve the jelly as a condiment with grilled meats or with cream cheese on crackers."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -47,7 +53,13 @@ verification:
 
 ## Method
 
-1. Cut the bell peppers into 1-inch (3 cm) pieces and in a food processor chop them vety fine. Transfer the chopped peppers to a deep kettle, ad the sugar, the vinegar, and the red pepper flakes, and bring the mixture to a boil, stirring until the sugar is dissolved. Stir in the pectin and boil the mixture over moderately high heat, stirring, until it reaches the jelly stage (222°F (105°C). on a candy thermometer). Transfer the jelly to sterilizes Mason-type jars (sterilizing procedure below), filling the jars to within 1/4 inch (1 cm) of the tops, wipe the rims with a dampened towel, and seal the jars. The jelly keeps, sealed, in a cool dark place indefinitely. Serve the jelly as a condiment with grilled meats or with cream cheese on crackers.
+1. Cut the bell peppers into 1-inch (3 cm) pieces and, in a food processor, chop them very fine.
+2. Transfer the chopped peppers to a deep kettle, add the sugar, the vinegar, and the red pepper flakes, and bring the mixture to a boil, stirring until the sugar is dissolved.
+3. Stir in the pectin and boil the mixture over moderately high heat, stirring, until it reaches the jelly stage (222°F (105°C) on a candy thermometer).
+4. Transfer the jelly to sterilized Mason-type jars (sterilizing procedure below), filling the jars to within 1/4 inch (1 cm) of the tops.
+5. Wipe the rims with a dampened towel and seal the jars.
+6. The jelly keeps, sealed, in a cool dark place indefinitely.
+7. Serve the jelly as a condiment with grilled meats or with cream cheese on crackers.
 
 To Sterilize Jars and Glasses For Pickling and Preserving:
 
