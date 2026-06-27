@@ -332,6 +332,10 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Session handoff updated (`.working/resume.md`).** Recorded that the
+  instruction-readability pass is complete across all 16 recipe categories, and
+  logged the additional verbatim source defects it surfaced in `review-todo.md`.
+
 - **Instruction readability pass — Desserts (90 recipes; 52 edited).** Rephrased/
   re-segmented the methods across the category (two halves); run-on steps split,
   glued words/typos fixed ("set it it aside", "1cup", "bowl of sand mixer",
