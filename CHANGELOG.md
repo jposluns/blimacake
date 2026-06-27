@@ -332,6 +332,12 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Appetizers (20 recipes).** Rephrased/re-segmented
+  the methods of all 20; run-on steps split, section labels folded into lead-ins, typos
+  fixed ("amke"→"make", "bow"→"bowl", glued "strips.now"). `baba-ganoush`'s branching
+  "Continue to step N" navigation and the `yotam-ottolenghis…` Source-reference footer
+  preserved. All quantities/temps/times verbatim (value guard clean). Per curation rule 6.
+
 - **Instruction readability pass — Side Dishes (18 recipes).** Rephrased/re-segmented
   the methods of all 18; run-on steps split, section labels folded into lead-ins, clear
   typos fixed ("colainder"→"colander", "minuites"→"minutes", "rice si tender"→"rice is

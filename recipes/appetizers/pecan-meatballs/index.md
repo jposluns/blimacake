@@ -33,11 +33,11 @@ ingredients:
   - "1 bunch fresh basil (torn)"
   - "1 pound (450 g) spaghetti"
 steps:
-  - "For the Meatballs: preheat oven to 400ºF. Line a baking sheet with parchment paper."
-  - "In a medium sauté pan over medium-high heat, add olive oil, onion and garlic, cook until soft and translucent., about 3 minutes. Remove from heat and set aside."
-  - "In a large bowl, add onions, garlic, pecan meal, bread crumbs, dried oregano, flat leaf parsley, mozzarella, parmesan, eggs, hot pepper flakes, salt and pepper. Using your hands mix to combine. Form into golf ball sized balls and place on parchment lined baking sheet. Bake in oven for 20-25 minutes. Remove from oven and transfer to cooked tomato sauce, let simmer for 5-10 minutes."
-  - "For the Tomato Sauce: in a medium Dutch oven over medium high heat, add olive oil, onions and garlic, cook until soft and translucent, about 3 minutes. Add the crushed tomatoes, and season with salt and pepper. Simmer for 15-20 minutes."
-  - "Bring a large pot of salted water to a boil. Add the spaghetti, cook according to package directions. Drain pasta and serve with pecan meatballs and tomato sauce."
+  - "To make the meatballs, preheat the oven to 400ºF. Line a baking sheet with parchment paper."
+  - "In a medium sauté pan over medium-high heat, add the olive oil, onion, and garlic, and cook until soft and translucent, about 3 minutes. Remove from the heat and set aside."
+  - "In a large bowl, add the onions, garlic, pecan meal, bread crumbs, dried oregano, flat-leaf parsley, mozzarella, parmesan, eggs, hot pepper flakes, salt, and pepper. Using your hands, mix to combine. Form into golf-ball-sized balls and place on the parchment-lined baking sheet. Bake in the oven for 20-25 minutes. Remove from the oven, transfer to the cooked tomato sauce, and let simmer for 5-10 minutes."
+  - "To make the tomato sauce, in a medium Dutch oven over medium-high heat, add the olive oil, onions, and garlic, and cook until soft and translucent, about 3 minutes. Add the crushed tomatoes and season with salt and pepper. Simmer for 15-20 minutes."
+  - "Bring a large pot of salted water to a boil. Add the spaghetti and cook according to package directions. Drain the pasta and serve with the pecan meatballs and tomato sauce."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/LEkELW) that is not an embedded image; not archived. Ingredient groupings: Pecan Meatballs; Tomato Sauce."
 license: "CC-BY-4.0"
@@ -79,11 +79,11 @@ verification:
 
 ## Method
 
-1. For the Meatballs: preheat oven to 400ºF. Line a baking sheet with parchment paper.
-2. In a medium sauté pan over medium-high heat, add olive oil, onion and garlic, cook until soft and translucent., about 3 minutes. Remove from heat and set aside.
-3. In a large bowl, add onions, garlic, pecan meal, bread crumbs, dried oregano, flat leaf parsley, mozzarella, parmesan, eggs, hot pepper flakes, salt and pepper. Using your hands mix to combine. Form into golf ball sized balls and place on parchment lined baking sheet. Bake in oven for 20-25 minutes. Remove from oven and transfer to cooked tomato sauce, let simmer for 5-10 minutes.
-4. For the Tomato Sauce: in a medium Dutch oven over medium high heat, add olive oil, onions and garlic, cook until soft and translucent, about 3 minutes. Add the crushed tomatoes, and season with salt and pepper. Simmer for 15-20 minutes.
-5. Bring a large pot of salted water to a boil. Add the spaghetti, cook according to package directions. Drain pasta and serve with pecan meatballs and tomato sauce.
+1. To make the meatballs, preheat the oven to 400ºF. Line a baking sheet with parchment paper.
+2. In a medium sauté pan over medium-high heat, add the olive oil, onion, and garlic, and cook until soft and translucent, about 3 minutes. Remove from the heat and set aside.
+3. In a large bowl, add the onions, garlic, pecan meal, bread crumbs, dried oregano, flat-leaf parsley, mozzarella, parmesan, eggs, hot pepper flakes, salt, and pepper. Using your hands, mix to combine. Form into golf-ball-sized balls and place on the parchment-lined baking sheet. Bake in the oven for 20-25 minutes. Remove from the oven, transfer to the cooked tomato sauce, and let simmer for 5-10 minutes.
+4. To make the tomato sauce, in a medium Dutch oven over medium-high heat, add the olive oil, onions, and garlic, and cook until soft and translucent, about 3 minutes. Add the crushed tomatoes and season with salt and pepper. Simmer for 15-20 minutes.
+5. Bring a large pot of salted water to a boil. Add the spaghetti and cook according to package directions. Drain the pasta and serve with the pecan meatballs and tomato sauce.
 
 Tips:
 

@@ -20,8 +20,9 @@ ingredients:
   - "1/2 cup (120 ml) extra-virgin olive oil"
   - "3/4 tsp. (4 ml) kosher salt"
 steps:
-  - "Place a rack in middle of oven and preheat to 350°F (175°C). Toss bell peppers, garlic, oregano, bay leaves, oil, and salt in a shallow 2-qt. (1.89 L) baking dish to combine."
-  - "Turn garlic cut side down, then roast vegetables, tossing 2 or 3 times, until golden brown, very tender, and edges are crisp, 80–90 minutes."
+  - "Place a rack in the middle of the oven and preheat to 350°F (175°C)."
+  - "Toss the bell peppers, garlic, oregano, bay leaves, oil, and salt in a shallow 2-qt. (1.89 L) baking dish to combine."
+  - "Turn the garlic cut side down, then roast the vegetables, tossing 2 or 3 times, until golden brown, very tender, and the edges are crisp, 80–90 minutes."
 images:
   - file: "images/slow-cooked-bell-peppers-with-bay-leaves-and-oregano-01.jpg"
     alt: "Slow-Cooked Bell Peppers"
@@ -56,5 +57,6 @@ Bell peppers get sweet and silky when they slow-roast. Then use them to top rico
 
 ## Method
 
-1. Place a rack in middle of oven and preheat to 350°F (175°C). Toss bell peppers, garlic, oregano, bay leaves, oil, and salt in a shallow 2-qt. (1.89 L) baking dish to combine.
-2. Turn garlic cut side down, then roast vegetables, tossing 2 or 3 times, until golden brown, very tender, and edges are crisp, 80–90 minutes.
+1. Place a rack in the middle of the oven and preheat to 350°F (175°C).
+2. Toss the bell peppers, garlic, oregano, bay leaves, oil, and salt in a shallow 2-qt. (1.89 L) baking dish to combine.
+3. Turn the garlic cut side down, then roast the vegetables, tossing 2 or 3 times, until golden brown, very tender, and the edges are crisp, 80–90 minutes.

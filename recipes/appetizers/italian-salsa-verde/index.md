@@ -24,7 +24,8 @@ ingredients:
   - "3/4 cup (180 ml) vegetable oil"
   - "Salt and freshly ground pepper"
 steps:
-  - "In a food processor, combine all of the ingredients except the salt and pepper. Puree until smooth. Scrape the salsa into a bowl and season with salt and pepper."
+  - "In a food processor, combine all of the ingredients except the salt and pepper, then puree until smooth."
+  - "Scrape the salsa into a bowl and season with salt and pepper."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Imported under the slug `italian-salsa-verde` to avoid colliding with the existing `salsa-verde` recipe (a different salsa verde forked from a Main Courses dish); the original WordPress slug `salsa-verde` is preserved in `source_url`."
 license: "CC-BY-4.0"
@@ -57,6 +58,7 @@ this emerald-colored condiment is Italy’s quintessential dipping sauce. the ri
 
 ## Method
 
-1. In a food processor, combine all of the ingredients except the salt and pepper. Puree until smooth. Scrape the salsa into a bowl and season with salt and pepper.
+1. In a food processor, combine all of the ingredients except the salt and pepper, then puree until smooth.
+2. Scrape the salsa into a bowl and season with salt and pepper.
 
 MAKE AHEAD The Salsa Verde can be refrigerated overnight

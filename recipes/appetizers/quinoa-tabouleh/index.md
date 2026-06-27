@@ -27,10 +27,10 @@ ingredients:
   - "Pinch of freshly ground black pepper"
 steps:
   - "Combine the quinoa and water in a medium pot. Bring to a boil, cover, reduce the heat, and simmer for 15 minutes."
-  - "Remove from the heat and let it sit, covered for 10 more minutes."
+  - "Remove from the heat and let it sit, covered, for 10 more minutes."
   - "Fluff with a fork."
   - "Remove from the heat and spread over a baking sheet to cool."
-  - "Assemble the salad: Place the quinoa in a large bowl and add the parsley, cilantro, mint, cucumbers, tomatoes, and scallions and toss to combine. Add the oil, lemon juice, salt, and pepper and serve"
+  - "To assemble the salad, place the quinoa in a large bowl and add the parsley, cilantro, mint, cucumbers, tomatoes, and scallions, then toss to combine. Add the oil, lemon juice, salt, and pepper, and serve."
 images:
   - file: "images/quinoa-tabouleh-01.jpg"
     alt: "Quinoa Tabouleh"
@@ -70,7 +70,7 @@ verification:
 ## Method
 
 1. Combine the quinoa and water in a medium pot. Bring to a boil, cover, reduce the heat, and simmer for 15 minutes.
-2. Remove from the heat and let it sit, covered for 10 more minutes.
+2. Remove from the heat and let it sit, covered, for 10 more minutes.
 3. Fluff with a fork.
 4. Remove from the heat and spread over a baking sheet to cool.
-5. Assemble the salad: Place the quinoa in a large bowl and add the parsley, cilantro, mint, cucumbers, tomatoes, and scallions and toss to combine. Add the oil, lemon juice, salt, and pepper and serve
+5. To assemble the salad, place the quinoa in a large bowl and add the parsley, cilantro, mint, cucumbers, tomatoes, and scallions, then toss to combine. Add the oil, lemon juice, salt, and pepper, and serve.

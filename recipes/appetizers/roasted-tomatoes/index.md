@@ -21,8 +21,8 @@ ingredients:
   - "1/2 teaspoon (2.5 ml) freshly ground black pepper"
 steps:
   - "Preheat the oven to 450 degrees F (230°C)."
-  - "Arrange the tomatoes on a sheet pan, cut sides up, in a single layer. Drizzle with olive oil,  Sprinkle the garlic, sugar, salt, and pepper over the tomatoes. Roast for 25 to 30 minutes, until the tomatoes are concentrated and beginning to caramelize. Serve warm or at room temperature."
-  - "serve with fresh bread and your favourite hummus."
+  - "Arrange the tomatoes on a sheet pan, cut sides up, in a single layer. Drizzle with olive oil, then sprinkle the garlic, sugar, salt, and pepper over the tomatoes. Roast for 25 to 30 minutes, until the tomatoes are concentrated and beginning to caramelize. Serve warm or at room temperature."
+  - "Serve with fresh bread and your favourite hummus."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/L1fhtH) that is not an embedded image; not archived."
 license: "CC-BY-4.0"
@@ -50,5 +50,5 @@ verification:
 ## Method
 
 1. Preheat the oven to 450 degrees F (230°C).
-2. Arrange the tomatoes on a sheet pan, cut sides up, in a single layer. Drizzle with olive oil,  Sprinkle the garlic, sugar, salt, and pepper over the tomatoes. Roast for 25 to 30 minutes, until the tomatoes are concentrated and beginning to caramelize. Serve warm or at room temperature.
-3. serve with fresh bread and your favourite hummus.
+2. Arrange the tomatoes on a sheet pan, cut sides up, in a single layer. Drizzle with olive oil, then sprinkle the garlic, sugar, salt, and pepper over the tomatoes. Roast for 25 to 30 minutes, until the tomatoes are concentrated and beginning to caramelize. Serve warm or at room temperature.
+3. Serve with fresh bread and your favourite hummus.

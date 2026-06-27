@@ -27,9 +27,11 @@ ingredients:
   - "1 cucumber, peeled, deseeded and cut into 1cm cubes"
   - "¾ tsp (4 ml) urfa chilli"
 steps:
-  - "Heat the oven to 250C (230C fan)/480F/gas 9. In a large bowl, toss together all the peppers, tomatoes, onions, chilli, garlic, four tablespoons of oil, three-quarters of a teaspoon of salt and a good grind of pepper. Spread out on two large oven trays lined with greaseproof paper and roast for about 35 minutes, stirring once or twice, or until softened and charred in places. Remove the trays from the oven and, once they’re cool enough to handle, coarsely chop the vegetables into a chunky mash and transfer to a bowl with the lemon juice, herbs, half a teaspoon of salt and a good grind of pepper."
-  - "In a second bowl, toss the cucumber with the remaining two tablespoons of oil, a quarter-teaspoon of salt and a grind of pepper."
-  - "To serve, spread the roast pepper mixture over a plate, pile the cucumber in the middle and sprinkle with the urfa chilli."
+  - "Heat the oven to 250C (230C fan)/480F/gas 9. In a large bowl, toss together all the peppers, tomatoes, onions, chilli, garlic, four tablespoons of oil, three-quarters of a teaspoon of salt, and a good grind of pepper."
+  - "Spread out on two large oven trays lined with greaseproof paper and roast for about 35 minutes, stirring once or twice, or until softened and charred in places."
+  - "Remove the trays from the oven and, once they’re cool enough to handle, coarsely chop the vegetables into a chunky mash and transfer to a bowl with the lemon juice, herbs, half a teaspoon of salt, and a good grind of pepper."
+  - "In a second bowl, toss the cucumber with the remaining two tablespoons of oil, a quarter-teaspoon of salt, and a grind of pepper."
+  - "To serve, spread the roast pepper mixture over a plate, pile the cucumber in the middle, and sprinkle with the urfa chilli."
 images:
   - file: "images/yotam-ottolenghis-grilled-pepper-salad-with-cucumber-and-herbs-01.jpg"
     alt: "Yotam Ottolenghi’s grilled pepper salad with cucumber and herbs."
@@ -71,9 +73,11 @@ It works as a starter, with bread, as a side dish or as part of a meze spread.
 
 ## Method
 
-1. Heat the oven to 250C (230C fan)/480F/gas 9. In a large bowl, toss together all the peppers, tomatoes, onions, chilli, garlic, four tablespoons of oil, three-quarters of a teaspoon of salt and a good grind of pepper. Spread out on two large oven trays lined with greaseproof paper and roast for about 35 minutes, stirring once or twice, or until softened and charred in places. Remove the trays from the oven and, once they’re cool enough to handle, coarsely chop the vegetables into a chunky mash and transfer to a bowl with the lemon juice, herbs, half a teaspoon of salt and a good grind of pepper.
-2. In a second bowl, toss the cucumber with the remaining two tablespoons of oil, a quarter-teaspoon of salt and a grind of pepper.
-3. To serve, spread the roast pepper mixture over a plate, pile the cucumber in the middle and sprinkle with the urfa chilli.
+1. Heat the oven to 250C (230C fan)/480F/gas 9. In a large bowl, toss together all the peppers, tomatoes, onions, chilli, garlic, four tablespoons of oil, three-quarters of a teaspoon of salt, and a good grind of pepper.
+2. Spread out on two large oven trays lined with greaseproof paper and roast for about 35 minutes, stirring once or twice, or until softened and charred in places.
+3. Remove the trays from the oven and, once they’re cool enough to handle, coarsely chop the vegetables into a chunky mash and transfer to a bowl with the lemon juice, herbs, half a teaspoon of salt, and a good grind of pepper.
+4. In a second bowl, toss the cucumber with the remaining two tablespoons of oil, a quarter-teaspoon of salt, and a grind of pepper.
+5. To serve, spread the roast pepper mixture over a plate, pile the cucumber in the middle, and sprinkle with the urfa chilli.
 
 <!-- source-reference -->
 ## Source reference

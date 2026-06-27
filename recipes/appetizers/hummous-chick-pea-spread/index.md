@@ -31,10 +31,10 @@ ingredients:
   - "1 teaspoon (5 ml) ground cumin"
   - "Kosher salt"
 steps:
-  - "In your food processor. Drop garlic and process until minced, add the rest of the spices and parsley, process until all is blended, add chick peas and liquid from one can, 2/3 cup (160 ml) of olive oil, tahini, and lemon juice. Process until smooth."
-  - "Spread mixture on a large flat serving plate. Drizzle with 3 tablespoons (45 ml) of additional olive oil and sprinkle with parsley. May be garnished with paprika and olives or toasted pine nuts. Serve chilled or at room temperature with Pita bread. (If desired, split and cut triangles, toast lightly.)"
-  - "Also great with assorted vegetables or crackers."
-  - "In a medium skillet, heat the olive oil until shimmering. Add the onion, garlic and jalapeño and cook over moderate heat, stirring occasionally, until the vegetables are softened and golden, about 8 minutes. Add the chickpeas, chili pepper, cumin,  and cook, stirring occasionally, until the spices are fragrant and the chickpeas are golden , about 10 minutes. Season with salt and fresh parsley."
+  - "To make the hummus, drop the garlic into your food processor and process until minced. Add the rest of the spices and the parsley and process until all is blended. Add the chickpeas and the liquid from one can, 2/3 cup (160 ml) of olive oil, the tahini, and the lemon juice. Process until smooth."
+  - "Spread the mixture on a large flat serving plate. Drizzle with 3 tablespoons (45 ml) of additional olive oil and sprinkle with parsley. It may be garnished with paprika and olives or toasted pine nuts. Serve chilled or at room temperature with pita bread. (If desired, split and cut into triangles, then toast lightly.)"
+  - "It is also great with assorted vegetables or crackers."
+  - "To make the spicy chickpeas, heat the olive oil in a medium skillet until shimmering. Add the onion, garlic, and jalapeño and cook over moderate heat, stirring occasionally, until the vegetables are softened and golden, about 8 minutes. Add the chickpeas, chili pepper, and cumin, and cook, stirring occasionally, until the spices are fragrant and the chickpeas are golden, about 10 minutes. Season with salt and fresh parsley."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: Hummus; Spicy Chickpeas."
 license: "CC-BY-4.0"
@@ -74,7 +74,7 @@ verification:
 
 ## Method
 
-1. In your food processor. Drop garlic and process until minced, add the rest of the spices and parsley, process until all is blended, add chick peas and liquid from one can, 2/3 cup (160 ml) of olive oil, tahini, and lemon juice. Process until smooth.
-2. Spread mixture on a large flat serving plate. Drizzle with 3 tablespoons (45 ml) of additional olive oil and sprinkle with parsley. May be garnished with paprika and olives or toasted pine nuts. Serve chilled or at room temperature with Pita bread. (If desired, split and cut triangles, toast lightly.)
-3. Also great with assorted vegetables or crackers.
-4. In a medium skillet, heat the olive oil until shimmering. Add the onion, garlic and jalapeño and cook over moderate heat, stirring occasionally, until the vegetables are softened and golden, about 8 minutes. Add the chickpeas, chili pepper, cumin,  and cook, stirring occasionally, until the spices are fragrant and the chickpeas are golden , about 10 minutes. Season with salt and fresh parsley.
+1. To make the hummus, drop the garlic into your food processor and process until minced. Add the rest of the spices and the parsley and process until all is blended. Add the chickpeas and the liquid from one can, 2/3 cup (160 ml) of olive oil, the tahini, and the lemon juice. Process until smooth.
+2. Spread the mixture on a large flat serving plate. Drizzle with 3 tablespoons (45 ml) of additional olive oil and sprinkle with parsley. It may be garnished with paprika and olives or toasted pine nuts. Serve chilled or at room temperature with pita bread. (If desired, split and cut into triangles, then toast lightly.)
+3. It is also great with assorted vegetables or crackers.
+4. To make the spicy chickpeas, heat the olive oil in a medium skillet until shimmering. Add the onion, garlic, and jalapeño and cook over moderate heat, stirring occasionally, until the vegetables are softened and golden, about 8 minutes. Add the chickpeas, chili pepper, and cumin, and cook, stirring occasionally, until the spices are fragrant and the chickpeas are golden, about 10 minutes. Season with salt and fresh parsley.

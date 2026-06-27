@@ -28,10 +28,11 @@ ingredients:
   - "¼cup (60 ml) chopped parsley"
   - "3oz. (85 g) feta, crumbled"
 steps:
-  - "Whisk lemon zest and juice, garlic, oil, black pepper, salt, and oregano in a large bowl to combine. Add wings and toss to coat. Cover and chill at least 2 hours and up to 12 hours."
-  - "Place racks in upper and lower thirds of oven; preheat to 375° (190°C). Line 2 large rimmed baking sheets with foil; set a wire rack in each one if you have them. Remove wings from marinade; arrange on baking sheets. Bake wings, rotating baking sheets front to back and top to bottom halfway through, until deeply browned and crisp, about 1 hour."
-  - "Whisk oil, lemon juice, garlic, cayenne, and black pepper in a small bowl; season dressing with salt."
-  - "To serve, stir parsley into dressing. Arrange wings on a platter, drizzle dressing over, and scatter feta on top. Garnish with Lemon if desired."
+  - "To make the marinade, whisk the lemon zest and juice, garlic, oil, black pepper, salt, and oregano in a large bowl to combine. Add the wings and toss to coat, then cover and chill at least 2 hours and up to 12 hours."
+  - "Place racks in the upper and lower thirds of the oven and preheat to 375° (190°C). Line 2 large rimmed baking sheets with foil and set a wire rack in each one if you have them."
+  - "Remove the wings from the marinade and arrange them on the baking sheets. Bake the wings, rotating the baking sheets front to back and top to bottom halfway through, until deeply browned and crisp, about 1 hour."
+  - "To make the dressing, whisk the oil, lemon juice, garlic, cayenne, and black pepper in a small bowl, then season with salt."
+  - "To serve, stir the parsley into the dressing. Arrange the wings on a platter, drizzle the dressing over, and scatter the feta on top. Garnish with lemon if desired."
 images:
   - file: "images/greek-wings-01.jpg"
     alt: "Greek Wings"
@@ -76,7 +77,8 @@ verification:
 
 ## Method
 
-1. Whisk lemon zest and juice, garlic, oil, black pepper, salt, and oregano in a large bowl to combine. Add wings and toss to coat. Cover and chill at least 2 hours and up to 12 hours.
-2. Place racks in upper and lower thirds of oven; preheat to 375° (190°C). Line 2 large rimmed baking sheets with foil; set a wire rack in each one if you have them. Remove wings from marinade; arrange on baking sheets. Bake wings, rotating baking sheets front to back and top to bottom halfway through, until deeply browned and crisp, about 1 hour.
-3. Whisk oil, lemon juice, garlic, cayenne, and black pepper in a small bowl; season dressing with salt.
-4. To serve, stir parsley into dressing. Arrange wings on a platter, drizzle dressing over, and scatter feta on top. Garnish with Lemon if desired.
+1. To make the marinade, whisk the lemon zest and juice, garlic, oil, black pepper, salt, and oregano in a large bowl to combine. Add the wings and toss to coat, then cover and chill at least 2 hours and up to 12 hours.
+2. Place racks in the upper and lower thirds of the oven and preheat to 375° (190°C). Line 2 large rimmed baking sheets with foil and set a wire rack in each one if you have them.
+3. Remove the wings from the marinade and arrange them on the baking sheets. Bake the wings, rotating the baking sheets front to back and top to bottom halfway through, until deeply browned and crisp, about 1 hour.
+4. To make the dressing, whisk the oil, lemon juice, garlic, cayenne, and black pepper in a small bowl, then season with salt.
+5. To serve, stir the parsley into the dressing. Arrange the wings on a platter, drizzle the dressing over, and scatter the feta on top. Garnish with lemon if desired.
