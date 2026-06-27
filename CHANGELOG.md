@@ -352,6 +352,15 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **Reconciled the `brownie-bottom-cherry-cheesecake-squares` drizzle to butter
+  (curation phase).** The drizzle fat was inconsistent (ingredient list "butter" vs the
+  method/Ghirardelli original "shortening"); a prior pass had aligned it to shortening.
+  Per the owner's standing preference for butter — which is also the recipe's own listed
+  ingredient — it now uses **butter** throughout: kept `1 teaspoon butter` and changed
+  the drizzle step's fat to butter (deliberate substitution from the original; quantity
+  unchanged). `notes` and the in-page Source reference reworded; `review-todo.md` and
+  `hallucination-metrics.md` updated.
+
 - **Completed a truncated cookie method; flagged one that can't be sourced (curation
   phase).** `chocolate-chunk-cookies-everyones-favorite` was truncated after
   "BitterSweet Chocolate Chips": completed the fold-in (chips, oatmeal, pecans) from

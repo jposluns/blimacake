@@ -160,18 +160,24 @@ FIXES = [
      "1 TBSP cocoa powder'); a Rodelle cocoa recipe whose method sifts 'dry ingredients'.",
      "line"),
 
-    # --- Ingredient-name correction to match the method + published original (2026-06-27) ---
-    # brownie-bottom-cherry-cheesecake-squares: the drizzle STEP and the Ghirardelli
-    # original ("Black Bottom Cherry Cheesecake Bars") both call for shortening, but
-    # the ingredient list's lone fat line read "1 teaspoon butter" — the outlier
-    # (the recipe's main butter is the separate "1/2 cup unsalted butter"). Align
-    # the list to the method/original; quantity unchanged.
+    # --- brownie-bottom-cherry-cheesecake-squares: reconcile the drizzle fat to BUTTER ---
+    # The drizzle was internally inconsistent: the ingredient list read "1 teaspoon
+    # butter" while the method (and the Ghirardelli original) said "shortening". The
+    # owner's standing preference is butter over shortening (2026-06-27), and butter is
+    # also the recipe's own listed ingredient — so reconcile to butter throughout: keep
+    # the listed butter and align the drizzle STEP to butter. The first entry reverts an
+    # earlier over-correction (it had aligned the list to shortening) and is a no-op on a
+    # fresh import, where the list already reads butter.
     ("recipes/cookies-bars/brownie-bottom-cherry-cheesecake-squares/index.md",
-     "1 teaspoon (5 ml) butter", "1 teaspoon (5 ml) shortening",
-     "Drizzle step and the Ghirardelli original use shortening; the list's lone "
-     "'1 teaspoon butter' was the inconsistent outlier. Aligned to shortening "
-     "(quantity unchanged).",
+     "1 teaspoon (5 ml) shortening", "1 teaspoon (5 ml) butter",
+     "Owner prefers butter; restore the recipe's own listed '1 teaspoon butter' "
+     "(reverts a prior align-to-shortening; no-op on a fresh import).",
      "line"),
+    ("recipes/cookies-bars/brownie-bottom-cherry-cheesecake-squares/index.md",
+     "Baking Chips and the shortening. Microwave",
+     "Baking Chips and the butter. Microwave",
+     "Owner prefers butter: align the drizzle step's fat to the listed butter "
+     "(the Ghirardelli original uses shortening; butter substituted per preference)."),
 
     # --- Source-text defects WITHIN step lines: glued/dropped/mismatched words ---
     # (2026-06-27). Substring mode is scoped to ingredient/step lines, so the `notes:`
