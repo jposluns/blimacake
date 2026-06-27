@@ -13,6 +13,14 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **`tools/check_step_values.py` — cook-from value guard for the readability pass.**
+  Compares the multiset of value tokens (numbers, fractions, inline metric
+  conversions, °F/°C) in each recipe's `steps:` between a git base ref (default
+  `main`) and the working tree, failing if any quantity/temp/time/size was added,
+  dropped, or changed. Pure rephrasing leaves these identical, so it catches any
+  accidental cook-from change that CI can't see. Run per category before each
+  readability PR.
+
 - **Light metadata on every non-recipe doc (curation phase).** Added an invisible
   HTML-comment metadata block — `<!-- meta: title="…" | type="…" | archive="blimacake" -->`
   — to the top of every documentation file (READMEs, CHANGELOG, ADRs, rule modules,
