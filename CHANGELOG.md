@@ -348,6 +348,17 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **Completed a truncated cookie method; flagged one that can't be sourced (curation
+  phase).** `chocolate-chunk-cookies-everyones-favorite` was truncated after
+  "BitterSweet Chocolate Chips": completed the fold-in (chips, oatmeal, pecans) from
+  the recipe's own ingredient list, and added a conventional drop-cookie bake step
+  (`350°F`, ~10–12 min) **explicitly labeled as inference, not source-verified** (no
+  published original found), with an in-page Source reference. `almond-cookies-2`'s
+  missing dough/shaping/baking method has no confirmable original and can't be
+  reconstructed without inventing cook-from values, so per flag-don't-fix it stays
+  preserved and flagged (note updated in-recipe and in `review-todo.md`).
+  `hallucination-metrics.md` updated.
+
 - **Resolved the last source-defect gaps (curation phase).** `mango-swirl-cheesecake`
   was truncated mid-word in its final step; completed to "To serve, run a paring knife
   around the edge of the cheesecake and remove the ring." from the recipe's published

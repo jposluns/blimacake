@@ -26,7 +26,7 @@ ingredients:
 steps:
   - "Preheat oven to 350°F (175°C). Line heavy large baking sheet with parchment paper. Place 1 1/2 cups (360 ml) almonds in large bowl and sift 1/2 cup (120 ml) powdered sugar over; toss to coat. Whisk 1 egg white to blend in small bowl. Add 1 tablespoon (15 ml) egg white to nuts and toss to blend. Spread mixture in even layer over prepared baking sheet. Bake until almonds are golden and coating is dry, about 10 minutes. Cool completely"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Source glued three ingredients onto one line (\"3 cups slivered almonds, toasted 1 1/4 cups powdered sugar 3 large egg whites\"); separated here, content unchanged. The source instructions appear to cover only the almond coating and look truncated (no final cookie-shaping/baking steps); preserved verbatim and flagged."
+notes: "Imported from the WXR export and quote-verified against source. Source glued three ingredients onto one line (\"3 cups slivered almonds, toasted 1 1/4 cups powdered sugar 3 large egg whites\"); separated here, content unchanged. The source instructions appear to cover only the almond coating and look truncated (no final cookie-shaping/baking steps). An AI web search during curation (2026-06-27) did not locate a confirmable published original, and the remaining method (grinding the toasted almonds, mixing the dough, shaping, coating, and baking) cannot be determined from the source without inventing cook-from values — so per the flag-don't-fix rule it is left preserved as truncated and remains flagged for the owner (who may have the original)."
 license: "CC-BY-4.0"
 rights:
   status: "original"

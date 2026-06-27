@@ -161,6 +161,15 @@ REFERENCES = [
      "recipe word-for-word — and the final step was completed from it: “To serve, run a "
      "paring knife around the edge of the cheesecake and remove the ring.” The "
      "completion is labeled in the method; nothing else was changed.*"),
+    ("recipes/cookies-bars/chocolate-chunk-cookies-everyones-favorite/index.md",
+     "*Curation note (AI-assisted reconstruction): this recipe is archived from "
+     "blimacake.com and kept as its own version. The source method was truncated — it "
+     "ended at “BitterSweet Chocolate Chips” with no instruction, never folding in the "
+     "chips, oatmeal, or pecans, and gave no baking step. The fold-in was completed from "
+     "the recipe’s own ingredient list. An AI web search did not find a confirmable "
+     "published original for this family recipe, so the baking step (drop spoonfuls; "
+     "350°F for about 10–12 minutes) is a conventional method for drop cookies of this "
+     "type — an inference, not from the source. Everything else is unchanged.*"),
 ]
 
 
