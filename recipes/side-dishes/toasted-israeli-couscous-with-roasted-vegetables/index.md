@@ -29,7 +29,9 @@ ingredients:
   - "1 pound (450 g) Israeli couscous"
   - "Vegetable or chicken stock, heated"
 steps:
-  - "In a small bowl, whisk together the vinegar, mustard and garlic, slowly add the olive oil and whisk until combined. Season with salt and pepper. Pour 1/2 the marinade over the vegetables and let sit at room temperature for 15 minutes. Preheat the oven to 400 deg (205°C). roast vegetables until just cooked through about 30 min."
+  - "In a small bowl, whisk together the vinegar, mustard, and garlic, then slowly add the olive oil and whisk until combined. Season with salt and pepper."
+  - "Pour 1/2 the marinade over the vegetables and let sit at room temperature for 15 minutes."
+  - "Preheat the oven to 400 deg (205°C). Roast the vegetables until just cooked through, about 30 min."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: Vinaigrette; Vegetables; Couscous."
 license: "CC-BY-4.0"
@@ -67,4 +69,6 @@ verification:
 
 ## Method
 
-1. In a small bowl, whisk together the vinegar, mustard and garlic, slowly add the olive oil and whisk until combined. Season with salt and pepper. Pour 1/2 the marinade over the vegetables and let sit at room temperature for 15 minutes. Preheat the oven to 400 deg (205°C). roast vegetables until just cooked through about 30 min.
+1. In a small bowl, whisk together the vinegar, mustard, and garlic, then slowly add the olive oil and whisk until combined. Season with salt and pepper.
+2. Pour 1/2 the marinade over the vegetables and let sit at room temperature for 15 minutes.
+3. Preheat the oven to 400 deg (205°C). Roast the vegetables until just cooked through, about 30 min.

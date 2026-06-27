@@ -24,9 +24,13 @@ ingredients:
   - "1 garlic clove, minced"
   - "2 tablespoons (30 ml) chopped fresh Italian parsley"
 steps:
-  - "Bring chicken stock to boil in heavy medium saucepan. Remove from heat, cover and set aside."
-  - "Melt 2 teaspoons (10 ml) butter in large nonstick skillet over low heat. Add onion and sauté until translucent, about 5 minutes. Add barley, thyme, bay leaf and 2 cups (480 ml) warm chicken stock; bring mixture to boil. Reduce heat and simmer until most of stock is absorbed, stirring frequently, about 5 minutes. Add remaining stock 1/2 cup (120 ml) at a time, allowing stock to be absorbed before adding more and stirring frequently until barley is tender, about 50 minutes."
-  - "Meanwhile, heat oil in another large nonstick skillet over high heat. Add mushrooms; sauté until beginning to brown, about 3 minutes. Stir in garlic. Reduce heat to medium; cover and cook until mushrooms are tender, stirring occasionally, about 3 minutes. Mix in parsley and barley mixture. Season with salt and pepper. Spoon risotto into bowls and serve immediately"
+  - "Bring the chicken stock to a boil in a heavy medium saucepan. Remove from the heat, cover, and set aside."
+  - "Melt 2 teaspoons (10 ml) butter in a large nonstick skillet over low heat. Add the onion and sauté until translucent, about 5 minutes."
+  - "Add the barley, thyme, bay leaf, and 2 cups (480 ml) warm chicken stock; bring the mixture to a boil. Reduce the heat and simmer until most of the stock is absorbed, stirring frequently, about 5 minutes."
+  - "Add the remaining stock 1/2 cup (120 ml) at a time, allowing the stock to be absorbed before adding more and stirring frequently, until the barley is tender, about 50 minutes."
+  - "Meanwhile, heat the oil in another large nonstick skillet over high heat. Add the mushrooms and sauté until beginning to brown, about 3 minutes. Stir in the garlic."
+  - "Reduce the heat to medium, cover, and cook until the mushrooms are tender, stirring occasionally, about 3 minutes."
+  - "Mix in the parsley and barley mixture. Season with salt and pepper. Spoon the risotto into bowls and serve immediately."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -59,6 +63,10 @@ Barley replaces rice in this twist on the classic Italian risotto.
 
 ## Method
 
-1. Bring chicken stock to boil in heavy medium saucepan. Remove from heat, cover and set aside.
-2. Melt 2 teaspoons (10 ml) butter in large nonstick skillet over low heat. Add onion and sauté until translucent, about 5 minutes. Add barley, thyme, bay leaf and 2 cups (480 ml) warm chicken stock; bring mixture to boil. Reduce heat and simmer until most of stock is absorbed, stirring frequently, about 5 minutes. Add remaining stock 1/2 cup (120 ml) at a time, allowing stock to be absorbed before adding more and stirring frequently until barley is tender, about 50 minutes.
-3. Meanwhile, heat oil in another large nonstick skillet over high heat. Add mushrooms; sauté until beginning to brown, about 3 minutes. Stir in garlic. Reduce heat to medium; cover and cook until mushrooms are tender, stirring occasionally, about 3 minutes. Mix in parsley and barley mixture. Season with salt and pepper. Spoon risotto into bowls and serve immediately
+1. Bring the chicken stock to a boil in a heavy medium saucepan. Remove from the heat, cover, and set aside.
+2. Melt 2 teaspoons (10 ml) butter in a large nonstick skillet over low heat. Add the onion and sauté until translucent, about 5 minutes.
+3. Add the barley, thyme, bay leaf, and 2 cups (480 ml) warm chicken stock; bring the mixture to a boil. Reduce the heat and simmer until most of the stock is absorbed, stirring frequently, about 5 minutes.
+4. Add the remaining stock 1/2 cup (120 ml) at a time, allowing the stock to be absorbed before adding more and stirring frequently, until the barley is tender, about 50 minutes.
+5. Meanwhile, heat the oil in another large nonstick skillet over high heat. Add the mushrooms and sauté until beginning to brown, about 3 minutes. Stir in the garlic.
+6. Reduce the heat to medium, cover, and cook until the mushrooms are tender, stirring occasionally, about 3 minutes.
+7. Mix in the parsley and barley mixture. Season with salt and pepper. Spoon the risotto into bowls and serve immediately.

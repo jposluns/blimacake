@@ -21,7 +21,10 @@ ingredients:
   - "2 tablespoons (1/4 stick (450 g)) unsalted butter, melted"
   - "1/4 cup (60 ml) pine nuts, toasted"
 steps:
-  - "Preheat oven to 425°F (220°C). Combine butternut squash, grapes, onion, and sage in large bowl. Drizzle with oil and melted butter. Season generously with salt and pepper. Toss to coat. Spread out onto large rimmed baking sheet. Roast until squash and onion begin to brown, stirring occasionally, about 50 minutes. Transfer to platter, sprinkle with toasted pine nuts, and serve."
+  - "Preheat the oven to 425°F (220°C)."
+  - "Combine the butternut squash, grapes, onion, and sage in a large bowl. Drizzle with the oil and melted butter. Season generously with salt and pepper and toss to coat."
+  - "Spread out onto a large rimmed baking sheet. Roast until the squash and onion begin to brown, stirring occasionally, about 50 minutes."
+  - "Transfer to a platter, sprinkle with the toasted pine nuts, and serve."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -51,4 +54,7 @@ An inventive new take on a classic fall side.
 
 ## Method
 
-1. Preheat oven to 425°F (220°C). Combine butternut squash, grapes, onion, and sage in large bowl. Drizzle with oil and melted butter. Season generously with salt and pepper. Toss to coat. Spread out onto large rimmed baking sheet. Roast until squash and onion begin to brown, stirring occasionally, about 50 minutes. Transfer to platter, sprinkle with toasted pine nuts, and serve.
+1. Preheat the oven to 425°F (220°C).
+2. Combine the butternut squash, grapes, onion, and sage in a large bowl. Drizzle with the oil and melted butter. Season generously with salt and pepper and toss to coat.
+3. Spread out onto a large rimmed baking sheet. Roast until the squash and onion begin to brown, stirring occasionally, about 50 minutes.
+4. Transfer to a platter, sprinkle with the toasted pine nuts, and serve.

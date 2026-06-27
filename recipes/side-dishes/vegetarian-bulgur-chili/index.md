@@ -34,8 +34,9 @@ ingredients:
   - "1 tsp (5 ml) sugar"
   - "½ tsp (2.5 ml) ground cumin"
 steps:
-  - "Heat oil in a large pot. Saute onions, pepper and garlic for 5 minutes on medium heat. Add mushrooms and sauté 5 minutes longer. Add remaining ingredients, bring to a boil and simmer, covered for 25 to 30 minutes."
-  - "if desired , add 1 can drained corn niblets."
+  - "Heat the oil in a large pot. Sauté the onions, pepper, and garlic for 5 minutes over medium heat. Add the mushrooms and sauté 5 minutes longer."
+  - "Add the remaining ingredients, bring to a boil, and simmer, covered, for 25 to 30 minutes."
+  - "If desired, add 1 can drained corn niblets."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -78,7 +79,8 @@ verification:
 
 ## Method
 
-1. Heat oil in a large pot. Saute onions, pepper and garlic for 5 minutes on medium heat. Add mushrooms and sauté 5 minutes longer. Add remaining ingredients, bring to a boil and simmer, covered for 25 to 30 minutes.
-2. if desired , add 1 can drained corn niblets.
+1. Heat the oil in a large pot. Sauté the onions, pepper, and garlic for 5 minutes over medium heat. Add the mushrooms and sauté 5 minutes longer.
+2. Add the remaining ingredients, bring to a boil, and simmer, covered, for 25 to 30 minutes.
+3. If desired, add 1 can drained corn niblets.
 
 Enjoy

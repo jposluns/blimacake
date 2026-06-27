@@ -22,9 +22,11 @@ ingredients:
   - "1 tsp. (5 ml) salt"
   - "1/4 cup (60 ml) veg. oil"
 steps:
-  - "mix into 1 gallon (3.78 L) jar the following and add more honey to your taste."
-  - "BBQ peppers till black on all sides, put into a plastic bag and sprinkle with salt, the salt helps the skin come off easier, let steam for 10 min, peel, and quickly rinse with cold water to get any black off, and let them drain in a colainder for a few minuites, I try to leave them as whole as possible, I think it looks prettier that way in the jar."
-  - "add the peppers to the marinade, pour the 1/4 cup (60 ml) of oil on top, give a shake, (not you, the jar) and marinade in fridge for 4 days till done. lasts for months."
+  - "Mix the following into a 1 gallon (3.78 L) jar, and add more honey to your taste."
+  - "BBQ the peppers till black on all sides, then put them into a plastic bag and sprinkle with salt; the salt helps the skin come off easier. Let them steam for 10 min, then peel, and quickly rinse with cold water to get any black off."
+  - "Let the peppers drain in a colander for a few minutes. I try to leave them as whole as possible, as I think it looks prettier that way in the jar."
+  - "Add the peppers to the marinade, pour the 1/4 cup (60 ml) of oil on top, and give it a shake (not you, the jar)."
+  - "Marinade in the fridge for 4 days till done. It lasts for months."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -53,8 +55,10 @@ verification:
 
 ## Method
 
-1. mix into 1 gallon (3.78 L) jar the following and add more honey to your taste.
-2. BBQ peppers till black on all sides, put into a plastic bag and sprinkle with salt, the salt helps the skin come off easier, let steam for 10 min, peel, and quickly rinse with cold water to get any black off, and let them drain in a colainder for a few minuites, I try to leave them as whole as possible, I think it looks prettier that way in the jar.
-3. add the peppers to the marinade, pour the 1/4 cup (60 ml) of oil on top, give a shake, (not you, the jar) and marinade in fridge for 4 days till done. lasts for months.
+1. Mix the following into a 1 gallon (3.78 L) jar, and add more honey to your taste.
+2. BBQ the peppers till black on all sides, then put them into a plastic bag and sprinkle with salt; the salt helps the skin come off easier. Let them steam for 10 min, then peel, and quickly rinse with cold water to get any black off.
+3. Let the peppers drain in a colander for a few minutes. I try to leave them as whole as possible, as I think it looks prettier that way in the jar.
+4. Add the peppers to the marinade, pour the 1/4 cup (60 ml) of oil on top, and give it a shake (not you, the jar).
+5. Marinade in the fridge for 4 days till done. It lasts for months.
 
 enjoy

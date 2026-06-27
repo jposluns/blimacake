@@ -31,11 +31,15 @@ ingredients:
   - "1/4 cup (60 ml) milk"
   - "1/4 teaspoon (1 ml) paprika"
 steps:
-  - "Preheat oven to 400 degrees F (205°C) (200 degrees (95°C) C). Grease a shallow 9 inch (23 cm) baking dish or pie pan."
-  - "To make crust: Use a cheese cloth to squeeze extra liquid from the grated potatoes. In a medium size mixing bowl, combine potato, onion, egg, salt and flour. Transfer the mixture to the prepared pie pan, and pat it down with a rubber spatula or your fingertips. Bake for 30 minutes. Brush the crust with oil, and bake for another 10 minutes. Remove crust from oven, and reduce the oven's temperature to 350 degrees F (175°C) (175 degrees (80°C) C)."
-  - "To make the filling: In a large frying pan over a high heat, heat the oil until hot. Reduce the temperature to medium and saute onion, garlic, thyme, salt, pepper and paprika in the hot oil; cook for 8 to 10 minutes. Stir the cauliflower into the pan and cook for 15 minutes."
-  - "Spread 1/2 of the cheese onto the potato crust. Spoon the vegetables on top of the cheese. Sprinkle the remaining cheese over the sauteed vegetables. Beat the milk and eggs together in a small bowl, and then pour over the vegetables and cheese. Sprinkle paprika over the mixture."
-  - "Bake for 35 to 40 minutes, or until the custard is set and the top of the pie is slightly browned"
+  - "Preheat the oven to 400 degrees F (205°C) (200 degrees (95°C) C). Grease a shallow 9 inch (23 cm) baking dish or pie pan."
+  - "To make the crust, use a cheese cloth to squeeze extra liquid from the grated potatoes. In a medium size mixing bowl, combine the potato, onion, egg, salt, and flour."
+  - "Transfer the mixture to the prepared pie pan and pat it down with a rubber spatula or your fingertips. Bake for 30 minutes."
+  - "Brush the crust with oil and bake for another 10 minutes. Remove the crust from the oven, and reduce the oven's temperature to 350 degrees F (175°C) (175 degrees (80°C) C)."
+  - "To make the filling, in a large frying pan over high heat, heat the oil until hot. Reduce the temperature to medium and sauté the onion, garlic, thyme, salt, pepper, and paprika in the hot oil; cook for 8 to 10 minutes."
+  - "Stir the cauliflower into the pan and cook for 15 minutes."
+  - "Spread 1/2 of the cheese onto the potato crust. Spoon the vegetables on top of the cheese, then sprinkle the remaining cheese over the sautéed vegetables."
+  - "Beat the milk and eggs together in a small bowl, then pour over the vegetables and cheese. Sprinkle paprika over the mixture."
+  - "Bake for 35 to 40 minutes, or until the custard is set and the top of the pie is slightly browned."
 images:
   - file: "images/cauliflower-cheese-pie-01.jpg"
     alt: "cake and cauliflower 002"
@@ -81,8 +85,12 @@ This cauliflower cheese pie is made with a delicious potato crust. Makes 4 servi
 
 ## Method
 
-1. Preheat oven to 400 degrees F (205°C) (200 degrees (95°C) C). Grease a shallow 9 inch (23 cm) baking dish or pie pan.
-2. To make crust: Use a cheese cloth to squeeze extra liquid from the grated potatoes. In a medium size mixing bowl, combine potato, onion, egg, salt and flour. Transfer the mixture to the prepared pie pan, and pat it down with a rubber spatula or your fingertips. Bake for 30 minutes. Brush the crust with oil, and bake for another 10 minutes. Remove crust from oven, and reduce the oven's temperature to 350 degrees F (175°C) (175 degrees (80°C) C).
-3. To make the filling: In a large frying pan over a high heat, heat the oil until hot. Reduce the temperature to medium and saute onion, garlic, thyme, salt, pepper and paprika in the hot oil; cook for 8 to 10 minutes. Stir the cauliflower into the pan and cook for 15 minutes.
-4. Spread 1/2 of the cheese onto the potato crust. Spoon the vegetables on top of the cheese. Sprinkle the remaining cheese over the sauteed vegetables. Beat the milk and eggs together in a small bowl, and then pour over the vegetables and cheese. Sprinkle paprika over the mixture.
-5. Bake for 35 to 40 minutes, or until the custard is set and the top of the pie is slightly browned
+1. Preheat the oven to 400 degrees F (205°C) (200 degrees (95°C) C). Grease a shallow 9 inch (23 cm) baking dish or pie pan.
+2. To make the crust, use a cheese cloth to squeeze extra liquid from the grated potatoes. In a medium size mixing bowl, combine the potato, onion, egg, salt, and flour.
+3. Transfer the mixture to the prepared pie pan and pat it down with a rubber spatula or your fingertips. Bake for 30 minutes.
+4. Brush the crust with oil and bake for another 10 minutes. Remove the crust from the oven, and reduce the oven's temperature to 350 degrees F (175°C) (175 degrees (80°C) C).
+5. To make the filling, in a large frying pan over high heat, heat the oil until hot. Reduce the temperature to medium and sauté the onion, garlic, thyme, salt, pepper, and paprika in the hot oil; cook for 8 to 10 minutes.
+6. Stir the cauliflower into the pan and cook for 15 minutes.
+7. Spread 1/2 of the cheese onto the potato crust. Spoon the vegetables on top of the cheese, then sprinkle the remaining cheese over the sautéed vegetables.
+8. Beat the milk and eggs together in a small bowl, then pour over the vegetables and cheese. Sprinkle paprika over the mixture.
+9. Bake for 35 to 40 minutes, or until the custard is set and the top of the pie is slightly browned.

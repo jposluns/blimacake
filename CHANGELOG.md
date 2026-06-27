@@ -332,6 +332,13 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Side Dishes (18 recipes).** Rephrased/re-segmented
+  the methods of all 18; run-on steps split, section labels folded into lead-ins, clear
+  typos fixed ("colainder"→"colander", "minuites"→"minutes", "rice si tender"→"rice is
+  tender"). All quantities/temps/times verbatim (value guard clean). A truncated method
+  (`toasted-israeli-couscous…`, couscous never cooked) was left verbatim and flagged in
+  `review-todo.md`. Per curation rule 6.
+
 - **Instruction readability pass — Soups (14 recipes).** Rephrased/re-segmented the
   methods of all 14; run-on steps split, typos fixed ("sace"→"sauce"), an empty
   "Add ," placeholder removed (no ingredient invented), second-component labels folded

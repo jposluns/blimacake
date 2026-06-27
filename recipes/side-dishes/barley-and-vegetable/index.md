@@ -25,8 +25,10 @@ ingredients:
   - "1/2 cup (120 ml) parsley, minced"
   - "Salt and pepper"
 steps:
-  - "For the barley , in a medium saucepan, toast the barley in oil on medium heat, for about 5 minutes until it begins to brown. Add stock, reduce heat to low, cover and cook for about 30 minutes or until barley is tender and liquid is absorbed. Season with salt and pepper. Keep warm."
-  - "For the vegetables In a pan, sauté the vegetables in 1 tablespoon (15 ml) of olive oil for about 10 minutes, until golden brown. Combine the vegetables with the barley. Season with salt and pepper."
+  - "To make the barley, in a medium saucepan, toast the barley in the oil over medium heat for about 5 minutes, until it begins to brown."
+  - "Add the stock, reduce the heat to low, cover, and cook for about 30 minutes, or until the barley is tender and the liquid is absorbed. Season with salt and pepper, then keep warm."
+  - "To make the vegetables, in a pan, sauté the vegetables in 1 tablespoon (15 ml) of olive oil for about 10 minutes, until golden brown."
+  - "Combine the vegetables with the barley. Season with salt and pepper."
 images:
   - file: "images/barley-and-vegetable-01.jpg"
     alt: "barley"
@@ -64,5 +66,7 @@ verification:
 
 ## Method
 
-1. For the barley , in a medium saucepan, toast the barley in oil on medium heat, for about 5 minutes until it begins to brown. Add stock, reduce heat to low, cover and cook for about 30 minutes or until barley is tender and liquid is absorbed. Season with salt and pepper. Keep warm.
-2. For the vegetables In a pan, sauté the vegetables in 1 tablespoon (15 ml) of olive oil for about 10 minutes, until golden brown. Combine the vegetables with the barley. Season with salt and pepper.
+1. To make the barley, in a medium saucepan, toast the barley in the oil over medium heat for about 5 minutes, until it begins to brown.
+2. Add the stock, reduce the heat to low, cover, and cook for about 30 minutes, or until the barley is tender and the liquid is absorbed. Season with salt and pepper, then keep warm.
+3. To make the vegetables, in a pan, sauté the vegetables in 1 tablespoon (15 ml) of olive oil for about 10 minutes, until golden brown.
+4. Combine the vegetables with the barley. Season with salt and pepper.
