@@ -23,6 +23,7 @@ ingredients:
   - "2 tablespoons (30 ml) fresh lemon juice"
   - "1/2 teaspoon (2.5 ml) vanilla extract"
   - "1/2 teaspoon (2.5 ml) ground cinnamon"
+  - "1/4 teaspoon (1 ml) ground nutmeg"
   - "1/2 cup (120 ml) sugar"
   - "Pinch of kosher salt"
   - "2 tablespoons (30 ml) all-purpose flour"
@@ -33,7 +34,7 @@ steps:
   - "Combine the pears, cranberries, lemon juice, vanilla, cinnamon, nutmeg, sugar, salt, and flour. Toss the ingredients lightly to coat evenly and pour into a 1 1/2 quart (1.42 L) baking dish. Top with the crumble topping, breaking up any large clumps with your fingers and spreading it evenly. At this point, there may be areas that aren't completely covered with topping, but don't worry because it will spread a bit as it bakes."
   - "Bake until the topping begins to brown and the filling is bubbling, about 40 minutes. Remove the crumble from the oven and let it cool somewhat before serving"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (crumble topping; filling) and quantity/unit lines that were split in the source were rejoined. SOURCE DEFECT flagged: the filling step lists 'nutmeg' but no nutmeg appears in the ingredient list — preserved verbatim and queued in review-todo. WXR mojibake '350Â°F' decoded. No image in source."
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (crumble topping; filling) and quantity/unit lines that were split in the source were rejoined. CURATION (ADR 0002): the filling step uses nutmeg ('…cinnamon, nutmeg, sugar…') but the ingredient list omitted it; added '1/4 teaspoon ground nutmeg' from the Leite's Culinaria original this recipe follows (which lists '1/4 teaspoon nutmeg', in the order cinnamon, nutmeg, sugar). See the in-page Source reference. WXR mojibake '350Â°F' decoded. No image in source."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -70,6 +71,7 @@ You could also make the crumble in individual ramekins; just check on it sooner,
 - 2 tablespoons (30 ml) fresh lemon juice
 - 1/2 teaspoon (2.5 ml) vanilla extract
 - 1/2 teaspoon (2.5 ml) ground cinnamon
+- 1/4 teaspoon (1 ml) ground nutmeg
 - 1/2 cup (120 ml) sugar
 - Pinch of kosher salt
 - 2 tablespoons (30 ml) all-purpose flour
@@ -86,3 +88,8 @@ You could also make the crumble in individual ramekins; just check on it sooner,
 1. Heat the oven to 350°F (175°C)
 2. Combine the pears, cranberries, lemon juice, vanilla, cinnamon, nutmeg, sugar, salt, and flour. Toss the ingredients lightly to coat evenly and pour into a 1 1/2 quart (1.42 L) baking dish. Top with the crumble topping, breaking up any large clumps with your fingers and spreading it evenly. At this point, there may be areas that aren't completely covered with topping, but don't worry because it will spread a bit as it bakes.
 3. Bake until the topping begins to brown and the filling is bubbling, about 40 minutes. Remove the crumble from the oven and let it cool somewhat before serving
+
+<!-- source-reference -->
+## Source reference
+
+*Curation note (AI-assisted gap fix): this recipe is archived from blimacake.com and kept as its own version. The filling method calls for nutmeg (“…cinnamon, nutmeg, sugar…”) but the ingredient list omitted it. During curation an AI web search located the published recipe this one follows — [Leite’s Culinaria: Pear-Cranberry Crumble](https://leitesculinaria.com/4188/recipes-pear-cranberry-crumble.html), which lists “1/4 teaspoon nutmeg” — and that quantity was added to the list so it matches the method. Nothing else was changed.*
