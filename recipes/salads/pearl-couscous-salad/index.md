@@ -29,8 +29,9 @@ ingredients:
   - "2 cups (480 ml) baby spinach chopped"
   - "1 small Butternut Squash Pan  roasted ( 425 for 30 minutes)"
 steps:
-  - "Combine all the ingredients of the dressing. Shake or stir well. Save extras in an airtight container or jar in the fridge if there are any, Taste and adjust if needed."
-  - "Toss the spinach first in a spoon of dressing. Then, add the rest of the salad ingredients with about a 1/3 cup (80 ml) of dressing. How much dressing is up to you! Enjoy this salad cold. It is a great make-ahead meal prep salad to keep in the fridge."
+  - "To make the dressing, combine all of the dressing ingredients and shake or stir well. Taste and adjust if needed. Save any extras in an airtight container or jar in the fridge."
+  - "Toss the spinach first in a spoonful of dressing. Then add the rest of the salad ingredients with about 1/3 cup (80 ml) of dressing; how much dressing you use is up to you."
+  - "Enjoy this salad cold. It is a great make-ahead meal-prep salad to keep in the fridge."
 images:
   - file: "images/pearl-couscous-salad-01.webp"
     alt: "Pearl Couscous Salad"
@@ -76,7 +77,8 @@ This is the perfect Fall salad to go with your meals! Think cranberries, squash,
 
 ## Method
 
-1. Combine all the ingredients of the dressing. Shake or stir well. Save extras in an airtight container or jar in the fridge if there are any, Taste and adjust if needed.
-2. Toss the spinach first in a spoon of dressing. Then, add the rest of the salad ingredients with about a 1/3 cup (80 ml) of dressing. How much dressing is up to you! Enjoy this salad cold. It is a great make-ahead meal prep salad to keep in the fridge.
+1. To make the dressing, combine all of the dressing ingredients and shake or stir well. Taste and adjust if needed. Save any extras in an airtight container or jar in the fridge.
+2. Toss the spinach first in a spoonful of dressing. Then add the rest of the salad ingredients with about 1/3 cup (80 ml) of dressing; how much dressing you use is up to you.
+3. Enjoy this salad cold. It is a great make-ahead meal-prep salad to keep in the fridge.
 
 To make this gluten-free, substitute the couscous with quinoa.

@@ -21,7 +21,8 @@ ingredients:
   - "pinch red pepper flakes."
   - "1/2 cup (120 ml) olive oil"
 steps:
-  - "vinaigrette, in a screw-top jar combine 1/2 cup (120 ml) olive oil, the vinegar, hot honey, onion, garlic, mustard, crushed red pepper (if using), 1/2 tsp. (2.5 ml) salt, and 1/4 tsp. (1 ml) ground black pepper. Cover; shake well. (Dressing can be made ahead and chilled up to 3 days.)"
+  - "To make the vinaigrette, combine 1/2 cup (120 ml) olive oil, the vinegar, hot honey, onion, garlic, mustard, crushed red pepper (if using), 1/2 tsp. (2.5 ml) salt, and 1/4 tsp. (1 ml) ground black pepper in a screw-top jar."
+  - "Cover and shake well. The dressing can be made ahead and chilled up to 3 days."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -49,4 +50,5 @@ verification:
 
 ## Method
 
-1. vinaigrette, in a screw-top jar combine 1/2 cup (120 ml) olive oil, the vinegar, hot honey, onion, garlic, mustard, crushed red pepper (if using), 1/2 tsp. (2.5 ml) salt, and 1/4 tsp. (1 ml) ground black pepper. Cover; shake well. (Dressing can be made ahead and chilled up to 3 days.)
+1. To make the vinaigrette, combine 1/2 cup (120 ml) olive oil, the vinegar, hot honey, onion, garlic, mustard, crushed red pepper (if using), 1/2 tsp. (2.5 ml) salt, and 1/4 tsp. (1 ml) ground black pepper in a screw-top jar.
+2. Cover and shake well. The dressing can be made ahead and chilled up to 3 days.

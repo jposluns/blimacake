@@ -27,9 +27,10 @@ ingredients:
   - "½ c. (120 ml) chopped Kalamata olives"
   - "½ c. (120 ml) crumbled feta"
 steps:
-  - "In a jar, combine ½ c. (120 ml) extra-virgin olive oil, ¼ c. (60 ml) white-wine vinegar, 1 tbsp. (15 ml) fresh lemon juice, 1 tbsp. (15 ml) chopped fresh parsley, and ¼ tsp. (1 ml) crushed red pepper flakes. Seal jar and shake to combine; season with 1/2 teasp (2.5 ml) kosher salt and 1/4 teasp (1 ml) freshly ground black pepper."
-  - "In a large bowl, toss 2 (15-oz.) cans drained, rinsed chickpeas, 1 chopped medium cucumber, 1 chopped red bell pepper, ½ thinly sliced red onion, ½ c. (120 ml) chopped Kalamata olives, and ½ c. (120 ml) crumbled feta; season with salt and black pepper."
-  - "Pour vinaigrette over salad and toss to combine."
+  - "To make the vinaigrette, combine ½ c. (120 ml) extra-virgin olive oil, ¼ c. (60 ml) white-wine vinegar, 1 tbsp. (15 ml) fresh lemon juice, 1 tbsp. (15 ml) chopped fresh parsley, and ¼ tsp. (1 ml) crushed red pepper flakes in a jar."
+  - "Seal the jar and shake to combine, then season with 1/2 teasp (2.5 ml) kosher salt and 1/4 teasp (1 ml) freshly ground black pepper."
+  - "In a large bowl, toss 2 (15-oz.) cans drained, rinsed chickpeas, 1 chopped medium cucumber, 1 chopped red bell pepper, ½ thinly sliced red onion, ½ c. (120 ml) chopped Kalamata olives, and ½ c. (120 ml) crumbled feta. Season with salt and black pepper."
+  - "Pour the vinaigrette over the salad and toss to combine."
 images:
   - file: "images/mediterranean-chickpea-salad-01.jpg"
     alt: "MEDITERRANEAN CHICKPEA SALAD"
@@ -69,6 +70,7 @@ verification:
 
 ## Method
 
-1. In a jar, combine ½ c. (120 ml) extra-virgin olive oil, ¼ c. (60 ml) white-wine vinegar, 1 tbsp. (15 ml) fresh lemon juice, 1 tbsp. (15 ml) chopped fresh parsley, and ¼ tsp. (1 ml) crushed red pepper flakes. Seal jar and shake to combine; season with 1/2 teasp (2.5 ml) kosher salt and 1/4 teasp (1 ml) freshly ground black pepper.
-2. In a large bowl, toss 2 (15-oz.) cans drained, rinsed chickpeas, 1 chopped medium cucumber, 1 chopped red bell pepper, ½ thinly sliced red onion, ½ c. (120 ml) chopped Kalamata olives, and ½ c. (120 ml) crumbled feta; season with salt and black pepper.
-3. Pour vinaigrette over salad and toss to combine.
+1. To make the vinaigrette, combine ½ c. (120 ml) extra-virgin olive oil, ¼ c. (60 ml) white-wine vinegar, 1 tbsp. (15 ml) fresh lemon juice, 1 tbsp. (15 ml) chopped fresh parsley, and ¼ tsp. (1 ml) crushed red pepper flakes in a jar.
+2. Seal the jar and shake to combine, then season with 1/2 teasp (2.5 ml) kosher salt and 1/4 teasp (1 ml) freshly ground black pepper.
+3. In a large bowl, toss 2 (15-oz.) cans drained, rinsed chickpeas, 1 chopped medium cucumber, 1 chopped red bell pepper, ½ thinly sliced red onion, ½ c. (120 ml) chopped Kalamata olives, and ½ c. (120 ml) crumbled feta. Season with salt and black pepper.
+4. Pour the vinaigrette over the salad and toss to combine.

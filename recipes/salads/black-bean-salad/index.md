@@ -25,7 +25,8 @@ ingredients:
   - "3 TBS (45 ml) fresh lemon juice"
   - "salt and black pepper to taste"
 steps:
-  - "Mix all ingredients together and serve. This salad will keep for a couple of days and gets more flavorful if you let it marinate in the refrigerator for awhile."
+  - "Mix all of the ingredients together and serve."
+  - "This salad keeps for a couple of days and gets more flavorful if you let it marinate in the refrigerator for a while."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -57,4 +58,5 @@ verification:
 
 ## Method
 
-1. Mix all ingredients together and serve. This salad will keep for a couple of days and gets more flavorful if you let it marinate in the refrigerator for awhile.
+1. Mix all of the ingredients together and serve.
+2. This salad keeps for a couple of days and gets more flavorful if you let it marinate in the refrigerator for a while.

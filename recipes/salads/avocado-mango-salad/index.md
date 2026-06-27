@@ -22,7 +22,9 @@ ingredients:
   - "2 green onion, diced small"
   - "Salt to taste"
 steps:
-  - "Combine  avocados and mango in a medium bowl. Add remaining ingredients and toss together. Season to taste with salt. Serve as a salad or a salsa."
+  - "Combine the avocados and mango in a medium bowl."
+  - "Add the remaining ingredients and toss together."
+  - "Season to taste with salt. Serve as a salad or a salsa."
 images:
   - file: "images/avocado-mango-salad-01.jpg"
     alt: "IMG_3897"
@@ -57,4 +59,6 @@ verification:
 
 ## Method
 
-1. Combine  avocados and mango in a medium bowl. Add remaining ingredients and toss together. Season to taste with salt. Serve as a salad or a salsa.
+1. Combine the avocados and mango in a medium bowl.
+2. Add the remaining ingredients and toss together.
+3. Season to taste with salt. Serve as a salad or a salsa.

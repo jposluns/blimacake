@@ -23,7 +23,9 @@ ingredients:
   - "¼ teaspoon (1 ml) salt"
   - "¼ teaspoon (1 ml) freshly ground black pepper"
 steps:
-  - "In a medium bowl, whisk together the garlic, anchovy paste, lemon juice, Dijon mustard and Worcestershire sauce. Add the mayonnaise, Parmigiano-Reggiano, salt and pepper and whisk until well combined. Taste and adjust to your liking. The dressing will keep well in the fridge for about a week."
+  - "In a medium bowl, whisk together the garlic, anchovy paste, lemon juice, Dijon mustard, and Worcestershire sauce."
+  - "Add the mayonnaise, Parmigiano-Reggiano, salt, and pepper and whisk until well combined."
+  - "Taste and adjust to your liking. The dressing will keep well in the fridge for about a week."
 images:
   - file: "images/homemade-caesar-salad-dressing-01.webp"
     alt: "Homemade Caesar Salad Dressing"
@@ -59,4 +61,6 @@ verification:
 
 ## Method
 
-1. In a medium bowl, whisk together the garlic, anchovy paste, lemon juice, Dijon mustard and Worcestershire sauce. Add the mayonnaise, Parmigiano-Reggiano, salt and pepper and whisk until well combined. Taste and adjust to your liking. The dressing will keep well in the fridge for about a week.
+1. In a medium bowl, whisk together the garlic, anchovy paste, lemon juice, Dijon mustard, and Worcestershire sauce.
+2. Add the mayonnaise, Parmigiano-Reggiano, salt, and pepper and whisk until well combined.
+3. Taste and adjust to your liking. The dressing will keep well in the fridge for about a week.

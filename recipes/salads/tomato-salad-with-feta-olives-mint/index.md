@@ -25,8 +25,9 @@ ingredients:
   - "4 tsp. (20 ml) fresh lemon juice"
   - "Freshly ground black pepper"
 steps:
-  - "Crumble the feta into a small bowl. Add the chopped mint and toss; set aside."
-  - "Season the tomato slices with salt and then arrange them, overlapping slightly, on a serving platter. Sprinkle the cucumber over the tomato slices. Season the bite-size tomatoes with salt and scatter them over the cucumber. Sprinkle the olives on top."
+  - "Crumble the feta into a small bowl. Add the chopped mint, toss, and set aside."
+  - "Season the tomato slices with salt and then arrange them, overlapping slightly, on a serving platter. Sprinkle the cucumber over the tomato slices."
+  - "Season the bite-size tomatoes with salt and scatter them over the cucumber. Sprinkle the olives on top."
   - "In a small bowl, whisk together the olive oil, lemon zest, and lemon juice. Season to taste with salt and pepper. Drizzle the vinaigrette over the salad."
   - "To serve, scatter the feta over the salad, garnish with the mint sprigs, and serve immediately."
 images: []
@@ -60,7 +61,8 @@ verification:
 
 ## Method
 
-1. Crumble the feta into a small bowl. Add the chopped mint and toss; set aside.
-2. Season the tomato slices with salt and then arrange them, overlapping slightly, on a serving platter. Sprinkle the cucumber over the tomato slices. Season the bite-size tomatoes with salt and scatter them over the cucumber. Sprinkle the olives on top.
-3. In a small bowl, whisk together the olive oil, lemon zest, and lemon juice. Season to taste with salt and pepper. Drizzle the vinaigrette over the salad.
-4. To serve, scatter the feta over the salad, garnish with the mint sprigs, and serve immediately.
+1. Crumble the feta into a small bowl. Add the chopped mint, toss, and set aside.
+2. Season the tomato slices with salt and then arrange them, overlapping slightly, on a serving platter. Sprinkle the cucumber over the tomato slices.
+3. Season the bite-size tomatoes with salt and scatter them over the cucumber. Sprinkle the olives on top.
+4. In a small bowl, whisk together the olive oil, lemon zest, and lemon juice. Season to taste with salt and pepper. Drizzle the vinaigrette over the salad.
+5. To serve, scatter the feta over the salad, garnish with the mint sprigs, and serve immediately.

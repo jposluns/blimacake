@@ -21,9 +21,11 @@ ingredients:
   - "Freshly ground black pepper"
   - "1 c. (240 ml) chopped fresh parsley, plus more for garnish"
 steps:
-  - "Bring an 8-quart (7.57 L) stock pot of water to a boil and generously season with salt. Cook pasta according to package directions until al dente. Drain pasta and rinse with cold water until cool."
-  - "Meanwhile, cook corn in pasta water for 2 to 3 minutes. Drain and rinse under cold water; cut kernels off the cob. In a large mixing bowl mix pesto and avocado; mash lightly using a fork and season with pepper. Toss together with pasta and parsley."
-  - "Serve on large platter. Top with corn and garnish with more parsley."
+  - "Bring an 8-quart (7.57 L) stock pot of water to a boil and generously season it with salt. Cook the pasta according to the package directions until al dente, then drain and rinse it with cold water until cool."
+  - "Meanwhile, cook the corn in the pasta water for 2 to 3 minutes. Drain, rinse under cold water, and cut the kernels off the cob."
+  - "In a large mixing bowl, combine the pesto and avocado. Mash lightly using a fork and season with pepper."
+  - "Toss the pesto mixture together with the pasta and parsley."
+  - "Serve on a large platter. Top with the corn and garnish with more parsley."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/VCUonU) that is not an embedded image; not archived."
 license: "CC-BY-4.0"
@@ -51,6 +53,8 @@ verification:
 
 ## Method
 
-1. Bring an 8-quart (7.57 L) stock pot of water to a boil and generously season with salt. Cook pasta according to package directions until al dente. Drain pasta and rinse with cold water until cool.
-2. Meanwhile, cook corn in pasta water for 2 to 3 minutes. Drain and rinse under cold water; cut kernels off the cob. In a large mixing bowl mix pesto and avocado; mash lightly using a fork and season with pepper. Toss together with pasta and parsley.
-3. Serve on large platter. Top with corn and garnish with more parsley.
+1. Bring an 8-quart (7.57 L) stock pot of water to a boil and generously season it with salt. Cook the pasta according to the package directions until al dente, then drain and rinse it with cold water until cool.
+2. Meanwhile, cook the corn in the pasta water for 2 to 3 minutes. Drain, rinse under cold water, and cut the kernels off the cob.
+3. In a large mixing bowl, combine the pesto and avocado. Mash lightly using a fork and season with pepper.
+4. Toss the pesto mixture together with the pasta and parsley.
+5. Serve on a large platter. Top with the corn and garnish with more parsley.

@@ -26,9 +26,9 @@ ingredients:
   - "1/2 tsp. (2.5 ml) minced fresh thyme OR 1/4 tsp. (1 ml) dried thyme"
   - "1/2 cup (120 ml) olive oil"
 steps:
-  - "-In a bottle or cruet, shake together all ingredients, except oil until well blended and salts have dissolved."
-  - "-Add oil and shake to mix."
-  - "-Store covered in the refrigerator"
+  - "In a bottle or cruet, shake together all of the ingredients except the oil until well blended and the salts have dissolved."
+  - "Add the oil and shake to mix."
+  - "Store covered in the refrigerator."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -61,6 +61,6 @@ verification:
 
 ## Method
 
-1. -In a bottle or cruet, shake together all ingredients, except oil until well blended and salts have dissolved.
-2. -Add oil and shake to mix.
-3. -Store covered in the refrigerator
+1. In a bottle or cruet, shake together all of the ingredients except the oil until well blended and the salts have dissolved.
+2. Add the oil and shake to mix.
+3. Store covered in the refrigerator.

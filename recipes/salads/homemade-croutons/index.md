@@ -20,8 +20,10 @@ ingredients:
   - "1 Tbsp. (15 ml) grated Parmesan cheese (optional)"
   - "5 cups (1.2 L) cubed day-old bread (such as sourdough, baguette, or multigrain)"
 steps:
-  - "Preheat oven to 250°F (120°C). In a large bowl combine oil, garlic, salt, pepper, and (if using) cheese. Add bread cubes. Toss until coated. Spread cubes in a single layer in a 15x10-inch (38x25 cm) baking pan."
-  - "Bake until lightly golden and nearly crisp, 40 minutes, stirring every 15 minutes. Cool completely (croutons will continue to crisp as they cool). If you like, store in an airtight container at room temperature up to 24 hours."
+  - "Preheat the oven to 250°F (120°C). In a large bowl, combine the oil, garlic, salt, pepper, and cheese (if using)."
+  - "Add the bread cubes and toss until coated. Spread the cubes in a single layer in a 15x10-inch (38x25 cm) baking pan."
+  - "Bake until lightly golden and nearly crisp, 40 minutes, stirring every 15 minutes."
+  - "Cool completely; the croutons will continue to crisp as they cool. If you like, store in an airtight container at room temperature up to 24 hours."
 images:
   - file: "images/homemade-croutons-01.jpg"
     alt: "Homemade croutons"
@@ -54,5 +56,7 @@ verification:
 
 ## Method
 
-1. Preheat oven to 250°F (120°C). In a large bowl combine oil, garlic, salt, pepper, and (if using) cheese. Add bread cubes. Toss until coated. Spread cubes in a single layer in a 15x10-inch (38x25 cm) baking pan.
-2. Bake until lightly golden and nearly crisp, 40 minutes, stirring every 15 minutes. Cool completely (croutons will continue to crisp as they cool). If you like, store in an airtight container at room temperature up to 24 hours.
+1. Preheat the oven to 250°F (120°C). In a large bowl, combine the oil, garlic, salt, pepper, and cheese (if using).
+2. Add the bread cubes and toss until coated. Spread the cubes in a single layer in a 15x10-inch (38x25 cm) baking pan.
+3. Bake until lightly golden and nearly crisp, 40 minutes, stirring every 15 minutes.
+4. Cool completely; the croutons will continue to crisp as they cool. If you like, store in an airtight container at room temperature up to 24 hours.
