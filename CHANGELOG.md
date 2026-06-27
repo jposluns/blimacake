@@ -332,6 +332,15 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Cookies & Bars (55 of 56 recipes).** Rephrased/
+  re-segmented the methods (two halves); run-on steps split, section/exclamation labels
+  folded into lead-ins, clear typos fixed ("stand ixer"→"stand mixer"). All
+  quantities/temps/times verbatim (value guard clean); curation footers/markers
+  (brownie-bottom, chocolate-chunk inference step, berry-brownie, rodelle) left intact.
+  `peanut-butter-chocolate-cookies` left verbatim (interleaved cue-step format) and two
+  recipes flagged in `review-todo.md` (it + `raspberry-oat-squares` truncated branch).
+  Per curation rule 6.
+
 - **Instruction readability pass — Main Courses (54 recipes).** Rephrased/re-segmented
   the methods of all 54; run-on steps split, section labels (`FOR SAUCE:`, `Make the
   chicken:`, `Marinate salmon`, etc.) folded into lead-ins, clear typos fixed

@@ -23,7 +23,10 @@ ingredients:
   - "1 cup (240 ml) all-purpose flour"
   - "1 cup (240 ml) semisweet chocolate chips"
 steps:
-  - "In a metal bowl set over a pan of barely simmering water melt the bittersweet chocolate and the unsweetened chocolate with the butter, stirring until the mixture is smooth, remove the bowl from the heat, and let the mixture cool until it is lukewarm. Stir in the sugar and the vanilla and add the eggs, 1 at a time, stirring well after each addition. Stir in the salt and the flour, stirring until the mixture is just combined, and stir in the chocolate chips. Pour the batter into a well-buttered and floured 13- by 9-inch (23 cm) baking pan, smooth the top, and bake the mixture in the middle of a preheated 350°F (175°C). oven for 25 to 30 minutes, or until a tester comes out with crumbs adhering to it. Let the mixture cool completely in the pan on a rack and cut it into 24 bars."
+  - "In a metal bowl set over a pan of barely simmering water, melt the bittersweet chocolate and the unsweetened chocolate with the butter, stirring until the mixture is smooth. Remove the bowl from the heat and let the mixture cool until it is lukewarm."
+  - "Stir in the sugar and the vanilla, then add the eggs, 1 at a time, stirring well after each addition. Stir in the salt and the flour, stirring until the mixture is just combined, then stir in the chocolate chips."
+  - "Pour the batter into a well-buttered and floured 13- by 9-inch (23 cm) baking pan and smooth the top. Bake the mixture in the middle of a preheated 350°F (175°C) oven for 25 to 30 minutes, or until a tester comes out with crumbs adhering to it."
+  - "Let the mixture cool completely in the pan on a rack, then cut it into 24 bars."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -55,4 +58,7 @@ TRIPLE-CHOCOLATE FUDGE BROWNIES
 
 ## Method
 
-1. In a metal bowl set over a pan of barely simmering water melt the bittersweet chocolate and the unsweetened chocolate with the butter, stirring until the mixture is smooth, remove the bowl from the heat, and let the mixture cool until it is lukewarm. Stir in the sugar and the vanilla and add the eggs, 1 at a time, stirring well after each addition. Stir in the salt and the flour, stirring until the mixture is just combined, and stir in the chocolate chips. Pour the batter into a well-buttered and floured 13- by 9-inch (23 cm) baking pan, smooth the top, and bake the mixture in the middle of a preheated 350°F (175°C). oven for 25 to 30 minutes, or until a tester comes out with crumbs adhering to it. Let the mixture cool completely in the pan on a rack and cut it into 24 bars.
+1. In a metal bowl set over a pan of barely simmering water, melt the bittersweet chocolate and the unsweetened chocolate with the butter, stirring until the mixture is smooth. Remove the bowl from the heat and let the mixture cool until it is lukewarm.
+2. Stir in the sugar and the vanilla, then add the eggs, 1 at a time, stirring well after each addition. Stir in the salt and the flour, stirring until the mixture is just combined, then stir in the chocolate chips.
+3. Pour the batter into a well-buttered and floured 13- by 9-inch (23 cm) baking pan and smooth the top. Bake the mixture in the middle of a preheated 350°F (175°C) oven for 25 to 30 minutes, or until a tester comes out with crumbs adhering to it.
+4. Let the mixture cool completely in the pan on a rack, then cut it into 24 bars.

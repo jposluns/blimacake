@@ -33,7 +33,8 @@ ingredients:
 steps:
   - "Center a rack in the oven, and preheat oven to 350 degrees (175°C) Fahrenheit. Butter a 9-by-13-inch (33 cm) baking pan, and place the pan on a baking sheet."
   - "Whisk together the flour, baking soda, salt and cinnamon."
-  - "Working with a stand mixer, preferably fitted with a paddle attachment, or with a hand mixer in a large bowl, beat the butter on medium speed until it is soft and creamy. Add the brown sugar and beat for 2 minutes, then add the eggs, one at a time, beating for a minute after each egg goes in. Beat in the vanilla. The mixture should be light and fluffy. Reduce the mixer speed to low and add the dry ingredients, mixing just until they disappear. Still on low speed, or working by hand with a rubber spatula, stir in the oats and chopped peanuts."
+  - "Working with a stand mixer, preferably fitted with a paddle attachment, or with a hand mixer in a large bowl, beat the butter on medium speed until it is soft and creamy. Add the brown sugar and beat for 2 minutes, then add the eggs, one at a time, beating for a minute after each egg goes in. Beat in the vanilla. The mixture should be light and fluffy."
+  - "Reduce the mixer speed to low and add the dry ingredients, mixing just until they disappear. Still on low speed, or working by hand with a rubber spatula, stir in the oats and chopped peanuts."
   - "Set aside 2 cups (480 ml) of the mixture, then turn the remaining dough into the buttered pan. Gently and evenly press the dough over the bottom of the pan. Set aside while you prepare the next layer."
   - "Set a heat-proof bowl over a saucepan of simmering water. Put the condensed milk, chocolate chips, butter, and salt in the bowl and stir occasionally until the milk is warm and the chocolate and butter are melted. Remove the bowl from the pan of water and stir in the vanilla, raisins (if using), and peanuts."
   - "Pour the warm chocolate over the oatmeal crust, then scatter the remaining oatmeal mixture over the top. Don’t try to spread the oatmeal, and don’t worry about getting the topping even."
@@ -87,10 +88,11 @@ Chewy, nutty, chocolatey — delicious!
 
 1. Center a rack in the oven, and preheat oven to 350 degrees (175°C) Fahrenheit. Butter a 9-by-13-inch (33 cm) baking pan, and place the pan on a baking sheet.
 2. Whisk together the flour, baking soda, salt and cinnamon.
-3. Working with a stand mixer, preferably fitted with a paddle attachment, or with a hand mixer in a large bowl, beat the butter on medium speed until it is soft and creamy. Add the brown sugar and beat for 2 minutes, then add the eggs, one at a time, beating for a minute after each egg goes in. Beat in the vanilla. The mixture should be light and fluffy. Reduce the mixer speed to low and add the dry ingredients, mixing just until they disappear. Still on low speed, or working by hand with a rubber spatula, stir in the oats and chopped peanuts.
-4. Set aside 2 cups (480 ml) of the mixture, then turn the remaining dough into the buttered pan. Gently and evenly press the dough over the bottom of the pan. Set aside while you prepare the next layer.
-5. Set a heat-proof bowl over a saucepan of simmering water. Put the condensed milk, chocolate chips, butter, and salt in the bowl and stir occasionally until the milk is warm and the chocolate and butter are melted. Remove the bowl from the pan of water and stir in the vanilla, raisins (if using), and peanuts.
-6. Pour the warm chocolate over the oatmeal crust, then scatter the remaining oatmeal mixture over the top. Don’t try to spread the oatmeal, and don’t worry about getting the topping even.
-7. Bake for 25 to 30 minutes, or until the topping is golden brown and the chocolate layer is dull and starting to come away from the sides of the pan. Transfer the baking pan to a rack and cool for about 2 hours.
-8. Run a blunt knife between the edges of the cake and the pan, and carefully turn the cake out onto a rack. Turn right side up, then refrigerate for at least 1 hour before cutting.
-9. Cut into small squares and enjoy!
+3. Working with a stand mixer, preferably fitted with a paddle attachment, or with a hand mixer in a large bowl, beat the butter on medium speed until it is soft and creamy. Add the brown sugar and beat for 2 minutes, then add the eggs, one at a time, beating for a minute after each egg goes in. Beat in the vanilla. The mixture should be light and fluffy.
+4. Reduce the mixer speed to low and add the dry ingredients, mixing just until they disappear. Still on low speed, or working by hand with a rubber spatula, stir in the oats and chopped peanuts.
+5. Set aside 2 cups (480 ml) of the mixture, then turn the remaining dough into the buttered pan. Gently and evenly press the dough over the bottom of the pan. Set aside while you prepare the next layer.
+6. Set a heat-proof bowl over a saucepan of simmering water. Put the condensed milk, chocolate chips, butter, and salt in the bowl and stir occasionally until the milk is warm and the chocolate and butter are melted. Remove the bowl from the pan of water and stir in the vanilla, raisins (if using), and peanuts.
+7. Pour the warm chocolate over the oatmeal crust, then scatter the remaining oatmeal mixture over the top. Don’t try to spread the oatmeal, and don’t worry about getting the topping even.
+8. Bake for 25 to 30 minutes, or until the topping is golden brown and the chocolate layer is dull and starting to come away from the sides of the pan. Transfer the baking pan to a rack and cool for about 2 hours.
+9. Run a blunt knife between the edges of the cake and the pan, and carefully turn the cake out onto a rack. Turn right side up, then refrigerate for at least 1 hour before cutting.
+10. Cut into small squares and enjoy!

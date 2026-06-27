@@ -30,13 +30,14 @@ ingredients:
   - "2 1/2 teaspoons (10 ml) baking powder"
   - "1 cup (240 ml) raspberry jam"
 steps:
-  - "Preheat oven to 350 degrees F (175°C). Double up large baking sheets (stack one inside the other). Line top baking sheet with parchment paper."
-  - "In a food processor, blend the cream cheese layer ingredients to make a thick, smooth batter. Set aside. Do not clean food processor bowl. Add oil and butter, sugar, eggs, and extracts and blend well."
-  - "Add almonds, flour, salt and baking powder and blend to make a thick batter. If batter is soft (it needs to be stiff) add more flour, a half cup at a time (you should not need more than 1 extra cup)."
-  - "on baking sheet make 2 logs of dough. Make a trough with your fingers, and pour in cream cheese mixture. Top with raspberry jam. Mush together by dragging some cookie batter over and around the other ingredients. Try your best to contain the wet stuff on top of the batter."
-  - "Bake dough loaf until set and dry to the touch, 45 minutes."
-  - "Cool loaf about 20 minutes and then cut into (about one inch wide). Return to baking sheet and reduce oven temperature to 325 degrees F (165°C)."
-  - "Bake cookies again to dry and crisp, 12-18 minutes."
+  - "Preheat the oven to 350 degrees F (175°C). Double up large baking sheets (stack one inside the other). Line the top baking sheet with parchment paper."
+  - "To make the cream cheese layer, blend the cream cheese layer ingredients in a food processor to make a thick, smooth batter. Set aside."
+  - "To make the biscotti dough, do not clean the food processor bowl. Add the oil and butter, sugar, eggs, and extracts, and blend well."
+  - "Add the almonds, flour, salt, and baking powder, and blend to make a thick batter. If the batter is soft (it needs to be stiff), add more flour, a half cup at a time (you should not need more than 1 extra cup)."
+  - "On the baking sheet, make 2 logs of dough. Make a trough with your fingers and pour in the cream cheese mixture. Top with the raspberry jam. Mush together by dragging some cookie batter over and around the other ingredients. Try your best to contain the wet stuff on top of the batter."
+  - "Bake the dough loaf until set and dry to the touch, 45 minutes."
+  - "Cool the loaf about 20 minutes, then cut into slices (about one inch wide). Return to the baking sheet and reduce the oven temperature to 325 degrees F (165°C)."
+  - "Bake the cookies again to dry and crisp, 12-18 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as Cream Cheese Layer and Biscotti Dough."
 license: "CC-BY-4.0"
@@ -75,10 +76,11 @@ tastes like cheesecake in a crisp cookie stick.
 
 ## Method
 
-1. Preheat oven to 350 degrees F (175°C). Double up large baking sheets (stack one inside the other). Line top baking sheet with parchment paper.
-2. In a food processor, blend the cream cheese layer ingredients to make a thick, smooth batter. Set aside. Do not clean food processor bowl. Add oil and butter, sugar, eggs, and extracts and blend well.
-3. Add almonds, flour, salt and baking powder and blend to make a thick batter. If batter is soft (it needs to be stiff) add more flour, a half cup at a time (you should not need more than 1 extra cup).
-4. on baking sheet make 2 logs of dough. Make a trough with your fingers, and pour in cream cheese mixture. Top with raspberry jam. Mush together by dragging some cookie batter over and around the other ingredients. Try your best to contain the wet stuff on top of the batter.
-5. Bake dough loaf until set and dry to the touch, 45 minutes.
-6. Cool loaf about 20 minutes and then cut into (about one inch wide). Return to baking sheet and reduce oven temperature to 325 degrees F (165°C).
-7. Bake cookies again to dry and crisp, 12-18 minutes.
+1. Preheat the oven to 350 degrees F (175°C). Double up large baking sheets (stack one inside the other). Line the top baking sheet with parchment paper.
+2. To make the cream cheese layer, blend the cream cheese layer ingredients in a food processor to make a thick, smooth batter. Set aside.
+3. To make the biscotti dough, do not clean the food processor bowl. Add the oil and butter, sugar, eggs, and extracts, and blend well.
+4. Add the almonds, flour, salt, and baking powder, and blend to make a thick batter. If the batter is soft (it needs to be stiff), add more flour, a half cup at a time (you should not need more than 1 extra cup).
+5. On the baking sheet, make 2 logs of dough. Make a trough with your fingers and pour in the cream cheese mixture. Top with the raspberry jam. Mush together by dragging some cookie batter over and around the other ingredients. Try your best to contain the wet stuff on top of the batter.
+6. Bake the dough loaf until set and dry to the touch, 45 minutes.
+7. Cool the loaf about 20 minutes, then cut into slices (about one inch wide). Return to the baking sheet and reduce the oven temperature to 325 degrees F (165°C).
+8. Bake the cookies again to dry and crisp, 12-18 minutes.

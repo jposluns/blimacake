@@ -23,10 +23,10 @@ ingredients:
   - "2 1/3 cups (560 ml) rolled oats"
   - "1 cup (240 ml) raisins"
 steps:
-  - "In a large bowl of an electric mixer beat butter and brown sugar until creamy, then add the eggs and vanilla."
-  - "In another bowl sift together flour, baking soda and salt, gradually add to butter mixture, add oats and raisons, still until combined."
-  - "spoon dough into a 1/4 cup (60 ml) measure, level off, and spoon onto a parchment lined baking sheet, space cookies at least 2 inches (5 cm) apart."
-  - "Bake at 350 degrees (175°C) for 15 minutes, let cool on baking sheet for 5 minutes then transfer to cooling rack."
+  - "In a large bowl of an electric mixer, beat the butter and brown sugar until creamy, then add the eggs and vanilla."
+  - "In another bowl, sift together the flour, baking soda, and salt. Gradually add to the butter mixture, then add the oats and raisins and stir until combined."
+  - "Spoon the dough into a 1/4 cup (60 ml) measure and level off, then spoon onto a parchment-lined baking sheet, spacing the cookies at least 2 inches (5 cm) apart."
+  - "Bake at 350 degrees (175°C) for 15 minutes. Let cool on the baking sheet for 5 minutes, then transfer to a cooling rack."
 images:
   - file: "images/big-oatmeal-raison-cookies-01.jpg"
     alt: "IMG_4514"
@@ -70,9 +70,9 @@ Oversized cookies are easy to make at home. For a variety, you can use buttersco
 
 ## Method
 
-1. In a large bowl of an electric mixer beat butter and brown sugar until creamy, then add the eggs and vanilla.
-2. In another bowl sift together flour, baking soda and salt, gradually add to butter mixture, add oats and raisons, still until combined.
-3. spoon dough into a 1/4 cup (60 ml) measure, level off, and spoon onto a parchment lined baking sheet, space cookies at least 2 inches (5 cm) apart.
-4. Bake at 350 degrees (175°C) for 15 minutes, let cool on baking sheet for 5 minutes then transfer to cooling rack.
+1. In a large bowl of an electric mixer, beat the butter and brown sugar until creamy, then add the eggs and vanilla.
+2. In another bowl, sift together the flour, baking soda, and salt. Gradually add to the butter mixture, then add the oats and raisins and stir until combined.
+3. Spoon the dough into a 1/4 cup (60 ml) measure and level off, then spoon onto a parchment-lined baking sheet, spacing the cookies at least 2 inches (5 cm) apart.
+4. Bake at 350 degrees (175°C) for 15 minutes. Let cool on the baking sheet for 5 minutes, then transfer to a cooling rack.
 
 enjoy with a glass of milk.

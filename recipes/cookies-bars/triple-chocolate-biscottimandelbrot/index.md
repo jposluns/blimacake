@@ -24,11 +24,11 @@ ingredients:
   - "1 cup (240 ml) semi-sweet chocolate chips"
 steps:
   - "Set the oven at 350 degrees (175°C). Line a large rimmed baking sheet with parchment paper."
-  - "In a heatproof bowl large enough to hold all the batter, place the bittersweet chocolate. Set the bowl over a saucepan that has about 1 inch (3 cm) of water in it. Over medium heat, bring the water to a gentle simmer. Stir the chocolate as it melts. As soon as it has melted, remove the bowl from the saucepan. Dry the bottom of the bowl."
-  - "To the melted chocolate, whisk in the sugar and oil. Add the eggs and mix well. Stir in the cocoa powder, potato starch, ground almonds or meal, and salt. Mix until thoroughly blended. Stir in the chocolate chips."
-  - "Divide the dough in half. Working with one half at a time, place it on the baking sheet and shape into a narrow loaf about 9-by-2-inches (5 cm), wetting your hands with water to keep the dough from sticking.. Position the loaves 3 inches (8 cm) apart; they spread during baking."
+  - "Place the bittersweet chocolate in a heatproof bowl large enough to hold all the batter. Set the bowl over a saucepan that has about 1 inch (3 cm) of water in it. Over medium heat, bring the water to a gentle simmer. Stir the chocolate as it melts. As soon as it has melted, remove the bowl from the saucepan and dry the bottom of the bowl."
+  - "Whisk the sugar and oil into the melted chocolate. Add the eggs and mix well. Stir in the cocoa powder, potato starch, ground almonds or meal, and salt. Mix until thoroughly blended. Stir in the chocolate chips."
+  - "Divide the dough in half. Working with one half at a time, place it on the baking sheet and shape into a narrow loaf about 9-by-2-inches (5 cm), wetting your hands with water to keep the dough from sticking. Position the loaves 3 inches (8 cm) apart; they spread during baking."
   - "Bake for 30 minutes. Remove the pan from the oven (leave it on) and cool the loaves on the sheet for 10 minutes. Carefully transfer the loaves to a cutting board. Using a chef’s knife, cut each loaf into 3/4- to 1-inch (3 cm)-thick slices."
-  - "Return the biscotti, cut side up, to the baking sheet. Continue baking for 10 - 12 minutes or until the cookies feel mostly firm on the outside but soft on the inside."
+  - "Return the biscotti, cut side up, to the baking sheet. Continue baking for 10 - 12 minutes, or until the cookies feel mostly firm on the outside but soft on the inside."
   - "Cool for about 5 minutes, then carefully transfer the biscotti to a wire rack to cool completely."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/SAMgMx) that is not an embedded image; not archived."
@@ -62,9 +62,9 @@ Perfect for Passover or any other time.
 ## Method
 
 1. Set the oven at 350 degrees (175°C). Line a large rimmed baking sheet with parchment paper.
-2. In a heatproof bowl large enough to hold all the batter, place the bittersweet chocolate. Set the bowl over a saucepan that has about 1 inch (3 cm) of water in it. Over medium heat, bring the water to a gentle simmer. Stir the chocolate as it melts. As soon as it has melted, remove the bowl from the saucepan. Dry the bottom of the bowl.
-3. To the melted chocolate, whisk in the sugar and oil. Add the eggs and mix well. Stir in the cocoa powder, potato starch, ground almonds or meal, and salt. Mix until thoroughly blended. Stir in the chocolate chips.
-4. Divide the dough in half. Working with one half at a time, place it on the baking sheet and shape into a narrow loaf about 9-by-2-inches (5 cm), wetting your hands with water to keep the dough from sticking.. Position the loaves 3 inches (8 cm) apart; they spread during baking.
+2. Place the bittersweet chocolate in a heatproof bowl large enough to hold all the batter. Set the bowl over a saucepan that has about 1 inch (3 cm) of water in it. Over medium heat, bring the water to a gentle simmer. Stir the chocolate as it melts. As soon as it has melted, remove the bowl from the saucepan and dry the bottom of the bowl.
+3. Whisk the sugar and oil into the melted chocolate. Add the eggs and mix well. Stir in the cocoa powder, potato starch, ground almonds or meal, and salt. Mix until thoroughly blended. Stir in the chocolate chips.
+4. Divide the dough in half. Working with one half at a time, place it on the baking sheet and shape into a narrow loaf about 9-by-2-inches (5 cm), wetting your hands with water to keep the dough from sticking. Position the loaves 3 inches (8 cm) apart; they spread during baking.
 5. Bake for 30 minutes. Remove the pan from the oven (leave it on) and cool the loaves on the sheet for 10 minutes. Carefully transfer the loaves to a cutting board. Using a chef’s knife, cut each loaf into 3/4- to 1-inch (3 cm)-thick slices.
-6. Return the biscotti, cut side up, to the baking sheet. Continue baking for 10 - 12 minutes or until the cookies feel mostly firm on the outside but soft on the inside.
+6. Return the biscotti, cut side up, to the baking sheet. Continue baking for 10 - 12 minutes, or until the cookies feel mostly firm on the outside but soft on the inside.
 7. Cool for about 5 minutes, then carefully transfer the biscotti to a wire rack to cool completely.

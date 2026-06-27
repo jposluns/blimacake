@@ -29,17 +29,14 @@ ingredients:
   - "2 tablespoon (30 ml) unsalted butter, divided"
   - "1 to 2 tablespoons (15–30 ml) heavy (whipping) cream, divided"
 steps:
-  - "Preheat oven to 350°F (175°C). Lightly grease a 9\" springform pan."
-  - "For the cream cheese filling:"
-  - "Combine the ingredients in a small bowl. Beat with an electric mixer until blended; set aside."
-  - "For the brownie base:"
-  - "Melt the chocolate in a double boiler set over simmering water. Stir often, over low heat, until chocolate is smooth and melted."
-  - "Remove top of double boiler from heat, and carefully wipe bottom (so none if the moisture steams up into the chocolate); cool slightly. Whisk in butter, sugars, flour, vanilla, and eggs until well combined."
-  - "Spread half Brownie Base into prepared pan. Gently spread Cream Cheese Filling over Brownie Base, then top with remaining Brownie Base, spreading evenly over filling."
-  - "Bake for 30 to 35 minutes or until a cake tester comes out with a few moist crumbs attached. Cool pan on a wire rack for 15 minutes. Gently run a butter knife around the edge of the springform pan to loosen. After Brownie Base is completely cooled, remove side of springform pan."
-  - "For the brownie drizzler:"
-  - "In two small saucepans, melt each chocolate with half the butter and 1 1/2 teaspoons (7.5 ml) cream over very low heat, stirring until smooth (adding cream as necessary to bring mixtures to thick but \"drizzle\" consistencies)."
-  - "Drizzle each chocolate mixture, beginning with the dark chocolate and ending with the white, over the top of the brownie base. Allow to set for 30 minutes before cutting. Cut into wedges"
+  - "Preheat the oven to 350°F (175°C). Lightly grease a 9\" springform pan."
+  - "To make the cream cheese filling, combine the ingredients in a small bowl. Beat with an electric mixer until blended, then set aside."
+  - "To make the brownie base, melt the chocolate in a double boiler set over simmering water. Stir often, over low heat, until the chocolate is smooth and melted."
+  - "Remove the top of the double boiler from the heat and carefully wipe the bottom (so none of the moisture steams up into the chocolate); cool slightly. Whisk in the butter, sugars, flour, vanilla, and eggs until well combined."
+  - "Spread half the Brownie Base into the prepared pan. Gently spread the Cream Cheese Filling over the Brownie Base, then top with the remaining Brownie Base, spreading evenly over the filling."
+  - "Bake for 30 to 35 minutes, or until a cake tester comes out with a few moist crumbs attached. Cool the pan on a wire rack for 15 minutes. Gently run a butter knife around the edge of the springform pan to loosen. After the Brownie Base is completely cooled, remove the side of the springform pan."
+  - "To make the brownie drizzler, melt each chocolate in two small saucepans with half the butter and 1 1/2 teaspoons (7.5 ml) cream over very low heat, stirring until smooth (adding cream as necessary to bring the mixtures to thick but \"drizzle\" consistencies)."
+  - "Drizzle each chocolate mixture over the top of the brownie base, beginning with the dark chocolate and ending with the white. Allow to set for 30 minutes before cutting, then cut into wedges."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as Cream Cheese Filling, Brownie Base, and Brownie Drizzler. CURATION (ADR 0002): one ingredient read 'large egg, lightly beaten' with no quantity; the singular 'large egg' and a standard cream-cheese filling (8 oz cream cheese) indicate one, so it was filled to '1 large egg' (best inference, not source-verified). See the in-page Source reference."
 license: "CC-BY-4.0"
@@ -75,17 +72,14 @@ verification:
 
 ## Method
 
-1. Preheat oven to 350°F (175°C). Lightly grease a 9" springform pan.
-2. For the cream cheese filling:
-3. Combine the ingredients in a small bowl. Beat with an electric mixer until blended; set aside.
-4. For the brownie base:
-5. Melt the chocolate in a double boiler set over simmering water. Stir often, over low heat, until chocolate is smooth and melted.
-6. Remove top of double boiler from heat, and carefully wipe bottom (so none if the moisture steams up into the chocolate); cool slightly. Whisk in butter, sugars, flour, vanilla, and eggs until well combined.
-7. Spread half Brownie Base into prepared pan. Gently spread Cream Cheese Filling over Brownie Base, then top with remaining Brownie Base, spreading evenly over filling.
-8. Bake for 30 to 35 minutes or until a cake tester comes out with a few moist crumbs attached. Cool pan on a wire rack for 15 minutes. Gently run a butter knife around the edge of the springform pan to loosen. After Brownie Base is completely cooled, remove side of springform pan.
-9. For the brownie drizzler:
-10. In two small saucepans, melt each chocolate with half the butter and 1 1/2 teaspoons (7.5 ml) cream over very low heat, stirring until smooth (adding cream as necessary to bring mixtures to thick but "drizzle" consistencies).
-11. Drizzle each chocolate mixture, beginning with the dark chocolate and ending with the white, over the top of the brownie base. Allow to set for 30 minutes before cutting. Cut into wedges
+1. Preheat the oven to 350°F (175°C). Lightly grease a 9" springform pan.
+2. To make the cream cheese filling, combine the ingredients in a small bowl. Beat with an electric mixer until blended, then set aside.
+3. To make the brownie base, melt the chocolate in a double boiler set over simmering water. Stir often, over low heat, until the chocolate is smooth and melted.
+4. Remove the top of the double boiler from the heat and carefully wipe the bottom (so none of the moisture steams up into the chocolate); cool slightly. Whisk in the butter, sugars, flour, vanilla, and eggs until well combined.
+5. Spread half the Brownie Base into the prepared pan. Gently spread the Cream Cheese Filling over the Brownie Base, then top with the remaining Brownie Base, spreading evenly over the filling.
+6. Bake for 30 to 35 minutes, or until a cake tester comes out with a few moist crumbs attached. Cool the pan on a wire rack for 15 minutes. Gently run a butter knife around the edge of the springform pan to loosen. After the Brownie Base is completely cooled, remove the side of the springform pan.
+7. To make the brownie drizzler, melt each chocolate in two small saucepans with half the butter and 1 1/2 teaspoons (7.5 ml) cream over very low heat, stirring until smooth (adding cream as necessary to bring the mixtures to thick but "drizzle" consistencies).
+8. Drizzle each chocolate mixture over the top of the brownie base, beginning with the dark chocolate and ending with the white. Allow to set for 30 minutes before cutting, then cut into wedges.
 
 <!-- source-reference -->
 ## Source reference

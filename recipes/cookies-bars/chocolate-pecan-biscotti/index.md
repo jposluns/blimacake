@@ -25,9 +25,11 @@ ingredients:
   - "1 16 oz (450 g) bag of semi-sweet chocolate chips"
   - "1 cup (240 ml), pecan nuts (unsalted),chopped"
 steps:
-  - "Preheat oven to 350 F. Line a very large baking sheet with parchment paper."
-  - "In a large mixer bowl, fitted with a paddle attachment, blend the butter and cocoa. Then add in the sugar, eggs, vanilla and blend well. Fold in the flour, baking powder, baking soda, salt and then chocolate and nuts to make a very thick batter. Add more flour as required to achieve this. scoop onto prepared pan, using wet hands to form two long logs the length of your cookie sheet."
-  - "Bake until set, 45 - 55 minutes. Remove from oven . Preheat oven to 325 F. Cut biscotti into diagonal slices about 1/2 inch (1 cm) thick. Bake again to dry, 10 - 20 minutes (depending on how crisp you like your cookies)"
+  - "Preheat the oven to 350 F. Line a very large baking sheet with parchment paper."
+  - "In a large mixer bowl fitted with a paddle attachment, blend the butter and cocoa. Then add the sugar, eggs, and vanilla and blend well."
+  - "Fold in the flour, baking powder, baking soda, and salt, then the chocolate and nuts, to make a very thick batter. Add more flour as required to achieve this. Scoop onto the prepared pan, using wet hands to form two long logs the length of your cookie sheet."
+  - "Bake until set, 45 - 55 minutes, then remove from the oven."
+  - "Preheat the oven to 325 F. Cut the biscotti into diagonal slices about 1/2 inch (1 cm) thick. Bake again to dry, 10 - 20 minutes (depending on how crisp you like your cookies)."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
 license: "CC-BY-4.0"
@@ -59,6 +61,8 @@ verification:
 
 ## Method
 
-1. Preheat oven to 350 F. Line a very large baking sheet with parchment paper.
-2. In a large mixer bowl, fitted with a paddle attachment, blend the butter and cocoa. Then add in the sugar, eggs, vanilla and blend well. Fold in the flour, baking powder, baking soda, salt and then chocolate and nuts to make a very thick batter. Add more flour as required to achieve this. scoop onto prepared pan, using wet hands to form two long logs the length of your cookie sheet.
-3. Bake until set, 45 - 55 minutes. Remove from oven . Preheat oven to 325 F. Cut biscotti into diagonal slices about 1/2 inch (1 cm) thick. Bake again to dry, 10 - 20 minutes (depending on how crisp you like your cookies)
+1. Preheat the oven to 350 F. Line a very large baking sheet with parchment paper.
+2. In a large mixer bowl fitted with a paddle attachment, blend the butter and cocoa. Then add the sugar, eggs, and vanilla and blend well.
+3. Fold in the flour, baking powder, baking soda, and salt, then the chocolate and nuts, to make a very thick batter. Add more flour as required to achieve this. Scoop onto the prepared pan, using wet hands to form two long logs the length of your cookie sheet.
+4. Bake until set, 45 - 55 minutes, then remove from the oven.
+5. Preheat the oven to 325 F. Cut the biscotti into diagonal slices about 1/2 inch (1 cm) thick. Bake again to dry, 10 - 20 minutes (depending on how crisp you like your cookies).

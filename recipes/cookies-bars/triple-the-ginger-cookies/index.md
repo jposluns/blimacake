@@ -24,8 +24,9 @@ ingredients:
   - "1 1/2 tablespoons (20 ml) minced fresh ginger root"
   - "1/2 cup (120 ml) chopped crystallized ginger"
 steps:
-  - "In a large bowl, cream together the butter and brown sugar until smooth. Beat in the egg and molasses. Combine the flour, ground ginger, baking soda, and salt; stir into the molasses mixture using a wooden spoon. Mix in the fresh and crystallized gingers. Cover, and refrigerate dough for at least 2 hours, or overnight."
-  - "Preheat oven to 350 degrees F (175°C) Shape dough into 1 inch (3 cm) balls, and place about 2 inches (5 cm) apart onto a lined cookie sheet with parchment paper."
+  - "In a large bowl, cream together the butter and brown sugar until smooth. Beat in the egg and molasses."
+  - "Combine the flour, ground ginger, baking soda, and salt, then stir into the molasses mixture using a wooden spoon. Mix in the fresh and crystallized gingers. Cover and refrigerate the dough for at least 2 hours, or overnight."
+  - "Preheat the oven to 350 degrees F (175°C). Shape the dough into 1 inch (3 cm) balls and place about 2 inches (5 cm) apart on a cookie sheet lined with parchment paper."
   - "Bake for 9- 10 minutes in the preheated oven, or until lightly browned. Cool on wire racks."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/S2miGD) that is not an embedded image; not archived."
@@ -57,6 +58,7 @@ verification:
 
 ## Method
 
-1. In a large bowl, cream together the butter and brown sugar until smooth. Beat in the egg and molasses. Combine the flour, ground ginger, baking soda, and salt; stir into the molasses mixture using a wooden spoon. Mix in the fresh and crystallized gingers. Cover, and refrigerate dough for at least 2 hours, or overnight.
-2. Preheat oven to 350 degrees F (175°C) Shape dough into 1 inch (3 cm) balls, and place about 2 inches (5 cm) apart onto a lined cookie sheet with parchment paper.
-3. Bake for 9- 10 minutes in the preheated oven, or until lightly browned. Cool on wire racks.
+1. In a large bowl, cream together the butter and brown sugar until smooth. Beat in the egg and molasses.
+2. Combine the flour, ground ginger, baking soda, and salt, then stir into the molasses mixture using a wooden spoon. Mix in the fresh and crystallized gingers. Cover and refrigerate the dough for at least 2 hours, or overnight.
+3. Preheat the oven to 350 degrees F (175°C). Shape the dough into 1 inch (3 cm) balls and place about 2 inches (5 cm) apart on a cookie sheet lined with parchment paper.
+4. Bake for 9- 10 minutes in the preheated oven, or until lightly browned. Cool on wire racks.

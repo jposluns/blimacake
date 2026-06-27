@@ -28,10 +28,10 @@ ingredients:
   - "2 tablespoons (30 ml) vinegar"
   - "2 teaspoons (10 ml) vanilla"
 steps:
-  - "Preheat oven to 350 degrees (175°C)."
-  - "Cream the sugar and cream cheese. Mix in the egg and salt. Now stir in chocolate chips. Set the filling aside."
-  - "Sift together flour, sugar, cocoa, baking soda, and salt. Next add water, oil, vinegar and vanilla. Mix well."
-  - "Fill cupcake liners a little more than half full with chocolate batter. Drop about a generous teaspoon of cream cheese mixture on the top of each in the middle."
+  - "Preheat the oven to 350 degrees (175°C)."
+  - "To make the filling, cream the sugar and cream cheese. Mix in the egg and salt. Stir in the chocolate chips. Set the filling aside."
+  - "To make the cake batter, sift together the flour, sugar, cocoa, baking soda, and salt. Add the water, oil, vinegar, and vanilla. Mix well."
+  - "Fill the cupcake liners a little more than half full with chocolate batter. Drop a generous teaspoon of the cream cheese mixture onto the middle of each."
   - "Bake in a 350 degree (175°C) oven for approximately 20 minutes. About 10 minutes into baking, sprinkle some extra chocolate chips on top of each cupcake."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as Filling and Cake Batter; source also states \"Makes: 36\"."
@@ -69,8 +69,8 @@ verification:
 
 ## Method
 
-1. Preheat oven to 350 degrees (175°C).
-2. Cream the sugar and cream cheese. Mix in the egg and salt. Now stir in chocolate chips. Set the filling aside.
-3. Sift together flour, sugar, cocoa, baking soda, and salt. Next add water, oil, vinegar and vanilla. Mix well.
-4. Fill cupcake liners a little more than half full with chocolate batter. Drop about a generous teaspoon of cream cheese mixture on the top of each in the middle.
+1. Preheat the oven to 350 degrees (175°C).
+2. To make the filling, cream the sugar and cream cheese. Mix in the egg and salt. Stir in the chocolate chips. Set the filling aside.
+3. To make the cake batter, sift together the flour, sugar, cocoa, baking soda, and salt. Add the water, oil, vinegar, and vanilla. Mix well.
+4. Fill the cupcake liners a little more than half full with chocolate batter. Drop a generous teaspoon of the cream cheese mixture onto the middle of each.
 5. Bake in a 350 degree (175°C) oven for approximately 20 minutes. About 10 minutes into baking, sprinkle some extra chocolate chips on top of each cupcake.

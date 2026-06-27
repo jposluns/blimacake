@@ -27,11 +27,12 @@ ingredients:
   - "1 cup (240 ml) chopped walnuts"
   - "Vanilla ice cream"
 steps:
-  - "HEAT oven to 350°F (175°C). Combine flour, oats, brown sugar, cinnamon, baking soda and salt in large bowl. Cut in butter with pastry blender or two knives until mixture resembles coarse crumbs. Reserve 1 3/4 cups (420 ml) crumb mixture; press remaining crumb mixture onto bottom of an ungreased 13 x 9-inch (33x23 cm) baking pan. Bake 15 minutes."
-  - "peel core and dice the apples, toss them in a bowl with the juice of the lemon, this prevents them from turning brown."
-  - "ARRANGE apples over partially baked crust."
-  - "Mix sweetened condensed milk and 1/2 cup (120 ml) caramel topping until blended. Pour evenly over apples. Add walnuts to reserved crumb mixture; sprinkle over apple layer."
-  - "BAKE 45 to 50 minutes or until apples are tender. Cool in pan on wire rack. Serve warm topped with vanilla ice cream and remaining caramel topping."
+  - "Heat the oven to 350°F (175°C). Combine the flour, oats, brown sugar, cinnamon, baking soda, and salt in a large bowl. Cut in the butter with a pastry blender or two knives until the mixture resembles coarse crumbs."
+  - "Reserve 1 3/4 cups (420 ml) crumb mixture; press the remaining crumb mixture onto the bottom of an ungreased 13 x 9-inch (33x23 cm) baking pan. Bake 15 minutes."
+  - "Peel, core, and dice the apples, then toss them in a bowl with the juice of the lemon; this prevents them from turning brown."
+  - "Arrange the apples over the partially baked crust."
+  - "Mix the sweetened condensed milk and 1/2 cup (120 ml) caramel topping until blended. Pour evenly over the apples. Add the walnuts to the reserved crumb mixture, then sprinkle over the apple layer."
+  - "Bake 45 to 50 minutes, or until the apples are tender. Cool in the pan on a wire rack. Serve warm, topped with vanilla ice cream and the remaining caramel topping."
 images:
   - file: "images/apple-caramel-streusel-squares-01.jpg"
     alt: "IMG_4182"
@@ -77,8 +78,9 @@ verification:
 
 ## Method
 
-1. HEAT oven to 350°F (175°C). Combine flour, oats, brown sugar, cinnamon, baking soda and salt in large bowl. Cut in butter with pastry blender or two knives until mixture resembles coarse crumbs. Reserve 1 3/4 cups (420 ml) crumb mixture; press remaining crumb mixture onto bottom of an ungreased 13 x 9-inch (33x23 cm) baking pan. Bake 15 minutes.
-2. peel core and dice the apples, toss them in a bowl with the juice of the lemon, this prevents them from turning brown.
-3. ARRANGE apples over partially baked crust.
-4. Mix sweetened condensed milk and 1/2 cup (120 ml) caramel topping until blended. Pour evenly over apples. Add walnuts to reserved crumb mixture; sprinkle over apple layer.
-5. BAKE 45 to 50 minutes or until apples are tender. Cool in pan on wire rack. Serve warm topped with vanilla ice cream and remaining caramel topping.
+1. Heat the oven to 350°F (175°C). Combine the flour, oats, brown sugar, cinnamon, baking soda, and salt in a large bowl. Cut in the butter with a pastry blender or two knives until the mixture resembles coarse crumbs.
+2. Reserve 1 3/4 cups (420 ml) crumb mixture; press the remaining crumb mixture onto the bottom of an ungreased 13 x 9-inch (33x23 cm) baking pan. Bake 15 minutes.
+3. Peel, core, and dice the apples, then toss them in a bowl with the juice of the lemon; this prevents them from turning brown.
+4. Arrange the apples over the partially baked crust.
+5. Mix the sweetened condensed milk and 1/2 cup (120 ml) caramel topping until blended. Pour evenly over the apples. Add the walnuts to the reserved crumb mixture, then sprinkle over the apple layer.
+6. Bake 45 to 50 minutes, or until the apples are tender. Cool in the pan on a wire rack. Serve warm, topped with vanilla ice cream and the remaining caramel topping.

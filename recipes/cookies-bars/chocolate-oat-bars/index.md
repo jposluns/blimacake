@@ -20,17 +20,17 @@ ingredients:
   - "1 cup (240 ml) chocolate chips"
   - "1/2 cup (120 ml) creamy peanut butter"
 steps:
-  - "Grease 9\" square baking pan."
-  - "Melt butter in large saucepan over medium heat."
-  - "Add sugar & vanilla; melt & mix well."
-  - "Stir in oats."
-  - "Cook over low heat 2-3 minutes until well-blended."
-  - "Press 1/2 of mixture evenly into pan."
-  - "Melt chocolate chips over low heat."
-  - "Mix peanut butter with melted chocolate."
-  - "Spread PB/chocolate mixture evenly over oat mix in pan."
-  - "Crumble remaining oat mix over chocolate layer. Press in gently."
-  - "Cover & refrigerate 2-3 hours or overnight."
+  - "Grease a 9\" square baking pan."
+  - "Melt the butter in a large saucepan over medium heat."
+  - "Add the sugar and vanilla, then melt and mix well."
+  - "Stir in the oats."
+  - "Cook over low heat 2-3 minutes, until well blended."
+  - "Press 1/2 of the mixture evenly into the pan."
+  - "Melt the chocolate chips over low heat."
+  - "Mix the peanut butter with the melted chocolate."
+  - "Spread the peanut butter and chocolate mixture evenly over the oat mix in the pan."
+  - "Crumble the remaining oat mix over the chocolate layer and press in gently."
+  - "Cover and refrigerate 2-3 hours or overnight."
   - "Bring to room temperature before cutting into bars."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. "
@@ -60,15 +60,15 @@ I just made these..I wanted something quick I will tell you how they are...
 
 ## Method
 
-1. Grease 9" square baking pan.
-2. Melt butter in large saucepan over medium heat.
-3. Add sugar & vanilla; melt & mix well.
-4. Stir in oats.
-5. Cook over low heat 2-3 minutes until well-blended.
-6. Press 1/2 of mixture evenly into pan.
-7. Melt chocolate chips over low heat.
-8. Mix peanut butter with melted chocolate.
-9. Spread PB/chocolate mixture evenly over oat mix in pan.
-10. Crumble remaining oat mix over chocolate layer. Press in gently.
-11. Cover & refrigerate 2-3 hours or overnight.
+1. Grease a 9" square baking pan.
+2. Melt the butter in a large saucepan over medium heat.
+3. Add the sugar and vanilla, then melt and mix well.
+4. Stir in the oats.
+5. Cook over low heat 2-3 minutes, until well blended.
+6. Press 1/2 of the mixture evenly into the pan.
+7. Melt the chocolate chips over low heat.
+8. Mix the peanut butter with the melted chocolate.
+9. Spread the peanut butter and chocolate mixture evenly over the oat mix in the pan.
+10. Crumble the remaining oat mix over the chocolate layer and press in gently.
+11. Cover and refrigerate 2-3 hours or overnight.
 12. Bring to room temperature before cutting into bars.

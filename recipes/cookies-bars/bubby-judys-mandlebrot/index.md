@@ -24,8 +24,9 @@ ingredients:
   - "3/4 cup (180 ml) toasted coconut, cooled."
   - "1/4 cup (60 ml) chopped maraschino cherries"
 steps:
-  - "beat eggs and sugar, add oil, vanilla, add flour and baking powder till a soft dough forms, add rest of ingredients."
-  - "divide and shape into 2 long logs, use parchment paper on your cookie sheet and bake at 350 degrees (175°C) for 20 minutes, take out of the oven and let rest for 10 minutes, slice and put back in the oven for 15 minutes."
+  - "Beat the eggs and sugar, then add the oil and vanilla. Add the flour and baking powder till a soft dough forms, then add the rest of the ingredients."
+  - "Divide and shape into 2 long logs on a parchment-lined cookie sheet. Bake at 350 degrees (175°C) for 20 minutes."
+  - "Take out of the oven and let rest for 10 minutes, then slice and put back in the oven for 15 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Source links a Flickr photo (https://flic.kr/p/VmsYE3) that is not an embedded image; not archived."
 license: "CC-BY-4.0"
@@ -56,7 +57,8 @@ verification:
 
 ## Method
 
-1. beat eggs and sugar, add oil, vanilla, add flour and baking powder till a soft dough forms, add rest of ingredients.
-2. divide and shape into 2 long logs, use parchment paper on your cookie sheet and bake at 350 degrees (175°C) for 20 minutes, take out of the oven and let rest for 10 minutes, slice and put back in the oven for 15 minutes.
+1. Beat the eggs and sugar, then add the oil and vanilla. Add the flour and baking powder till a soft dough forms, then add the rest of the ingredients.
+2. Divide and shape into 2 long logs on a parchment-lined cookie sheet. Bake at 350 degrees (175°C) for 20 minutes.
+3. Take out of the oven and let rest for 10 minutes, then slice and put back in the oven for 15 minutes.
 
 enjoy!

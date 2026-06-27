@@ -25,10 +25,12 @@ ingredients:
   - "1/4 cup (60 ml) bittersweet chocolate chips"
   - "1 ounce (30 g) bittersweet chocolate, melted (for drizzle)"
 steps:
-  - "Preheat oven to 350 degrees F (175°C)"
-  - "In a large mixing bowl, beat together the butter and sugar until light and fluffy. Add the eggs one at a time, beating after each addition. Mix in the vanilla extract. Gradually add the cocoa powder, flour, baking powder, and salt, mixing until uniform. Stir in the almonds and chocolate chips. The dough should be relatively dry to the touch."
-  - "On a baking sheet, form dough into a log 12-inches (30 cm) long by 3-inches (8 cm) wide. Bake for 30 minutes, or until the dough cracks on top. Allow to cool on the cookie sheet for ten minutes, or until the dough is cool enough to handle. Using a serrated knife, cut the log into 1/2-inch (1 cm) slices. Place the slices cut side down onto the baking sheet. Bake for an additional 8-10 minutes, then flip the biscotti over and bake for another 8-10 minutes."
-  - "When completely cooled, Place the melted chocolate into a plastic bag and snip off the corner. Drizzle the chocolate over the biscotti. Allow to dry completely before storing."
+  - "Preheat the oven to 350 degrees F (175°C)."
+  - "In a large mixing bowl, beat together the butter and sugar until light and fluffy. Add the eggs one at a time, beating after each addition. Mix in the vanilla extract."
+  - "Gradually add the cocoa powder, flour, baking powder, and salt, mixing until uniform. Stir in the almonds and chocolate chips. The dough should be relatively dry to the touch."
+  - "On a baking sheet, form the dough into a log 12-inches (30 cm) long by 3-inches (8 cm) wide. Bake for 30 minutes, or until the dough cracks on top. Allow to cool on the cookie sheet for ten minutes, or until the dough is cool enough to handle."
+  - "Using a serrated knife, cut the log into 1/2-inch (1 cm) slices. Place the slices cut side down onto the baking sheet. Bake for an additional 8-10 minutes, then flip the biscotti over and bake for another 8-10 minutes."
+  - "When completely cooled, place the melted chocolate into a plastic bag and snip off the corner. Drizzle the chocolate over the biscotti. Allow to dry completely before storing."
 images:
   - file: "images/chocolate-almond-biscotti-01.jpg"
     alt: "IMG_5212"
@@ -66,10 +68,12 @@ verification:
 
 ## Method
 
-1. Preheat oven to 350 degrees F (175°C)
-2. In a large mixing bowl, beat together the butter and sugar until light and fluffy. Add the eggs one at a time, beating after each addition. Mix in the vanilla extract. Gradually add the cocoa powder, flour, baking powder, and salt, mixing until uniform. Stir in the almonds and chocolate chips. The dough should be relatively dry to the touch.
-3. On a baking sheet, form dough into a log 12-inches (30 cm) long by 3-inches (8 cm) wide. Bake for 30 minutes, or until the dough cracks on top. Allow to cool on the cookie sheet for ten minutes, or until the dough is cool enough to handle. Using a serrated knife, cut the log into 1/2-inch (1 cm) slices. Place the slices cut side down onto the baking sheet. Bake for an additional 8-10 minutes, then flip the biscotti over and bake for another 8-10 minutes.
-4. When completely cooled, Place the melted chocolate into a plastic bag and snip off the corner. Drizzle the chocolate over the biscotti. Allow to dry completely before storing.
+1. Preheat the oven to 350 degrees F (175°C).
+2. In a large mixing bowl, beat together the butter and sugar until light and fluffy. Add the eggs one at a time, beating after each addition. Mix in the vanilla extract.
+3. Gradually add the cocoa powder, flour, baking powder, and salt, mixing until uniform. Stir in the almonds and chocolate chips. The dough should be relatively dry to the touch.
+4. On a baking sheet, form the dough into a log 12-inches (30 cm) long by 3-inches (8 cm) wide. Bake for 30 minutes, or until the dough cracks on top. Allow to cool on the cookie sheet for ten minutes, or until the dough is cool enough to handle.
+5. Using a serrated knife, cut the log into 1/2-inch (1 cm) slices. Place the slices cut side down onto the baking sheet. Bake for an additional 8-10 minutes, then flip the biscotti over and bake for another 8-10 minutes.
+6. When completely cooled, place the melted chocolate into a plastic bag and snip off the corner. Drizzle the chocolate over the biscotti. Allow to dry completely before storing.
 
 Serve with coffee, tea, or a large glass of milk.
 
