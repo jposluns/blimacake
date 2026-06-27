@@ -172,6 +172,37 @@ FIXES = [
      "'1 teaspoon butter' was the inconsistent outlier. Aligned to shortening "
      "(quantity unchanged).",
      "line"),
+
+    # --- Source-text defects WITHIN step lines: glued/dropped/mismatched words ---
+    # (2026-06-27). Substring mode is scoped to ingredient/step lines, so the `notes:`
+    # prose that quotes these defect strings verbatim is never rewritten.
+    # chicken-with-peppers: the source glued "about" onto "Remove", losing the rest
+    # time. The published original (Leah Koenig, "Chicken with Peppers"/Portico, via
+    # the Philadelphia Tribune) reads "cool enough to handle, about 30 minutes."; the
+    # source's orphaned "about" confirms a time was dropped. Restore "30 minutes.".
+    ("recipes/main-courses/chicken-with-peppers/index.md",
+     "let sit until cool enough to handle, aboutRemove and discard",
+     "let sit until cool enough to handle, about 30 minutes. Remove and discard",
+     "Glued 'aboutRemove' dropped the rest time; restored 'about 30 minutes.' from "
+     "the published original (Leah Koenig, Portico) which the orphaned 'about' confirms."),
+    # chicken-with-peppers: a later step dropped the word "juices". The recipe's own
+    # prior sentence ("put the tomatoes, with their juices, in the same bowl") and the
+    # original ("Add the tomatoes and their juices") both confirm it.
+    ("recipes/main-courses/chicken-with-peppers/index.md",
+     "Add the tomatoes with their to the pot",
+     "Add the tomatoes with their juices to the pot",
+     "Dropped word 'juices' restored from the recipe's own prior sentence and the "
+     "published original."),
+    # grilled-italian-vegetables: the brush-oil step names a lone herb "thyme" that is
+    # absent from the ingredient list (which lists dried oregano + dried basil). No
+    # single definitive published original was confirmable; comparable published
+    # Italian grilled-vegetable recipes consistently use oregano + basil, so the
+    # method is reconciled to the recipe's OWN listed herbs (internal consistency).
+    ("recipes/salads/grilled-italian-vegetables/index.md",
+     "Combine oil, garlic, thyme, and salt and pepper",
+     "Combine oil, garlic, oregano and basil, and salt and pepper",
+     "Method's lone 'thyme' conflicted with the listed herbs; reconciled to the "
+     "recipe's own ingredient list (oregano + basil). No external original confirmed."),
 ]
 
 

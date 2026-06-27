@@ -348,6 +348,20 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **Corrected garbled/mismatched words inside two recipes' steps (curation phase).**
+  `chicken-with-peppers` had two step defects: the source glued "about" onto "Remove"
+  (losing the peppers' rest time) and dropped the word "juices". Restored `about 30
+  minutes.` from the published original (Leah Koenig, "Chicken with Peppers"/*Portico*;
+  the source's orphaned "about" confirms a time was dropped) and `juices` (confirmed by
+  the recipe's own prior sentence and the original). `grilled-italian-vegetables`'s
+  brush-oil step named a lone herb "thyme" absent from the ingredient list (dried
+  oregano + dried basil); with no single definitive original confirmable, the method was
+  reconciled to the recipe's own listed herbs ("oregano and basil"), corroborated by
+  comparable published recipes. Each carries an in-page **Source reference**. Applied via
+  `tools/fix_measurement_defects.py` substring mode (scoped to ingredient/step lines, so
+  the `notes` prose quoting the defects stays verbatim). `review-todo.md` and
+  `hallucination-metrics.md` updated.
+
 - **Reconciled two recipes' ingredient/method mismatches against their published
   originals (curation phase).** `pear-cranberry-crumble`'s filling step calls for
   nutmeg but the ingredient list omitted it; added `1/4 teaspoon ground nutmeg` (after

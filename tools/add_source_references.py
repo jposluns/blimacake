@@ -101,6 +101,24 @@ REFERENCES = [
      "whose drizzle uses shortening — so the list line was aligned to “1 teaspoon "
      "shortening” to match the method and the original (quantity unchanged). Nothing "
      "else was changed.*"),
+    ("recipes/main-courses/chicken-with-peppers/index.md",
+     "*Curation note (AI-assisted defect fix): this recipe is archived from "
+     "blimacake.com and kept as its own version. Two words were lost in the source "
+     "text — the peppers’ rest time (the source ran “about” straight into “Remove”) "
+     "and the word “juices.” During curation an AI web search identified the recipe’s "
+     "published original — Leah Koenig’s “Chicken with Peppers” (from her cookbook "
+     "Portico) — which reads “cool enough to handle, about 30 minutes” and “add the "
+     "tomatoes and their juices,” confirming both. The rest time (“about 30 minutes”) "
+     "and “juices” were restored; nothing else was changed.*"),
+    ("recipes/salads/grilled-italian-vegetables/index.md",
+     "*Curation note (AI-assisted defect fix): this recipe is archived from "
+     "blimacake.com and kept as its own version. The brush-oil step named a lone herb, "
+     "“thyme,” that does not appear in the ingredient list (which lists dried oregano "
+     "and dried basil). No single definitive published original could be confirmed, "
+     "but an AI web search found that comparable published Italian grilled-vegetable "
+     "recipes consistently use oregano and basil — matching this recipe’s own "
+     "ingredient list — so the method’s stray “thyme” was reconciled to the listed "
+     "herbs (“oregano and basil”). Nothing else was changed.*"),
 ]
 
 
