@@ -348,6 +348,18 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **Resolved the last source-defect gaps (curation phase).** `mango-swirl-cheesecake`
+  was truncated mid-word in its final step; completed to "To serve, run a paring knife
+  around the edge of the cheesecake and remove the ring." from the recipe's published
+  original (The Avid Baker, a word-for-word match), marked as reconstructed.
+  `yotam-ottolenghis-grilled-pepper-salad`'s truncated `¾ tsp` ingredient was completed
+  to `¾ tsp urfa chilli` from the Guardian original (the serving step calls for it).
+  `berry-brownie-wedgies`'s cream-cheese-filling egg was missing its quantity — filled
+  to `1 large egg` by best inference (singular "large egg" + standard filling size),
+  labeled not source-verified. Each carries an in-page **Source reference**. Applied via
+  `tools/fix_measurement_defects.py` (line-mode) and `tools/fix_structural_defects.py`.
+  `review-todo.md` and `hallucination-metrics.md` updated.
+
 - **Reconstructed two recipes' truncated/incomplete methods from their published
   originals (curation phase).** `honey-barbecued-chicken` gave the spice rub and Honey
   Glaze but truncated before the grilling method; the cooking steps (two-zone grill

@@ -139,6 +139,28 @@ REFERENCES = [
      "and butter until the sugar dissolves; cool about 10 minutes; pour over the cooled "
      "cake). The cinnamon was added to the list and the glaze step reconstructed and "
      "labeled; nothing else was changed.*"),
+    ("recipes/appetizers/yotam-ottolenghis-grilled-pepper-salad-with-cucumber-and-herbs/index.md",
+     "*Curation note (AI-assisted gap fix): this recipe is archived from blimacake.com "
+     "and kept as its own version. One ingredient line was truncated to just “¾ tsp” "
+     "with no item, while the serving step calls for “the urfa chilli.” During curation "
+     "an AI web search confirmed the recipe is Yotam Ottolenghi’s grilled pepper salad "
+     "(The Guardian), whose ingredient list reads “¾ tsp urfa chilli” — so the missing "
+     "item was added. Nothing else was changed.*"),
+    ("recipes/cookies-bars/berry-brownie-wedgies/index.md",
+     "*Curation note (AI-assisted gap fix): this recipe is archived from blimacake.com "
+     "and kept as its own version. The cream-cheese-filling egg line was missing its "
+     "quantity (“large egg, lightly beaten”). No exact published original could be "
+     "confirmed, but the singular “large egg” and standard cream-cheese fillings of "
+     "this size (8 oz cream cheese) use one egg, so it was filled to “1 large egg” as a "
+     "best inference (not source-verified). Nothing else was changed.*"),
+    ("recipes/cakes/mango-swirl-cheesecake/index.md",
+     "*Curation note (AI-assisted reconstruction): this recipe is archived from "
+     "blimacake.com and kept as its own version. The source post was truncated mid-word "
+     "in its final step. During curation an AI web search located the recipe’s "
+     "published original — The Avid Baker’s “Mango Swirl Cheesecake,” which matches this "
+     "recipe word-for-word — and the final step was completed from it: “To serve, run a "
+     "paring knife around the edge of the cheesecake and remove the ring.” The "
+     "completion is labeled in the method; nothing else was changed.*"),
 ]
 
 

@@ -25,7 +25,7 @@ ingredients:
   - "10g parsley leaves, roughly chopped"
   - "10g coriander leaves, roughly chopped"
   - "1 cucumber, peeled, deseeded and cut into 1cm cubes"
-  - "¾ tsp (4 ml)"
+  - "¾ tsp (4 ml) urfa chilli"
 steps:
   - "Heat the oven to 250C (230C fan)/480F/gas 9. In a large bowl, toss together all the peppers, tomatoes, onions, chilli, garlic, four tablespoons of oil, three-quarters of a teaspoon of salt and a good grind of pepper. Spread out on two large oven trays lined with greaseproof paper and roast for about 35 minutes, stirring once or twice, or until softened and charred in places. Remove the trays from the oven and, once they’re cool enough to handle, coarsely chop the vegetables into a chunky mash and transfer to a bowl with the lemon juice, herbs, half a teaspoon of salt and a good grind of pepper."
   - "In a second bowl, toss the cucumber with the remaining two tablespoons of oil, a quarter-teaspoon of salt and a grind of pepper."
@@ -35,7 +35,7 @@ images:
     alt: "Yotam Ottolenghi’s grilled pepper salad with cucumber and herbs."
     caption: ""
     source_url: "https://blimacake.com/wp-content/uploads/2019/03/IMG_0307.jpeg"
-notes: "Imported from the WXR export and quote-verified against source. Image is a WordPress upload (descriptive alt supplied for accessibility; source had none)."
+notes: "Imported from the WXR export and quote-verified against source. Image is a WordPress upload (descriptive alt supplied for accessibility; source had none). CURATION (ADR 0002): a truncated ingredient line read just '¾ tsp' with no item; the serving step calls for 'the urfa chilli', and the Guardian original lists '¾ tsp urfa chilli', so the item was completed to 'urfa chilli'. See the in-page Source reference."
 license: "CC-BY-4.0"
 rights:
   status: "adapted"
@@ -67,10 +67,15 @@ It works as a starter, with bread, as a side dish or as part of a meze spread.
 - 10g parsley leaves, roughly chopped
 - 10g coriander leaves, roughly chopped
 - 1 cucumber, peeled, deseeded and cut into 1cm cubes
-- ¾ tsp (4 ml)
+- ¾ tsp (4 ml) urfa chilli
 
 ## Method
 
 1. Heat the oven to 250C (230C fan)/480F/gas 9. In a large bowl, toss together all the peppers, tomatoes, onions, chilli, garlic, four tablespoons of oil, three-quarters of a teaspoon of salt and a good grind of pepper. Spread out on two large oven trays lined with greaseproof paper and roast for about 35 minutes, stirring once or twice, or until softened and charred in places. Remove the trays from the oven and, once they’re cool enough to handle, coarsely chop the vegetables into a chunky mash and transfer to a bowl with the lemon juice, herbs, half a teaspoon of salt and a good grind of pepper.
 2. In a second bowl, toss the cucumber with the remaining two tablespoons of oil, a quarter-teaspoon of salt and a grind of pepper.
 3. To serve, spread the roast pepper mixture over a plate, pile the cucumber in the middle and sprinkle with the urfa chilli.
+
+<!-- source-reference -->
+## Source reference
+
+*Curation note (AI-assisted gap fix): this recipe is archived from blimacake.com and kept as its own version. One ingredient line was truncated to just “¾ tsp” with no item, while the serving step calls for “the urfa chilli.” During curation an AI web search confirmed the recipe is Yotam Ottolenghi’s grilled pepper salad (The Guardian), whose ingredient list reads “¾ tsp urfa chilli” — so the missing item was added. Nothing else was changed.*

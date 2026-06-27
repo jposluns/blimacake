@@ -16,7 +16,7 @@ ingredients:
   - "8 ounces (225 g) cream cheese, softened to room temperature"
   - "1/2 cup (120 ml) berry preserves (blueberry, Raspberry, or strawberry are favorites)"
   - "1 tablespoon (15 ml) unbleached, all-purpose flour"
-  - "large egg, lightly beaten"
+  - "1 large egg, lightly beaten"
   - "3 ounces (85 g) bittersweet chocolate, coarsely chopped"
   - "1/3 cup (80 ml) unsalted butter, softened to room temperature"
   - "3/4 cup (180 ml), all-purpose flour"
@@ -41,7 +41,7 @@ steps:
   - "In two small saucepans, melt each chocolate with half the butter and 1 1/2 teaspoons (7.5 ml) cream over very low heat, stirring until smooth (adding cream as necessary to bring mixtures to thick but \"drizzle\" consistencies)."
   - "Drizzle each chocolate mixture, beginning with the dark chocolate and ending with the white, over the top of the brownie base. Allow to set for 30 minutes before cutting. Cut into wedges"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as Cream Cheese Filling, Brownie Base, and Brownie Drizzler. One ingredient reads \"large egg, lightly beaten\" (no quantity) in the source; preserved verbatim."
+notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: source groups ingredients as Cream Cheese Filling, Brownie Base, and Brownie Drizzler. CURATION (ADR 0002): one ingredient read 'large egg, lightly beaten' with no quantity; the singular 'large egg' and a standard cream-cheese filling (8 oz cream cheese) indicate one, so it was filled to '1 large egg' (best inference, not source-verified). See the in-page Source reference."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -60,7 +60,7 @@ verification:
 - 8 ounces (225 g) cream cheese, softened to room temperature
 - 1/2 cup (120 ml) berry preserves (blueberry, Raspberry, or strawberry are favorites)
 - 1 tablespoon (15 ml) unbleached, all-purpose flour
-- large egg, lightly beaten
+- 1 large egg, lightly beaten
 - 3 ounces (85 g) bittersweet chocolate, coarsely chopped
 - 1/3 cup (80 ml) unsalted butter, softened to room temperature
 - 3/4 cup (180 ml), all-purpose flour
@@ -86,3 +86,8 @@ verification:
 9. For the brownie drizzler:
 10. In two small saucepans, melt each chocolate with half the butter and 1 1/2 teaspoons (7.5 ml) cream over very low heat, stirring until smooth (adding cream as necessary to bring mixtures to thick but "drizzle" consistencies).
 11. Drizzle each chocolate mixture, beginning with the dark chocolate and ending with the white, over the top of the brownie base. Allow to set for 30 minutes before cutting. Cut into wedges
+
+<!-- source-reference -->
+## Source reference
+
+*Curation note (AI-assisted gap fix): this recipe is archived from blimacake.com and kept as its own version. The cream-cheese-filling egg line was missing its quantity (“large egg, lightly beaten”). No exact published original could be confirmed, but the singular “large egg” and standard cream-cheese fillings of this size (8 oz cream cheese) use one egg, so it was filled to “1 large egg” as a best inference (not source-verified). Nothing else was changed.*
