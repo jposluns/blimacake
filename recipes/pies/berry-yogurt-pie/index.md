@@ -23,13 +23,14 @@ ingredients:
   - "raspberries and blueberries, or any fruit you love, rinsed and patted dry"
   - "Mild honey"
 steps:
-  - "Preheat the oven to 375°F (190°C)"
-  - "Pulse all ingredients in a food processor"
-  - "Transfer the mixture to a 9-inch (23 cm) pie plate and press it evenly onto the bottom and all the way up the sides. Bake for 8 minutes or until the crust is golden and fragrant, Transfer the pie plate to a wire rack to cool completely while you make the filling."
-  - "If not using Greek yogurt, place the yogurt in a cheesecloth-lined sieve set over a medium bowl. Let drain at least 30 minutes or cover and refrigerate overnight. Discard the liquid."
+  - "To make the crust, preheat the oven to 375°F (190°C)."
+  - "Pulse all the crust ingredients in a food processor."
+  - "Transfer the mixture to a 9-inch (23 cm) pie plate and press it evenly onto the bottom and all the way up the sides."
+  - "Bake for 8 minutes, or until the crust is golden and fragrant. Transfer the pie plate to a wire rack to cool completely while you make the filling."
+  - "To make the yogurt filling, if you are not using Greek yogurt, place the yogurt in a cheesecloth-lined sieve set over a medium bowl. Let it drain for at least 30 minutes, or cover and refrigerate overnight. Discard the liquid."
   - "With an electric mixer on medium-low speed, beat the cream cheese until very smooth. Add the sugar and vanilla and beat until smooth. Reduce the speed to low, add the yogurt, and beat until smooth."
   - "Pour the filling into the cooled crust, cover loosely, and refrigerate until set, at least 6 hours or up to 1 day."
-  - "Just before serving, scatter the berries over the yogurt filling. Drizzle with the honey or pass the honey on the side for guests to drizzle."
+  - "Just before serving, scatter the berries over the yogurt filling. Drizzle with the honey, or pass the honey on the side for guests to drizzle."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (crust; yogurt filling; topping) and verbatim trailing commas (e.g. '1 cup thick greek yogurt,'). IMAGE UNAVAILABLE: the source Flickr photo (9435673452, 'Berry Cheese Pie') is gone upstream (404), so no image is archived; one can be added later."
 license: "CC-BY-4.0"
@@ -69,18 +70,11 @@ MAKES ONE 9-INCH PIE
 
 ## Method
 
-### Make the crust
-
-1. Preheat the oven to 375°F (190°C)
-2. Pulse all ingredients in a food processor
-3. Transfer the mixture to a 9-inch (23 cm) pie plate and press it evenly onto the bottom and all the way up the sides. Bake for 8 minutes or until the crust is golden and fragrant, Transfer the pie plate to a wire rack to cool completely while you make the filling.
-
-### Make the yogurt filling
-
-1. If not using Greek yogurt, place the yogurt in a cheesecloth-lined sieve set over a medium bowl. Let drain at least 30 minutes or cover and refrigerate overnight. Discard the liquid.
-2. With an electric mixer on medium-low speed, beat the cream cheese until very smooth. Add the sugar and vanilla and beat until smooth. Reduce the speed to low, add the yogurt, and beat until smooth.
-3. Pour the filling into the cooled crust, cover loosely, and refrigerate until set, at least 6 hours or up to 1 day.
-
-### Topping
-
-1. Just before serving, scatter the berries over the yogurt filling. Drizzle with the honey or pass the honey on the side for guests to drizzle.
+1. To make the crust, preheat the oven to 375°F (190°C).
+2. Pulse all the crust ingredients in a food processor.
+3. Transfer the mixture to a 9-inch (23 cm) pie plate and press it evenly onto the bottom and all the way up the sides.
+4. Bake for 8 minutes, or until the crust is golden and fragrant. Transfer the pie plate to a wire rack to cool completely while you make the filling.
+5. To make the yogurt filling, if you are not using Greek yogurt, place the yogurt in a cheesecloth-lined sieve set over a medium bowl. Let it drain for at least 30 minutes, or cover and refrigerate overnight. Discard the liquid.
+6. With an electric mixer on medium-low speed, beat the cream cheese until very smooth. Add the sugar and vanilla and beat until smooth. Reduce the speed to low, add the yogurt, and beat until smooth.
+7. Pour the filling into the cooled crust, cover loosely, and refrigerate until set, at least 6 hours or up to 1 day.
+8. Just before serving, scatter the berries over the yogurt filling. Drizzle with the honey, or pass the honey on the side for guests to drizzle.

@@ -25,10 +25,10 @@ ingredients:
   - "1 stick (4 oz) unsalted butter, cold, cut into small pieces"
   - "1/2 cup (120 ml) pecans or walnuts, chopped (optional)"
 steps:
-  - "Preheat oven to 375 degrees F (190°C)"
-  - "In a large bowl, combine cherries, 1 1/2 cups (360 ml) white sugar, and 4 tablespoons (60 ml) flour. Pour into 9x13 inch (23x33 cm) baking dish."
-  - "In a medium bowl, whisk together all the crumble topping, Work the butter in with your fingertips until the mixture is crumbly."
-  - "Evenly sprinkle the topping over the filling"
+  - "Preheat the oven to 375 degrees F (190°C)."
+  - "In a large bowl, combine the cherries, 1 1/2 cups (360 ml) white sugar, and 4 tablespoons (60 ml) flour. Pour into a 9x13 inch (23x33 cm) baking dish."
+  - "In a medium bowl, whisk together all the crumble topping ingredients. Work the butter in with your fingertips until the mixture is crumbly."
+  - "Evenly sprinkle the topping over the filling."
   - "Bake the crumble until the topping is golden brown and the juices bubble around the edges, 40 to 50 minutes."
   - "Let the crumble cool almost completely before serving."
 images: []
@@ -69,9 +69,9 @@ verification:
 
 ## Directions
 
-1. Preheat oven to 375 degrees F (190°C)
-2. In a large bowl, combine cherries, 1 1/2 cups (360 ml) white sugar, and 4 tablespoons (60 ml) flour. Pour into 9x13 inch (23x33 cm) baking dish.
-3. In a medium bowl, whisk together all the crumble topping, Work the butter in with your fingertips until the mixture is crumbly.
-4. Evenly sprinkle the topping over the filling
+1. Preheat the oven to 375 degrees F (190°C).
+2. In a large bowl, combine the cherries, 1 1/2 cups (360 ml) white sugar, and 4 tablespoons (60 ml) flour. Pour into a 9x13 inch (23x33 cm) baking dish.
+3. In a medium bowl, whisk together all the crumble topping ingredients. Work the butter in with your fingertips until the mixture is crumbly.
+4. Evenly sprinkle the topping over the filling.
 5. Bake the crumble until the topping is golden brown and the juices bubble around the edges, 40 to 50 minutes.
 6. Let the crumble cool almost completely before serving.

@@ -332,6 +332,12 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Instruction readability pass — Pies (8 recipes).** Rephrased/re-segmented the
+  methods of all 8; run-on steps split, multi-component `###` sub-headings flattened
+  into one numbered list with the component folded into the step lead-in (e.g. "To make
+  the crust, …"), typos fixed ("overhand"→"overhang", "on off turns"→"on-off turns").
+  All quantities/temps/times/sizes verbatim (value guard clean). Per curation rule 6.
+
 - **Instruction readability pass — Breakfast & Brunch (7 recipes).** Rephrased/
   re-segmented the methods of all 7 (`blueberry-buttermilk-pancakes`, `ginger-lemon-jam`,
   `hash-brown-potatoes`, `hot-pepper-jelly`, `moms-granola`, `perfect-pancakes`,

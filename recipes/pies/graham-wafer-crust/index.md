@@ -17,8 +17,10 @@ ingredients:
   - "6 tablespoons (90 ml) butter or margarine"
   - "3 tablespoons (45 ml) white or brown sugar"
 steps:
-  - "break wafers into chunks, Use a food processor, the steel blade until coarse crumbs are formed. Add butter or margarine, and sugar process a few seconds longer, until blended. Put into the bottom and up the sides of a lightly greased 9 inch (23 cm) pie plate."
-  - "bake at 375 deg F (190°C) for 8 minutes."
+  - "Break the wafers into chunks. Using a food processor fitted with the steel blade, process until coarse crumbs are formed."
+  - "Add the butter or margarine and the sugar, and process a few seconds longer, until blended."
+  - "Press the mixture into the bottom and up the sides of a lightly greased 9 inch (23 cm) pie plate."
+  - "Bake at 375 deg F (190°C) for 8 minutes."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. No image in source."
 license: "CC-BY-4.0"
@@ -42,5 +44,7 @@ verification:
 
 ## Method
 
-1. break wafers into chunks, Use a food processor, the steel blade until coarse crumbs are formed. Add butter or margarine, and sugar process a few seconds longer, until blended. Put into the bottom and up the sides of a lightly greased 9 inch (23 cm) pie plate.
-2. bake at 375 deg F (190°C) for 8 minutes.
+1. Break the wafers into chunks. Using a food processor fitted with the steel blade, process until coarse crumbs are formed.
+2. Add the butter or margarine and the sugar, and process a few seconds longer, until blended.
+3. Press the mixture into the bottom and up the sides of a lightly greased 9 inch (23 cm) pie plate.
+4. Bake at 375 deg F (190°C) for 8 minutes.

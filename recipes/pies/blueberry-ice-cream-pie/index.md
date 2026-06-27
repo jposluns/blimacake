@@ -31,15 +31,18 @@ ingredients:
   - "2 cups (480 ml) fresh blueberries, rinsed, picked over, and well dried on paper towel-lined baking sheets"
   - "Remaining Blueberry Sauce, heated"
 steps:
-  - "Preheat oven to 350 degrees F (175°C). In bowl of food processor fitted with a steel blade combine almonds, brown sugar, and salt. Pulse until coarsely ground. Transfer to bowl and stir in melted butter. Turn into 9-inch (23 cm) pie plate. With fingers press onto bottom and sides to form a firm, even layer."
-  - "Bake 8 to 12 minutes until lightly golden. \"Don't overbrown or the crust will have an overpowering flavor,\" Allow to completely cool on a rack. Transfer to freezer until ready to use"
-  - "In large, wide, skillet combine blueberries, sugar, cornstarch, and salt, stirring well with a spoon to distribute the sugar and cornstarch. Add zest, lemon juice and water, stir again to blend."
-  - "Cook and stir over medium heat until blueberries begin to pop, give off juice, and come to a full simmer. Simmer, stirring gently for 1 additional minute until sauce is lightly thickened and cornstarch is well cooked."
-  - "Set aside to cool; refrigerate sauce until completely chilled before proceeding. \"Otherwise you'll wind up with a blueberry milk shake,\""
-  - "Transfer ice cream to a mixing bowl and let stand in the refrigerator 30 minutes or until just softened."
-  - "Spoon half into prepared crust. Spread in even layer and top with the chilled blueberry sauce. Spoon on remaining ice cream and spread to edges."
-  - "Cover surface of ice cream with plastic wrap and freeze at least 8 hours or overnight until firmly set."
-  - "To serve: In chilled mixing bowl, whisk  heavy cream, and sugar until just thickened to spreading consistency. Do not overbeat. Spread over pie; top with blueberries. Serve with heated sauce on the side, and enjoy!"
+  - "Preheat the oven to 350 degrees F (175°C)."
+  - "In the bowl of a food processor fitted with a steel blade, combine the almonds, brown sugar, and salt. Pulse until coarsely ground. Transfer to a bowl and stir in the melted butter."
+  - "Turn the mixture into a 9-inch (23 cm) pie plate. Using your fingers, press it onto the bottom and sides to form a firm, even layer."
+  - "Bake for 8 to 12 minutes, until lightly golden. \"Don't overbrown or the crust will have an overpowering flavor.\" Allow to cool completely on a rack, then transfer to the freezer until ready to use."
+  - "In a large, wide skillet, combine the blueberries, sugar, cornstarch, and salt, stirring well with a spoon to distribute the sugar and cornstarch. Add the zest, lemon juice, and water, then stir again to blend."
+  - "Cook and stir over medium heat until the blueberries begin to pop, give off juice, and come to a full simmer. Simmer, stirring gently, for 1 additional minute, until the sauce is lightly thickened and the cornstarch is well cooked."
+  - "Set aside to cool, then refrigerate the sauce until completely chilled before proceeding. \"Otherwise you'll wind up with a blueberry milk shake.\""
+  - "Transfer the ice cream to a mixing bowl and let it stand in the refrigerator for 30 minutes, or until just softened."
+  - "Spoon half of the ice cream into the prepared crust. Spread it in an even layer and top with the chilled blueberry sauce. Spoon on the remaining ice cream and spread it to the edges."
+  - "Cover the surface of the ice cream with plastic wrap and freeze for at least 8 hours or overnight, until firmly set."
+  - "To serve, in a chilled mixing bowl, whisk the heavy cream and sugar until just thickened to a spreading consistency. Do not overbeat."
+  - "Spread over the pie and top with the blueberries. Serve with the heated sauce on the side, and enjoy!"
 images:
   - file: "images/blueberry-ice-cream-pie-01.jpg"
     alt: "June 19 2011 in the country 011"
@@ -93,14 +96,17 @@ verification:
 
 ## Directions
 
-1. Preheat oven to 350 degrees F (175°C). In bowl of food processor fitted with a steel blade combine almonds, brown sugar, and salt. Pulse until coarsely ground. Transfer to bowl and stir in melted butter. Turn into 9-inch (23 cm) pie plate. With fingers press onto bottom and sides to form a firm, even layer.
-2. Bake 8 to 12 minutes until lightly golden. "Don't overbrown or the crust will have an overpowering flavor," Allow to completely cool on a rack. Transfer to freezer until ready to use
-3. In large, wide, skillet combine blueberries, sugar, cornstarch, and salt, stirring well with a spoon to distribute the sugar and cornstarch. Add zest, lemon juice and water, stir again to blend.
-4. Cook and stir over medium heat until blueberries begin to pop, give off juice, and come to a full simmer. Simmer, stirring gently for 1 additional minute until sauce is lightly thickened and cornstarch is well cooked.
-5. Set aside to cool; refrigerate sauce until completely chilled before proceeding. "Otherwise you'll wind up with a blueberry milk shake,"
-6. Transfer ice cream to a mixing bowl and let stand in the refrigerator 30 minutes or until just softened.
-7. Spoon half into prepared crust. Spread in even layer and top with the chilled blueberry sauce. Spoon on remaining ice cream and spread to edges.
-8. Cover surface of ice cream with plastic wrap and freeze at least 8 hours or overnight until firmly set.
-9. To serve: In chilled mixing bowl, whisk  heavy cream, and sugar until just thickened to spreading consistency. Do not overbeat. Spread over pie; top with blueberries. Serve with heated sauce on the side, and enjoy!
+1. Preheat the oven to 350 degrees F (175°C).
+2. In the bowl of a food processor fitted with a steel blade, combine the almonds, brown sugar, and salt. Pulse until coarsely ground. Transfer to a bowl and stir in the melted butter.
+3. Turn the mixture into a 9-inch (23 cm) pie plate. Using your fingers, press it onto the bottom and sides to form a firm, even layer.
+4. Bake for 8 to 12 minutes, until lightly golden. "Don't overbrown or the crust will have an overpowering flavor." Allow to cool completely on a rack, then transfer to the freezer until ready to use.
+5. In a large, wide skillet, combine the blueberries, sugar, cornstarch, and salt, stirring well with a spoon to distribute the sugar and cornstarch. Add the zest, lemon juice, and water, then stir again to blend.
+6. Cook and stir over medium heat until the blueberries begin to pop, give off juice, and come to a full simmer. Simmer, stirring gently, for 1 additional minute, until the sauce is lightly thickened and the cornstarch is well cooked.
+7. Set aside to cool, then refrigerate the sauce until completely chilled before proceeding. "Otherwise you'll wind up with a blueberry milk shake."
+8. Transfer the ice cream to a mixing bowl and let it stand in the refrigerator for 30 minutes, or until just softened.
+9. Spoon half of the ice cream into the prepared crust. Spread it in an even layer and top with the chilled blueberry sauce. Spoon on the remaining ice cream and spread it to the edges.
+10. Cover the surface of the ice cream with plastic wrap and freeze for at least 8 hours or overnight, until firmly set.
+11. To serve, in a chilled mixing bowl, whisk the heavy cream and sugar until just thickened to a spreading consistency. Do not overbeat.
+12. Spread over the pie and top with the blueberries. Serve with the heated sauce on the side, and enjoy!
 
 ![June 19 2011 in the country 011](images/blueberry-ice-cream-pie-01.jpg)

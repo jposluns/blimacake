@@ -30,11 +30,12 @@ ingredients:
   - "2 tablespoons (30 ml) raw sugar*"
   - "Vanilla ice cream is a must :)"
 steps:
-  - "Add flour and salt in your food processor bowl. Add butter and shortening and give it a few on off turns until pea-size pieces form. Add sour cream and 3 tablespoons (45 ml) ice water. Buzz this until dough comes together. Gather dough into ball and divide into 2 pieces. Flatten each into disk. Wrap dough in plastic and refrigerate 2 hours. (Can be made 1 day ahead. Keep refrigerated. Let dough soften slightly at room temperature before continuing.)"
-  - "Preheat oven to 375°F (190°C). Spray 9-inch (23 cm)-diameter glass pie dish with nonstick spray. Roll out 1 dough disk on lightly floured surface to 12- to 13-inch (33 cm) round. Line prepared pie dish with dough. Roll out remaining disk on lightly floured surface to 12- to 13-inch (33 cm) round."
-  - "Mix raspberries, blueberries, 1 cup (240 ml) sugar, tapioca, and lemon juice in large bowl. Spoon berry mixture into crust-lined pie dish. Top with second crust, trimming excess dough. Crimp edges together. Cut 3/4-inch (2 cm) hole in center of top crust."
-  - "Whisk egg and milk in small bowl to blend. Brush some of mixture over crust. Sprinkle with raw sugar. Bake pie 15 minutes; reduce heat to 350°F (175°C). Continue baking until crust browns and juices bubble thickly (cover crust with foil after 30 minutes to prevent overbrowning), about 1 hour."
-  - "Cool about 2 hours. (Pie can be made 6 hours ahead. Let stand at room temperature.) Cut pie into wedges and serve warm or at room temperature with ice cream."
+  - "Add the flour and salt to your food processor bowl. Add the butter and shortening and give it a few on-off turns until pea-size pieces form. Add the sour cream and 3 tablespoons (45 ml) ice water, then buzz until the dough comes together."
+  - "Gather the dough into a ball and divide it into 2 pieces. Flatten each into a disk. Wrap the dough in plastic and refrigerate for 2 hours. (It can be made 1 day ahead; keep it refrigerated, and let the dough soften slightly at room temperature before continuing.)"
+  - "Preheat the oven to 375°F (190°C). Spray a 9-inch (23 cm)-diameter glass pie dish with nonstick spray. Roll out 1 dough disk on a lightly floured surface to a 12- to 13-inch (33 cm) round, then line the prepared pie dish with it. Roll out the remaining disk on a lightly floured surface to a 12- to 13-inch (33 cm) round."
+  - "Mix the raspberries, blueberries, 1 cup (240 ml) sugar, tapioca, and lemon juice in a large bowl. Spoon the berry mixture into the crust-lined pie dish. Top with the second crust, trimming the excess dough, then crimp the edges together. Cut a 3/4-inch (2 cm) hole in the center of the top crust."
+  - "Whisk the egg and milk in a small bowl to blend. Brush some of the mixture over the crust and sprinkle with raw sugar. Bake the pie for 15 minutes, then reduce the heat to 350°F (175°C). Continue baking until the crust browns and the juices bubble thickly (cover the crust with foil after 30 minutes to prevent overbrowning), about 1 hour."
+  - "Cool for about 2 hours. (The pie can be made 6 hours ahead; let it stand at room temperature.) Cut the pie into wedges and serve warm or at room temperature with ice cream."
 images:
   - file: "images/raspberry-blueberry-pie-2-01.jpg"
     alt: "IMG_4132"
@@ -77,11 +78,12 @@ Absolutely delicious!  The combination of raspberry/blueberry was perfect!.
 
 ## Preparation
 
-1. Add flour and salt in your food processor bowl. Add butter and shortening and give it a few on off turns until pea-size pieces form. Add sour cream and 3 tablespoons (45 ml) ice water. Buzz this until dough comes together. Gather dough into ball and divide into 2 pieces. Flatten each into disk. Wrap dough in plastic and refrigerate 2 hours. (Can be made 1 day ahead. Keep refrigerated. Let dough soften slightly at room temperature before continuing.)
-2. Preheat oven to 375°F (190°C). Spray 9-inch (23 cm)-diameter glass pie dish with nonstick spray. Roll out 1 dough disk on lightly floured surface to 12- to 13-inch (33 cm) round. Line prepared pie dish with dough. Roll out remaining disk on lightly floured surface to 12- to 13-inch (33 cm) round.
-3. Mix raspberries, blueberries, 1 cup (240 ml) sugar, tapioca, and lemon juice in large bowl. Spoon berry mixture into crust-lined pie dish. Top with second crust, trimming excess dough. Crimp edges together. Cut 3/4-inch (2 cm) hole in center of top crust.
-4. Whisk egg and milk in small bowl to blend. Brush some of mixture over crust. Sprinkle with raw sugar. Bake pie 15 minutes; reduce heat to 350°F (175°C). Continue baking until crust browns and juices bubble thickly (cover crust with foil after 30 minutes to prevent overbrowning), about 1 hour.
-5. Cool about 2 hours. (Pie can be made 6 hours ahead. Let stand at room temperature.) Cut pie into wedges and serve warm or at room temperature with ice cream.
+1. Add the flour and salt to your food processor bowl. Add the butter and shortening and give it a few on-off turns until pea-size pieces form. Add the sour cream and 3 tablespoons (45 ml) ice water, then buzz until the dough comes together.
+2. Gather the dough into a ball and divide it into 2 pieces. Flatten each into a disk. Wrap the dough in plastic and refrigerate for 2 hours. (It can be made 1 day ahead; keep it refrigerated, and let the dough soften slightly at room temperature before continuing.)
+3. Preheat the oven to 375°F (190°C). Spray a 9-inch (23 cm)-diameter glass pie dish with nonstick spray. Roll out 1 dough disk on a lightly floured surface to a 12- to 13-inch (33 cm) round, then line the prepared pie dish with it. Roll out the remaining disk on a lightly floured surface to a 12- to 13-inch (33 cm) round.
+4. Mix the raspberries, blueberries, 1 cup (240 ml) sugar, tapioca, and lemon juice in a large bowl. Spoon the berry mixture into the crust-lined pie dish. Top with the second crust, trimming the excess dough, then crimp the edges together. Cut a 3/4-inch (2 cm) hole in the center of the top crust.
+5. Whisk the egg and milk in a small bowl to blend. Brush some of the mixture over the crust and sprinkle with raw sugar. Bake the pie for 15 minutes, then reduce the heat to 350°F (175°C). Continue baking until the crust browns and the juices bubble thickly (cover the crust with foil after 30 minutes to prevent overbrowning), about 1 hour.
+6. Cool for about 2 hours. (The pie can be made 6 hours ahead; let it stand at room temperature.) Cut the pie into wedges and serve warm or at room temperature with ice cream.
 
 \*Also called turbinado or demerara sugar; available at natural foods stores and most supermarkets.
 
