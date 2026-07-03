@@ -18,6 +18,6 @@ The Blima Cake recipe archive: **487 recipes** across **16 categories**, importe
 | [Pies](pies/README.md) | 8 | <img src="pies/blueberry-ice-cream-pie/images/blueberry-ice-cream-pie-01.jpg" alt="Pies" height="90"> |
 | [Salads](salads/README.md) | 27 | <img src="salads/avocado-mango-salad/images/avocado-mango-salad-01.jpg" alt="Salads" height="90"> |
 | [Sauces & Rubs](sauces-rubs/README.md) | 64 | <img src="sauces-rubs/piri-piri-sauce/images/piri-piri-sauce-01.jpg" alt="Sauces &amp; Rubs" height="90"> |
-| [Seafood](seafood/README.md) | 1 | — |
+| [Seafood](seafood/README.md) | 1 | - |
 | [Side Dishes](side-dishes/README.md) | 18 | <img src="side-dishes/barley-and-vegetable/images/barley-and-vegetable-01.jpg" alt="Side Dishes" height="90"> |
 | [Soups](soups/README.md) | 14 | <img src="soups/creamy-cream-less-cauliflower-soup/images/creamy-cream-less-cauliflower-soup-01.jpg" alt="Soups" height="90"> |

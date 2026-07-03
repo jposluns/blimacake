@@ -82,4 +82,4 @@ It works as a starter, with bread, as a side dish or as part of a meze spread.
 <!-- source-reference -->
 ## Source reference
 
-*Curation note (AI-assisted gap fix): this recipe is archived from blimacake.com and kept as its own version. One ingredient line was truncated to just “¾ tsp” with no item, while the serving step calls for “the urfa chilli.” During curation an AI web search confirmed the recipe is Yotam Ottolenghi’s grilled pepper salad (The Guardian), whose ingredient list reads “¾ tsp urfa chilli” — so the missing item was added. Nothing else was changed.*
+*Curation note (AI-assisted gap fix): this recipe is archived from blimacake.com and kept as its own version. One ingredient line was truncated to just “¾ tsp” with no item, while the serving step calls for “the urfa chilli.” During curation an AI web search confirmed the recipe is Yotam Ottolenghi’s grilled pepper salad (The Guardian), whose ingredient list reads “¾ tsp urfa chilli”, so the missing item was added. Nothing else was changed.*

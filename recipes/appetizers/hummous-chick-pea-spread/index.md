@@ -25,7 +25,7 @@ ingredients:
   - "1/4 cup (60 ml) extra-virgin olive oil"
   - "1/4 cup (60 ml) minced  onion"
   - "4 garlic cloves, minced"
-  - "1 jalapeño—halved lengthwise, seeded and thinly sliced crosswise( optional)"
+  - "1 jalapeño, halved lengthwise, seeded and thinly sliced crosswise( optional)"
   - "One 14-ounce (400 g) can chickpeas, rinsed and drained"
   - "Chili peppers, as little or as much as you like"
   - "1 teaspoon (5 ml) ground cumin"
@@ -66,7 +66,7 @@ verification:
 - 1/4 cup (60 ml) extra-virgin olive oil
 - 1/4 cup (60 ml) minced  onion
 - 4 garlic cloves, minced
-- 1 jalapeño—halved lengthwise, seeded and thinly sliced crosswise( optional)
+- 1 jalapeño, halved lengthwise, seeded and thinly sliced crosswise( optional)
 - One 14-ounce (400 g) can chickpeas, rinsed and drained
 - Chili peppers, as little or as much as you like
 - 1 teaspoon (5 ml) ground cumin

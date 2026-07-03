@@ -54,7 +54,7 @@ verification:
 
 Makes two 10-inch breads
 
-These are not the thin, pocketed flatbreads . Pide are roughly the size of a small pizza, with an airy, open crumb and a tender, almost pillowy quality. Sometimes a sprinkling of seeds adds texture and flavour. starting with a sponge—a mixture of yeast, flour and water that becomes bubbly after standing for 30 minutes—produced breads with not only the lightness we were after, but also a more complex flavor. For dusting the breads just before baking,I use sesame seeds, The bread is best served warm or at room temperature the day of baking, but foil-wrapped leftovers reheat well in a 400°F oven in about 10 minutes.
+These are not the thin, pocketed flatbreads . Pide are roughly the size of a small pizza, with an airy, open crumb and a tender, almost pillowy quality. Sometimes a sprinkling of seeds adds texture and flavour. starting with a sponge, a mixture of yeast, flour and water that becomes bubbly after standing for 30 minutes, produced breads with not only the lightness we were after, but also a more complex flavor. For dusting the breads just before baking,I use sesame seeds, The bread is best served warm or at room temperature the day of baking, but foil-wrapped leftovers reheat well in a 400°F oven in about 10 minutes.
 
 Don't be tempted to add more flour to the dough during mixing. The dough's relatively high hydration is key to the bread's light, airy crumb.
 

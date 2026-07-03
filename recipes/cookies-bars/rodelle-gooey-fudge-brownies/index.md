@@ -3,7 +3,7 @@ title: "Rodelle Gooey Fudge Brownies"
 slug: "rodelle-gooey-fudge-brownies"
 author: "Blima Posluns"
 categories: ["Cookies & Bars"]
-tags: ["baked", "bar", "chocolate", "cookie", "dessert"]
+tags: ["baked", "bar", "chocolate", "cookie", "dessert", "vanilla"]
 source_url: "https://blimacake.com/rodelle-gooey-fudge-brownies/"
 wp_guid: "https://blimacake.com/?p=4691"
 original_date: "2024-05-13"
@@ -35,7 +35,7 @@ steps:
   - "Turn onto a surface and peel the parchment paper off."
   - "Cut into squares and enjoy!"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): two source lines had the ingredient name dropped — \"1/2 tbsp\" and \"3/4 cup + 1 tbsp\". The names were restored to 'vanilla extract' and 'cocoa powder' from the recipe's published original (Rodelle Kitchen: '1/2 TBSP vanilla extract'; '3/4 cup + 1 TBSP cocoa powder'), found via an AI web search and used only to fill the gaps; the method references \"Vanilla Extract\" and sifting \"dry ingredients\". See the in-page Source reference. The third-party image is referenced for attribution only and not stored (per NOTICE.md)."
+notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): two source lines had the ingredient name dropped: \"1/2 tbsp\" and \"3/4 cup + 1 tbsp\". The names were restored to 'vanilla extract' and 'cocoa powder' from the recipe's published original (Rodelle Kitchen: '1/2 TBSP vanilla extract'; '3/4 cup + 1 TBSP cocoa powder'), found via an AI web search and used only to fill the gaps; the method references \"Vanilla Extract\" and sifting \"dry ingredients\". See the in-page Source reference. The third-party image is referenced for attribution only and not stored (per NOTICE.md)."
 license: "CC-BY-4.0"
 rights:
   status: "adapted"
@@ -51,7 +51,7 @@ verification:
 
 You’ll find this recipe on our cocoa packaging cause it’s THAT GOOD! It is the perfect brownie recipe. Baked in a 9×13 pan, this is an excellent Brownie Recipe for an event or gathering. We actually love it as our “everyday” brownie recipe because we’ll keep half and freeze or share half!
 
-Tip – make a regular batch and then make a batch with walnuts or even pecans! The bit of crunch is nice!
+Tip: make a regular batch and then make a batch with walnuts or even pecans! The bit of crunch is nice!
 
 ![Rodelle Gooey Fudge Brownies](https://www.rodellekitchen.com/wp-content/uploads/2018/04/Gooey_Fudge_Brownie_Thumbnail-800x450.webp)
 
@@ -88,4 +88,4 @@ For a more gooey brownie, bake batter at 325 degrees F for same duration of time
 <!-- source-reference -->
 ## Source reference
 
-*Curation note (AI-assisted gap fix): this recipe is archived from blimacake.com and kept as its own version. The source post left two ingredient lines as bare quantities with the names dropped (“1/2 tbsp” and “3/4 cup + 1 tbsp”); the method references “Vanilla Extract” and sifting “dry ingredients.” During curation an AI web search located the recipe’s published original — Rodelle Kitchen’s “Rodelle Gooey Fudge Brownies” (rodellekitchen.com), which lists “1/2 TBSP vanilla extract” and “3/4 cup + 1 TBSP cocoa powder” — and that was used only to restore the two missing ingredient names. Nothing else was changed.*
+*Curation note (AI-assisted gap fix): this recipe is archived from blimacake.com and kept as its own version. The source post left two ingredient lines as bare quantities with the names dropped (“1/2 tbsp” and “3/4 cup + 1 tbsp”); the method references “Vanilla Extract” and sifting “dry ingredients.” During curation an AI web search located the recipe’s published original, Rodelle Kitchen’s “Rodelle Gooey Fudge Brownies” (rodellekitchen.com), which lists “1/2 TBSP vanilla extract” and “3/4 cup + 1 TBSP cocoa powder”, and that was used only to restore the two missing ingredient names. Nothing else was changed.*

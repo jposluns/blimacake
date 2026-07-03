@@ -13,7 +13,7 @@ prep_time: ""
 cook_time: "30 to 35 minutes"
 total_time: ""
 ingredients:
-  - "1-1/4 cups (240–60 ml) granulated sugar"
+  - "1-1/4 cups (240-60 ml) granulated sugar"
   - "1/4 cup (60 ml) cornstarch"
   - "1/2 teaspoon (2.5 ml) table salt"
   - "2 cups (480 ml) half-and-half"
@@ -21,7 +21,7 @@ ingredients:
   - "6 ounces (170 g) unsweetened chocolate , chopped"
   - "2 teaspoons (10 ml) vanilla extract"
   - "8 tablespoons (120 ml) unsalted butter (1 stick), plus extra for greasing pans"
-  - "1-1/2 cups (240–120 ml) all-purpose flour , plus extra for dusting pans"
+  - "1-1/2 cups (240-120 ml) all-purpose flour , plus extra for dusting pans"
   - "2 teaspoons (10 ml) baking powder"
   - "1/2 teaspoon (2.5 ml) baking soda"
   - "1/2 teaspoon (2.5 ml) Table salt"
@@ -68,7 +68,7 @@ Note: Be sure to give the pudding and the cake enough time to cool or you’ll e
 
 ### Pudding (make the pudding the day before)
 
-- 1-1/4 cups (240–60 ml) granulated sugar
+- 1-1/4 cups (240-60 ml) granulated sugar
 - 1/4 cup (60 ml) cornstarch
 - 1/2 teaspoon (2.5 ml) table salt
 - 2 cups (480 ml) half-and-half
@@ -79,7 +79,7 @@ Note: Be sure to give the pudding and the cake enough time to cool or you’ll e
 ### Cake
 
 - 8 tablespoons (120 ml) unsalted butter (1 stick), plus extra for greasing pans
-- 1-1/2 cups (240–120 ml) all-purpose flour , plus extra for dusting pans
+- 1-1/2 cups (240-120 ml) all-purpose flour , plus extra for dusting pans
 - 2 teaspoons (10 ml) baking powder
 - 1/2 teaspoon (2.5 ml) baking soda
 - 1/2 teaspoon (2.5 ml) Table salt

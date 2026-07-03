@@ -19,7 +19,7 @@ ingredients:
   - "2 tbsp. (30 ml) soy sauce"
   - "2 tbsp. (30 ml) hoisin sauce"
   - "2 cloves garlic, minced"
-  - "1/2 - 1 teaspoon (2.5–5 ml) chili sauce"
+  - "1/2 - 1 teaspoon (2.5-5 ml) chili sauce"
   - "1 tsp. (5 ml) minced fresh gingerroot"
 steps:
   - "Combine all the ingredients except the fish in a small bowl and mix well."
@@ -50,7 +50,7 @@ verification:
 - 2 tbsp. (30 ml) soy sauce
 - 2 tbsp. (30 ml) hoisin sauce
 - 2 cloves garlic, minced
-- 1/2 - 1 teaspoon (2.5–5 ml) chili sauce
+- 1/2 - 1 teaspoon (2.5-5 ml) chili sauce
 - 1 tsp. (5 ml) minced fresh gingerroot
 
 ## Method

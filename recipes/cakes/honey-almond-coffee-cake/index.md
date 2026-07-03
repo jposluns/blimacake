@@ -35,7 +35,7 @@ steps:
   - "To make the topping, bring the remaining 1/4 teaspoon (1 ml) salt, remaining 1/4 cup (60 ml) honey, and remaining 4 tablespoons (60 ml) of butter to a simmer in a small saucepan over medium heat, whisking to combine."
   - "Once simmering, stir in the almonds to coat."
   - "Spread the almond mixture evenly over the top of the batter."
-  - "Bake until the top is golden brown and a toothpick inserted into the center comes out with a few moist crumbs attached– 22-24minutes (mine took 22 minutes), rotating the pan halfway through baking."
+  - "Bake until the top is golden brown and a toothpick inserted into the center comes out with a few moist crumbs attached, 22-24minutes (mine took 22 minutes), rotating the pan halfway through baking."
   - "Let the cake cool in the pan for 30 minutes. Run a knife around the edge of the cake to loosen."
   - "Place either a cooling rack or plate on top and gently flip over. If using parchment paper, remove it and toss away."
   - "Place a serving plateon top and gently flip again, right side up."
@@ -89,7 +89,7 @@ This cake is sweetened only with honey. The cake has a perfect balance of cinnam
 6. To make the topping, bring the remaining 1/4 teaspoon (1 ml) salt, remaining 1/4 cup (60 ml) honey, and remaining 4 tablespoons (60 ml) of butter to a simmer in a small saucepan over medium heat, whisking to combine.
 7. Once simmering, stir in the almonds to coat.
 8. Spread the almond mixture evenly over the top of the batter.
-9. Bake until the top is golden brown and a toothpick inserted into the center comes out with a few moist crumbs attached– 22-24minutes (mine took 22 minutes), rotating the pan halfway through baking.
+9. Bake until the top is golden brown and a toothpick inserted into the center comes out with a few moist crumbs attached, 22-24minutes (mine took 22 minutes), rotating the pan halfway through baking.
 10. Let the cake cool in the pan for 30 minutes. Run a knife around the edge of the cake to loosen.
 11. Place either a cooling rack or plate on top and gently flip over. If using parchment paper, remove it and toss away.
 12. Place a serving plateon top and gently flip again, right side up.

@@ -33,7 +33,7 @@ ingredients:
   - "2 tablespoons (30 ml) honey"
 steps:
   - "Preheat the oven to 350 degrees F (175°C)."
-  - "Grease and sugar one 9-inch (23 cm) tube pan or one 8 to 10-cup (1.92–2.4 L) fluted tube or bundt pan. Shake the pan to remove excess sugar."
+  - "Grease and sugar one 9-inch (23 cm) tube pan or one 8 to 10-cup (1.92-2.4 L) fluted tube or bundt pan. Shake the pan to remove excess sugar."
   - "Sift the cake flour, baking powder, baking soda, ground ginger, cinnamon, cloves, and salt together twice."
   - "In a large bowl, beat the butter until creamy."
   - "Gradually add the honey and 1/4 cup (60 ml) sugar and beat on high speed until well mixed, for 2 to 4 minutes."
@@ -89,7 +89,7 @@ this recipe is fabulous, the only change I made was leaving out the ground ginge
 ## Directions
 
 1. Preheat the oven to 350 degrees F (175°C).
-2. Grease and sugar one 9-inch (23 cm) tube pan or one 8 to 10-cup (1.92–2.4 L) fluted tube or bundt pan. Shake the pan to remove excess sugar.
+2. Grease and sugar one 9-inch (23 cm) tube pan or one 8 to 10-cup (1.92-2.4 L) fluted tube or bundt pan. Shake the pan to remove excess sugar.
 3. Sift the cake flour, baking powder, baking soda, ground ginger, cinnamon, cloves, and salt together twice.
 4. In a large bowl, beat the butter until creamy.
 5. Gradually add the honey and 1/4 cup (60 ml) sugar and beat on high speed until well mixed, for 2 to 4 minutes.

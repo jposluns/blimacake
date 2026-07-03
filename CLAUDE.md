@@ -1,5 +1,5 @@
-<!-- meta: title="CLAUDE.md — Blima Cake Recipe Archive" | type="ai-operating-rules" | archive="blimacake" -->
-# CLAUDE.md — Blima Cake Recipe Archive
+<!-- meta: title="CLAUDE.md: Blima Cake Recipe Archive" | type="ai-operating-rules" | archive="blimacake" -->
+# CLAUDE.md: Blima Cake Recipe Archive
 
 Operating rules for Claude Code (and any AI assistant) in this repository.
 Read this fully before acting. The rule modules in `.claude/rules/` are
@@ -22,9 +22,9 @@ speed, cleverness, and breadth.
 
 > **Phase note (2026-06-23):** the verbatim import is complete; the project is in
 > a **curation phase** ([ADR 0002](docs/adr/0002-curation-phase.md)). Sanctioned
-> post-import edits — inline metric+imperial conversions (exact), logged
-> corrections of clear defects, controlled tags, re-categorization — are made by
-> re-runnable tools and logged. The verbatim baseline is preserved in the WXR +
+> post-import edits are made by re-runnable tools and logged: inline
+> metric+imperial conversions (exact), logged corrections of clear defects,
+> controlled tags, and re-categorization. The verbatim baseline is preserved in the WXR +
 > git history. The prime directive's spirit holds: never silently corrupt a
 > cook-from value.
 
@@ -65,7 +65,7 @@ python tools/wxr_to_markdown.py --input wp-export/blimacake.wxr --list-categorie
 
 Phase 1 (recipe + image import) is in progress on branch
 `claude/phase-1-import`. If asked to "continue" or "run the Phase 1 import",
-read [`docs/phase-1-runbook.md`](docs/phase-1-runbook.md) first — it is the
+read [`docs/phase-1-runbook.md`](docs/phase-1-runbook.md) first; it is the
 session handoff with the locked decisions, prerequisites (re-upload the WXR
 export; egress allowlist), and exact commands.
 
@@ -84,8 +84,8 @@ export; egress allowlist), and exact commands.
 ## Upstream rule packs & skills
 
 These rules are adapted for a content archive. The fuller, security-focused
-corpus they draw on — plus its vetted third-party overlays (TikiTribe, Wiz,
-Kariedo, addyosmani) — lives in the `grc_library` Claude rules pack and can be
+corpus they draw on, plus its vetted third-party overlays (TikiTribe, Wiz,
+Kariedo, addyosmani), lives in the `grc_library` Claude rules pack and can be
 layered in later via its `setup-generator-prompt.md`. See
 [`.claude/rules/README.md`](.claude/rules/README.md) for the adoption notes and
 which packs are relevant when the optional static-site phase begins.

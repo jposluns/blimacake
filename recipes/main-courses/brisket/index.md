@@ -13,7 +13,7 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "8 to 10 pound (3.63–4.54 kg) brisket"
+  - "8 to 10 pound (3.63-4.54 kg) brisket"
   - "Garlic cloves"
   - "4 cups (960 ml) beef stock (unsalted or low salt) I used chicken stock ."
   - "3 large onions, sliced"
@@ -56,13 +56,13 @@ Comfort food will never go out of style. While food trends come and go, comfort 
 
 This recipe is excellent, leftovers make great sandwiches
 
-*Seasoned with Emeril's Essence — split into its own recipe: [Emeril's Essence (Creole Seasoning)](../../sauces-rubs/emerils-essence-creole-seasoning/index.md).*
+*Seasoned with Emeril's Essence, split into its own recipe: [Emeril's Essence (Creole Seasoning)](../../sauces-rubs/emerils-essence-creole-seasoning/index.md).*
 
 ![Brisket](images/brisket-01.jpg)
 
 ## Ingredients
 
-- 8 to 10 pound (3.63–4.54 kg) brisket
+- 8 to 10 pound (3.63-4.54 kg) brisket
 - Garlic cloves
 - 4 cups (960 ml) beef stock (unsalted or low salt) I used chicken stock .
 - 3 large onions, sliced

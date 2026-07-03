@@ -17,7 +17,7 @@ Template per recipe:
 
 ---
 
-## Batch 1 — 2026-06-22 (review batch: first 5 in-scope posts with images)
+## Batch 1, 2026-06-22 (review batch: first 5 in-scope posts with images)
 
 Note: 5 source posts → 6 recipe files. The Orange Cranberry Coffee Cake post
 was split into two recipes (the coffee cake + Julia's Cranberry Sauce) per owner
@@ -26,7 +26,7 @@ decision.
 Imported via `tools/download_media.py --limit 5` (images) + faithful text
 assembly from the WXR `content:encoded` (the source of truth). All risky fields
 (quantities, temperatures, times, yields) quote-verified against the source.
-Images: best available Flickr size is `_b` (1024×768) — Flickr no longer serves
+Images: best available Flickr size is `_b` (1024×768); Flickr no longer serves
 the larger `_o`/`_k`/`_h` originals for these 2011-era uploads (they return
 410 Gone), so `_b` is the correct best-available size. All stored images had
 EXIF/metadata stripped (verified: 0 EXIF tags).
@@ -44,7 +44,7 @@ EXIF/metadata stripped (verified: 0 EXIF tags).
 - WP categories: [Salads] -> archive categories: [Salads]
 - Images imported: 1 (hot-italian-giardiniera-01.jpg, 1024x768, from Flickr 8032465815)
 - Quantities verified against source: yes, Claude Code import, 2026-06-22 (pending owner review)
-- Discrepancies / decisions: SOURCE DEFECT preserved & flagged — the olive ingredient lines are garbled ('1  jar pimento-stuffed' is incomplete; 'green olives, chopped' is separated from it by the black-olive line). Confirmed garbled on the public blimacake.com page too; preserved verbatim, flagged in recipe notes, and queued in .working/review-todo.md for owner correction.
+- Discrepancies / decisions: SOURCE DEFECT preserved & flagged: the olive ingredient lines are garbled ('1  jar pimento-stuffed' is incomplete; 'green olives, chopped' is separated from it by the black-olive line). Confirmed garbled on the public blimacake.com page too; preserved verbatim, flagged in recipe notes, and queued in .working/review-todo.md for owner correction.
 
 ### black-bean-salad-with-pineapple
 - Source: https://blimacake.com/black-bean-salad-with-pineapple/ (wp_guid: http://wordpress.blimacake.com/?p=131)
@@ -61,8 +61,8 @@ EXIF/metadata stripped (verified: 0 EXIF tags).
 - Discrepancies / decisions: the post contained a SECOND recipe ('Julia's Cranberry Sauce', credited to 'Julia'). Per owner decision (2026-06-22) it was split into its own recipe (recipes/sauces-rubs/julias-cranberry-sauce) and the coffee cake now references it as an accompanying sauce. Source typo 'Combine four' (for 'flour') preserved verbatim.
 
 ### julias-cranberry-sauce
-- Source: https://blimacake.com/orange-cranberry-coffee-cake/ (wp_guid: http://wordpress.blimacake.com/?p=132 — published within the Orange Cranberry Coffee Cake post)
-- WP categories: [n/a — embedded sub-recipe] -> archive categories: [Sauces & Rubs]
+- Source: https://blimacake.com/orange-cranberry-coffee-cake/ (wp_guid: http://wordpress.blimacake.com/?p=132, published within the Orange Cranberry Coffee Cake post)
+- WP categories: [n/a, embedded sub-recipe] -> archive categories: [Sauces & Rubs]
 - Images imported: 0 (no image in source)
 - Quantities verified against source: yes, Claude Code import, 2026-06-22 (pending owner review)
 - Discrepancies / decisions: split out of the coffee cake post per owner decision; attributed to Julia (author: "Julia", rights.status: third_party, source: "Julia"). Cross-referenced from the coffee cake recipe.
@@ -70,17 +70,17 @@ EXIF/metadata stripped (verified: 0 EXIF tags).
 ### peach-blueberry-cake
 - Source: https://blimacake.com/peach-blueberry-cake/ (wp_guid: http://wordpress.blimacake.com/?p=259)
 - WP categories: [Cakes] -> archive categories: [Cakes]
-- Images imported: 0 — IMAGE UNAVAILABLE UPSTREAM. The embedded Flickr photo (9678418557, 'IMG_3430') no longer exists (photo page returns 404 / is private); every size URL 404s. No binary could be archived. Recorded in recipe notes and _meta/media-map.csv.
+- Images imported: 0 (IMAGE UNAVAILABLE UPSTREAM). The embedded Flickr photo (9678418557, 'IMG_3430') no longer exists (photo page returns 404 / is private); every size URL 404s. No binary could be archived. Recorded in recipe notes and _meta/media-map.csv.
 - Quantities verified against source: yes, Claude Code import, 2026-06-22 (pending owner review)
-- Discrepancies / decisions: SOURCE DEFECT preserved & flagged — the peach line '6 - 8 firm-ripe peaches sliced lengthwise, and sliced into 8 or 10  pitted' is garbled. Confirmed garbled on the public blimacake.com page too; preserved verbatim, flagged in notes, and queued in .working/review-todo.md for owner correction. Source typo '9--inch springform pan' preserved verbatim.
+- Discrepancies / decisions: SOURCE DEFECT preserved & flagged: the peach line '6 - 8 firm-ripe peaches sliced lengthwise, and sliced into 8 or 10  pitted' is garbled. Confirmed garbled on the public blimacake.com page too; preserved verbatim, flagged in notes, and queued in .working/review-todo.md for owner correction. Source typo '9--inch springform pan' preserved verbatim.
 ```
 
-## Full image download — 2026-06-22
+## Full image download, 2026-06-22
 
 Ran `tools/download_media.py` over the whole export (357 in-scope posts). Result:
 143 images stored (EXIF stripped, named `<slug>-NN.ext`), 11 third-party
 hot-linked images recorded by reference only (no binary), 17 Flickr images
-**unavailable upstream** (the photos are deleted/private — both the static image
+**unavailable upstream** (the photos are deleted/private: both the static image
 URLs and the photo pages return 404; verified against a known-good control that
 returned 200, so this is not rate-limiting). The homepage biscotti branding
 image was stored to `assets/branding/`. Full ledger in `_meta/media-map.csv`.
@@ -99,10 +99,10 @@ Recipes whose only Flickr image(s) are gone upstream → imported text-only
   berry-yogurt-pie, chocolate-ripple-orange-cake (both),
   rice-pilaf-with-vegetables, chicken-vegetable-and-barley-soup,
   marble-pound-cake, moms-pickled-salmon, peach-blueberry-cake.
-Partial: sticky-cinnamon-buns — image 01 gone, image 02 stored.
+Partial: sticky-cinnamon-buns (image 01 gone, image 02 stored).
 ```
 
-## Batch 2 — 2026-06-22 (Breads category, completed)
+## Batch 2, 2026-06-22 (Breads category, completed)
 
 All remaining Breads imported (the category is now complete: 9 recipes incl.
 new-years-apple-challah from Batch 1). Text assembled faithfully from the WXR
@@ -149,7 +149,7 @@ new-years-apple-challah from Batch 1). Text assembled faithfully from the WXR
 - Notes: ingredient lines preserve run-together 'NNunit' formatting; headnote/hydration note kept in body.
 ```
 
-## Batch 3 — 2026-06-22 (Drinks, Muffins, Seafood, Pies completed)
+## Batch 3, 2026-06-22 (Drinks, Muffins, Seafood, Pies completed)
 
 Four categories completed (15 recipes). Text assembled faithfully from the WXR
 `content:encoded`; risky fields quote-verified and confirmed verbatim.
@@ -169,7 +169,7 @@ Pies (8): blueberry-ice-cream-pie (img), plum-torte (img),
 All rights: original (no third-party citations in this batch).
 ```
 
-## Batch 4 — 2026-06-22 (Desserts category, completed)
+## Batch 4, 2026-06-22 (Desserts category, completed)
 
 All 13 Desserts imported. Text faithful to the WXR; risky fields quote-verified
 and confirmed verbatim (42/42 recipes overall pass the verbatim check).
@@ -180,19 +180,19 @@ No image in source (8): lemon-pudding-cake, lemon-yogurt-cake,
   loris-low-fat-lemon-mousse, hawaiian-tart, strawberry-tiramisu, hot-fudge-recipe.
 With image (4): vanilla-rice-pudding, peach-and-blueberry-crisp,
   berry-cobbler (2 imgs), lemon-curd (WordPress upload).
-Third-party image (1): frozen-key-lime-pie — original post hot-linked an image
+Third-party image (1): frozen-key-lime-pie. Original post hot-linked an image
   from rockbridgepiefestival.org; per NOTICE.md no binary stored, the remote
   image is referenced in the body for attribution (host added to .lycheeignore).
 Notes:
   - vanilla-rice-pudding-with-dried-cranberries: WXR mojibake (Â¾/Â½/Â¼)
     decoded to ¾/½/¼; logged in review-todo.md.
-  - lemon-pudding-cake: a fidelity CATCH — initial draft prefixed two steps with
+  - lemon-pudding-cake: a fidelity CATCH; initial draft prefixed two steps with
     group labels ("Lemon Curd:"/"Batter:") not in the source; removed so steps
     are verbatim (grouping shown via body headings only).
 All rights: original (no third-party recipe-text citations in this batch).
 ```
 
-## Batch 5 — 2026-06-22 (Cakes category, completed)
+## Batch 5, 2026-06-22 (Cakes category, completed)
 
 All 88 Cakes complete (86 imported now + 2 from the review batch). Text faithful
 to the WXR; risky fields quote-verified and confirmed verbatim (151/151 recipe
@@ -220,7 +220,7 @@ Highlights / decisions:
   chocolate-nut-upside-down-cake.
 ```
 
-## Cookies & Bars (56 recipe files from 55 posts) — 2026-06-22
+## Cookies & Bars (56 recipe files from 55 posts), 2026-06-22
 
 Imported the full **Cookies & Bars** category. 55 in-scope posts → 56 recipe
 files: `almond-and-cranberry-biscotti` carried a second, self-contained biscotti
@@ -255,7 +255,7 @@ cross-reference links, per the owner's standing rule to split multi-recipe pages
   brownie-bottom-cherry-cheesecake-squares (step calls for "shortening" not in
   the ingredient list), berry-brownie-wedgies (egg with no quantity).
 
-## Main Courses (55 recipe files from 54 posts) — 2026-06-22
+## Main Courses (55 recipe files from 54 posts), 2026-06-22
 
 Imported the full **Main Courses** category. 54 in-scope posts → 55 recipe files.
 
@@ -294,7 +294,7 @@ Imported the full **Main Courses** category. 54 in-scope posts → 55 recipe fil
   glue + missing "juices"), salmon-with-soy-maple-and-wasabi (missing "mirin"
   name), honey-barbecued-chicken (no explicit cooking steps).
 
-## Glaze & marinade forks — Main Courses (16 recipes) — 2026-06-22
+## Glaze & marinade forks: Main Courses (16 recipes), 2026-06-22
 
 Per the owner's rule, every glaze/marinade in the Main Courses category was
 extracted into its own standalone recipe in `recipes/sauces-rubs/` (a "fork"),
@@ -303,7 +303,7 @@ to its standalone glaze/marinade, and each fork notes the dish(es) it came from.
 
 - 16 forks from 17 parent references (the shared `honey-barbecue-glaze` is used
   by both `honey-barbecued-chicken` and Grilled Honey Chicken / `2185`; the
-  latter's source lists plain "vinegar" vs. cider vinegar — noted in the fork).
+  latter's source lists plain "vinegar" vs. cider vinegar, noted in the fork).
 - Forks inherit attribution: `ancho-chile-honey-glaze`, `honey-mustard-glaze`,
   `sticky-glaze` (Bobby Flay), `sweet-and-spicy-asian-glaze` (Emeril Lagasse);
   the rest `original`.
@@ -313,7 +313,7 @@ to its standalone glaze/marinade, and each fork notes the dish(es) it came from.
 - Still pending (separate PRs): sweet/dessert glazes across Cakes and
   Cookies & Bars, per the owner's "all glazes" scope.
 
-## Component forks — Main Courses round 2 (12 recipes) — 2026-06-22
+## Component forks: Main Courses round 2 (12 recipes), 2026-06-22
 
 Following the owner's expansion of the fork rule to rubs, sauces, salsa verde,
 and any accompanying component, extracted the remaining Main Courses components:
@@ -325,7 +325,7 @@ and any accompanying component, extracted the remaining Main Courses components:
 cross-linked. All ingredients/steps verbatim subsets of the parent posts.
 Main Courses is now fully forked under the expanded rule.
 
-## Component forks — Cakes (52 recipes) — 2026-06-23
+## Component forks: Cakes (52 recipes), 2026-06-23
 
 Extracted 52 accompanying components from the Cakes category into standalone
 recipes under `recipes/desserts/` (sweet components → Desserts category), each
@@ -338,7 +338,7 @@ avoid colliding with the existing standalone `desserts/lemon-curd` recipe.
 Skipped as main-body (not accompaniments): tart/cheesecake/crumble primary
 fillings, kit-kat-cake (store-bought frosting), 2702 berries-only topping.
 
-## Component forks — Cookies & Bars (11 recipes) — 2026-06-23
+## Component forks: Cookies & Bars (11 recipes), 2026-06-23
 
 Extracted 11 accompanying components from the Cookies & Bars category into
 standalone recipes under `recipes/desserts/` (sweet → Desserts), each kept
@@ -355,13 +355,13 @@ three cranberry-Amaretto bars components (`cranberry-amaretto-bars-filling`,
 verbatim subsets of the parent posts (machine-verified). Left inline-only as
 non-forkable: reserved-portion streusel/crumb toppings (raspberry-oat-squares,
 oatmeal-coconut-raspberry-bars, blueberry-streusel-bars, apple-caramel-streusel-
-squares — the topping is a reserved portion of the main dough, with no distinct
+squares: the topping is a reserved portion of the main dough, with no distinct
 ingredient list) and plain melt-and-drizzle chocolate coatings
 (chocolate-pecan-caramel-squares, brownie-bottom-cherry-cheesecake-squares).
 The pre-existing brownie-bottom butter/shortening source defect remains flagged
 in review-todo and preserved verbatim.
 
-## Component forks — smaller imported categories (9 recipes) — 2026-06-23
+## Component forks: smaller imported categories (9 recipes), 2026-06-23
 
 Reviewed the smaller already-imported categories (Breads, Pies, Muffins, Drinks,
 Seafood) and the originally-imported Desserts posts for forkable accompaniments.
@@ -382,7 +382,7 @@ primary fillings/crusts of pies, tarts, crisps, cobbler, mousse, and tiramisu
 (main body, per the carve-out). The peach-crisp "vanilla cream"/"ice cream"
 serving-suggestion mismatch is a pre-existing minor source quirk left as-is.
 
-## Salads category (25 recipes) + 9 component forks — 2026-06-23
+## Salads category (25 recipes) + 9 component forks, 2026-06-23
 
 Imported the 25 remaining Salads posts (2 were already done) deterministically
 from the WXR via the generalized importer (`.working/import-tools/gen_import.py`),
@@ -394,7 +394,7 @@ is third-party/Serious Eats, not archived). `mediterranean-chickpea-salad` gives
 quantities inline in its steps (no separate ingredient list); the ingredient list
 was reconstructed verbatim from those step quantities (noted in the recipe).
 
-Applied the fork rule during import — extracted 9 components into
+Applied the fork rule during import: extracted 9 components into
 `recipes/sauces-rubs/`, each kept inline in its parent salad and cross-linked
 (`.working/import-data/forks-salads-components.txt`): `spinach-pesto` (a
 multi-recipe split: the salad references "1 recipe pesto (following)"),
@@ -411,7 +411,7 @@ own recipes, not forks. Slug note: the H1 of `2413` ("Barley, Roasted Butternut
 & Grape Salad.") drops the trailing period to satisfy MD026; the frontmatter
 `title` keeps it verbatim (same convention as `monicas-cheesecake`).
 
-## Passover category (21 recipes) + 5 component forks — 2026-06-23
+## Passover category (21 recipes) + 5 component forks, 2026-06-23
 
 Imported all 21 Passover posts via `gen_import.py` (data file
 `.working/import-data/passover-recipes.txt`), every ingredient/step/headnote/
@@ -436,7 +436,7 @@ private-use glyph (U+F0B0); extended `clean()` in both generators to decode it t
 renders correctly. Source defect flagged in review-todo (`½ granulated sugar`,
 missing unit).
 
-## Appetizers category (19 recipes) + 7 component forks — 2026-06-23
+## Appetizers category (19 recipes) + 7 component forks, 2026-06-23
 
 Imported the 19 remaining Appetizers posts (1 of the 20, `salsa-verde`, collided
 by slug with an existing fork) via `gen_import.py` (data file
@@ -465,7 +465,7 @@ items (hummus, applesauce). Source defect flagged in review-todo (Ottolenghi
 salad: truncated "¾ tsp" ingredient and an "urfa chilli" referenced in the method
 but not fully listed).
 
-## Side Dishes category (18 recipes) + 2 component forks — 2026-06-23
+## Side Dishes category (18 recipes) + 2 component forks, 2026-06-23
 
 Imported all 18 Side Dishes posts via `gen_import.py` (data file
 `.working/import-data/side-dishes-recipes.txt`), every ingredient/step/headnote/
@@ -474,7 +474,7 @@ tail/yield machine-verified verbatim. Added `side-dishes` to `_meta/taxonomy.yml
 rice), both retained. Wrapped multi-line source steps (cauliflower-cheese-pie) were
 re-joined into single steps (whitespace-normalized, content verbatim). A hard tab
 inside one barley-and-vegetable step (source artifact) was stripped to satisfy
-MD010 — incidental whitespace only, content unchanged and still verbatim.
+MD010: incidental whitespace only, content unchanged and still verbatim.
 
 Component forks (2; data file `.working/import-data/forks-side-dishes-components.txt`),
 → Sauces & Rubs, each kept inline in its parent and cross-linked:
@@ -484,7 +484,7 @@ butter), pickling brines/marinades that are the dish's own medium (bbq-red-peppe
 the stuffed-pepper simmer liquid), and risotto/pilaf bodies. Minor source typos
 preserved verbatim (e.g. bell-pepper-and-rice-pilaf "rice si tender").
 
-## Soups category (14 recipes) + 2 component forks — 2026-06-23
+## Soups category (14 recipes) + 2 component forks, 2026-06-23
 
 Imported all 14 Soups posts via `gen_import.py` (data file
 `.working/import-data/soups-recipes.txt`), every ingredient/step/headnote/tail/
@@ -498,22 +498,22 @@ Component forks (2; data file `.working/import-data/forks-soups-components.txt`)
 `warm-clam-salad` (Chiarello), `grilled-cheese-croutons` (Barefoot Contessa). Not
 forked: soup bodies/purées, store-bought marinara (vegetable-soup), and the
 cauliflower soup's browned-floret garnish (made from the soup's own reserved
-florets/butter — integral). Minor source typos preserved verbatim (e.g. short-rib
+florets/butter, integral). Minor source typos preserved verbatim (e.g. short-rib
 "soy sace", split-pea-and-lentil "waster").
 
-## Sauces & Rubs category (12 recipes) — 2026-06-23
+## Sauces & Rubs category (12 recipes), 2026-06-23
 
 Imported the 12 actual Sauces & Rubs category posts via `gen_import.py` (data file
 `.working/import-data/sauces-rubs-recipes.txt`), every ingredient/step/headnote/
 tail/yield machine-verified verbatim. (`recipes/sauces-rubs/` previously held only
 the glaze/rub/sauce *forks* extracted from other categories; these 12 are the
 category's own standalone posts.) `sauces-rubs` was already in `_meta/taxonomy.yml`.
-No further component forks — these recipes ARE sauces/rubs. Attribution from source:
+No further component forks; these recipes ARE sauces/rubs. Attribution from source:
 better-bbq-sauce-than-yours-2 → adapted (Bobby Flay). Verbatim notes: butterscotch
 sauce retains its U+2044 fraction-slash glyphs and "245°"; minor source quirks
 preserved ("1/2cup", "cayene", "soya sauce").
 
-## Breakfast & Brunch category (11 recipes) + 1 component fork — 2026-06-23
+## Breakfast & Brunch category (11 recipes) + 1 component fork, 2026-06-23
 
 Imported all 11 Breakfast & Brunch posts via `gen_import.py` (data file
 `.working/import-data/breakfast-brunch-recipes.txt`), every ingredient/step/
@@ -535,7 +535,7 @@ puree (trivial 2-ingredient blend, kept inline). Source defects flagged in
 review-todo (prune-cake: Honey Glaze ingredients with no method; a step references
 "cinnamon" not in the ingredient list).
 
-## Re-categorization (5 recipes) — 2026-06-23 (curation phase)
+## Re-categorization (5 recipes), 2026-06-23 (curation phase)
 
 Per the owner's decision (ADR 0002), moved borderline recipes to better-fitting
 categories: butterscotch-sauce (Sauces & Rubs → Desserts); prune-cake,

@@ -54,7 +54,7 @@ images:
     alt: "IMG_5184"
     caption: ""
     source_url: "https://www.flickr.com/photos/8542000@N02/22259632056/in/dateposted-public/"
-notes: "Imported from the WXR export and quote-verified against source. Based on a master recipe from Dorie Greenspan (credited in the headnote); marked adapted. Ingredients preserve the source's groupings (Crust; Filling; Toppings; plus the special-equipment list, kept in the body). NOTE: the post also included a SECOND, self-contained recipe — a sour cherry pie filling the author used in place of the topping — now split into its own recipe (recipes/sauces-rubs/cherry-pie-filling) and cross-referenced here, per the owner's instruction to split multi-recipe pages. Source image fetched from Blima's Flickr."
+notes: "Imported from the WXR export and quote-verified against source. Based on a master recipe from Dorie Greenspan (credited in the headnote); marked adapted. Ingredients preserve the source's groupings (Crust; Filling; Toppings; plus the special-equipment list, kept in the body). NOTE: the post also included a SECOND, self-contained recipe, a sour cherry pie filling the author used in place of the topping, now split into its own recipe (recipes/sauces-rubs/cherry-pie-filling) and cross-referenced here, per the owner's instruction to split multi-recipe pages. Source image fetched from Blima's Flickr."
 license: "CC-BY-4.0"
 rights:
   status: "adapted"
@@ -70,7 +70,7 @@ verification:
 
 It is hard to describe a recipe as “perfect”, especially for a recipe such as cheesecake, for which so many have their own personal favourite. But, this is simply the best, most wonderful cheesecake I have ever had, and have ever made. It is based on a master recipe, from the master of baking herself, Dorie Greenspan.
 
-It is dense, rich, and light at the same time, and serves a small army. But watch out—just when you think you’ve made enough for your gathering, so many people will go back for seconds that you may be left without a piece!
+It is dense, rich, and light at the same time, and serves a small army. But watch out: just when you think you’ve made enough for your gathering, so many people will go back for seconds that you may be left without a piece!
 
 Beautiful, classic cheesecake, tangy and sweet, with a velvety smooth and rich texture.
 
@@ -135,6 +135,6 @@ Beautiful, classic cheesecake, tangy and sweet, with a velvety smooth and rich t
 
 I didn't do the topping in this recipe, I used Cherry Pie filling.
 
-*The author's own sour cherry pie filling — published in this same post and used in place of the sour cream topping — has been split into its own recipe: see [Cherry Pie Filling](../../sauces-rubs/cherry-pie-filling/index.md).*
+*The author's own sour cherry pie filling, published in this same post and used in place of the sour cream topping, has been split into its own recipe: see [Cherry Pie Filling](../../sauces-rubs/cherry-pie-filling/index.md).*
 
 ![IMG_5184](images/perfect-cheesecake-01.jpg)

@@ -35,7 +35,7 @@ license: "CC-BY-4.0"
 rights:
   status: "third_party"
   source: "Monica"
-  note: "Titled 'Monica's Cheesecake' — recipe credited to Monica."
+  note: "Titled 'Monica's Cheesecake', recipe credited to Monica."
 verification:
   quantities_verified: true
   verified_by: "Claude Code (automated import); pending owner review"

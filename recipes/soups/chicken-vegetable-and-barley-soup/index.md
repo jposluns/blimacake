@@ -22,7 +22,7 @@ ingredients:
   - "2/3 cup (160 ml) barley"
   - "2 teaspoons (10 ml) salt"
   - "1/2 teaspoon (2.5 ml) black pepper"
-  - "10 - 12 cups (2.4–2.88 L) water, enough to cover"
+  - "10 - 12 cups (2.4-2.88 L) water, enough to cover"
 steps:
   - "Heat the oil in a large pot over medium heat. Add the diced onions and sauté for five minutes, until translucent."
   - "Add the diced carrot, parsnip, and celery. Sauté for an additional five minutes."
@@ -57,7 +57,7 @@ This soup is delicious, easy and filling,  it is comfort food done right.
 - 2/3 cup (160 ml) barley
 - 2 teaspoons (10 ml) salt
 - 1/2 teaspoon (2.5 ml) black pepper
-- 10 - 12 cups (2.4–2.88 L) water, enough to cover
+- 10 - 12 cups (2.4-2.88 L) water, enough to cover
 
 ## Method
 

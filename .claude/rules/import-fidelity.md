@@ -3,13 +3,13 @@
 
 Recipes are reference material people cook from. A wrong quantity, temperature,
 time, or yield is a real-world failure. **Fidelity to the source outranks
-everything else** — speed, style, tidiness, completeness.
+everything else**: speed, style, tidiness, completeness.
 
 > **Phase note (2026-06-23):** the verbatim **import** is complete (see
 > [ADR 0002](../../docs/adr/0002-curation-phase.md)). The verbatim baseline is
 > preserved in the WXR export + git history + each recipe's `source_url`/`wp_guid`.
 > The project is now in a **curation phase**: a defined set of post-import edits
-> is sanctioned. Rules 1–5 below remain the discipline for any *new import*; the
+> is sanctioned. Rules 1 to 5 below remain the discipline for any *new import*; the
 > discipline that now governs *edits to imported recipes* is in
 > [Curation discipline](#curation-discipline-post-import) at the end. The spirit
 > is unchanged: **never silently corrupt a cook-from value.**
@@ -36,20 +36,20 @@ everything else** — speed, style, tidiness, completeness.
 
 4. **Preserve voice.** Headnotes and step phrasing stay in the author's words.
 
-5. **Track reliability.** Every fidelity error — whether caught in review (a
-   *catch*) or after merge (an *escape*) — is logged in
+5. **Track reliability.** Every fidelity error, whether caught in review (a
+   *catch*) or after merge (an *escape*), is logged in
    `.working/hallucination-metrics.md` with its failure-mode class.
 
 ## Why
 
 The site will disappear. Once it does, there is no longer an authoritative
-source to check against — only this archive. Errors baked in now become
+source to check against: only this archive. Errors baked in now become
 permanent. Verify while the source still exists.
 
 ## Curation discipline (post-import)
 
 Once a recipe is imported and verified, these edits are sanctioned (ADR 0002).
-They must be made by **re-runnable tools**, reviewed per category, and logged —
+They must be made by **re-runnable tools**, reviewed per category, and logged,
 never hand-typed recipe-by-recipe.
 
 1. **Dual-unit measurements.** Every measurement is shown in both metric and
@@ -61,7 +61,7 @@ never hand-typed recipe-by-recipe.
 2. **Correct only clear defects.** Unambiguous typos, glued words, and units
    determinable from context may be corrected. Every change is logged in
    `.working/hallucination-metrics.md` (and the CHANGELOG). A value that cannot
-   be determined from the recipe is **flagged, not invented** — Rule 3 (flag,
+   be determined from the recipe is **flagged, not invented**; Rule 3 (flag,
    don't fix) still applies to anything ambiguous.
 
 3. **Tags are metadata, not content.** Tags come from the controlled vocabulary
@@ -77,8 +77,8 @@ never hand-typed recipe-by-recipe.
 6. **Instruction readability pass (owner decision, 2026-06-27).** The owner has
    sanctioned a full **rephrase + re-segmentation of recipe instructions** for
    readability, grammar, and consistency across the archive. This deliberately
-   **overrides Rule 4 (preserve voice) for the method/steps only**, and — because
-   good rephrasing is per-recipe judgment — is an explicit, sanctioned exception to
+   **overrides Rule 4 (preserve voice) for the method/steps only**, and, because
+   good rephrasing is per-recipe judgment, is an explicit, sanctioned exception to
    the "re-runnable tools, never hand-typed" rule above (it is editorial work, done
    per recipe, reviewed in **one PR per category**). The hard guardrail still holds:
    **never change a cook-from value.** Every quantity, unit, temperature, time,

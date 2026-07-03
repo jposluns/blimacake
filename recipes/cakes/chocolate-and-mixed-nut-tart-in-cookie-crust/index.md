@@ -52,7 +52,7 @@ verification:
 
 this is a keeper,
 
-The sweet, nutty filling might remind you of a pecan pie — with melted chocolate chips.
+The sweet, nutty filling might remind you of a pecan pie, with melted chocolate chips.
 
 ## Ingredients
 

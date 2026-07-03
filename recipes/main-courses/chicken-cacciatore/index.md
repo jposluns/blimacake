@@ -13,7 +13,7 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2-3 tablespoons (30–45 ml) olive oil"
+  - "2-3 tablespoons (30-45 ml) olive oil"
   - "One 3lb (1.36 kg) chicken cut into eighths"
   - "Salt and freshly ground black pepper"
   - "1 lb (450 g) mushrooms, quartered"
@@ -52,7 +52,7 @@ verification:
 
 ## Ingredients
 
-- 2-3 tablespoons (30–45 ml) olive oil
+- 2-3 tablespoons (30-45 ml) olive oil
 - One 3lb (1.36 kg) chicken cut into eighths
 - Salt and freshly ground black pepper
 - 1 lb (450 g) mushrooms, quartered

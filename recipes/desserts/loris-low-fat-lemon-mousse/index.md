@@ -28,7 +28,7 @@ steps:
   - "In a mixmaster, beat the chilled milk with the juice of a lemon until soft peaks form, about 5 min."
   - "In another bowl, use the mixmaster to beat the jello mixture until light and blended. Pour the jello mixture into the bowl of whipped milk mixture and fold together well using the mixmaster at low speed until all blended, then pour over the crumb base. Sprinkle with the reserved crumbs. Refrigerate for 6 to 8 hours before serving."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Graham Wafer Crust; Mousse Mixture). CURATION (ADR 0002): the source's '1 1/2 graham cracker crumbs' was missing its unit; filled to '1 1/2 cups' by best inference (graham-cracker crumbs for a crust are measured in cups) at the owner's direction — no published original was available to cross-reference. The author's closing remarks are preserved in the body. No image in source."
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Graham Wafer Crust; Mousse Mixture). CURATION (ADR 0002): the source's '1 1/2 graham cracker crumbs' was missing its unit; filled to '1 1/2 cups' by best inference (graham-cracker crumbs for a crust are measured in cups) at the owner's direction; no published original was available to cross-reference. The author's closing remarks are preserved in the body. No image in source."
 license: "CC-BY-4.0"
 rights:
   status: "original"

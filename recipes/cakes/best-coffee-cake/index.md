@@ -54,7 +54,7 @@ verification:
 
 SOUR CREAM-ORANGE COFFEE CAKE WITH CHOCOLATE-PECAN STREUSEL
 
-streusel here is both a filling and a topping — for twice the crunch and flavor.
+streusel here is both a filling and a topping, for twice the crunch and flavor.
 
 *The streusel used here is also available as a standalone recipe: [Pecan-Chocolate Streusel](../../desserts/best-coffee-cake-streusel/index.md).*
 

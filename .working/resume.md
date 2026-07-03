@@ -1,5 +1,5 @@
-<!-- meta: title="Session resume — Blima Cake recipe archive" | type="working-log" | archive="blimacake" -->
-# Session resume — Blima Cake recipe archive
+<!-- meta: title="Session resume: Blima Cake recipe archive" | type="working-log" | archive="blimacake" -->
+# Session resume: Blima Cake recipe archive
 
 **Last session ended:** 2026-06-27.
 **Read this first, then `CLAUDE.md` + `.claude/rules/`.** This is the authoritative
@@ -13,7 +13,7 @@ Everything the owner asked for is merged to `main`. **487 recipes**, all four CI
 gates green (Frontmatter & images, Markdown lint, Link check, Secret scan).
 `validate_frontmatter` + `check_images` report 0 errors / 0 missing / 0 orphans.
 
-### Phase 1 — import (DONE, PRs #3–#21)
+### Phase 1: import (DONE, PRs #3 to #21)
 
 All 16 categories imported verbatim from the WXR export and quote-verified, with
 component "forks" extracted (savory → Sauces & Rubs, sweet → Desserts) and
@@ -21,28 +21,28 @@ multi-recipe pages split. Per-category counts: cakes 88, sauces-rubs 65, cookies
 56, main-courses 54, salads 27, passover 21, appetizers 20, side-dishes 18, soups 14,
 desserts 89, breakfast-brunch 11, breads 9, pies 8, muffins 3, drinks 3, seafood 1.
 
-### Curation phase — ADR 0002 (DONE, PRs #22–#30)
+### Curation phase: ADR 0002 (DONE, PRs #22 to #30)
 
 Opened by [ADR 0002](../docs/adr/0002-curation-phase.md): with the verbatim import
 complete, a defined set of post-import edits became sanctioned. All shipped:
 
 | PR | What |
 | --- | --- |
-| #22 | Browsing READMEs — `recipes/README.md` + per-category indexes (`tools/gen_readmes.py`) |
+| #22 | Browsing READMEs: `recipes/README.md` + per-category indexes (`tools/gen_readmes.py`) |
 | #23 | Opened curation phase: ADR 0002, reframed `import-fidelity.md`, `CLAUDE.md` phase note |
-| #24 | Inline **dual-unit measurements** on every recipe — `tools/add_measurements.py` (exact, dimension-preserving; no volume→weight density) |
+| #24 | Inline **dual-unit measurements** on every recipe: `tools/add_measurements.py` (exact, dimension-preserving; no volume→weight density) |
 | #25 | Re-categorized borderline recipes into their natural homes |
-| #26 | **Controlled tags** on all recipes + faceted `recipes/tags.md` index — `_meta/tags.yml`, `tools/tag_recipes.py`; validator now enforces the vocabulary |
-| #27 | Measurement accuracy — corrected clear unit defects (typos/glue), widened the converter |
-| #28 | **HTML-comment doc metadata** on every non-recipe doc — `tools/add_doc_metadata.py` (owner chose invisible comment over YAML frontmatter) |
-| #29 | Missing units filled from **published originals** (Maialino, Momofuku, Toll House) + recipe-internal evidence — `tools/fix_measurement_defects.py` |
+| #26 | **Controlled tags** on all recipes + faceted `recipes/tags.md` index: `_meta/tags.yml`, `tools/tag_recipes.py`; validator now enforces the vocabulary |
+| #27 | Measurement accuracy: corrected clear unit defects (typos/glue), widened the converter |
+| #28 | **HTML-comment doc metadata** on every non-recipe doc: `tools/add_doc_metadata.py` (owner chose invisible comment over YAML frontmatter) |
+| #29 | Missing units filled from **published originals** (Maialino, Momofuku, Toll House) + recipe-internal evidence: `tools/fix_measurement_defects.py` |
 | #30 | Last 3 undeterminable units filled by **owner-approved inference**, labelled `Inference:` (not source-verified) |
 
-### Source-defect editorial pass (DONE, PRs #32–#38) + readability pass (DONE)
+### Source-defect editorial pass (DONE, PRs #32 to #38) + readability pass (DONE)
 
 After curation, two more owner-directed efforts shipped:
 
-- **Source-defect fixes (PRs #32–#38)** — gaps/garbles/truncations filled from the
+- **Source-defect fixes (PRs #32 to #38)**: gaps/garbles/truncations filled from the
   published original located by **AI web search**, each with an on-page **Source
   reference** footer disclosing the AI-assisted fix (and stating the archived recipe
   remains its own version, not a copy). New re-runnable tools:
@@ -50,13 +50,13 @@ After curation, two more owner-directed efforts shipped:
   `tools/fix_measurement_defects.py` gained an exact-line mode + ingredient-name fills.
   See "What REMAINS" below for the one honestly-flagged exception (`almond-cookies-2`).
 
-- **Instruction-readability pass (DONE 2026-06-27) — ALL 16 categories merged.**
+- **Instruction-readability pass (DONE 2026-06-27): ALL 16 categories merged.**
   Owner-sanctioned **curation rule 6** ([`import-fidelity.md`](../.claude/rules/import-fidelity.md),
   added this effort): a full **rephrase + re-segmentation of recipe *instructions***
   for grammar/flow/consistency, explicitly overriding "preserve voice" **for the
   method/steps only**. Done **one PR per category** (small categories whole, large
   ones split into halves via subagents), self-merged on green CI. Hard guardrail held:
-  **no cook-from value changed** — every quantity, unit, temp, time, yield, pan size
+  **no cook-from value changed**: every quantity, unit, temp, time, yield, pan size
   and inline metric conversion stayed verbatim, enforced by a new deterministic guard
   `tools/check_step_values.py` (compares the multiset of value tokens in each recipe's
   `steps:` between `main` and the working tree; CI cannot see meaning, so this guard
@@ -76,12 +76,12 @@ After curation, two more owner-directed efforts shipped:
   (volume→ml/L, weight→g/kg, °F→°C, inch→cm). No volume→weight density estimation.
 - **Accuracy:** auto-correct **clear** defects; for missing units, **cross-reference
   the published original**, and where none is confirmable, **apply best inference**
-  (owner's explicit later direction) rather than leave flagged — but label inferences
+  (owner's explicit later direction) rather than leave flagged, but label inferences
   as such. Never invent a value with neither a source nor an internal anchor silently.
 - **Categories:** re-categorize borderline recipes.
 - **Metadata:** controlled tags on recipes (from `_meta/tags.yml`, tool-assigned,
   validator-enforced); **invisible HTML-comment** metadata on docs.
-- **Curation edits are made by re-runnable, idempotent tools and logged** — never
+- **Curation edits are made by re-runnable, idempotent tools and logged**, never
   hand-typed recipe-by-recipe. Provenance (`source_url`/`wp_guid`) is permanent.
 - **Self-merge authority:** merge PRs without asking once all 4 gates are green
   (squash merge). Still: one coherent change per PR + CHANGELOG + bookkeeping.
@@ -91,8 +91,8 @@ After curation, two more owner-directed efforts shipped:
 
 ## What REMAINS (owner-facing, not blocking)
 
-1. **Source-defect editorial items** in `.working/review-todo.md` — **DONE 2026-06-27**
-   (PRs #32–#38), except one honestly-flagged recipe. The owner directed that gaps be
+1. **Source-defect editorial items** in `.working/review-todo.md`: **DONE 2026-06-27**
+   (PRs #32 to #38), except one honestly-flagged recipe. The owner directed that gaps be
    filled from the published original located by **AI web search**, with an on-page
    **Source reference** disclosing the AI-assisted fix and stating the archived recipe
    remains its own version (never implying it's a copy). Resolved: missing ingredient
@@ -106,7 +106,7 @@ After curation, two more owner-directed efforts shipped:
    `mango-swirl-cheesecake` final step, `chocolate-chunk-cookies-everyones-favorite`);
    truncated ingredients (`yotam-ottolenghis-…-salad`→urfa chilli,
    `berry-brownie-wedgies`→1 egg).
-   **Still OPEN (1):** `almond-cookies-2` — its dough/shaping/baking method has no
+   **Still OPEN (1):** `almond-cookies-2`, whose dough/shaping/baking method has no
    confirmable published original and can't be reconstructed without inventing cook-from
    values (flag-don't-fix). Needs the owner's source (e.g. the original cookbook).
    New re-runnable tools added: `tools/fix_structural_defects.py` (garble/fragment/
@@ -136,16 +136,16 @@ After curation, two more owner-directed efforts shipped:
 
 ## How to work here (still applies)
 
-- **Curation tools** (operate on the repo directly — the WXR is NOT needed for these):
+- **Curation tools** (operate on the repo directly; the WXR is NOT needed for these):
   `tools/add_measurements.py`, `tools/tag_recipes.py`, `tools/add_doc_metadata.py`,
-  `tools/fix_measurement_defects.py`, `tools/gen_readmes.py`. All idempotent — re-run
+  `tools/fix_measurement_defects.py`, `tools/gen_readmes.py`. All idempotent: re-run
   after edits; `--check` reports without writing. After changing recipe content that
   affects indexes, re-run `gen_readmes.py` and `tag_recipes.py`.
 - **`tools/fix_measurement_defects.py`** is the pattern for any further unit/typo
   corrections: add an explicit `(file, old, new, reason)` allowlist entry. It is
   **scoped to ingredient/step lines** (won't touch prose `notes:` that quote defect
-  strings) — keep it that way. Then re-run `add_measurements.py` on the affected dir.
-- **The WXR export** (`*.xml`/`*.wxr`, git-ignored, contains PII — never commit) is
+  strings); keep it that way. Then re-run `add_measurements.py` on the affected dir.
+- **The WXR export** (`*.xml`/`*.wxr`, git-ignored, contains PII; never commit) is
   only needed for NEW imports/forks, of which **none are pending**. If a new import is
   ever requested, the import/fork generators and their data format live in
   `.working/import-tools/` and the original detailed import runbook is in this file's
@@ -161,7 +161,7 @@ npx --yes markdownlint-cli2 "**/*.md" "#node_modules"   # lint the WHOLE repo
 ```
 
 **Markdownlint gotchas that have bitten us:** (a) only ONE `### Added`/`### Fixed`
-per `## [Unreleased]` — merge into the existing section, don't add a second (MD024);
+per `## [Unreleased]`: merge into the existing section, don't add a second (MD024);
 (b) when appending a table row in `.working/*.md`, keep a real newline before it and
 a blank line before the next `##` (MD056/MD022). CI globs `**/*.md` incl. `.working/`.
 
@@ -194,5 +194,5 @@ a blank line before the next `##` (MD056/MD022). CI globs `**/*.md` incl. `.work
   1-ingredient components, or store-bought items. Rights inherit from the parent.
 - **Attribution:** `rights: adapted` + source only when the source text credits
   someone; otherwise `original`. Never invent attributions.
-- **Slug uniqueness is critical** when forking — a fork slug equal to an existing
+- **Slug uniqueness is critical** when forking: a fork slug equal to an existing
   recipe slug would OVERWRITE it. Pre-check slugs against existing recipe folders.

@@ -13,7 +13,7 @@ prep_time: ""
 cook_time: "10 minutes"
 total_time: ""
 ingredients:
-  - "1-1/2 cups (240–120 ml) graham cracker crumbs"
+  - "1-1/2 cups (240-120 ml) graham cracker crumbs"
   - "1/4 cup (60 ml) sugar"
   - "6 tablespoons (3/4 stick (450 g)) unsalted butter, melted"
   - "6 extra-large egg yolks, at room temperature"
@@ -32,7 +32,7 @@ steps:
   - "For the decoration, beat the heavy cream on high speed in the bowl of an electric mixer fitted with the whisk attachment until soft peaks form. Add the sugar and vanilla and beat until firm. Spoon or pipe decoratively onto the pie and decorate with lime. Freeze for several hours or overnight."
   - "Note: Remove the pie from the freezer fifteen minutes before serving."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (Crust; Filling; Decoration). The original post displayed a THIRD-PARTY image (hot-linked from rockbridgepiefestival.org); per policy (NOTICE.md) no binary is stored — the remote image is referenced in the body for attribution only."
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (Crust; Filling; Decoration). The original post displayed a THIRD-PARTY image (hot-linked from rockbridgepiefestival.org); per policy (NOTICE.md) no binary is stored; the remote image is referenced in the body for attribution only."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -52,7 +52,7 @@ verification:
 
 ### For the Crust
 
-- 1-1/2 cups (240–120 ml) graham cracker crumbs
+- 1-1/2 cups (240-120 ml) graham cracker crumbs
 - 1/4 cup (60 ml) sugar
 - 6 tablespoons (3/4 stick (450 g)) unsalted butter, melted
 

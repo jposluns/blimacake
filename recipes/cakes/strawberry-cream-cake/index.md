@@ -22,7 +22,7 @@ ingredients:
   - "2 tablespoons (30 ml) water"
   - "2 teaspoons (10 ml) vanilla extract"
   - "2 pounds (910 g) fresh strawberries medium or large, about 2 quarts (1.89 L), washed, dried, and stemmed"
-  - "4 to 6 tablespoons (60–90 ml) sugar"
+  - "4 to 6 tablespoons (60-90 ml) sugar"
   - "2 tablespoons (30 ml) Kirsch ( optional)"
   - "Pinch table salt"
   - "2 cups (480 ml) heavy cream"
@@ -37,7 +37,7 @@ steps:
   - "Stir one-third of the whites into the batter to lighten it, then add the remaining whites and gently fold into the batter until no white streaks remain."
   - "Pour the batter into the prepared pan and bake until a toothpick or wooden skewer inserted into the center of the cake comes out clean, 30 to 40 minutes."
   - "Cool in the pan 10 minutes, then invert the cake onto a greased wire rack and peel off and discard the parchment. Invert the cake again and cool completely, about 2 hours."
-  - "To make the strawberry filling, halve 24 of the best-looking berries and reserve. Quarter the remaining berries; toss with 4 to 6 tablespoons (60–90 ml) sugar (depending on the sweetness of the berries) in a medium bowl and let sit 1 hour, stirring occasionally. Strain the juices from the berries and reserve (you should have about 1/2 cup (120 ml))."
+  - "To make the strawberry filling, halve 24 of the best-looking berries and reserve. Quarter the remaining berries; toss with 4 to 6 tablespoons (60-90 ml) sugar (depending on the sweetness of the berries) in a medium bowl and let sit 1 hour, stirring occasionally. Strain the juices from the berries and reserve (you should have about 1/2 cup (120 ml))."
   - "In the work bowl of a food processor fitted with the metal blade, give the macerated berries five 1-second pulses (you should have about 1 1/2 cups (360 ml))."
   - "In a small saucepan over medium-high heat, simmer the reserved juices and Kirsch until syrupy and reduced to about 3 tablespoons (45 ml), 3 to 5 minutes."
   - "Pour the reduced syrup over the macerated berries, add a pinch of salt, and toss to combine. Set aside until the cake is cooled."
@@ -65,7 +65,7 @@ verification:
 
 # Strawberry Cream Cake
 
-Every summer I anxiously await the arrival of locally grown sweet, red strawberries. Think of a simple sponge cake, sweet strawberries and a whipped cream frosting. This cake will be an annual tradition because it’s not difficult to make, it looks beautiful– best of all, it’s incredibly delicious!
+Every summer I anxiously await the arrival of locally grown sweet, red strawberries. Think of a simple sponge cake, sweet strawberries and a whipped cream frosting. This cake will be an annual tradition because it’s not difficult to make, it looks beautiful; best of all, it’s incredibly delicious!
 
 *The filling used here is also available as a standalone recipe: [Macerated Strawberry Filling](../../desserts/strawberry-cream-cake-filling/index.md).*
 
@@ -87,7 +87,7 @@ Every summer I anxiously await the arrival of locally grown sweet, red strawberr
 ### STRAWBERRY FILLING
 
 - 2 pounds (910 g) fresh strawberries medium or large, about 2 quarts (1.89 L), washed, dried, and stemmed
-- 4 to 6 tablespoons (60–90 ml) sugar
+- 4 to 6 tablespoons (60-90 ml) sugar
 - 2 tablespoons (30 ml) Kirsch ( optional)
 - Pinch table salt
 
@@ -107,7 +107,7 @@ Every summer I anxiously await the arrival of locally grown sweet, red strawberr
 5. Stir one-third of the whites into the batter to lighten it, then add the remaining whites and gently fold into the batter until no white streaks remain.
 6. Pour the batter into the prepared pan and bake until a toothpick or wooden skewer inserted into the center of the cake comes out clean, 30 to 40 minutes.
 7. Cool in the pan 10 minutes, then invert the cake onto a greased wire rack and peel off and discard the parchment. Invert the cake again and cool completely, about 2 hours.
-8. To make the strawberry filling, halve 24 of the best-looking berries and reserve. Quarter the remaining berries; toss with 4 to 6 tablespoons (60–90 ml) sugar (depending on the sweetness of the berries) in a medium bowl and let sit 1 hour, stirring occasionally. Strain the juices from the berries and reserve (you should have about 1/2 cup (120 ml)).
+8. To make the strawberry filling, halve 24 of the best-looking berries and reserve. Quarter the remaining berries; toss with 4 to 6 tablespoons (60-90 ml) sugar (depending on the sweetness of the berries) in a medium bowl and let sit 1 hour, stirring occasionally. Strain the juices from the berries and reserve (you should have about 1/2 cup (120 ml)).
 9. In the work bowl of a food processor fitted with the metal blade, give the macerated berries five 1-second pulses (you should have about 1 1/2 cups (360 ml)).
 10. In a small saucepan over medium-high heat, simmer the reserved juices and Kirsch until syrupy and reduced to about 3 tablespoons (45 ml), 3 to 5 minutes.
 11. Pour the reduced syrup over the macerated berries, add a pinch of salt, and toss to combine. Set aside until the cake is cooled.

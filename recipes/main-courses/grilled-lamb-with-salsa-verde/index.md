@@ -23,7 +23,7 @@ ingredients:
   - "2 teaspoons (10 ml) dried crushed red pepper flakes"
   - "3 1/2 teaspoons (20 ml) coarse salt"
   - "1 1/2 teaspoons (7.5 ml) freshly ground black pepper"
-  - "1 (4 1/2 to 5-pound (225 g–2.27 kg)) butterflied boned lamb shoulder"
+  - "1 (4 1/2 to 5-pound (225 g-2.27 kg)) butterflied boned lamb shoulder"
   - "1 tablespoon (15 ml) minced garlic"
   - "Nonstick cooking spray"
 steps:
@@ -68,7 +68,7 @@ verification:
 - 2 teaspoons (10 ml) dried crushed red pepper flakes
 - 3 1/2 teaspoons (20 ml) coarse salt
 - 1 1/2 teaspoons (7.5 ml) freshly ground black pepper
-- 1 (4 1/2 to 5-pound (225 g–2.27 kg)) butterflied boned lamb shoulder
+- 1 (4 1/2 to 5-pound (225 g-2.27 kg)) butterflied boned lamb shoulder
 - 1 tablespoon (15 ml) minced garlic
 - Nonstick cooking spray
 

@@ -38,7 +38,7 @@ images:
     alt: "Chicken With Peppers"
     caption: ""
     source_url: "https://blimacake.com/wp-content/uploads/2026/04/chickenwithpeppers-812x1024-1.jpg"
-notes: "Imported from the WXR export and quote-verified against source. Image is a WordPress upload (descriptive alt supplied for accessibility; source had none). CURATION (ADR 0002): two step defects were corrected. (1) The word \"about\" ran straight into \"Remove\" (\"…cool enough to handle, aboutRemove…\"), dropping the peppers' rest time; restored to \"about 30 minutes.\" from the published original (Leah Koenig, 'Chicken with Peppers'/Portico), which the source's orphaned \"about\" confirms. (2) A later step read \"Add the tomatoes with their to the pot\" — the dropped word \"juices\" was restored (confirmed by the recipe's own prior sentence, \"with their juices,\" and the original). See the in-page Source reference."
+notes: "Imported from the WXR export and quote-verified against source. Image is a WordPress upload (descriptive alt supplied for accessibility; source had none). CURATION (ADR 0002): two step defects were corrected. (1) The word \"about\" ran straight into \"Remove\" (\"…cool enough to handle, aboutRemove…\"), dropping the peppers' rest time; restored to \"about 30 minutes.\" from the published original (Leah Koenig, 'Chicken with Peppers'/Portico), which the source's orphaned \"about\" confirms. (2) A later step read \"Add the tomatoes with their to the pot\"; the dropped word \"juices\" was restored (confirmed by the recipe's own prior sentence, \"with their juices,\" and the original). See the in-page Source reference."
 license: "CC-BY-4.0"
 rights:
   status: "adapted"
@@ -85,9 +85,9 @@ The peppers can be roasted and refrigerated in an airtight container up to 2 day
 
 Refrigerate for up to 4 days.
 
-No time to roast peppers? >> Use a 10 1/2–ounce jar of roasted peppers. No whole canned tomatoes? >> Use diced canned tomatoes.
+No time to roast peppers? >> Use a 10 1/2-ounce jar of roasted peppers. No whole canned tomatoes? >> Use diced canned tomatoes.
 
 <!-- source-reference -->
 ## Source reference
 
-*Curation note (AI-assisted defect fix): this recipe is archived from blimacake.com and kept as its own version. Two words were lost in the source text — the peppers’ rest time (the source ran “about” straight into “Remove”) and the word “juices.” During curation an AI web search identified the recipe’s published original — Leah Koenig’s “Chicken with Peppers” (from her cookbook Portico) — which reads “cool enough to handle, about 30 minutes” and “add the tomatoes and their juices,” confirming both. The rest time (“about 30 minutes”) and “juices” were restored; nothing else was changed.*
+*Curation note (AI-assisted defect fix): this recipe is archived from blimacake.com and kept as its own version. Two words were lost in the source text, the peppers’ rest time (the source ran “about” straight into “Remove”) and the word “juices.” During curation an AI web search identified the recipe’s published original, Leah Koenig’s “Chicken with Peppers” (from her cookbook Portico), which reads “cool enough to handle, about 30 minutes” and “add the tomatoes and their juices,” confirming both. The rest time (“about 30 minutes”) and “juices” were restored; nothing else was changed.*

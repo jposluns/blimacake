@@ -16,7 +16,7 @@ ingredients:
   - "2-1/4 cupsunbleached all-purpose flour"
   - "1 cup (240 ml) packed dark brown sugar"
   - "2 tsp. (10 ml) ground ginger"
-  - "1-1/4 tsp (5–1 ml). baking powder"
+  - "1-1/4 tsp (5-1 ml). baking powder"
   - "1 tsp. (5 ml) ground cinnamon"
   - "1/2 tsp. (2.5 ml) table salt"
   - "1/4 tsp. (1 ml) baking soda"
@@ -54,7 +54,7 @@ verification:
 - 2-1/4 cupsunbleached all-purpose flour
 - 1 cup (240 ml) packed dark brown sugar
 - 2 tsp. (10 ml) ground ginger
-- 1-1/4 tsp (5–1 ml). baking powder
+- 1-1/4 tsp (5-1 ml). baking powder
 - 1 tsp. (5 ml) ground cinnamon
 - 1/2 tsp. (2.5 ml) table salt
 - 1/4 tsp. (1 ml) baking soda

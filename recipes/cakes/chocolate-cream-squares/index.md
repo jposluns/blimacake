@@ -53,7 +53,7 @@ images:
     alt: "IMG_4614"
     caption: ""
     source_url: "https://www.flickr.com/photos/8542000@N02/17233095016"
-notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (CAKE; FILLING; GLAZE). Note: the glaze step says 'combine the shortening...' though the glaze ingredients list butter, not shortening — preserved verbatim. Source image fetched from Blima's Flickr."
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (CAKE; FILLING; GLAZE). Note: the glaze step says 'combine the shortening...' though the glaze ingredients list butter, not shortening, preserved verbatim. Source image fetched from Blima's Flickr."
 license: "CC-BY-4.0"
 rights:
   status: "original"

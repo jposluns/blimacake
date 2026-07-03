@@ -14,7 +14,7 @@
 ## Verification checklist
 
 - [ ] `CHANGELOG.md` updated (no skip path).
-- [ ] Branch is `claude/*` or another feature branch — **not** `main`.
+- [ ] Branch is `claude/*` or another feature branch, **not** `main`.
 - [ ] No secrets or raw WordPress exports committed.
 
 ### For recipe changes
@@ -25,7 +25,7 @@
 - [ ] **Risky fields quote-verified against source** (quantities, temps, times, yield);
       `verification` frontmatter updated.
 - [ ] Any source ambiguity/discrepancy is **flagged in `notes`**, not silently corrected.
-- [ ] Only recipes — no dogs (Brie/Jackson/Chelsea) or books content.
+- [ ] Only recipes: no dogs (Brie/Jackson/Chelsea) or books content.
 - [ ] Fidelity catches/escapes logged in `.working/hallucination-metrics.md`.
 
 ## Notes / open questions

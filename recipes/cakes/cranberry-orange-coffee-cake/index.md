@@ -14,10 +14,10 @@ cook_time: "55  minutes"
 total_time: ""
 ingredients:
   - "3 cups (720 ml) all-purpose flour"
-  - "1-1/2 teaspoons (5–2.5 ml) baking powder"
+  - "1-1/2 teaspoons (5-2.5 ml) baking powder"
   - "1 teaspoon (5 ml) baking soda"
   - "1/2 teaspoon (2.5 ml) table salt"
-  - "1-1/2 cups (240–120 ml) sour cream, room temperature"
+  - "1-1/2 cups (240-120 ml) sour cream, room temperature"
   - "2 teaspoons (10 ml) vanilla extract"
   - "12 Tablespoons (180 ml) unsalted butter, softened"
   - "1 cup (240 ml) granulated sugar"
@@ -26,7 +26,7 @@ ingredients:
   - "3/4 cup (180 ml) chopped pecans, toasted"
   - "1 (14 oz) can whole berry cranberry sauce"
   - "1 cup (240 ml) confectioners' sugar"
-  - "1-1/2 Tablespoons (15–7.5 ml) orange juice"
+  - "1-1/2 Tablespoons (15-7.5 ml) orange juice"
 steps:
   - "Preheat the oven to 350 degrees F (175°C). Grease and flour (really well) a 12 cup (2.88 L) tube or Bundt pan."
   - "In a bowl, whisk the flour, baking powder, baking soda, and salt. In a separate bowl, mix the sour cream and vanilla."
@@ -59,10 +59,10 @@ verification:
 ### Cake
 
 - 3 cups (720 ml) all-purpose flour
-- 1-1/2 teaspoons (5–2.5 ml) baking powder
+- 1-1/2 teaspoons (5-2.5 ml) baking powder
 - 1 teaspoon (5 ml) baking soda
 - 1/2 teaspoon (2.5 ml) table salt
-- 1-1/2 cups (240–120 ml) sour cream, room temperature
+- 1-1/2 cups (240-120 ml) sour cream, room temperature
 - 2 teaspoons (10 ml) vanilla extract
 - 12 Tablespoons (180 ml) unsalted butter, softened
 - 1 cup (240 ml) granulated sugar
@@ -76,7 +76,7 @@ verification:
 (*I didn't do the glaze.*)
 
 - 1 cup (240 ml) confectioners' sugar
-- 1-1/2 Tablespoons (15–7.5 ml) orange juice
+- 1-1/2 Tablespoons (15-7.5 ml) orange juice
 
 ## Directions
 

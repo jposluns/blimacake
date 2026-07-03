@@ -14,7 +14,7 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "1/4 cup (60 ml) red wine vinegar"
-  - "2 to 3 tablespoons (30–45 ml) hot honey"
+  - "2 to 3 tablespoons (30-45 ml) hot honey"
   - "1 finely chopped red onion or shallot"
   - "1 teaspoon (5 ml) minced garlic ( 2 med cloves)"
   - "1 teaspoon (5 ml) dijon mustard"
@@ -41,7 +41,7 @@ verification:
 ## Ingredients
 
 - 1/4 cup (60 ml) red wine vinegar
-- 2 to 3 tablespoons (30–45 ml) hot honey
+- 2 to 3 tablespoons (30-45 ml) hot honey
 - 1 finely chopped red onion or shallot
 - 1 teaspoon (5 ml) minced garlic ( 2 med cloves)
 - 1 teaspoon (5 ml) dijon mustard

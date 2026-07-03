@@ -14,11 +14,11 @@ cook_time: "about 45 minutes"
 total_time: ""
 ingredients:
   - "3/4 cup (180 ml) packed dark brown sugar"
-  - "2-1/2 oz (55–15 g). (5 Tbs.) unsalted butter"
+  - "2-1/2 oz (55-15 g). (5 Tbs.) unsalted butter"
   - "3 Tbs. (45 ml) water"
-  - "1-1/4 cups (240–60 ml) toasted assorted unsalted nuts (see note above)"
+  - "1-1/4 cups (240-60 ml) toasted assorted unsalted nuts (see note above)"
   - "6 oz. (1-1/3 cups (80 ml)) all-purpose flour"
-  - "1-1/2 oz (30–15 g). (1/2 cup (480 ml)) unsweetened natural cocoa powder"
+  - "1-1/2 oz (30-15 g). (1/2 cup (480 ml)) unsweetened natural cocoa powder"
   - "3/4 tsp. (4 ml) baking powder"
   - "1/4 tsp. (1 ml) baking soda"
   - "1/4 tsp. (1 ml) table salt"
@@ -61,17 +61,17 @@ For the toasted nuts, I like a mixture of whole pecans (roughly chopped after to
 ### For the caramel
 
 - 3/4 cup (180 ml) packed dark brown sugar
-- 2-1/2 oz (55–15 g). (5 Tbs.) unsalted butter
+- 2-1/2 oz (55-15 g). (5 Tbs.) unsalted butter
 - 3 Tbs. (45 ml) water
 
 ### For the nuts
 
-- 1-1/4 cups (240–60 ml) toasted assorted unsalted nuts (see note above)
+- 1-1/4 cups (240-60 ml) toasted assorted unsalted nuts (see note above)
 
 ### For the cake
 
 - 6 oz. (1-1/3 cups (80 ml)) all-purpose flour
-- 1-1/2 oz (30–15 g). (1/2 cup (480 ml)) unsweetened natural cocoa powder
+- 1-1/2 oz (30-15 g). (1/2 cup (480 ml)) unsweetened natural cocoa powder
 - 3/4 tsp. (4 ml) baking powder
 - 1/4 tsp. (1 ml) baking soda
 - 1/4 tsp. (1 ml) table salt

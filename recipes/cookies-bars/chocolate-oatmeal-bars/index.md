@@ -60,7 +60,7 @@ verification:
 
 # Chocolate Oatmeal  Bars
 
-Chewy, nutty, chocolatey — delicious!
+Chewy, nutty, chocolatey, delicious!
 
 ![IMG_4278](images/chocolate-oatmeal-bars-01.jpg)
 

@@ -16,7 +16,7 @@ ingredients:
   - "4 oz. (8 Tbs.) unsalted butter, cut into 8 pieces"
   - "1 cup (240 ml) unbleached all-purpose flour"
   - "1 cup (240 ml) granulated sugar"
-  - "1-1/2 tsp (5–2.5 ml). baking powder"
+  - "1-1/2 tsp (5-2.5 ml). baking powder"
   - "Pinch kosher salt"
   - "1 cup (240 ml)  milk ( I used 2 % )"
   - "3 cups (720 ml) mixed whole or sliced fresh summer fruit, such as blackberries, blueberries, raspberries, peaches, plums, and nectarines ( I used a mix of Blackberries, raspberries and Blueberries )"
@@ -55,7 +55,7 @@ This couldn't be easier to make, it can be made with whatever fruit looks good. 
 - 4 oz. (8 Tbs.) unsalted butter, cut into 8 pieces
 - 1 cup (240 ml) unbleached all-purpose flour
 - 1 cup (240 ml) granulated sugar
-- 1-1/2 tsp (5–2.5 ml). baking powder
+- 1-1/2 tsp (5-2.5 ml). baking powder
 - Pinch kosher salt
 - 1 cup (240 ml)  milk ( I used 2 % )
 - 3 cups (720 ml) mixed whole or sliced fresh summer fruit, such as blackberries, blueberries, raspberries, peaches, plums, and nectarines ( I used a mix of Blackberries, raspberries and Blueberries )

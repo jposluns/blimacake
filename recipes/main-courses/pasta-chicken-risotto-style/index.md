@@ -19,7 +19,7 @@ ingredients:
   - "2 cups (480 ml) of crimini, shitake, baby bello, or buttom mushrooms trimmed and sliced"
   - "1/2 lb (225 g) cut pasta like penne"
   - "1/2 cup (120 ml) dry white wine ( or water if u like, but why?)"
-  - "3-4 cups (720–960 ml) chicken broth"
+  - "3-4 cups (720-960 ml) chicken broth"
   - "2 chicken thighs ( or breasts) bite sized diced"
   - "salt & pepper"
   - "Chopped Italian parsley"
@@ -59,7 +59,7 @@ TIP: This can be a meatless side dish if you prefer. Feel free to play with diff
 - 2 cups (480 ml) of crimini, shitake, baby bello, or buttom mushrooms trimmed and sliced
 - 1/2 lb (225 g) cut pasta like penne
 - 1/2 cup (120 ml) dry white wine ( or water if u like, but why?)
-- 3-4 cups (720–960 ml) chicken broth
+- 3-4 cups (720-960 ml) chicken broth
 - 2 chicken thighs ( or breasts) bite sized diced
 - salt & pepper
 - Chopped Italian parsley

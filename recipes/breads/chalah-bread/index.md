@@ -18,10 +18,10 @@ ingredients:
   - "1 pkg. yeast"
   - "1/3 cup (80 ml) oil"
   - "1/4 cup (60 ml) warm water"
-  - "2 - 3 Tablespoons (30–45 ml) sugar or honey"
+  - "2 - 3 Tablespoons (30-45 ml) sugar or honey"
   - "1 tsp. (5 ml) salt"
   - "2 eggs"
-  - "3 1/2 to 4 cups (840–960 ml) flour"
+  - "3 1/2 to 4 cups (840-960 ml) flour"
   - "poppy or sesame seeds"
   - "1 egg yolk beaten with 1 tsp. (5 ml) water"
 steps:
@@ -61,10 +61,10 @@ verification:
 - 1 pkg. yeast
 - 1/3 cup (80 ml) oil
 - 1/4 cup (60 ml) warm water
-- 2 - 3 Tablespoons (30–45 ml) sugar or honey
+- 2 - 3 Tablespoons (30-45 ml) sugar or honey
 - 1 tsp. (5 ml) salt
 - 2 eggs
-- 3 1/2 to 4 cups (840–960 ml) flour
+- 3 1/2 to 4 cups (840-960 ml) flour
 - poppy or sesame seeds
 - 1 egg yolk beaten with 1 tsp. (5 ml) water
 

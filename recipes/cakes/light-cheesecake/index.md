@@ -21,7 +21,7 @@ ingredients:
   - "8 ounces (225 g)  plain greek yogurt"
   - "1/4 teaspoon (1 ml) table salt"
   - "1 1/2 cups (360 ml) granulated sugar"
-  - "1/2-1 teaspoon (2.5–5 ml) lemon zest"
+  - "1/2-1 teaspoon (2.5-5 ml) lemon zest"
   - "1 tablespoon (15 ml) vanilla extract"
   - "3 large eggs, at room temperature"
   - "vegetable oil cooking spray"
@@ -86,7 +86,7 @@ verification:
 - 8 ounces (225 g)  plain greek yogurt
 - 1/4 teaspoon (1 ml) table salt
 - 1 1/2 cups (360 ml) granulated sugar
-- 1/2-1 teaspoon (2.5–5 ml) lemon zest
+- 1/2-1 teaspoon (2.5-5 ml) lemon zest
 - 1 tablespoon (15 ml) vanilla extract
 - 3 large eggs, at room temperature
 - vegetable oil cooking spray

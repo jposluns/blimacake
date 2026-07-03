@@ -49,7 +49,7 @@ verification:
 
 # Raspberry Oat Squares
 
-Raspberry oat squares are a must-have—simple oat bars smothered with fresh raspberries and preserves.
+Raspberry oat squares are a must-have: simple oat bars smothered with fresh raspberries and preserves.
 
 Sometimes I cut these squares bigger. Then I can still say, "I was good, I only ate two."
 
@@ -82,4 +82,4 @@ This recipe can be made in a standing mixer or a food processor.
 <!-- source-reference -->
 ## Source reference
 
-*Curation note (defect fix, AI-corroborated): this recipe is archived from blimacake.com and kept as its own version. In the mixing step, the food-processor parenthetical was left unclosed in the source (“(If using food processor … pulse until mixture resembles damp sand.” with no closing bracket). During curation an AI web search identified the recipe’s published original — America’s Test Kitchen / Cook’s Illustrated “Raspberry Streusel Bars” — whose food-processor sentence ends at that same point; the parenthesis was simply closed. No cook-from value was added or changed.*
+*Curation note (defect fix, AI-corroborated): this recipe is archived from blimacake.com and kept as its own version. In the mixing step, the food-processor parenthetical was left unclosed in the source (“(If using food processor … pulse until mixture resembles damp sand.” with no closing bracket). During curation an AI web search identified the recipe’s published original, America’s Test Kitchen / Cook’s Illustrated “Raspberry Streusel Bars”, whose food-processor sentence ends at that same point; the parenthesis was simply closed. No cook-from value was added or changed.*

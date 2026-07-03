@@ -18,7 +18,7 @@ ingredients:
   - "1 teaspoon (5 ml) pure vanilla extract"
   - "Unsweetened cocoa powder and/or bittersweet chocolate shavings, for topping"
 steps:
-  - "To make the whipped cream, whip the cream, confectioners’ sugar, and vanilla in a large bowl with a handheld mixer until billowy, soft—not stiff—peaks form."
+  - "To make the whipped cream, whip the cream, confectioners’ sugar, and vanilla in a large bowl with a handheld mixer until billowy, soft, not stiff, peaks form."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone whipped cream extracted (a \"fork\") from Cloud Cake; the whipped cream also remains inline in the parent recipe(s)."
 license: "CC-BY-4.0"
@@ -45,4 +45,4 @@ verification:
 
 ## Method
 
-1. To make the whipped cream, whip the cream, confectioners’ sugar, and vanilla in a large bowl with a handheld mixer until billowy, soft—not stiff—peaks form.
+1. To make the whipped cream, whip the cream, confectioners’ sugar, and vanilla in a large bowl with a handheld mixer until billowy, soft, not stiff, peaks form.

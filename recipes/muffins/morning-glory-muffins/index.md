@@ -17,9 +17,9 @@ ingredients:
   - "2 teaspoons (10 ml) baking soda"
   - "2 teaspoons (10 ml) ground cinnamon"
   - "1/2 teaspoon (2.5 ml) salt"
-  - "1-1/4 cups (240–60 ml) packed brown sugar"
+  - "1-1/4 cups (240-60 ml) packed brown sugar"
   - "2 medium apples, peeled, cored, and chopped (1-1/3 cups (80 ml))"
-  - "1-1/4 cups (240–60 ml) finely shredded carrots"
+  - "1-1/4 cups (240-60 ml) finely shredded carrots"
   - "1/2 cup (120 ml) raisins"
   - "1 8-ounce (225 g) can crushed pineapple (juice pack), undrained"
   - "2/3 cup (160 ml) cooking oil"
@@ -60,9 +60,9 @@ Bake: 18 minutes
 - 2 teaspoons (10 ml) baking soda
 - 2 teaspoons (10 ml) ground cinnamon
 - 1/2 teaspoon (2.5 ml) salt
-- 1-1/4 cups (240–60 ml) packed brown sugar
+- 1-1/4 cups (240-60 ml) packed brown sugar
 - 2 medium apples, peeled, cored, and chopped (1-1/3 cups (80 ml))
-- 1-1/4 cups (240–60 ml) finely shredded carrots
+- 1-1/4 cups (240-60 ml) finely shredded carrots
 - 1/2 cup (120 ml) raisins
 - 1 8-ounce (225 g) can crushed pineapple (juice pack), undrained
 - 2/3 cup (160 ml) cooking oil

@@ -34,7 +34,7 @@ steps:
   - "Scrape the batter into the prepared pan and set the pan inside a roasting pan. Place the roasting pan in the oven and pour enough very hot water into it so that it comes halfway up the sides of the cake pan."
   - "Bake the cake for 45 to 52 minutes, until a toothpick inserted into the center comes out clean. Remove the pan from the water bath, place it on a wire rack, and let the cake cool in the pan for 25 minutes."
   - "Run a paring knife around the edge of the pan to loosen the cake. Carefully invert the cake onto a wire rack and cool completely."
-  - "Refrigerate the cake for 2 hours (if your wire rack doesn’t fit in the refrigerator, very carefully — the cake is quite delicate at this point — slide the cake onto a cardboard cake round)."
+  - "Refrigerate the cake for 2 hours (if your wire rack doesn’t fit in the refrigerator, very carefully, as the cake is quite delicate at this point, slide the cake onto a cardboard cake round)."
   - "To make the glaze, place the chocolate in the bowl of a food processor and process just until finely ground."
   - "Place the cream in a small saucepan and bring to a boil. Remove from the heat, add the chocolate to the pan, and stir until the chocolate is completely melted and the mixture is smooth. Stir in the vanilla extract."
   - "Transfer the glaze to a small bowl. Cover the surface with a piece of plastic wrap and let it cool for about 10 minutes before using."
@@ -49,7 +49,7 @@ images:
     alt: "Passover desserts 002"
     caption: ""
     source_url: "https://www.flickr.com/photos/8542000@N02/8527272819"
-notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr. Ingredient groupings: Flourless Chocolate Cake; Chocolate Glaze; Milk Chocolate Drizzle. CURATION (ADR 0002): the source's '½ granulated sugar' was missing its unit; filled to '½ cup' by best inference (sugar by volume in a cake is measured in cups) at the owner's direction — no authoritative published original could be confirmed (flourless-cake sugar varies ½–1 cup across versions)."
+notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr. Ingredient groupings: Flourless Chocolate Cake; Chocolate Glaze; Milk Chocolate Drizzle. CURATION (ADR 0002): the source's '½ granulated sugar' was missing its unit; filled to '½ cup' by best inference (sugar by volume in a cake is measured in cups) at the owner's direction; no authoritative published original could be confirmed (flourless-cake sugar varies ½ to 1 cup across versions)."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -92,7 +92,7 @@ verification:
 8. Scrape the batter into the prepared pan and set the pan inside a roasting pan. Place the roasting pan in the oven and pour enough very hot water into it so that it comes halfway up the sides of the cake pan.
 9. Bake the cake for 45 to 52 minutes, until a toothpick inserted into the center comes out clean. Remove the pan from the water bath, place it on a wire rack, and let the cake cool in the pan for 25 minutes.
 10. Run a paring knife around the edge of the pan to loosen the cake. Carefully invert the cake onto a wire rack and cool completely.
-11. Refrigerate the cake for 2 hours (if your wire rack doesn’t fit in the refrigerator, very carefully — the cake is quite delicate at this point — slide the cake onto a cardboard cake round).
+11. Refrigerate the cake for 2 hours (if your wire rack doesn’t fit in the refrigerator, very carefully, as the cake is quite delicate at this point, slide the cake onto a cardboard cake round).
 12. To make the glaze, place the chocolate in the bowl of a food processor and process just until finely ground.
 13. Place the cream in a small saucepan and bring to a boil. Remove from the heat, add the chocolate to the pan, and stir until the chocolate is completely melted and the mixture is smooth. Stir in the vanilla extract.
 14. Transfer the glaze to a small bowl. Cover the surface with a piece of plastic wrap and let it cool for about 10 minutes before using.

@@ -1,5 +1,5 @@
-<!-- meta: title="ADR 0001 — Archive architecture" | type="adr" | archive="blimacake" -->
-# ADR 0001 — Archive architecture
+<!-- meta: title="ADR 0001: Archive architecture" | type="adr" | archive="blimacake" -->
+# ADR 0001: Archive architecture
 
 - **Status:** Accepted
 - **Date:** 2026-06-22
@@ -16,8 +16,8 @@ Claude Code rules pack and vetted third-party overlays can be reused.
 
 ## Decisions
 
-1. **Portable Markdown, not a WordPress dump.** Each recipe is a page bundle —
-   `recipes/<category>/<slug>/index.md` plus a co-located `images/` folder —
+1. **Portable Markdown, not a WordPress dump.** Each recipe is a page bundle
+   (`recipes/<category>/<slug>/index.md` plus a co-located `images/` folder)
    with YAML frontmatter aligned to schema.org/Recipe and validated by a JSON
    Schema. This survives the site and migrates to any static generator.
 

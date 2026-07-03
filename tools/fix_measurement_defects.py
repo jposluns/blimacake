@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """Correct CLEAR measurement defects in recipes (curation phase, ADR 0002).
 
-Two kinds of correction, both EVIDENCE-BACKED — nothing is invented:
+Two kinds of correction, both EVIDENCE-BACKED; nothing is invented:
 
-  1. Formatting defects — misspelled or glued unit tokens where the intended unit
+  1. Formatting defects: misspelled or glued unit tokens where the intended unit
      is determinable beyond doubt from the text itself (e.g. 'teasoons'->'teaspoons').
 
-  2. Missing-unit fills — an ingredient with a quantity but no unit, where the unit
+  2. Missing-unit fills: an ingredient with a quantity but no unit, where the unit
      is confirmed either by the recipe's PUBLISHED ORIGINAL (cited in the reason
      and the recipe notes) or by unambiguous RECIPE-INTERNAL evidence (a duplicate
      ingredient line, an adjacent parallel line, or the recipe's own abbreviation
      convention). Per the owner's curation decision, units are taken from sources,
      not guessed.
 
-  3. Best-inference fills — a quantity with no unit, no findable original, and no
+  3. Best-inference fills: a quantity with no unit, no findable original, and no
      recipe-internal anchor, where only the conventional unit for the ingredient
      remains (e.g. graham-cracker crumbs -> cups). These are filled ONLY at the
      owner's explicit direction (2026-06-23) and each carries an "Inference:" reason.
@@ -21,7 +21,7 @@ Two kinds of correction, both EVIDENCE-BACKED — nothing is invented:
 Truly indeterminate quantities (a missing number, a garbled line) are still left
 flagged in `.working/review-todo.md`, untouched (Rule 3, flag-don't-fix).
 
-  4. Missing ingredient-NAME fills, confirmed by published original — an ingredient
+  4. Missing ingredient-NAME fills, confirmed by published original: an ingredient
      line that has a quantity/unit but no name in the WXR source, where the name is
      confirmed by the recipe's published original (cited in the reason, the recipe
      notes, and an in-page source reference added by tools/add_source_references.py).
@@ -104,11 +104,11 @@ FIXES = [
     # Same recipe lists '1 cup tightly packed light brown sugar' verbatim elsewhere.
     ("recipes/cakes/pecan-toffee-coffee-cake/index.md",
      "1/2 tightly packed light brown sugar", "1/2 cup tightly packed light brown sugar",
-     "Recipe's other brown-sugar line is '1 cup tightly packed light brown sugar' — same unit."),
+     "Recipe's other brown-sugar line is '1 cup tightly packed light brown sugar'; same unit."),
     # Sits directly beside '1 1/2 teaspoons baking powder'; standard leavening pair.
     ("recipes/cakes/coffee-cake/index.md",
      "1 1/2 baking soda", "1 1/2 teaspoons baking soda",
-     "Adjacent line is '1 1/2 teaspoons baking powder' — same unit."),
+     "Adjacent line is '1 1/2 teaspoons baking powder'; same unit."),
     # Recipe uses single-letter abbreviations ('2 c water', '1/4 c oil'); 't' = teaspoon.
     ("recipes/salads/bulgur-and-lentil-salad-with-fresh-herbs/index.md",
      "1 t salt", "1 tsp salt",
@@ -164,7 +164,7 @@ FIXES = [
     # The drizzle was internally inconsistent: the ingredient list read "1 teaspoon
     # butter" while the method (and the Ghirardelli original) said "shortening". The
     # owner's standing preference is butter over shortening (2026-06-27), and butter is
-    # also the recipe's own listed ingredient — so reconcile to butter throughout: keep
+    # also the recipe's own listed ingredient, so reconcile to butter throughout: keep
     # the listed butter and align the drizzle STEP to butter. The first entry reverts an
     # earlier over-correction (it had aligned the list to shortening) and is a no-op on a
     # fresh import, where the list already reads butter.
@@ -232,7 +232,7 @@ FIXES = [
 
 import re
 
-# Only replace inside ingredient/step content — list bullets ("  - …", "- …") and
+# Only replace inside ingredient/step content: list bullets ("  - …", "- …") and
 # numbered steps ("1. …"). This deliberately leaves prose fields such as `notes:`
 # untouched, even when a note legitimately QUOTES the pre-fix text (e.g. "expanded
 # '1½ C sugar' to …"); a whole-file replace would otherwise re-mangle those notes
@@ -273,11 +273,11 @@ def main():
         text = p.read_text()
         new_text, n = apply_to_ingredient_lines(text, old, new, mode)
         if n == 0:
-            # Already corrected — the `old` text is gone from ingredient lines
+            # Already corrected; the `old` text is gone from ingredient lines
             # (idempotent). Silent skip; `--check` shows what is still pending.
             continue
         total += n
-        print(f"{'would fix' if check else 'fixed'} {rel}: {old!r} -> {new!r}  ({n}x) — {reason}")
+        print(f"{'would fix' if check else 'fixed'} {rel}: {old!r} -> {new!r}  ({n}x); {reason}")
         if not check:
             p.write_text(new_text)
     print(f"\n{'would correct' if check else 'corrected'} {total} occurrence(s) across {len(FIXES)} defect(s).")

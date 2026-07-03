@@ -15,7 +15,7 @@ total_time: ""
 ingredients:
   - "1/3 cup (80 ml) sugar"
   - "2 tablespoons (30 ml) baking cocoa"
-  - "2-3 teaspoons (10–15 ml) cinnamon"
+  - "2-3 teaspoons (10-15 ml) cinnamon"
 steps:
   - "Spoon 1/3 of the batter into a bundt pan sprayed with Pam, alternating with the cinnamon mixture, then marble gently with a knife."
 images: []
@@ -39,7 +39,7 @@ verification:
 
 - 1/3 cup (80 ml) sugar
 - 2 tablespoons (30 ml) baking cocoa
-- 2-3 teaspoons (10–15 ml) cinnamon
+- 2-3 teaspoons (10-15 ml) cinnamon
 
 ## Method
 

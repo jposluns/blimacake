@@ -60,7 +60,7 @@ verification:
 Most coffeecakes aren’t much more than yellow cake swirled with a sugary streusel . The flavor is bland and the texture--due to the heavy streusel--is dense and wet.This is a light coffeecake deeply flavored with pecans and  spices. Here’s what you do...
 
 - Make the cake with a unique method in which very soft butter and eggs are beaten directly into the dry ingredients before the wet ingredients are incorporated.
-- The butter coats the flour, which makes the cake tender and moist—and never dense.
+- The butter coats the flour, which makes the cake tender and moist, and never dense.
 - Toast the pecans in a skillet over medium heat to intensify their flavor.
 - Incorporate ground pecans into both the cake and the streusel.
 - Use maple syrup to both boost the nuts’ flavor and keep the cake moist

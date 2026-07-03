@@ -1,5 +1,5 @@
-<!-- meta: title="Phase 1 import — runbook / session handoff" | type="doc" | archive="blimacake" -->
-# Phase 1 import — runbook / session handoff
+<!-- meta: title="Phase 1 import: runbook / session handoff" | type="doc" | archive="blimacake" -->
+# Phase 1 import: runbook / session handoff
 
 This file is the memory for the recipe + image import. A fresh Claude Code
 session has no prior chat context, so everything needed to resume is here.
@@ -19,7 +19,7 @@ git fetch origin claude/phase-1-import && git checkout claude/phase-1-import
 2. **Network egress.** Downloading needs the environment allowlist to include
    `blimacake.com`, `*.blimacake.com`, `*.flickr.com`, `*.staticflickr.com`,
    `*.static.flickr.com` (Custom network access, "include defaults" checked).
-   Egress applies at session creation — verify with:
+   Egress applies at session creation; verify with:
 
    ```sh
    curl -sS -m 20 -o /dev/null -w "%{http_code}\n" https://blimacake.com/
@@ -27,7 +27,7 @@ git fetch origin claude/phase-1-import && git checkout claude/phase-1-import
 
    `200`/`301`/`403-from-blimacake` (not `Host not in allowlist`) means it's
    reachable. If the body says `Host not in allowlist`, the allowlist didn't
-   apply — start another fresh session.
+   apply; start another fresh session.
 
 ## Locked decisions (do not re-litigate)
 
@@ -35,12 +35,12 @@ git fetch origin claude/phase-1-import && git checkout claude/phase-1-import
   (About/Chelsea/Jackson/Brie/Books) and the `Blog of the Day` category.
 - **Licence:** CC BY 4.0, attributed to **Blima Posluns**. Repo stays private
   until the site retires.
-- **Images — store:** WordPress-hosted (50) and Flickr (110, Blima's own).
+- **Images (store):** WordPress-hosted (50) and Flickr (110, Blima's own).
   Download highest quality, **strip ALL metadata/EXIF**, name `<slug>-NN.ext`,
   **commit directly** to the repo (no Git LFS).
   - Flickr quality: fetch the true original (`_o`) via the photo page; fall
     back to the `_k`→`_h`→`_b` size ladder.
-- **Images — do NOT store:** ~11 hot-linked from third-party recipe sites
+- **Images (do NOT store):** ~11 hot-linked from third-party recipe sites
   (epicurious, Serious Eats, Food Network, etc.). Record source URL +
   attribution with `rights: third_party`; **store no binary**, do not request
   those hosts.
@@ -96,7 +96,7 @@ git push origin claude/phase-1-import
 ```
 
 Then a cloud session assembles recipe text (next section) against a re-uploaded
-WXR — no egress required for that part.
+WXR (no egress required for that part).
 
 ## After images: recipe text
 
@@ -109,7 +109,7 @@ downloaded images into the frontmatter `images[]`, set provenance
 catches/escapes in `.working/hallucination-metrics.md` and per-recipe detail in
 `.working/import-log.md`; append provenance rows to `_meta/source-map.csv`.
 
-Stubs with empty `ingredients`/`steps` intentionally fail the schema gate —
+Stubs with empty `ingredients`/`steps` intentionally fail the schema gate;
 recipes count as done only after verification.
 
 ## Open questions for the user (confirm before the full run)
@@ -117,7 +117,7 @@ recipes count as done only after verification.
 1. Small batch of 5 for review first (recommended), or full image download in
    one pass with text verification batched after?
 2. Third-party recipes: keep the source link + attribution in the recipe with
-   `rights: third_party` and **no image** — confirm acceptable.
+   `rights: third_party` and **no image**; confirm acceptable.
 
 ## Then
 

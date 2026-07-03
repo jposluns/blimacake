@@ -20,7 +20,7 @@ Surface material ambiguity to the owner instead of guessing.
    propose a recommended option where you have one.
 
 4. **Proceed on the obvious.** For low-stakes choices with a clear convention,
-   pick the sensible default, state it, and continue — don't manufacture
+   pick the sensible default, state it, and continue; don't manufacture
    questions.
 
 > Adapted from the `grc_library` Claude rules pack (`governance/clarify-before-acting.md`).

@@ -35,7 +35,7 @@ images:
     alt: "IMG_4516"
     caption: ""
     source_url: "https://www.flickr.com/photos/8542000@N02/16297812498"
-notes: "Imported from the WXR export and quote-verified against source. Recipe credited to Maialino Restaurant (New York City). CURATION (ADR 0002): the source omitted units on eight ingredient lines; they were filled from the published Maialino original (Food52 recipe #26709), whose method text matches this recipe word-for-word — kosher salt, baking soda and baking powder in teaspoons; olive oil, whole milk, orange juice and Grand Marnier in cups; orange zest in tablespoons. The sugar quantity (1 1/2 cups here vs 1 3/4 cups in the published version) was left as written in the source. Source image fetched from Blima's Flickr."
+notes: "Imported from the WXR export and quote-verified against source. Recipe credited to Maialino Restaurant (New York City). CURATION (ADR 0002): the source omitted units on eight ingredient lines; they were filled from the published Maialino original (Food52 recipe #26709), whose method text matches this recipe word-for-word: kosher salt, baking soda and baking powder in teaspoons; olive oil, whole milk, orange juice and Grand Marnier in cups; orange zest in tablespoons. The sugar quantity (1 1/2 cups here vs 1 3/4 cups in the published version) was left as written in the source. Source image fetched from Blima's Flickr."
 license: "CC-BY-4.0"
 rights:
   status: "adapted"

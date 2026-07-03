@@ -14,7 +14,7 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "2 Tbs. (30 ml) olive oil"
-  - "2-1/2 tsp (10–2.5 ml). kosher salt"
+  - "2-1/2 tsp (10-2.5 ml). kosher salt"
   - "1 tsp. (5 ml) chili powder"
   - "1 tsp. (5 ml) sweet paprika, preferably Hungarian"
   - "1 tsp. (5 ml) light brown sugar"
@@ -29,7 +29,7 @@ ingredients:
   - "2 tsp. (10 ml) Dijon mustard"
   - "2 tsp. (10 ml) Worcestershire sauce"
   - "1 tsp. (5 ml) vinegar"
-  - "1/2 to 1 tsp (2.5–5 ml). Asian chile paste, like Sriracha"
+  - "1/2 to 1 tsp (2.5-5 ml). Asian chile paste, like Sriracha"
 steps:
   - "In a small bowl, mix the olive oil, salt, chili powder, paprika, brown sugar, oregano, black pepper, chipotle powder, and garlic."
   - "Rub the mixture all over the chicken and between the breast meat and skin. Cover and refrigerate for up to 24 hours, or let sit at room temperature for 30 minutes."
@@ -70,7 +70,7 @@ It is rubbed with a easy and fabulous spice paste and then basted with a tangy h
 ## Ingredients
 
 - 2 Tbs. (30 ml) olive oil
-- 2-1/2 tsp (10–2.5 ml). kosher salt
+- 2-1/2 tsp (10-2.5 ml). kosher salt
 - 1 tsp. (5 ml) chili powder
 - 1 tsp. (5 ml) sweet paprika, preferably Hungarian
 - 1 tsp. (5 ml) light brown sugar
@@ -85,7 +85,7 @@ It is rubbed with a easy and fabulous spice paste and then basted with a tangy h
 - 2 tsp. (10 ml) Dijon mustard
 - 2 tsp. (10 ml) Worcestershire sauce
 - 1 tsp. (5 ml) vinegar
-- 1/2 to 1 tsp (2.5–5 ml). Asian chile paste, like Sriracha
+- 1/2 to 1 tsp (2.5-5 ml). Asian chile paste, like Sriracha
 
 ## Method
 

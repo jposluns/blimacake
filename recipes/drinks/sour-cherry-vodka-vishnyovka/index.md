@@ -17,7 +17,7 @@ ingredients:
   - "1 cup (240 ml) sugar"
   - "3 cups (720 ml) vodka"
 steps:
-  - "Rinse and dry the cherries (no need to pit them — everything will be strained later). Place them in a large jar with the sugar, seal, and store for 3 to 5 days."
+  - "Rinse and dry the cherries (no need to pit them, since everything will be strained later). Place them in a large jar with the sugar, seal, and store for 3 to 5 days."
   - "Add the vodka, reseal, and shake well. Store for 5 days in a dark, dry place."
   - "Strain the Vishnyovka through cheesecloth or a fine strainer into a bottle, ready for use."
 images:
@@ -47,7 +47,7 @@ verification:
 
 ## Instructions
 
-1. Rinse and dry the cherries (no need to pit them — everything will be strained later). Place them in a large jar with the sugar, seal, and store for 3 to 5 days.
+1. Rinse and dry the cherries (no need to pit them, since everything will be strained later). Place them in a large jar with the sugar, seal, and store for 3 to 5 days.
 2. Add the vodka, reseal, and shake well. Store for 5 days in a dark, dry place.
 3. Strain the Vishnyovka through cheesecloth or a fine strainer into a bottle, ready for use.
 

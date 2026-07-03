@@ -52,7 +52,7 @@ steps:
   - "Take the cheesecake in the baking dish to the oven door. Pour boiling water around the pan to come up halfway. Bake for 1½ to 2 hours."
   - "Halfway through cooking, crack the oven door for 10 minutes, then complete cooking."
   - "Turn off the oven, crack the oven door, and let the cheesecake cool to room temperature. Chill overnight in the springform pan."
-  - "To serve, run a paring knife around the edge of the cheesecake and remove the ring. (This final step was truncated in the source and completed from the recipe’s published original — see the in-page Source reference.)"
+  - "To serve, run a paring knife around the edge of the cheesecake and remove the ring. (This final step was truncated in the source and completed from the recipe’s published original; see the in-page Source reference.)"
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's four groupings (Crust; Fruit Filling; Cheesecake Filling; Mango Swirl). CURATION (ADR 0002): the source post was truncated mid-word in the final step (it ended partway through 'To serve'). It was completed to 'To serve, run a paring knife around the edge of the cheesecake and remove the ring.' from the recipe's published original (The Avid Baker, 'Mango Swirl Cheesecake', which matches this recipe word-for-word), and is clearly marked as reconstructed in the method. See the in-page Source reference. No image in source."
 license: "CC-BY-4.0"
@@ -126,9 +126,9 @@ verification:
 11. Take the cheesecake in the baking dish to the oven door. Pour boiling water around the pan to come up halfway. Bake for 1½ to 2 hours.
 12. Halfway through cooking, crack the oven door for 10 minutes, then complete cooking.
 13. Turn off the oven, crack the oven door, and let the cheesecake cool to room temperature. Chill overnight in the springform pan.
-14. To serve, run a paring knife around the edge of the cheesecake and remove the ring. (This final step was truncated in the source and completed from the recipe’s published original — see the in-page Source reference.)
+14. To serve, run a paring knife around the edge of the cheesecake and remove the ring. (This final step was truncated in the source and completed from the recipe’s published original; see the in-page Source reference.)
 
 <!-- source-reference -->
 ## Source reference
 
-*Curation note (AI-assisted reconstruction): this recipe is archived from blimacake.com and kept as its own version. The source post was truncated mid-word in its final step. During curation an AI web search located the recipe’s published original — The Avid Baker’s “Mango Swirl Cheesecake,” which matches this recipe word-for-word — and the final step was completed from it: “To serve, run a paring knife around the edge of the cheesecake and remove the ring.” The completion is labeled in the method; nothing else was changed.*
+*Curation note (AI-assisted reconstruction): this recipe is archived from blimacake.com and kept as its own version. The source post was truncated mid-word in its final step. During curation an AI web search located the recipe’s published original, The Avid Baker’s “Mango Swirl Cheesecake,” which matches this recipe word-for-word, and the final step was completed from it: “To serve, run a paring knife around the edge of the cheesecake and remove the ring.” The completion is labeled in the method; nothing else was changed.*

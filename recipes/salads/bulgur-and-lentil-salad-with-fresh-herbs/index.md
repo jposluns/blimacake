@@ -42,7 +42,7 @@ images:
     alt: "IMG_4277"
     caption: ""
     source_url: "https://www.flickr.com/photos/8542000@N02/15292734968"
-notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): expanded the source's '1 t salt' to '1 tsp salt' — the recipe abbreviates units as single letters ('c' for cup throughout), so 't' = teaspoon. Source image(s) fetched from Blima's Flickr."
+notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): expanded the source's '1 t salt' to '1 tsp salt'; the recipe abbreviates units as single letters ('c' for cup throughout), so 't' = teaspoon. Source image(s) fetched from Blima's Flickr."
 license: "CC-BY-4.0"
 rights:
   status: "original"

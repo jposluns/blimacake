@@ -1,5 +1,5 @@
-<!-- meta: title="Blima Cake — Recipe Archive" | type="readme" | archive="blimacake" -->
-# Blima Cake — Recipe Archive
+<!-- meta: title="Blima Cake: Recipe Archive" | type="readme" | archive="blimacake" -->
+# Blima Cake: Recipe Archive
 
 A durable, public-domain-bound document library of the recipes (and their
 images) published on [blimacake.com](https://blimacake.com), my mother's
@@ -10,8 +10,8 @@ outlive the WordPress site: every recipe is stored as portable Markdown with
 machine-readable metadata, so the collection remains useful whether it is read
 on GitHub, rendered as a static website, or migrated elsewhere.
 
-> **Status:** Private. This repository will be made public — and the chosen
-> licence applied in full — once blimacake.com ceases operation. See
+> **Status:** Private. This repository will be made public, and the chosen
+> licence applied in full, once blimacake.com ceases operation. See
 > [`GOVERNANCE.md`](GOVERNANCE.md) for the publication gate.
 
 ## Scope
@@ -43,25 +43,25 @@ A recipe is authored as Markdown with YAML frontmatter aligned to
 ## Browse the recipes
 
 Start at the **[recipe index](recipes/README.md)** for a category-by-category
-guide, or jump straight into a category — each has its own README listing every
+guide, or jump straight into a category; each has its own README listing every
 recipe with a thumbnail. The index files are generated from recipe frontmatter by
 [`tools/gen_readmes.py`](tools/gen_readmes.py); re-run it after adding recipes.
 
 ## Read it as a book (EPUB)
 
 A ready-to-sideload e-book of the collection lives at the repo root:
-**[`Blima-Cake-Recipes.epub`](Blima-Cake-Recipes.epub)** — load it onto a
+**[`Blima-Cake-Recipes.epub`](Blima-Cake-Recipes.epub)**; load it onto a
 Kindle, Kobo, or Apple Books. It gathers the recipes into numbered sections with
 a navigable table of contents and photos, and it opens on Blima's signature
 biscotti. Every entry has a three-level locator like `4.c.3` (section · letter ·
 item). Reusable components (frostings, glazes, fillings, streusels, sauces) are
 printed **inline** in the recipes that use them and are **also** listed on their
-own — savory ones under *Sauces & Rubs*, sweet ones in a *Frostings, Fillings &
-Toppings* section — cross-referenced by locator both ways.
+own (savory ones under *Sauces & Rubs*, sweet ones in a *Frostings, Fillings &
+Toppings* section), cross-referenced by locator both ways.
 
 The book is generated deterministically from the Markdown by
 [`tools/build_epub.py`](tools/build_epub.py) (standard library + Pillow, no
-pandoc) — re-run it after content changes:
+pandoc); re-run it after content changes:
 
 ```sh
 python3 tools/build_epub.py                # -> Blima-Cake-Recipes.epub
@@ -89,13 +89,13 @@ to the author). The full, verbatim CC BY 4.0 legal code is in
 text, or images taken or adapted from other sources that remain under someone
 else's copyright. We make no claim over such material, and the CC BY 4.0 licence
 applies only to Blima's own work. If you are a rights holder and recognise your
-work, please see [`NOTICE.md`](NOTICE.md) — we will correct attribution or
+work, please see [`NOTICE.md`](NOTICE.md); we will correct attribution or
 remove it on request.
 
 ## Roadmap
 
-- **Phase 0 — Scaffold** *(this commit)*: structure, governance, guard rails, tooling skeleton.
-- **Phase 1 — Importer**: WXR → Markdown converter, dry-run + human verification loop.
-- **Phase 2 — Full import**: all recipes + images, per-recipe verification.
-- **Phase 3 — Site** *(optional)*: static site + GitHub Pages, accessible and fast.
-- **Phase 4 — Publish**: flip public, apply licence in full, optionally redirect the domain.
+- **Phase 0: Scaffold** *(this commit)*: structure, governance, guard rails, tooling skeleton.
+- **Phase 1: Importer**: WXR → Markdown converter, dry-run + human verification loop.
+- **Phase 2: Full import**: all recipes + images, per-recipe verification.
+- **Phase 3: Site** *(optional)*: static site + GitHub Pages, accessible and fast.
+- **Phase 4: Publish**: flip public, apply licence in full, optionally redirect the domain.

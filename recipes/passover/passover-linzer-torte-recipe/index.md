@@ -29,7 +29,7 @@ steps:
   - "Lightly beat the egg whites (at room temperature) and brush evenly over the dough."
   - "Bake at 325 degrees F (165°C) for 45 minutes. Let cool slightly before removing the sides of the springform pan"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): the inline metric conversion for the dough split was wrong — '1 3/4 cups (180 ml)' (1 3/4 cups ≈ 420 ml at the archive's 240 ml/cup); corrected to '1 3/4 cups (420 ml)'. The '1 3/4 cups' source value is unchanged (and matches published Passover linzer torte recipes carrying the same 'two-thirds of the dough (1 3/4 cups)' split)."
+notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): the inline metric conversion for the dough split was wrong: '1 3/4 cups (180 ml)' (1 3/4 cups ≈ 420 ml at the archive's 240 ml/cup); corrected to '1 3/4 cups (420 ml)'. The '1 3/4 cups' source value is unchanged (and matches published Passover linzer torte recipes carrying the same 'two-thirds of the dough (1 3/4 cups)' split)."
 license: "CC-BY-4.0"
 rights:
   status: "original"

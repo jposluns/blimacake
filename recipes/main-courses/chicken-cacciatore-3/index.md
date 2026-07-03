@@ -13,7 +13,7 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "2 to 3 tablespoons (30–45 ml) olive oil"
+  - "2 to 3 tablespoons (30-45 ml) olive oil"
   - "1 (3-pound) chicken cut into eighths"
   - "Salt and freshly ground black pepper"
   - "1 pound (450 g) cremini mushrooms, quartered"
@@ -54,7 +54,7 @@ verification:
 
 ## Ingredients
 
-- 2 to 3 tablespoons (30–45 ml) olive oil
+- 2 to 3 tablespoons (30-45 ml) olive oil
 - 1 (3-pound) chicken cut into eighths
 - Salt and freshly ground black pepper
 - 1 pound (450 g) cremini mushrooms, quartered

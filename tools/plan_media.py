@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Plan recipe image acquisition from a WordPress (WXR) export — no network.
+"""Plan recipe image acquisition from a WordPress (WXR) export, no network.
 
 Reads the export, and for every in-scope recipe post enumerates the images
 embedded in its body (in document order). For each image it resolves the

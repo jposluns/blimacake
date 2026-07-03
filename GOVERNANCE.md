@@ -22,7 +22,7 @@ speed. Nothing reaches `main` without review and passing checks.
 
 1. **Open a branch** describing the change.
 2. **Make the change**, including:
-   - a [`CHANGELOG.md`](CHANGELOG.md) entry (mandatory — no skip path);
+   - a [`CHANGELOG.md`](CHANGELOG.md) entry (mandatory, no skip path);
    - for recipe changes, accurate `source_url` / `wp_guid` provenance and any
      fidelity notes;
    - updates to `_meta/source-map.csv` when recipes are added/moved.
@@ -45,13 +45,13 @@ CHANGELOG. See [`.claude/rules/gate-discipline.md`](.claude/rules/gate-disciplin
 When Claude Code (or any AI assistant) contributes, it operates under
 [`CLAUDE.md`](CLAUDE.md) and `.claude/rules/`. Key obligations:
 
-- **Evidence-grounded completion** — no "done" claim without enumerated,
+- **Evidence-grounded completion**: no "done" claim without enumerated,
   re-read, quoted, contradiction-checked evidence.
-- **Import fidelity** — recipe content is transcribed from source by
+- **Import fidelity**: recipe content is transcribed from source by
   deterministic tooling and quote-verified, never paraphrased from memory.
-- **Hallucination tracking** — catches and escapes are recorded in
+- **Hallucination tracking**: catches and escapes are recorded in
   [`.working/hallucination-metrics.md`](.working/hallucination-metrics.md).
-- **Clarify before acting** — material ambiguity is surfaced, not guessed.
+- **Clarify before acting**: material ambiguity is surfaced, not guessed.
 
 ## Third-party content & takedown
 
@@ -65,7 +65,7 @@ project's stance and process are stated in [`NOTICE.md`](NOTICE.md):
   field (`status`, `source`, `note`).
 - Rights holders can report a concern via the **"Copyright / attribution
   concern"** GitHub issue template or by emailing **<jeff@posluns.com>**. We act
-  in good faith — correcting attribution or removing material — and record the
+  in good faith, correcting attribution or removing material, and record the
   outcome in `CHANGELOG.md`.
 
 When importing, if you have any reason to think an item came from elsewhere,
@@ -78,7 +78,7 @@ The repository is **private** until **all** of the following hold:
 
 1. blimacake.com has ceased operation (or the owner explicitly authorises early
    publication).
-2. `LICENSE` contains the full, verbatim CC BY 4.0 legal code — **satisfied**
+2. `LICENSE` contains the full, verbatim CC BY 4.0 legal code: **satisfied**
    (installed at Phase 0; attribution to Blima Posluns set).
 3. A full validation sweep passes with no outstanding fidelity discrepancies.
 

@@ -7,7 +7,7 @@ The archive is portable Markdown + frontmatter, designed to stand alone once the
 site retires. This tool packages it into a single, e-reader-friendly EPUB3 that
 can live at the repo root for people to sideload onto their Kindle/Kobo/Apple
 Books. It is deterministic and re-runnable (like the other tools in `tools/`).
-No external binaries (no pandoc) — an EPUB is a structured ZIP, built here with
+No external binaries (no pandoc); an EPUB is a structured ZIP, built here with
 the standard library plus PyYAML and Pillow (photos + cover only).
 
 Structure & navigation
@@ -17,8 +17,8 @@ Structure & navigation
   are otherwise orphaned under "Desserts", get their own section
   **"Frostings, Fillings & Toppings"** placed right after Desserts and sub-grouped
   by component type. Savory forks stay in **Sauces & Rubs** (their real home).
-* Every entry has a three-level locator `S.b.i` — Section number, sub-bucket
-  letter, item number — baked into the visible text (list auto-numbering is off),
+* Every entry has a three-level locator `S.b.i` (Section number, sub-bucket
+  letter, item number) baked into the visible text (list auto-numbering is off),
   e.g. `4.c.3`. In recipe categories the bucket letter is the first letter of the
   (alphabetically sorted) title; in the components section it groups by type.
 * Forks are kept **inline** in their parent recipe AND listed on their own in the
@@ -63,7 +63,7 @@ SIGNATURE_PHOTO = REPO / "assets" / "branding" / "biscotti_8074926357_o.jpg"
 
 # Sweet component forks (filed under "Desserts") get their own section.
 SWEET_SECTION = "Frostings, Fillings & Toppings"
-# Component-type buckets for that section — first regex match wins (priority order).
+# Component-type buckets for that section; first regex match wins (priority order).
 COMPONENT_TYPES = [
     ("Ganache", r"ganache"),
     ("Whipped Creams", r"whipped cream|chantilly"),
@@ -387,7 +387,7 @@ CSS = """body { font-family: Georgia, "DejaVu Serif", serif; line-height: 1.5;
 h1, h2, h3, h4 { font-family: "Helvetica Neue", "DejaVu Sans", sans-serif;
        line-height: 1.2; color: #3c2a21; }
 /* Each recipe/section is its own spine document, so it already begins on a
-   fresh page. Do NOT add page-break-before here — combined with the file
+   fresh page. Do NOT add page-break-before here; combined with the file
    boundary it produces an empty page before every chapter on most readers. */
 h1.recipe { border-bottom: 2px solid #963c2d;
        padding-bottom: .2em; margin: 0 0 .3em; font-size: 1.55em; }
@@ -433,7 +433,7 @@ def build_opf(manifest_items, spine_items, modified, uid_id="bookid"):
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="{uid_id}">
   <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
     <dc:identifier id="{uid_id}">{BOOK_ID}</dc:identifier>
-    <dc:title>{html.escape(BOOK_TITLE)} — {html.escape(BOOK_SUBTITLE)}</dc:title>
+    <dc:title>{html.escape(BOOK_TITLE)}: {html.escape(BOOK_SUBTITLE)}</dc:title>
     <dc:creator>{html.escape(BOOK_AUTHOR)}</dc:creator>
     <dc:language>{BOOK_LANG}</dc:language>
     <dc:rights>{html.escape(BOOK_RIGHTS)}</dc:rights>
@@ -575,7 +575,7 @@ def main():
             buckets = []
             for letter in keys:
                 items = sorted(by_letter[letter], key=lambda r: r["title"].lower())
-                heading = letter.upper() if letter != "#" else "0–9"
+                heading = letter.upper() if letter != "#" else "0-9"
                 buckets.append({"letter": letter, "heading": heading, "recs": items})
         # assign locators
         for b in buckets:
@@ -663,7 +663,7 @@ def main():
     files["OEBPS/cover.xhtml"] = xhtml(
         "Cover",
         '<figure style="margin:0;padding:0;text-align:center;">'
-        '<img src="images/cover.jpg" alt="Blima Cake — The Recipe Archive"/></figure>')
+        '<img src="images/cover.jpg" alt="Blima Cake: The Recipe Archive"/></figure>')
     files["OEBPS/titlepage.xhtml"] = xhtml(
         "Title",
         f'<div class="titlepage"><h1>{html.escape(BOOK_TITLE)}</h1>'
@@ -680,7 +680,7 @@ def main():
         "<span class=\"loc\">4.c.3</span> (section 4, group c, item 3) shown in the "
         "Contents and on the recipe. Measurements are given in both imperial and "
         "metric.</p>"
-        "<p>Reusable components — frostings, glazes, fillings, streusels, sauces — are "
+        "<p>Reusable components (frostings, glazes, fillings, streusels, sauces) are "
         "printed <em>inline</em> in the recipes that use them and are <em>also</em> "
         "listed on their own (savory ones under Sauces &amp; Rubs; sweet ones under "
         "Frostings, Fillings &amp; Toppings), cross-referenced by locator both ways.</p>"
