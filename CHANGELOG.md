@@ -523,6 +523,14 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **EPUB: removed blank pages before every chapter.** Each recipe/section is its own
+  spine document (so it already starts on a fresh page), but the stylesheet also set
+  `page-break-before: always` on the recipe/section headings — the doubled break landed
+  at the top of an already-fresh page and produced an empty page before each of the ~487
+  recipes on most readers. Dropped the redundant `page-break-before`; chapters still start
+  on their own page via the file boundary. (Section-divider pages are intentional and
+  remain.)
+
 - **Finalized `almond-cookies-2` as an incomplete, preserved recipe (curation
   phase).** The owner confirmed the original is not available, so the recipe is kept
   "as a record of something Blima once made" with its dough/shaping method and bake
