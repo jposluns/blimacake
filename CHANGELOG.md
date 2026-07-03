@@ -344,6 +344,21 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **EPUB table of contents, sectioning, and cross-references reworked.** Replaced the
+  nested auto-numbered lists (which double-numbered sections and items) with explicit
+  three-level locators baked into the text — `S.b.i`, e.g. `4.c.3` (section · bucket
+  letter · item) — and turned off list auto-numbering. Big categories are sub-bucketed
+  alphabetically by title first letter (deterministic; a prototype confirmed thematic
+  ingredient grouping neither caps section size nor avoids large "other" buckets, so it
+  was not used). Component forks are now **included** in the book: savory forks appear in
+  *Sauces & Rubs*, and the 76 sweet forks (frostings/glazes/fillings/streusels/…) — which
+  are otherwise orphaned under Desserts — get their own **"Frostings, Fillings & Toppings"**
+  section, sub-grouped by component type, placed right after Desserts. Each fork stays
+  printed inline in its parent recipe **and** is listed on its own, cross-referenced by
+  locator both ways (parent → component, component → parent) in the Contents and on the
+  pages. Locators also show on each recipe heading. Book now covers all 487 recipes across
+  17 sections; the `--include-forks` flag is removed (forks are always included).
+
 - **EPUB cover wording.** Removed the "her signature biscotti" caption and changed
   the tagline from "Recipes by Blima Posluns" to "Tried & tasted by Blima, friends
   and family." (on both the cover image and the title page); rebuilt the book.

@@ -51,10 +51,13 @@ recipe with a thumbnail. The index files are generated from recipe frontmatter b
 
 A ready-to-sideload e-book of the collection lives at the repo root:
 **[`Blima-Cake-Recipes.epub`](Blima-Cake-Recipes.epub)** — load it onto a
-Kindle, Kobo, or Apple Books. It gathers the recipes by category with a
-navigable table of contents and photos, and it opens on Blima's signature
-biscotti. Component sub-recipes (frostings, glazes, fillings) appear inline in
-the recipes that use them rather than as separate chapters.
+Kindle, Kobo, or Apple Books. It gathers the recipes into numbered sections with
+a navigable table of contents and photos, and it opens on Blima's signature
+biscotti. Every entry has a three-level locator like `4.c.3` (section · letter ·
+item). Reusable components (frostings, glazes, fillings, streusels, sauces) are
+printed **inline** in the recipes that use them and are **also** listed on their
+own — savory ones under *Sauces & Rubs*, sweet ones in a *Frostings, Fillings &
+Toppings* section — cross-referenced by locator both ways.
 
 The book is generated deterministically from the Markdown by
 [`tools/build_epub.py`](tools/build_epub.py) (standard library + Pillow, no
@@ -63,7 +66,6 @@ pandoc) — re-run it after content changes:
 ```sh
 python3 tools/build_epub.py                # -> Blima-Cake-Recipes.epub
 python3 tools/build_epub.py --no-images    # tiny text-only build
-python3 tools/build_epub.py --include-forks # include component sub-recipes too
 ```
 
 ## How recipes get here (provenance, not transcription)
