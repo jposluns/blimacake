@@ -349,6 +349,14 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **EPUB title/about-page typography fixes.** Disabled automatic hyphenation
+  (`hyphens: none`) and wrapped the domain in a no-break span so it can no longer
+  wrap as "bli-macake.com"; matched the licence-block font size to the body text on
+  the title page (it was noticeably smaller); set an explicit centered alignment on
+  the title (some readers were left-justifying it); and reduced the title page's
+  overall footprint (smaller heading, tighter margins) so the story and licence sit
+  together rather than spilling the licence onto its own screen.
+
 - **EPUB title-page rights note expanded.** Replaced the terse rights line with a
   fuller, warmer passage: how Blima gathered recipes from many places (cookbooks,
   magazines, friends, family, the web) and tried, adjusted, and made each her own to
