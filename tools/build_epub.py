@@ -474,10 +474,13 @@ def build_nav(sections):
         parts.append("  </li>")
     parts.append("</ol>")
     parts.append("</nav>")
+    # Landmarks intentionally omit a "bodymatter"/start entry: readers treat that
+    # as the open location, which made the book open past the cover and TOC. With
+    # no start hint, readers open at the first spine item, which is the cover.
     landmarks = (
         '<nav epub:type="landmarks" hidden=""><ol>'
-        '<li><a epub:type="titlepage" href="titlepage.xhtml">Title</a></li>'
-        f'<li><a epub:type="bodymatter" href="{sections[0]["file"]}">Start</a></li>'
+        '<li><a epub:type="cover" href="cover.xhtml">Cover</a></li>'
+        '<li><a epub:type="toc" href="nav.xhtml">Table of Contents</a></li>'
         "</ol></nav>")
     return xhtml("Contents", "\n".join(parts) + "\n" + landmarks)
 
