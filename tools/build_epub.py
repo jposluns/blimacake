@@ -383,7 +383,9 @@ def xhtml(title: str, body: str, css="style.css") -> str:
 
 
 CSS = """body { font-family: Georgia, "DejaVu Serif", serif; line-height: 1.5;
-       margin: 0 5%; color: #1a1a1a; }
+       margin: 0 5%; color: #1a1a1a;
+       hyphens: none; -webkit-hyphens: none; -epub-hyphens: none; }
+.nowrap { white-space: nowrap; }
 h1, h2, h3, h4 { font-family: "Helvetica Neue", "DejaVu Sans", sans-serif;
        line-height: 1.2; color: #3c2a21; }
 /* Each recipe/section is its own spine document, so it already begins on a
@@ -407,13 +409,13 @@ blockquote { border-left: 3px solid #c9b79c; margin: 1em 0; padding: .2em 1em;
        color: #444; background: #faf6ee; }
 hr { border: none; border-top: 1px solid #ccc; margin: 1.5em 0; }
 a { color: #963c2d; text-decoration: none; }
-.titlepage { text-align: center; margin-top: 6%; }
-.titlepage h1 { font-size: 3em; border: none; }
-.titlepage .sub { font-size: 1.4em; color: #963c2d; }
-.titlepage .history { text-align: left; margin: 2.5em auto 0; max-width: 32em; }
+.titlepage { text-align: center; margin-top: 4%; }
+.titlepage h1 { font-size: 2.4em; border: none; text-align: center; margin: 0 0 .1em; }
+.titlepage .sub { font-size: 1.35em; color: #963c2d; text-align: center; }
+.titlepage .history { text-align: left; margin: 2em auto 0; max-width: 32em; }
 .titlepage .history h2 { text-align: center; font-size: 1.2em; }
-.titlepage .license { text-align: left; margin: 3em auto 0; max-width: 32em;
-       font-size: .82em; color: #555; border-top: 1px solid #ccc; padding-top: 1em; }
+.titlepage .license { text-align: left; margin: 2em auto 0; max-width: 32em;
+       color: #555; border-top: 1px solid #ccc; padding-top: 1em; }
 .about { margin-top: 6%; }
 nav#toc ol { list-style: none; padding-left: 1.1em; margin: .2em 0; }
 nav#toc > ol { padding-left: 0; }
@@ -685,7 +687,7 @@ def main():
         "stuck, and it became the name of the blog and of this collection.</p>"
         "</div>"
         '<div class="license">'
-        f"<p>Archived from {SOURCE_SITE}.</p>"
+        f'<p>Archived from <span class="nowrap">{SOURCE_SITE}</span>.</p>'
         "<p>Over the years Blima gathered recipes from many places: cookbooks, "
         "magazines, friends, family, and the wider web. She rarely left one exactly "
         "as she found it. She tried each, adjusted it, and made it her own, tuning "
@@ -707,7 +709,8 @@ def main():
     files["OEBPS/about.xhtml"] = xhtml(
         "About this archive",
         '<div class="about"><h1>About this collection</h1>'
-        f"<p>This is a portable archive of the recipes from <em>{SOURCE_SITE}</em>. "
+        f'<p>This is a portable archive of the recipes from '
+        f'<em class="nowrap">{SOURCE_SITE}</em>. '
         "Recipes are grouped by section; each entry has a locator such as "
         "<span class=\"loc\">4.c.3</span> (section 4, group c, item 3) shown in the "
         "Contents and on the recipe. Measurements are given in both imperial and "
