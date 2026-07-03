@@ -13,6 +13,18 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Distributable EPUB e-book + generator (`tools/build_epub.py`).** A
+  ready-to-sideload `Blima-Cake-Recipes.epub` now lives at the repo root for
+  Kindle/Kobo/Apple Books. It gathers the recipes by category (taxonomy order,
+  alphabetised within each), with a navigable EPUB3 table of contents, downscaled
+  photos, and a cover featuring Blima's signature biscotti. Component "fork"
+  sub-recipes are excluded by default (they appear inline in their parents);
+  `--include-forks` / `--no-images` toggle that. The builder is deterministic and
+  uses only the standard library plus Pillow (no pandoc); the reader-facing text
+  is each recipe's body (curation-internal frontmatter `notes` are not printed).
+  Output validated: EPUB3 with `mimetype` stored first, well-formed XHTML
+  throughout, and all manifest hrefs present.
+
 - **`tools/check_step_values.py` — cook-from value guard for the readability pass.**
   Compares the multiset of value tokens (numbers, fractions, inline metric
   conversions, °F/°C) in each recipe's `steps:` between a git base ref (default

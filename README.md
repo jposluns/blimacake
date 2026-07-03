@@ -47,6 +47,25 @@ guide, or jump straight into a category — each has its own README listing ever
 recipe with a thumbnail. The index files are generated from recipe frontmatter by
 [`tools/gen_readmes.py`](tools/gen_readmes.py); re-run it after adding recipes.
 
+## Read it as a book (EPUB)
+
+A ready-to-sideload e-book of the collection lives at the repo root:
+**[`Blima-Cake-Recipes.epub`](Blima-Cake-Recipes.epub)** — load it onto a
+Kindle, Kobo, or Apple Books. It gathers the recipes by category with a
+navigable table of contents and photos, and it opens on Blima's signature
+biscotti. Component sub-recipes (frostings, glazes, fillings) appear inline in
+the recipes that use them rather than as separate chapters.
+
+The book is generated deterministically from the Markdown by
+[`tools/build_epub.py`](tools/build_epub.py) (standard library + Pillow, no
+pandoc) — re-run it after content changes:
+
+```sh
+python3 tools/build_epub.py                # -> Blima-Cake-Recipes.epub
+python3 tools/build_epub.py --no-images    # tiny text-only build
+python3 tools/build_epub.py --include-forks # include component sub-recipes too
+```
+
 ## How recipes get here (provenance, not transcription)
 
 Recipes are **not** retyped by hand or by an AI. They are imported from a native
