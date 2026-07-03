@@ -349,6 +349,15 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **EPUB title-page rights note expanded.** Replaced the terse rights line with a
+  fuller, warmer passage: how Blima gathered recipes from many places (cookbooks,
+  magazines, friends, family, the web) and tried, adjusted, and made each her own to
+  the taste of her, her friends, and her family; the plain-language CC BY 4.0
+  explanation; and a clearer takedown note stating that some items may still belong
+  entirely to another author, that the AI which compiled the e-book could not always
+  identify a recipe's origin, and that anyone recognizing their copyrighted content
+  can write to `jeff@posluns.ca` to have it removed from the next version.
+
 - **EPUB renamed to `BlimaCake.epub` and its title page reworked.** Renamed the book
   file from `Blima-Cake-Recipes.epub` to `BlimaCake.epub` (updated the `--out` default
   and README references). The title page now tells the origin story ("Why BlimaCake?":
