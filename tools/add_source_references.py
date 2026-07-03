@@ -196,8 +196,9 @@ REFERENCES = [
      "locate a confirmable published original — the step phrasing resembles a Bon Appétit / "
      "Epicurious recipe, but that could not be verified. Rather than invent the missing "
      "oven temperature, baking time, and yield — values a cook would rely on — the recipe "
-     "is preserved as a record of something Blima once made, with the gap left open for the "
-     "owner, who may hold the original.*"),
+     "is preserved as a record of something Blima once made, with those details recorded as "
+     "unknown. The owner has confirmed (2026-07-03) that the original is not available, so "
+     "this is the recipe’s final archived state, not a pending gap.*"),
     ("recipes/cookies-bars/chocolate-chunk-cookies-everyones-favorite/index.md",
      "*Curation note (AI-assisted reconstruction): this recipe is archived from "
      "blimacake.com and kept as its own version. The source method was truncated — it "

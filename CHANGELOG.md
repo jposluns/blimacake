@@ -492,6 +492,14 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **Finalized `almond-cookies-2` as an incomplete, preserved recipe (curation
+  phase).** The owner confirmed the original is not available, so the recipe is kept
+  "as a record of something Blima once made" with its dough/shaping method and bake
+  temperature/time/yield recorded as **unknown** — no values invented. Added a visible
+  heads-up at the top of the recipe, and reworded the frontmatter `notes` and the
+  in-page Source reference from "gap left open for the owner" to this final state.
+  The `review-todo.md` entry is now closed.
+
 - **Resolved the remaining flagged source defects — second derivation pass
   (curation phase).** Owner-directed re-attempt to derive each still-open defect from
   similar recipes found online, filling gaps with on-page disclosure or preserving the
