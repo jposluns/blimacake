@@ -344,6 +344,10 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **EPUB cover wording.** Removed the "her signature biscotti" caption and changed
+  the tagline from "Recipes by Blima Posluns" to "Tried & tasted by Blima, friends
+  and family." (on both the cover image and the title page); rebuilt the book.
+
 - **Session handoff updated (`.working/resume.md`).** Recorded that the
   instruction-readability pass is complete across all 16 recipe categories, and
   logged the additional verbatim source defects it surfaced in `review-todo.md`.
