@@ -41,9 +41,27 @@ DEGREE = re.compile(r"°[FfCc]")
 
 
 def steps_block(text):
-    """Return the raw text of the YAML `steps:` list (frontmatter), or ''."""
-    m = re.search(r"\nsteps:\n(.*?)\n(?=[A-Za-z_][A-Za-z0-9_]*:\n|---\n)", text, re.DOTALL)
-    return m.group(1) if m else ""
+    """Return the raw text of the YAML `steps:` list items (frontmatter), or ''.
+
+    Parses line-by-line: capture the `  - ...` list entries (and their indented
+    continuations) directly under `steps:`, stopping at the next top-level key. A
+    regex that keyed off the next block-style key over-captured when `images:` /
+    `notes:` / `license:` were inline (value on the same line), sweeping their text
+    — and any numbers in `notes:` — into the comparison. This scopes strictly to the
+    step list so edits to `notes:` never register as cook-from drift.
+    """
+    out = []
+    in_steps = False
+    for line in text.splitlines():
+        if line == "steps:":
+            in_steps = True
+            continue
+        if in_steps:
+            if line.startswith("  - ") or line.startswith("    "):
+                out.append(line)
+            elif re.match(r"[A-Za-z_]", line):  # next top-level key ends the block
+                break
+    return "\n".join(out)
 
 
 def value_tokens(steps_text):

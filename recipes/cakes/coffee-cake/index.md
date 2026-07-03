@@ -16,7 +16,7 @@ ingredients:
   - "3/4 cup (180 ml) dark brown sugar"
   - "1 Tablespoon (15 ml) cinnamon"
   - "1 Tablespoon (15 ml) cocoa"
-  - "3 Tablespoons (45 ml) raisons processed fine"
+  - "3 Tablespoons (45 ml) raisins processed fine"
   - "1 cup (240 ml) toasted walnuts, processed to a fine flour"
   - "3 cups (720 ml) all-purpose flour"
   - "1 1/2 teaspoons (7.5 ml) baking powder"
@@ -30,7 +30,7 @@ ingredients:
 steps:
   - "Preheat the oven to 350 degrees F (175°C)."
   - "Butter a 10-inch (25 cm) Bundt pan and set it aside."
-  - "To make the filling, combine the brown sugar, cinnamon, and cocoa in a small bowl and mix thoroughly. Stir in the ground nuts and raisons, then set aside."
+  - "To make the filling, combine the brown sugar, cinnamon, and cocoa in a small bowl and mix thoroughly. Stir in the ground nuts and raisins, then set aside."
   - "To make the batter, sift the flour, baking soda, baking powder, and salt into a large bowl."
   - "Cream the butter in the bowl of an electric stand mixer fitted with a paddle attachment."
   - "Add the vanilla and sugar, and beat on medium speed for a minute or two."
@@ -46,7 +46,7 @@ images:
     alt: "IMG_4374"
     caption: ""
     source_url: "https://www.flickr.com/photos/8542000@N02/15216733304"
-notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (filling; cake). CURATION (ADR 0002): '1 1/2 baking soda' was missing its unit in the source; filled to '1 1/2 teaspoons' from the adjacent '1 1/2 teaspoons baking powder' line (the standard leavening pair). 'raisons' (sic) preserved. Source image fetched from Blima's Flickr."
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (filling; cake). CURATION (ADR 0002): '1 1/2 baking soda' was missing its unit in the source; filled to '1 1/2 teaspoons' from the adjacent '1 1/2 teaspoons baking powder' line (the standard leavening pair). Corrected the source typo 'raisins' to 'raisins' (ingredient list and method); no quantity changed. Source image fetched from Blima's Flickr."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -69,7 +69,7 @@ verification:
 - 3/4 cup (180 ml) dark brown sugar
 - 1 Tablespoon (15 ml) cinnamon
 - 1 Tablespoon (15 ml) cocoa
-- 3 Tablespoons (45 ml) raisons processed fine
+- 3 Tablespoons (45 ml) raisins processed fine
 - 1 cup (240 ml) toasted walnuts, processed to a fine flour
 
 ### cake
@@ -88,7 +88,7 @@ verification:
 
 1. Preheat the oven to 350 degrees F (175°C).
 2. Butter a 10-inch (25 cm) Bundt pan and set it aside.
-3. To make the filling, combine the brown sugar, cinnamon, and cocoa in a small bowl and mix thoroughly. Stir in the ground nuts and raisons, then set aside.
+3. To make the filling, combine the brown sugar, cinnamon, and cocoa in a small bowl and mix thoroughly. Stir in the ground nuts and raisins, then set aside.
 4. To make the batter, sift the flour, baking soda, baking powder, and salt into a large bowl.
 5. Cream the butter in the bowl of an electric stand mixer fitted with a paddle attachment.
 6. Add the vanilla and sugar, and beat on medium speed for a minute or two.

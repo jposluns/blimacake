@@ -492,6 +492,39 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **Resolved the remaining flagged source defects — second derivation pass
+  (curation phase).** Owner-directed re-attempt to derive each still-open defect from
+  similar recipes found online, filling gaps with on-page disclosure or preserving the
+  item honestly where nothing is findable. Reconstructed from confirmed originals (with
+  an in-page Source reference): `toasted-israeli-couscous-with-roasted-vegetables`
+  (truncated method — added the couscous-cooking and assembly steps from Bobby Flay's
+  original, no stock volume or cook time invented) and `raspberry-oat-squares` (closed the
+  unbalanced food-processor parenthesis per the ATK/Cook's Illustrated original). Derived
+  from recipe-internal / cross-recipe evidence: `peanut-butter-chocolate-cookies`
+  (rewrote the Joy-of-Cooking interleaved cues to name their ingredients from the recipe's
+  own grouped list), `sour-cherry-crisp-topping` (completed "all the crumble topping
+  ingredients" to match its parent), `brownie-bottom-cherry-cheesecake-filling` (dropped
+  the "remaining" that is orphaned only in the extracted fork), `coffee-cake-walnut-filling`
+  and parent `coffee-cake` (typo "raisons"→"raisins"), `fresh-fruit-tart-with-mango-mousse-and-coconut-crust`
+  (aligned the method to the declared cream cheese) and `vegetable-soup…` (method herb
+  "thyme"→listed "oregano"; cleaned a garbled broth line). Corrected measurement/conversion
+  defects (temperatures/quantities unchanged): `sweet-and-tangy-bbq-sauce` bare "350"→"350°F
+  (175°C)"; `passover-linzer-torte` wrong "(180 ml)"→"(420 ml)"; `passover-raspberry-cookies`
+  truncated step completed + "325-degrees F"→"325°F (165°C)"; `hawaiian-tart` and the tart
+  above "275 F"→"275°F (135°C)" and pan "(10 cm)"→"(25 x 10 cm)"; `lemon-pudding-cake` nested
+  conversion normalized. `almond-cookies-2` — a second web search again found no confirmable
+  original, so its truncated method is preserved "as a record of something Blima once made"
+  with a disclosing Source reference (no bake temp/time/yield invented). All items in
+  `.working/review-todo.md` are now resolved or preserved; logged in
+  `.working/hallucination-metrics.md`.
+
+- **Hardened `tools/check_step_values.py`.** Its step-block parser over-captured the
+  `notes:` field when `images:`/`notes:`/`license:` were inline (value on the same line),
+  so edits to `notes` registered as false cook-from "drift"; it now parses the `steps:`
+  list line-by-line and scopes strictly to the step entries. No behavior change for the
+  readability pass; the guard is simply correct when `notes` is edited too. Three new
+  `## Source reference` disclosures added to `tools/add_source_references.py`.
+
 - **Reconciled the `brownie-bottom-cherry-cheesecake-squares` drizzle to butter
   (curation phase).** The drizzle fat was inconsistent (ingredient list "butter" vs the
   method/Ghirardelli original "shortening"); a prior pass had aligned it to shortening.

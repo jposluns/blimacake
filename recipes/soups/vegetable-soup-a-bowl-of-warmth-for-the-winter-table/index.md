@@ -19,13 +19,13 @@ ingredients:
   - "1/2 cup (120 ml) diced red bell pepper"
   - "1/2 teaspoons (2.5 ml) dried oregano"
   - "1/2 cup (120 ml) pearl barley"
-  - "1 quart (950 ml)=4cups (960 ml) vegetable or chicken broth"
+  - "1 quart (950 ml) vegetable or chicken broth"
   - "1 1/2 cups (360 ml) prepared marinara sauce"
   - "2 cups (480 ml) quartered mushrooms"
   - "2 cups (480 ml) diced zucchini"
   - "Salt and pepper"
 steps:
-  - "Heat a medium, heavy-bottom pot over medium heat until hot. Add the oil, then add the carrots, onions, bell pepper, thyme, and barley. Cook, stirring occasionally, until the vegetables are golden-brown, about 15 minutes, taking care that the barley does not burn."
+  - "Heat a medium, heavy-bottom pot over medium heat until hot. Add the oil, then add the carrots, onions, bell pepper, oregano, and barley. Cook, stirring occasionally, until the vegetables are golden-brown, about 15 minutes, taking care that the barley does not burn."
   - "Stir in the vegetable broth and marinara. Cover and bring to a boil over high heat, then reduce the heat to a gentle simmer."
   - "Cook until the barley is al dente, 10 minutes. Stir in the mushrooms and zucchini, and season to taste with salt and pepper (the amount of seasoning needed will vary depending on the vegetable broth and marinara used)."
   - "Cover and continue to simmer until the mushrooms and zucchini are just tender, 10 minutes."
@@ -35,7 +35,7 @@ images:
     alt: "vegetable soup"
     caption: ""
     source_url: "https://www.flickr.com/photos/8542000@N02/8168038766"
-notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr."
+notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr. CURATION (ADR 0002): (1) herb mismatch — step 1 named 'thyme', which is not in the ingredient list; the list declares '1/2 teaspoon dried oregano', so the method was aligned to the declared herb ('oregano'). An AI web search did not find a definitive published original, so the declared ingredient was treated as canonical (parallels the resolved salads/grilled-italian-vegetables thyme→listed-herb case). (2) cleaned the garbled broth line '1 quart (950 ml)=4cups (960 ml)' to '1 quart (950 ml)' (1 quart = 4 cups; the amount is unchanged). No cook-from quantity changed."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -59,7 +59,7 @@ verification:
 - 1/2 cup (120 ml) diced red bell pepper
 - 1/2 teaspoons (2.5 ml) dried oregano
 - 1/2 cup (120 ml) pearl barley
-- 1 quart (950 ml)=4cups (960 ml) vegetable or chicken broth
+- 1 quart (950 ml) vegetable or chicken broth
 - 1 1/2 cups (360 ml) prepared marinara sauce
 - 2 cups (480 ml) quartered mushrooms
 - 2 cups (480 ml) diced zucchini
@@ -67,7 +67,7 @@ verification:
 
 ## Method
 
-1. Heat a medium, heavy-bottom pot over medium heat until hot. Add the oil, then add the carrots, onions, bell pepper, thyme, and barley. Cook, stirring occasionally, until the vegetables are golden-brown, about 15 minutes, taking care that the barley does not burn.
+1. Heat a medium, heavy-bottom pot over medium heat until hot. Add the oil, then add the carrots, onions, bell pepper, oregano, and barley. Cook, stirring occasionally, until the vegetables are golden-brown, about 15 minutes, taking care that the barley does not burn.
 2. Stir in the vegetable broth and marinara. Cover and bring to a boil over high heat, then reduce the heat to a gentle simmer.
 3. Cook until the barley is al dente, 10 minutes. Stir in the mushrooms and zucchini, and season to taste with salt and pepper (the amount of seasoning needed will vary depending on the vegetable broth and marinara used).
 4. Cover and continue to simmer until the mushrooms and zucchini are just tender, 10 minutes.

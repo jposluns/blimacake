@@ -24,12 +24,12 @@ ingredients:
 steps:
   - "Position the knife blade in the food processor bowl and add the cake meal and potato starch. Cover and pulse 3 or 4 times, or until blended."
   - "Add the margarine to the cake meal mixture and pulse 7 or 8 times, or until blended. Add the almonds, sugar, cinnamon, and egg yolks and process until smooth."
-  - "Remove two-thirds of the dough (1 3/4 cups (180 ml)) and spread it on the bottom and 1 inch (3 cm) up the sides of an ungreased 9-inch (23 cm) springform pan, then top with the jam."
+  - "Remove two-thirds of the dough (1 3/4 cups (420 ml)) and spread it on the bottom and 1 inch (3 cm) up the sides of an ungreased 9-inch (23 cm) springform pan, then top with the jam."
   - "Divide the remaining dough into six equal portions. Shape each portion with your fingers into a ropelike cylinder and arrange on top of the jam in a lattice pattern, pressing each end into the dough at the edge of the pan."
   - "Lightly beat the egg whites (at room temperature) and brush evenly over the dough."
   - "Bake at 325 degrees F (165°C) for 45 minutes. Let cool slightly before removing the sides of the springform pan"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. "
+notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): the inline metric conversion for the dough split was wrong — '1 3/4 cups (180 ml)' (1 3/4 cups ≈ 420 ml at the archive's 240 ml/cup); corrected to '1 3/4 cups (420 ml)'. The '1 3/4 cups' source value is unchanged (and matches published Passover linzer torte recipes carrying the same 'two-thirds of the dough (1 3/4 cups)' split)."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -60,7 +60,7 @@ Pareve margarine is made from water, oil and flavorings (not dairy products).
 
 1. Position the knife blade in the food processor bowl and add the cake meal and potato starch. Cover and pulse 3 or 4 times, or until blended.
 2. Add the margarine to the cake meal mixture and pulse 7 or 8 times, or until blended. Add the almonds, sugar, cinnamon, and egg yolks and process until smooth.
-3. Remove two-thirds of the dough (1 3/4 cups (180 ml)) and spread it on the bottom and 1 inch (3 cm) up the sides of an ungreased 9-inch (23 cm) springform pan, then top with the jam.
+3. Remove two-thirds of the dough (1 3/4 cups (420 ml)) and spread it on the bottom and 1 inch (3 cm) up the sides of an ungreased 9-inch (23 cm) springform pan, then top with the jam.
 4. Divide the remaining dough into six equal portions. Shape each portion with your fingers into a ropelike cylinder and arrange on top of the jam in a lattice pattern, pressing each end into the dough at the edge of the pan.
 5. Lightly beat the egg whites (at room temperature) and brush evenly over the dough.
 6. Bake at 325 degrees F (165°C) for 45 minutes. Let cool slightly before removing the sides of the springform pan

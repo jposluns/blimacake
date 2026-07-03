@@ -30,12 +30,12 @@ ingredients:
   - "2 tablespoons (30 ml) lemon juice"
 steps:
   - "To make the lemon curd, combine the sugar and cornstarch in a saucepan off the heat. Add the eggs and whisk until smooth, then add the water, lemon juice, and butter. Bring to a boil over medium-low heat, whisking constantly and scraping the bottom and corners of the saucepan. Pour the curd into a 2-litre (8-cup) soufflé dish and set aside."
-  - "To make the batter, position the rack in the middle and preheat the oven to 190°C (375°F (190°C))."
+  - "To make the batter, position the rack in the middle and preheat the oven to 375°F (190°C)."
   - "In a bowl, combine the flour, baking powder, and salt; set aside. In another bowl, beat the egg whites with an electric mixer until soft peaks form. Gradually add half the sugar, beating until very stiff peaks form."
   - "In a third bowl, beat the remaining sugar with the butter, oil, lemon juice, lemon zest, and egg yolks with an electric mixer until smooth. On low speed, mix in the dry ingredients. Stir 1/4 of the egg whites into the batter, then use a spatula to gently fold in the remaining egg whites."
   - "Spoon the batter onto the warm lemon curd. Bake until the cake is golden-brown and a toothpick inserted in the centre comes out clean. Serve at room temperature."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Lemon Curd; Batter). No image in source."
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's two groupings (Lemon Curd; Batter). No image in source. CURATION (ADR 0002): the oven-temperature conversion was garbled ('190°C (375°F (190°C))', a nested/duplicated conversion); normalized to the archive's imperial-primary form '375°F (190°C)'. The temperature is unchanged (375°F = 190°C)."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -77,7 +77,7 @@ verification:
 ## Directions
 
 1. To make the lemon curd, combine the sugar and cornstarch in a saucepan off the heat. Add the eggs and whisk until smooth, then add the water, lemon juice, and butter. Bring to a boil over medium-low heat, whisking constantly and scraping the bottom and corners of the saucepan. Pour the curd into a 2-litre (8-cup) soufflé dish and set aside.
-2. To make the batter, position the rack in the middle and preheat the oven to 190°C (375°F (190°C)).
+2. To make the batter, position the rack in the middle and preheat the oven to 375°F (190°C).
 3. In a bowl, combine the flour, baking powder, and salt; set aside. In another bowl, beat the egg whites with an electric mixer until soft peaks form. Gradually add half the sugar, beating until very stiff peaks form.
 4. In a third bowl, beat the remaining sugar with the butter, oil, lemon juice, lemon zest, and egg yolks with an electric mixer until smooth. On low speed, mix in the dry ingredients. Stir 1/4 of the egg whites into the batter, then use a spatula to gently fold in the remaining egg whites.
 5. Spoon the batter onto the warm lemon curd. Bake until the cake is golden-brown and a toothpick inserted in the centre comes out clean. Serve at room temperature.
