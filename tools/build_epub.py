@@ -686,15 +686,22 @@ def main():
         "</div>"
         '<div class="license">'
         f"<p>Archived from {SOURCE_SITE}.</p>"
-        "<p>These recipes were posted by Blima on "
-        f"{SOURCE_SITE}. Many are her own; others were shared over the years and "
-        "their original source is not known. Blima's own work is released under a "
-        f"Creative Commons Attribution 4.0 licence ({BOOK_RIGHTS}): in plain terms, "
-        "you are free to copy, share, print, and adapt it, for any purpose including "
-        "commercially, as long as you credit Blima Posluns as the source.</p>"
-        "<p>If something here is yours and is still under copyright, please contact "
-        'Jeff at <a href="mailto:jeff@posluns.ca">jeff@posluns.ca</a> and he will '
-        "correct the attribution or remove it.</p>"
+        "<p>Over the years Blima gathered recipes from many places: cookbooks, "
+        "magazines, friends, family, and the wider web. She rarely left one exactly "
+        "as she found it. She tried each, adjusted it, and made it her own, tuning "
+        "the seasoning, the sweetness, and the method to what she, her friends, and "
+        "her family loved, and quietly setting aside what they did not. What you have "
+        "here is the happy result of that long kitchen conversation.</p>"
+        "<p>Blima's own work in this collection is released under a Creative Commons "
+        f"Attribution 4.0 licence ({BOOK_RIGHTS}). In plain terms, you are free to "
+        "copy, share, print, and adapt it, for any purpose including commercially, so "
+        "long as you credit Blima Posluns as the source.</p>"
+        "<p>Because the collection was assembled from years of posts, some items may "
+        "still belong entirely to another author, and the AI that compiled this "
+        "e-book could not always tell where a recipe first came from. If you recognize "
+        "something here as your own and its copyright does not allow it to be included, "
+        'please write to Jeff at <a href="mailto:jeff@posluns.ca">jeff@posluns.ca</a>, '
+        "and he will have it removed from the next version of this file.</p>"
         "</div>"
         "</div>")
     files["OEBPS/about.xhtml"] = xhtml(
