@@ -29,7 +29,7 @@ Structure & navigation
 
 Usage
 -----
-    python3 tools/build_epub.py                 # -> Blima-Cake-Recipes.epub
+    python3 tools/build_epub.py                 # -> BlimaCake.epub
     python3 tools/build_epub.py --no-images     # tiny text-only build
     python3 tools/build_epub.py --out /tmp/book.epub --date 2026-07-03
 """
@@ -407,9 +407,13 @@ blockquote { border-left: 3px solid #c9b79c; margin: 1em 0; padding: .2em 1em;
        color: #444; background: #faf6ee; }
 hr { border: none; border-top: 1px solid #ccc; margin: 1.5em 0; }
 a { color: #963c2d; text-decoration: none; }
-.titlepage { text-align: center; margin-top: 18%; }
+.titlepage { text-align: center; margin-top: 6%; }
 .titlepage h1 { font-size: 3em; border: none; }
 .titlepage .sub { font-size: 1.4em; color: #963c2d; }
+.titlepage .history { text-align: left; margin: 2.5em auto 0; max-width: 32em; }
+.titlepage .history h2 { text-align: center; font-size: 1.2em; }
+.titlepage .license { text-align: left; margin: 3em auto 0; max-width: 32em;
+       font-size: .82em; color: #555; border-top: 1px solid #ccc; padding-top: 1em; }
 .about { margin-top: 6%; }
 nav#toc ol { list-style: none; padding-left: 1.1em; margin: .2em 0; }
 nav#toc > ol { padding-left: 0; }
@@ -535,7 +539,7 @@ def build_xref(recipes):
 # --------------------------------------------------------------------------- #
 def main():
     ap = argparse.ArgumentParser(description="Build the Blima Cake recipe EPUB.")
-    ap.add_argument("--out", default=str(REPO / "Blima-Cake-Recipes.epub"))
+    ap.add_argument("--out", default=str(REPO / "BlimaCake.epub"))
     ap.add_argument("--no-images", action="store_true")
     ap.add_argument("--max-image-px", type=int, default=1200)
     ap.add_argument("--jpeg-quality", type=int, default=80)
@@ -673,8 +677,26 @@ def main():
         f'<p class="sub">{html.escape(BOOK_SUBTITLE)}</p>'
         "<p>Tried &amp; tasted by Blima, friends and family.</p>"
         f"<p>{n_recipes} recipes across {len(sections)} sections</p>"
-        f'<p style="margin-top:2em;color:#555;">Archived from {SOURCE_SITE}'
-        f" &#183; {BOOK_RIGHTS}</p></div>")
+        '<div class="history">'
+        '<h2>Why "BlimaCake"?</h2>'
+        "<p>When Jeff was in school, his friends would often come over and ask "
+        "whether there was any “Blima cake.” Over time the two words ran "
+        "together into one, and they would just ask, “BlimaCake?” The name "
+        "stuck, and it became the name of the blog and of this collection.</p>"
+        "</div>"
+        '<div class="license">'
+        f"<p>Archived from {SOURCE_SITE}.</p>"
+        "<p>These recipes were posted by Blima on "
+        f"{SOURCE_SITE}. Many are her own; others were shared over the years and "
+        "their original source is not known. Blima's own work is released under a "
+        f"Creative Commons Attribution 4.0 licence ({BOOK_RIGHTS}): in plain terms, "
+        "you are free to copy, share, print, and adapt it, for any purpose including "
+        "commercially, as long as you credit Blima Posluns as the source.</p>"
+        "<p>If something here is yours and is still under copyright, please contact "
+        'Jeff at <a href="mailto:jeff@posluns.ca">jeff@posluns.ca</a> and he will '
+        "correct the attribution or remove it.</p>"
+        "</div>"
+        "</div>")
     files["OEBPS/about.xhtml"] = xhtml(
         "About this archive",
         '<div class="about"><h1>About this collection</h1>'
