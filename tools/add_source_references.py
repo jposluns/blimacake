@@ -160,6 +160,44 @@ REFERENCES = [
      "recipe word-for-word — and the final step was completed from it: “To serve, run a "
      "paring knife around the edge of the cheesecake and remove the ring.” The "
      "completion is labeled in the method; nothing else was changed.*"),
+    ("recipes/side-dishes/toasted-israeli-couscous-with-roasted-vegetables/index.md",
+     "*Curation note (AI-assisted reconstruction): this recipe is archived from "
+     "blimacake.com and kept as its own version. The imported method was truncated — it "
+     "stopped after roasting the vegetables and never toasted/cooked the Israeli couscous "
+     "or combined the dish, even though the couscous, toasting oil, stock, and parsley "
+     "are all in the ingredient list. During curation an AI web search identified the "
+     "recipe’s high-confidence published original — Bobby Flay’s “Toasted Israeli "
+     "Couscous Salad with Grilled Summer Vegetables” (Food Network; link omitted — the "
+     "site blocks automated link-checking) — whose vinaigrette instruction is "
+     "word-for-word identical, and the two missing "
+     "steps (toast the couscous, cook it in the stock, then toss with the vegetables, "
+     "parsley, and remaining dressing) were reconstructed from it. Blima’s version remains "
+     "its own adaptation (she halves the vinaigrette, roasts rather than grills, and omits "
+     "the basil). The reconstructed steps use only amounts already in this recipe’s "
+     "ingredient list; no stock volume or couscous cook time was invented. These steps are "
+     "editorial reconstruction, not source-verified transcription.*"),
+    ("recipes/cookies-bars/raspberry-oat-squares/index.md",
+     "*Curation note (defect fix, AI-corroborated): this recipe is archived from "
+     "blimacake.com and kept as its own version. In the mixing step, the food-processor "
+     "parenthetical was left unclosed in the source (“(If using food processor … pulse "
+     "until mixture resembles damp sand.” with no closing bracket). During curation an AI "
+     "web search identified the recipe’s published original — America’s Test Kitchen / "
+     "Cook’s Illustrated “Raspberry Streusel Bars” — whose food-processor sentence ends at "
+     "that same point; the parenthesis was simply closed. No cook-from value was added or "
+     "changed.*"),
+    ("recipes/cookies-bars/almond-cookies-2/index.md",
+     "*Curation note (incomplete source, preserved): this recipe is archived from "
+     "blimacake.com and kept as its own version. The method archived here is incomplete — "
+     "the source instructions cover only preparing the sugared, toasted almonds and stop "
+     "before the cookie dough is made, shaped, coated, and baked. Ingredient accounting "
+     "confirms the truncation: the dough ingredients (flour, baking soda, salt, butter, "
+     "sugar, amaretto, vanilla) and about half of the sugared-almond components are never "
+     "used by the surviving steps. Two AI web searches (2026-06-27 and 2026-07-03) did not "
+     "locate a confirmable published original — the step phrasing resembles a Bon Appétit / "
+     "Epicurious recipe, but that could not be verified. Rather than invent the missing "
+     "oven temperature, baking time, and yield — values a cook would rely on — the recipe "
+     "is preserved as a record of something Blima once made, with the gap left open for the "
+     "owner, who may hold the original.*"),
     ("recipes/cookies-bars/chocolate-chunk-cookies-everyones-favorite/index.md",
      "*Curation note (AI-assisted reconstruction): this recipe is archived from "
      "blimacake.com and kept as its own version. The source method was truncated — it "

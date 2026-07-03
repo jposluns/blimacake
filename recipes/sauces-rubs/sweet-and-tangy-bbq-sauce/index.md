@@ -23,14 +23,14 @@ ingredients:
   - "1/4 teaspoon (1 ml) cayenne pepper"
 steps:
   - "Whisk the ketchup, Worcestershire, mustard, molasses, maple syrup, vinegar, chili powder, and cayenne in a small saucepan."
-  - "Bake the chicken with your favorite dry rub, 350 for an hour."
+  - "Bake the chicken with your favorite dry rub, 350°F (175°C) for an hour."
   - "Simmer the sauce over medium heat, stirring frequently, until the sauce is thick and glossy, about 5 minutes."
   - "Spoon half the sauce over the cooked chicken."
   - "Set the oven to broil and continue to cook 5 to 10 minutes longer."
   - "Transfer the chicken to a platter and let rest for 5 minutes."
   - "Serve the chicken, passing extra sauce separately."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. "
+notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): the baking step gave a bare oven temperature ('350 for an hour') with no unit; normalized to '350°F (175°C)' — the unambiguous intent (standard oven bake) and the archive's conversion convention. The temperature value is unchanged."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -58,7 +58,7 @@ verification:
 ## Method
 
 1. Whisk the ketchup, Worcestershire, mustard, molasses, maple syrup, vinegar, chili powder, and cayenne in a small saucepan.
-2. Bake the chicken with your favorite dry rub, 350 for an hour.
+2. Bake the chicken with your favorite dry rub, 350°F (175°C) for an hour.
 3. Simmer the sauce over medium heat, stirring frequently, until the sauce is thick and glossy, about 5 minutes.
 4. Spoon half the sauce over the cooked chicken.
 5. Set the oven to broil and continue to cook 5 to 10 minutes longer.

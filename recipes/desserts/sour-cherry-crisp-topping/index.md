@@ -22,9 +22,9 @@ ingredients:
   - "1 stick (4 oz) unsalted butter, cold, cut into small pieces"
   - "1/2 cup (120 ml) pecans or walnuts, chopped (optional)"
 steps:
-  - "In a medium bowl, whisk together all the crumble topping. Work the butter in with your fingertips until the mixture is crumbly."
+  - "In a medium bowl, whisk together all the crumble topping ingredients. Work the butter in with your fingertips until the mixture is crumbly."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Standalone crumble topping extracted (a \"fork\") from SOUR CHERRY CRISP; the crumble topping also remains inline in the parent recipe(s)."
+notes: "Imported from the WXR export and quote-verified against source. Standalone crumble topping extracted (a \"fork\") from SOUR CHERRY CRISP; the crumble topping also remains inline in the parent recipe(s). CURATION (ADR 0002): the fork's step read 'whisk together all the crumble topping' (incomplete); completed to 'all the crumble topping ingredients' to match the parent recipe (pies/sour-cherry-crisp), which already carries the full phrasing. No quantity changed."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -53,4 +53,4 @@ verification:
 
 ## Method
 
-1. In a medium bowl, whisk together all the crumble topping. Work the butter in with your fingertips until the mixture is crumbly.
+1. In a medium bowl, whisk together all the crumble topping ingredients. Work the butter in with your fingertips until the mixture is crumbly.

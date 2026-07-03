@@ -19,9 +19,9 @@ ingredients:
   - "2 large eggs, lightly beaten"
 steps:
   - "In a large bowl, beat the cream cheese with an electric mixer on medium speed just until smooth. Add the cherry preserves and almond extract and beat on medium speed just until combined."
-  - "Using a spatula or wooden spoon, stir in the remaining two lightly beaten eggs (do not overmix)."
+  - "Using a spatula or wooden spoon, stir in the two lightly beaten eggs (do not overmix)."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Standalone cherry cheesecake filling extracted (a \"fork\") from Brownie Bottom Cherry Cheesecake Squares; the cherry cheesecake filling also remains inline in the parent recipe(s)."
+notes: "Imported from the WXR export and quote-verified against source. Standalone cherry cheesecake filling extracted (a \"fork\") from Brownie Bottom Cherry Cheesecake Squares; the cherry cheesecake filling also remains inline in the parent recipe(s). CURATION (ADR 0002): the source method reads 'the remaining two lightly beaten eggs' — 'remaining' is correct in the full parent recipe (whose brownie layer uses the other two eggs) but is orphaned in this extracted filling, which has only these two eggs. Dropped 'remaining' here so the standalone reads correctly; no quantity changed. The parent recipe keeps 'remaining' as written."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -47,4 +47,4 @@ verification:
 ## Method
 
 1. In a large bowl, beat the cream cheese with an electric mixer on medium speed just until smooth. Add the cherry preserves and almond extract and beat on medium speed just until combined.
-2. Using a spatula or wooden spoon, stir in the remaining two lightly beaten eggs (do not overmix).
+2. Using a spatula or wooden spoon, stir in the two lightly beaten eggs (do not overmix).

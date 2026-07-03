@@ -29,14 +29,14 @@ ingredients:
 steps:
   - "Sift the dry ingredients into a large bowl. Make a well in the center and add the eggs and oil."
   - "Oil or wet your hands and knead the dough. Wrap in plastic and chill at least two hours."
-  - "Preheat oven to 325-degrees F."
-  - "parchment paper on baking sheets."
+  - "Preheat oven to 325°F (165°C)."
+  - "Line baking sheets with parchment paper."
   - "Divide the dough into quarters. Roll one piece of dough between sheets of parchment paper."
   - "Spread the dough with preserves and sprinkle with nuts and raisins. Roll from the long side."
   - "Brush the roll with egg white and sprinkle with cinnamon sugar. Slice and place on an oiled cookie sheet. Repeat with the remaining dough."
   - "Bake 30 to 35 minutes. Cool on a rack. May be frozen"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. "
+notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): step 4 was a truncated fragment ('parchment paper on baking sheets.') with no verb; completed to 'Line baking sheets with parchment paper.' using the fragment's own words (no cook-from value involved). Also normalized the bare oven temp '325-degrees F' to '325°F (165°C)'."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -70,8 +70,8 @@ verification:
 
 1. Sift the dry ingredients into a large bowl. Make a well in the center and add the eggs and oil.
 2. Oil or wet your hands and knead the dough. Wrap in plastic and chill at least two hours.
-3. Preheat oven to 325-degrees F.
-4. parchment paper on baking sheets.
+3. Preheat oven to 325°F (165°C).
+4. Line baking sheets with parchment paper.
 5. Divide the dough into quarters. Roll one piece of dough between sheets of parchment paper.
 6. Spread the dough with preserves and sprinkle with nuts and raisins. Roll from the long side.
 7. Brush the roll with egg white and sprinkle with cinnamon sugar. Slice and place on an oiled cookie sheet. Repeat with the remaining dough.

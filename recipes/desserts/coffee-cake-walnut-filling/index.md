@@ -16,12 +16,12 @@ ingredients:
   - "3/4 cup (180 ml) dark brown sugar"
   - "1 Tablespoon (15 ml) cinnamon"
   - "1 Tablespoon (15 ml) cocoa"
-  - "3 Tablespoons (45 ml) raisons processed fine"
+  - "3 Tablespoons (45 ml) raisins processed fine"
   - "1 cup (240 ml) toasted walnuts, processed to a fine flour"
 steps:
-  - "To make the filling: Combine the brown sugar, cinnamon, and cocoa in a small bowl. Mix thoroughly. Stir in ground nuts and raisons. Set aside."
+  - "To make the filling: Combine the brown sugar, cinnamon, and cocoa in a small bowl. Mix thoroughly. Stir in ground nuts and raisins. Set aside."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Standalone filling extracted (a \"fork\") from Coffee Cake; the filling also remains inline in the parent recipe(s)."
+notes: "Imported from the WXR export and quote-verified against source. Standalone filling extracted (a \"fork\") from Coffee Cake; the filling also remains inline in the parent recipe(s). CURATION (ADR 0002): corrected the source typo 'raisons' to 'raisins' (ingredient list and method); no quantity changed. The parent recipe (cakes/coffee-cake) was corrected to match."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -42,9 +42,9 @@ verification:
 - 3/4 cup (180 ml) dark brown sugar
 - 1 Tablespoon (15 ml) cinnamon
 - 1 Tablespoon (15 ml) cocoa
-- 3 Tablespoons (45 ml) raisons processed fine
+- 3 Tablespoons (45 ml) raisins processed fine
 - 1 cup (240 ml) toasted walnuts, processed to a fine flour
 
 ## Method
 
-1. To make the filling: Combine the brown sugar, cinnamon, and cocoa in a small bowl. Mix thoroughly. Stir in ground nuts and raisons. Set aside.
+1. To make the filling: Combine the brown sugar, cinnamon, and cocoa in a small bowl. Mix thoroughly. Stir in ground nuts and raisins. Set aside.

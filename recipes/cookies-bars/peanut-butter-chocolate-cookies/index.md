@@ -26,14 +26,14 @@ ingredients:
   - "3/4 cup (180 ml) unsalted shelled peanuts"
 steps:
   - "Position a rack in the center of the oven. Preheat the oven to 350°F (175°C). Grease cookie sheets or cover with parchment paper or greased aluminum foil."
-  - "Beat on medium speed until very fluffy and well blended:"
-  - "Beat in 1 at a time until well combined:"
-  - "Mix in:"
-  - "Stir in until just combined:"
-  - "Add and stir until mixed:"
+  - "Beat the butter, sugar, and dark brown sugar on medium speed until very fluffy and well blended."
+  - "Beat in the eggs, 1 at a time, until well combined."
+  - "Mix in the peanut butter and vanilla."
+  - "Stir in the flour, baking soda, and salt until just combined."
+  - "Add the chocolate and peanuts and stir until mixed."
   - "Using 1/3 cup (80 ml) for each monster, drop the dough onto the sheets, spacing about 3 inches (8 cm) apart. Bake, 1 sheet at a time, until the cookies are golden brown, 20 minutes. For regular-sized cookies, drop by heaping measuring teaspoonfuls 1 1/2 inches (4 cm) apart and bake for 15 minutes. Remove the sheet to a rack and let stand until the cookies firm slightly. Transfer the cookies to racks to cool"
 images: []
-notes: "Imported from the WXR export and quote-verified against source. The source interleaves ingredients with the instructions (Joy-of-Cooking style); the instruction cues (\"Beat on medium speed...\", \"Mix in:\", etc.) are preserved in the method and the quantities in the ingredient list."
+notes: "Imported from the WXR export and quote-verified against source. The source interleaved ingredients with the instructions (Joy-of-Cooking style): the steps were bare cues whose ingredient objects lived only in the ingredient list. CURATION (ADR 0002): each cue was rewritten to name the ingredients it acts on, mapping them in the order they are grouped in the recipe's own ingredient list (butter + sugars; eggs; peanut butter + vanilla; flour + baking soda + salt; chocolate + peanuts) — the format matches Joy of Cooking's 'monster'-option peanut butter cookie. No quantity, temperature, time, or yield was changed; all amounts remain in the ingredient list."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -64,9 +64,9 @@ verification:
 ## Method
 
 1. Position a rack in the center of the oven. Preheat the oven to 350°F (175°C). Grease cookie sheets or cover with parchment paper or greased aluminum foil.
-2. Beat on medium speed until very fluffy and well blended:
-3. Beat in 1 at a time until well combined:
-4. Mix in:
-5. Stir in until just combined:
-6. Add and stir until mixed:
+2. Beat the butter, sugar, and dark brown sugar on medium speed until very fluffy and well blended.
+3. Beat in the eggs, 1 at a time, until well combined.
+4. Mix in the peanut butter and vanilla.
+5. Stir in the flour, baking soda, and salt until just combined.
+6. Add the chocolate and peanuts and stir until mixed.
 7. Using 1/3 cup (80 ml) for each monster, drop the dough onto the sheets, spacing about 3 inches (8 cm) apart. Bake, 1 sheet at a time, until the cookies are golden brown, 20 minutes. For regular-sized cookies, drop by heaping measuring teaspoonfuls 1 1/2 inches (4 cm) apart and bake for 15 minutes. Remove the sheet to a rack and let stand until the cookies firm slightly. Transfer the cookies to racks to cool

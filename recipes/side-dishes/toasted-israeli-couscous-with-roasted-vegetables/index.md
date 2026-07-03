@@ -32,8 +32,10 @@ steps:
   - "In a small bowl, whisk together the vinegar, mustard, and garlic, then slowly add the olive oil and whisk until combined. Season with salt and pepper."
   - "Pour 1/2 the marinade over the vegetables and let sit at room temperature for 15 minutes."
   - "Preheat the oven to 400 deg (205°C). Roast the vegetables until just cooked through, about 30 min."
+  - "Meanwhile, heat the 2 tablespoons (30 ml) olive oil over medium-high heat, add the couscous, and toast until lightly golden brown. Cover the couscous with the heated stock, bring to a boil, then cook until al dente and drain well."
+  - "Place the couscous in a large serving bowl, add the roasted vegetables and parsley, and toss with the remaining marinade. Serve at room temperature."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: Vinaigrette; Vegetables; Couscous."
+notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: Vinaigrette; Vegetables; Couscous. CURATION (ADR 0002): the source method was truncated — it ended after roasting the vegetables and never toasted/cooked the Israeli couscous or combined everything, though the couscous, toasting oil, stock, and parsley are all in the ingredient list. Two steps were reconstructed (toast couscous in the listed olive oil, cook in the listed heated stock until al dente; then toss with the roasted vegetables, parsley, and remaining marinade) from the recipe's high-confidence published original, Bobby Flay's 'Toasted Israeli Couscous Salad with Grilled Summer Vegetables' (Food Network), whose vinaigrette instruction is word-for-word identical. No stock volume or couscous cook time was invented (the source original gives '2 cups stock plus hot water to cover' and 'until al dente' — the archived list gives no volume, so the step uses the listed 'heated stock'/'al dente' as written). See the in-page Source reference."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -72,3 +74,10 @@ verification:
 1. In a small bowl, whisk together the vinegar, mustard, and garlic, then slowly add the olive oil and whisk until combined. Season with salt and pepper.
 2. Pour 1/2 the marinade over the vegetables and let sit at room temperature for 15 minutes.
 3. Preheat the oven to 400 deg (205°C). Roast the vegetables until just cooked through, about 30 min.
+4. Meanwhile, heat the 2 tablespoons (30 ml) olive oil over medium-high heat, add the couscous, and toast until lightly golden brown. Cover the couscous with the heated stock, bring to a boil, then cook until al dente and drain well.
+5. Place the couscous in a large serving bowl, add the roasted vegetables and parsley, and toss with the remaining marinade. Serve at room temperature.
+
+<!-- source-reference -->
+## Source reference
+
+*Curation note (AI-assisted reconstruction): this recipe is archived from blimacake.com and kept as its own version. The imported method was truncated — it stopped after roasting the vegetables and never toasted/cooked the Israeli couscous or combined the dish, even though the couscous, toasting oil, stock, and parsley are all in the ingredient list. During curation an AI web search identified the recipe’s high-confidence published original — Bobby Flay’s “Toasted Israeli Couscous Salad with Grilled Summer Vegetables” (Food Network; link omitted — the site blocks automated link-checking) — whose vinaigrette instruction is word-for-word identical, and the two missing steps (toast the couscous, cook it in the stock, then toss with the vegetables, parsley, and remaining dressing) were reconstructed from it. Blima’s version remains its own adaptation (she halves the vinaigrette, roasts rather than grills, and omits the basil). The reconstructed steps use only amounts already in this recipe’s ingredient list; no stock volume or couscous cook time was invented. These steps are editorial reconstruction, not source-verified transcription.*
