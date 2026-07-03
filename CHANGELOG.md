@@ -19,7 +19,7 @@ Recipe imports are logged both here (summary) and in
   `chr()` so the file itself contains no literal dash.)
 
 - **Distributable EPUB e-book + generator (`tools/build_epub.py`).** A
-  ready-to-sideload `Blima-Cake-Recipes.epub` now lives at the repo root for
+  ready-to-sideload `BlimaCake.epub` now lives at the repo root for
   Kindle/Kobo/Apple Books. It gathers the recipes by category (taxonomy order,
   alphabetised within each), with a navigable EPUB3 table of contents, downscaled
   photos, and a cover featuring Blima's signature biscotti. Component "fork"
@@ -348,6 +348,15 @@ Recipe imports are logged both here (summary) and in
   enabled; offline resolution/EXIF-strip/naming are tested.)
 
 ### Changed
+
+- **EPUB renamed to `BlimaCake.epub` and its title page reworked.** Renamed the book
+  file from `Blima-Cake-Recipes.epub` to `BlimaCake.epub` (updated the `--out` default
+  and README references). The title page now tells the origin story ("Why BlimaCake?":
+  Jeff's schoolfriends asking for "Blima cake", which ran together into one word) and
+  moves the licence to the bottom of the page with a plain-language explanation: what
+  CC BY 4.0 means (free to copy, share, print, adapt, even commercially, with credit to
+  Blima Posluns), a note that not everything originates here (many items were posted on
+  blimacake.com with unknown origin), and a takedown contact (`jeff@posluns.ca`).
 
 - **Removed all en/em dashes repo-wide; replaced with proper grammar.** Swept every
   `*.md` and `*.py` file (recipes, docs, working logs, tool source, and the generated

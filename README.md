@@ -50,7 +50,7 @@ recipe with a thumbnail. The index files are generated from recipe frontmatter b
 ## Read it as a book (EPUB)
 
 A ready-to-sideload e-book of the collection lives at the repo root:
-**[`Blima-Cake-Recipes.epub`](Blima-Cake-Recipes.epub)**; load it onto a
+**[`BlimaCake.epub`](BlimaCake.epub)**; load it onto a
 Kindle, Kobo, or Apple Books. It gathers the recipes into numbered sections with
 a navigable table of contents and photos, and it opens on Blima's signature
 biscotti. Every entry has a three-level locator like `4.c.3` (section · letter ·
@@ -64,7 +64,7 @@ The book is generated deterministically from the Markdown by
 pandoc); re-run it after content changes:
 
 ```sh
-python3 tools/build_epub.py                # -> Blima-Cake-Recipes.epub
+python3 tools/build_epub.py                # -> BlimaCake.epub
 python3 tools/build_epub.py --no-images    # tiny text-only build
 ```
 
