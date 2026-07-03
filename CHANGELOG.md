@@ -547,6 +547,14 @@ Recipe imports are logged both here (summary) and in
 
 ### Fixed
 
+- **EPUB now opens on the cover.** The navigation's `landmarks` included an
+  `epub:type="bodymatter"` "start" entry pointing at the first section (which sits
+  just after the Contents page in the reading order); readers treat that as the open
+  location, so the book opened past the cover and TOC. Removed the bodymatter start
+  hint and added a proper `cover` landmark; with no start hint the reader opens at the
+  first spine item, which is the cover. (Exact first-open behavior is still ultimately
+  reader-dependent, but the misleading "start here" pointer is gone.)
+
 - **EPUB: removed blank pages before every chapter.** Each recipe/section is its own
   spine document (so it already starts on a fresh page), but the stylesheet also set
   `page-break-before: always` on the recipe/section headings; the doubled break landed
