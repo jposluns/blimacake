@@ -1,8 +1,8 @@
-<!-- meta: title="`.working/` — Working state & AI assurance" | type="working-index" | archive="blimacake" -->
-# `.working/` — Working state & AI assurance
+<!-- meta: title="`.working/`: Working state & AI assurance" | type="working-index" | archive="blimacake" -->
+# `.working/`: Working state & AI assurance
 
-This directory tracks the *process* of building the archive — especially
-AI-assistant reliability — separately from the archive content itself.
+This directory tracks the *process* of building the archive, especially
+AI-assistant reliability, separately from the archive content itself.
 
 | File / dir | Purpose |
 | --- | --- |

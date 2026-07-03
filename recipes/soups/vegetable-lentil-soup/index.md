@@ -22,7 +22,7 @@ ingredients:
   - "¾ cup (180 ml) yellow or green split peas (or a mix or just use more lentils)"
   - "1 onion (chopped)"
   - "4 cloves garlic (minced)"
-  - "8-10 cups (1.92–2.4 L) vegetable or chicken broth"
+  - "8-10 cups (1.92-2.4 L) vegetable or chicken broth"
   - "1/2 teaspoon (2.5 ml) dried oregano"
   - "1/2 teaspoon (2.5 ml) dried basil"
   - "1 teaspoon (5 ml) salt (more to taste)"
@@ -62,7 +62,7 @@ verification:
 - ¾ cup (180 ml) yellow or green split peas (or a mix or just use more lentils)
 - 1 onion (chopped)
 - 4 cloves garlic (minced)
-- 8-10 cups (1.92–2.4 L) vegetable or chicken broth
+- 8-10 cups (1.92-2.4 L) vegetable or chicken broth
 - 1/2 teaspoon (2.5 ml) dried oregano
 - 1/2 teaspoon (2.5 ml) dried basil
 - 1 teaspoon (5 ml) salt (more to taste)

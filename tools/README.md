@@ -8,10 +8,10 @@ dependencies once:
 pip install -r tools/requirements.txt
 ```
 
-## `wxr_to_markdown.py` — importer (Phase 1+)
+## `wxr_to_markdown.py`: importer (Phase 1+)
 
 Imports recipes from a native WordPress export. **This is the only sanctioned
-way recipe content enters the archive** — no hand-typing or paraphrasing.
+way recipe content enters the archive**: no hand-typing or paraphrasing.
 
 ```sh
 # 1. In wp-admin: Tools -> Export -> "All content" -> download the .xml (WXR).
@@ -30,7 +30,7 @@ ingredients/steps/quantities against the source (see
 `.claude/rules/import-fidelity.md`), record provenance in
 `_meta/source-map.csv`, and log the work in `.working/`.
 
-## `plan_media.py` — image acquisition plan (no network)
+## `plan_media.py`: image acquisition plan (no network)
 
 Enumerates every image embedded in the in-scope recipes and, per host, resolves
 the best-quality candidate URL (WordPress: follow the full-size link / strip the
@@ -42,7 +42,7 @@ rights decision). Writes a manifest you can review before any download.
 python tools/plan_media.py --input wp-export/blimacake.wxr --out _meta/media-manifest.csv
 ```
 
-## `download_media.py` — image downloader
+## `download_media.py`: image downloader
 
 Downloads recipe images into `recipes/<category>/<slug>/images/` as
 `<slug>-NN.ext`, strips all metadata (EXIF/GPS), and records provenance in
@@ -55,7 +55,7 @@ python tools/download_media.py --input wp-export/blimacake.wxr --dry-run   # res
 python tools/download_media.py --input wp-export/blimacake.wxr --limit 5   # small live batch
 ```
 
-**Network egress required** (only these — no third-party recipe sites):
+**Network egress required** (only these, no third-party recipe sites):
 
 - `blimacake.com`
 - `www.flickr.com` (photo pages, to find the `_o` original)
@@ -64,7 +64,7 @@ python tools/download_media.py --input wp-export/blimacake.wxr --limit 5   # sma
 Egress is set by the environment's network policy; adding hosts typically takes
 effect in a **new** session.
 
-## `validate_frontmatter.py` — schema gate
+## `validate_frontmatter.py`: schema gate
 
 ```sh
 python tools/validate_frontmatter.py recipes/
@@ -73,7 +73,7 @@ python tools/validate_frontmatter.py recipes/
 Validates every recipe's frontmatter against `_meta/recipe.schema.json` and
 checks that folder names match slugs. Run by CI.
 
-## `check_images.py` — image integrity gate
+## `check_images.py`: image integrity gate
 
 ```sh
 python tools/check_images.py recipes/        # missing refs fail; orphans warn

@@ -45,7 +45,7 @@ verification:
 
 # GRILLED JUMBO SHRIMP WITH LEMON AND OREGANO
 
-The citrusy dressing Makes this dish a standout, and there's plenty extra to be sopped up with rice or crusty bread. Cooking shrimp in their shells keeps them juicy and tender. It all makes for casual finger food that requires plenty of napkins — which is part of the fun.
+The citrusy dressing Makes this dish a standout, and there's plenty extra to be sopped up with rice or crusty bread. Cooking shrimp in their shells keeps them juicy and tender. It all makes for casual finger food that requires plenty of napkins, which is part of the fun.
 
 ## Ingredients
 

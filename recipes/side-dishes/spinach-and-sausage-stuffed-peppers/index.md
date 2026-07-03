@@ -22,7 +22,7 @@ ingredients:
   - "2 tablespoons (30 ml) chopped red onion"
   - "1 pound (450 g) sweet or hot Italian sausage, casings removed"
   - "Salt and freshly ground black pepper"
-  - "8 small or 4 large Italian frying peppers—halved lengthwise and cored, stems left intact"
+  - "8 small or 4 large Italian frying peppers, halved lengthwise and cored, stems left intact"
   - "1/4 cup (60 ml) extra-virgin olive oil"
   - "1 cup (240 ml) canned tomato sauce"
   - "1 cup (240 ml) low-sodium chicken broth"
@@ -66,7 +66,7 @@ verification:
 - 2 tablespoons (30 ml) chopped red onion
 - 1 pound (450 g) sweet or hot Italian sausage, casings removed
 - Salt and freshly ground black pepper
-- 8 small or 4 large Italian frying peppers—halved lengthwise and cored, stems left intact
+- 8 small or 4 large Italian frying peppers, halved lengthwise and cored, stems left intact
 - 1/4 cup (60 ml) extra-virgin olive oil
 - 1 cup (240 ml) canned tomato sauce
 - 1 cup (240 ml) low-sodium chicken broth

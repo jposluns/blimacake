@@ -32,7 +32,7 @@ ingredients:
   - "Vegetable oil, for brushing"
 steps:
   - "To make the sauce, whisk together the ketchup, maple syrup, molasses, vinegar, chipotles, Worcestershire sauce, dry mustard, onion powder, and garlic powder in a 1- to 2-quart (1.89 L) saucepan. Bring to a boil over medium heat, reduce the heat to low, and simmer gently for 15 minutes to meld the flavors. Set aside."
-  - "To make the rub, combine the paprika, sugar, garlic powder, onion powder, chipotle powder, 1-1/2 tsp (5–2.5 ml). salt, and 1/2 tsp. (2.5 ml) pepper in a small bowl."
+  - "To make the rub, combine the paprika, sugar, garlic powder, onion powder, chipotle powder, 1-1/2 tsp (5-2.5 ml). salt, and 1/2 tsp. (2.5 ml) pepper in a small bowl."
   - "Arrange the chicken on a baking sheet, sprinkle both sides with the spice rub, and pat gently. Cover with plastic wrap and refrigerate for 2 to 3 hours."
   - "Position a rack about 4 inches (10 cm) from the broiler and heat the broiler on high. Line the top rack of a broiler pan with foil and slit or puncture the foil at the openings to allow fat to drain."
   - "Arrange the chicken skin side down on the pan and broil for 5 minutes."
@@ -90,7 +90,7 @@ When it's too cold to grill outside, you can mimic the flavor of barbecued chick
 ## Method
 
 1. To make the sauce, whisk together the ketchup, maple syrup, molasses, vinegar, chipotles, Worcestershire sauce, dry mustard, onion powder, and garlic powder in a 1- to 2-quart (1.89 L) saucepan. Bring to a boil over medium heat, reduce the heat to low, and simmer gently for 15 minutes to meld the flavors. Set aside.
-2. To make the rub, combine the paprika, sugar, garlic powder, onion powder, chipotle powder, 1-1/2 tsp (5–2.5 ml). salt, and 1/2 tsp. (2.5 ml) pepper in a small bowl.
+2. To make the rub, combine the paprika, sugar, garlic powder, onion powder, chipotle powder, 1-1/2 tsp (5-2.5 ml). salt, and 1/2 tsp. (2.5 ml) pepper in a small bowl.
 3. Arrange the chicken on a baking sheet, sprinkle both sides with the spice rub, and pat gently. Cover with plastic wrap and refrigerate for 2 to 3 hours.
 4. Position a rack about 4 inches (10 cm) from the broiler and heat the broiler on high. Line the top rack of a broiler pan with foil and slit or puncture the foil at the openings to allow fat to drain.
 5. Arrange the chicken skin side down on the pan and broil for 5 minutes.

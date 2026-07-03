@@ -23,7 +23,7 @@ ingredients:
   - "1 tablespoon (15 ml)  orange rind finely chopped"
   - "1/3 cup (80 ml) sugar"
   - "2 tablespoons (30 ml) baking cocoa"
-  - "2-3 teaspoons (10–15 ml) cinnamon"
+  - "2-3 teaspoons (10-15 ml) cinnamon"
   - "1/3 cup (80 ml) concentrated orange juice"
   - "1/3 cup (80 ml) sugar"
 steps:
@@ -67,7 +67,7 @@ My mom has been making this cake for years.
 
 - 1/3 cup (80 ml) sugar
 - 2 tablespoons (30 ml) baking cocoa
-- 2-3 teaspoons (10–15 ml) cinnamon
+- 2-3 teaspoons (10-15 ml) cinnamon
 
 ### make the glaze
 

@@ -21,7 +21,7 @@ ingredients:
   - "salt and freshly ground pepper"
   - "4 cups (960 ml) Chicken Stock or canned low-salt chicken broth"
   - "1 pound (450 g) russet potatoes, peeled and cut into large chunks"
-  - "1-1/2 teaspoons (5–2.5 ml) finely chopped fresh oregano"
+  - "1-1/2 teaspoons (5-2.5 ml) finely chopped fresh oregano"
   - "Dash Tabasco sauce"
   - "1/2 cup (120 ml) diced new or fingerling potatoes (1/4-inch (10 cm) dice)"
   - "1/2 cup (120 ml) heavy cream ( I used 2% milk)"
@@ -70,7 +70,7 @@ I changed the clams to scallops, shrimps would be fabulous too.
 - salt and freshly ground pepper
 - 4 cups (960 ml) Chicken Stock or canned low-salt chicken broth
 - 1 pound (450 g) russet potatoes, peeled and cut into large chunks
-- 1-1/2 teaspoons (5–2.5 ml) finely chopped fresh oregano
+- 1-1/2 teaspoons (5-2.5 ml) finely chopped fresh oregano
 - Dash Tabasco sauce
 - 1/2 cup (120 ml) diced new or fingerling potatoes (1/4-inch (10 cm) dice)
 - 1/2 cup (120 ml) heavy cream ( I used 2% milk)

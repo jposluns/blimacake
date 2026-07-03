@@ -27,7 +27,7 @@ ingredients:
 steps:
   - "Combine all the ingredients except the dried fruit, oil, and honey in a large bowl."
   - "Heat the honey and oil together until warm, not hot, then pour over the mixture and mix well."
-  - "Spread on a parchment-lined cookie sheet and bake at 325 deg (165°C) until toasted, 15 – 20 min depending on your oven, stirring every 10 min."
+  - "Spread on a parchment-lined cookie sheet and bake at 325 deg (165°C) until toasted, 15 to 20 min depending on your oven, stirring every 10 min."
   - "When done, add the dried fruit."
 images:
   - file: "images/moms-granola-01.jpg"
@@ -68,5 +68,5 @@ verification:
 
 1. Combine all the ingredients except the dried fruit, oil, and honey in a large bowl.
 2. Heat the honey and oil together until warm, not hot, then pour over the mixture and mix well.
-3. Spread on a parchment-lined cookie sheet and bake at 325 deg (165°C) until toasted, 15 – 20 min depending on your oven, stirring every 10 min.
+3. Spread on a parchment-lined cookie sheet and bake at 325 deg (165°C) until toasted, 15 to 20 min depending on your oven, stirring every 10 min.
 4. When done, add the dried fruit.

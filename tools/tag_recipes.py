@@ -2,7 +2,7 @@
 """Assign controlled tags to recipes and build a tag index (curation phase, ADR 0002).
 
 Tags come ONLY from the vocabulary in _meta/tags.yml and are derived from
-evidence in each recipe — its category (course facet), title + ingredients
+evidence in each recipe: its category (course facet), title + ingredients
 (ingredient facet), steps (technique facet), and the Passover category
 (occasion). Nothing is invented. Deterministic and idempotent.
 

@@ -13,7 +13,7 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "5-6 tablespoons (75–90 ml) butter"
+  - "5-6 tablespoons (75-90 ml) butter"
   - "½ cup (120 ml) coarsely chopped almonds"
   - "½ cup (120 ml) coarsely chopped golden or black raisins"
 steps:
@@ -40,7 +40,7 @@ verification:
 
 ## Ingredients
 
-- 5-6 tablespoons (75–90 ml) butter
+- 5-6 tablespoons (75-90 ml) butter
 - ½ cup (120 ml) coarsely chopped almonds
 - ½ cup (120 ml) coarsely chopped golden or black raisins
 

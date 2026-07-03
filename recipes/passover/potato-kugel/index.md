@@ -18,7 +18,7 @@ ingredients:
   - "2 medium onions (about 12 ounces (340 g)), peeled and cut into chunks"
   - "2/3 cup (160 ml) matzo meal"
   - "1 tablespoon (15 ml) salt"
-  - "3/4 to 1 teaspoon (4–5 ml) freshly ground black pepper"
+  - "3/4 to 1 teaspoon (4-5 ml) freshly ground black pepper"
   - "3 tablespoons (45 ml) oil"
 steps:
   - "Preheat the oven to 350 F."
@@ -57,7 +57,7 @@ Besides serving potato kugel as a side dish for meat or poultry or fish, a large
 - 2 medium onions (about 12 ounces (340 g)), peeled and cut into chunks
 - 2/3 cup (160 ml) matzo meal
 - 1 tablespoon (15 ml) salt
-- 3/4 to 1 teaspoon (4–5 ml) freshly ground black pepper
+- 3/4 to 1 teaspoon (4-5 ml) freshly ground black pepper
 - 3 tablespoons (45 ml) oil
 
 ## Method

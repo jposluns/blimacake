@@ -19,7 +19,7 @@ ingredients:
   - "2 tbsp. (30 ml) soy sauce"
   - "2 tbsp. (30 ml) hoisin sauce"
   - "2 cloves garlic, minced"
-  - "1/2 - 1 teaspoon (2.5–5 ml) chili sauce"
+  - "1/2 - 1 teaspoon (2.5-5 ml) chili sauce"
   - "1 tsp. (5 ml) minced fresh gingerroot"
   - "4 4-oz (115 g) swordfish steaks or other firm white fish ( I used salmon )"
 steps:
@@ -51,7 +51,7 @@ verification:
 - 2 tbsp. (30 ml) soy sauce
 - 2 tbsp. (30 ml) hoisin sauce
 - 2 cloves garlic, minced
-- 1/2 - 1 teaspoon (2.5–5 ml) chili sauce
+- 1/2 - 1 teaspoon (2.5-5 ml) chili sauce
 - 1 tsp. (5 ml) minced fresh gingerroot
 - 4 4-oz (115 g) swordfish steaks or other firm white fish ( I used salmon )
 

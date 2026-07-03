@@ -50,7 +50,7 @@ verification:
 
 # Super Coleslaw
 
-I’ve made this family favorite for years – it’s a winner! The hot marinade keeps the coleslaw mixture crisp. For a colorful slaw, use a mixture of red and green cabbage.
+I’ve made this family favorite for years; it’s a winner! The hot marinade keeps the coleslaw mixture crisp. For a colorful slaw, use a mixture of red and green cabbage.
 
 ![Super Coleslaw](images/super-coleslaw-01.jpg)
 

@@ -21,7 +21,7 @@ ingredients:
   - "1 sprig fresh rosemary or 1/2 teaspoon (2.5 ml) dried"
   - "3 Tablespoons (45 ml) balsamic Vinegar"
   - "1 tablespoon (15 ml) olive oil"
-  - "4 1-inch (3 cm)-thick beef tenderloin steaks (about 6 to 8 ounces (170–225 g) each)"
+  - "4 1-inch (3 cm)-thick beef tenderloin steaks (about 6 to 8 ounces (170-225 g) each)"
   - "3 tablespoons (45 ml) chilled and unsalted butter"
   - "1 teaspoon (5 ml) chopped fresh rosemary or 1/4 teaspoon (1 ml) dried"
 steps:
@@ -58,7 +58,7 @@ verification:
 - 1 sprig fresh rosemary or 1/2 teaspoon (2.5 ml) dried
 - 3 Tablespoons (45 ml) balsamic Vinegar
 - 1 tablespoon (15 ml) olive oil
-- 4 1-inch (3 cm)-thick beef tenderloin steaks (about 6 to 8 ounces (170–225 g) each)
+- 4 1-inch (3 cm)-thick beef tenderloin steaks (about 6 to 8 ounces (170-225 g) each)
 - 3 tablespoons (45 ml) chilled and unsalted butter
 - 1 teaspoon (5 ml) chopped fresh rosemary or 1/4 teaspoon (1 ml) dried
 

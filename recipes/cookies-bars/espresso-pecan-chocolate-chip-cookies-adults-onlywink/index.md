@@ -33,7 +33,7 @@ steps:
   - "Bake for 10 mins for chewy cookies."
   - "Cool on the cookie sheet first for 2 mins, then move to a cooling rack."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: dropped transition header \"Then:\". The source interleaves ingredients with instructions and is informally written; partitioned for the archive with all text preserved verbatim (the butter and pecans appear inside instruction lines). CURATION (ADR 0002): the source's '3/4 white sugar' and '3/4 brown sugar' were missing their unit; filled to '3/4 cup' each — the recipe's base (2 1/4 cups flour, 1 tsp baking soda, 1 tsp salt, 2 eggs) is the canonical Nestlé Toll House cookie, which uses 3/4 cup of each sugar."
+notes: "Imported from the WXR export and quote-verified against source. Ingredient groupings: dropped transition header \"Then:\". The source interleaves ingredients with instructions and is informally written; partitioned for the archive with all text preserved verbatim (the butter and pecans appear inside instruction lines). CURATION (ADR 0002): the source's '3/4 white sugar' and '3/4 brown sugar' were missing their unit; filled to '3/4 cup' each; the recipe's base (2 1/4 cups flour, 1 tsp baking soda, 1 tsp salt, 2 eggs) is the canonical Nestlé Toll House cookie, which uses 3/4 cup of each sugar."
 license: "CC-BY-4.0"
 rights:
   status: "original"

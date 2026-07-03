@@ -32,7 +32,7 @@ steps:
   - "Bake for 1 hour and 30 minutes, until the pavlova meringue is barely golden in colour, has slight cracking, and appears dry."
   - "Set aside to cool. Let the meringue cool completely before adding the lemon curd and whipping cream."
   - "To make the lemon curd while the Pavlova is baking, whisk together the egg yolks, sugar, lemon juice, and lemon zest in a saucepan."
-  - "On low-medium heat, cook the lemon mixture, stirring constantly, until it lightly boils and then thickens. This step should only take about 5 – 8 minutes."
+  - "On low-medium heat, cook the lemon mixture, stirring constantly, until it lightly boils and then thickens. This step should only take about 5 to 8 minutes."
   - "Remove the lemon mixture from the heat and whisk in the butter until it is melted and thoroughly mixed in."
   - "Set aside to cool."
   - "To make the whipped cream, use a mixer to whip the whipping cream until it is fluffy. Note: I do not add sugar to this whipped cream because the pavlova and the lemon curd are sweet enough. The unsweetened whipped cream is a nice balance to all the sweetness."
@@ -41,7 +41,7 @@ steps:
   - "Top with whipped cream."
   - "Garnish with fresh lemon zest if you like, or fresh berries."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Recipe from A Pretty Life in the Suburbs (the original post hot-linked their image); marked adapted. Ingredients preserve the source's three groupings (Pavlova; Lemon Curd; Whipped Cream). The original post displayed a THIRD-PARTY image; per policy (NOTICE.md) no binary is stored — the remote image is referenced in the body for attribution."
+notes: "Imported from the WXR export and quote-verified against source. Recipe from A Pretty Life in the Suburbs (the original post hot-linked their image); marked adapted. Ingredients preserve the source's three groupings (Pavlova; Lemon Curd; Whipped Cream). The original post displayed a THIRD-PARTY image; per policy (NOTICE.md) no binary is stored; the remote image is referenced in the body for attribution."
 license: "CC-BY-4.0"
 rights:
   status: "adapted"
@@ -90,7 +90,7 @@ This Lemon Meringue Pavlova is lemony, sweet, and so delicious! All the flavour 
 7. Bake for 1 hour and 30 minutes, until the pavlova meringue is barely golden in colour, has slight cracking, and appears dry.
 8. Set aside to cool. Let the meringue cool completely before adding the lemon curd and whipping cream.
 9. To make the lemon curd while the Pavlova is baking, whisk together the egg yolks, sugar, lemon juice, and lemon zest in a saucepan.
-10. On low-medium heat, cook the lemon mixture, stirring constantly, until it lightly boils and then thickens. This step should only take about 5 – 8 minutes.
+10. On low-medium heat, cook the lemon mixture, stirring constantly, until it lightly boils and then thickens. This step should only take about 5 to 8 minutes.
 11. Remove the lemon mixture from the heat and whisk in the butter until it is melted and thoroughly mixed in.
 12. Set aside to cool.
 13. To make the whipped cream, use a mixer to whip the whipping cream until it is fluffy. Note: I do not add sugar to this whipped cream because the pavlova and the lemon curd are sweet enough. The unsweetened whipped cream is a nice balance to all the sweetness.

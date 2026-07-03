@@ -13,7 +13,7 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "1whole salmon fillet, 18 inches (46 cm) long (about 2-1/2 pounds (910–225 g))"
+  - "1whole salmon fillet, 18 inches (46 cm) long (about 2-1/2 pounds (910-225 g))"
   - "1tablespoon (15 ml) lemon zest (zest of 1 lemon)"
   - "3sprigs fresh dill, snipped"
   - "Salt and pepper"
@@ -39,7 +39,7 @@ verification:
 
 ## Ingredients
 
-- 1whole salmon fillet, 18 inches (46 cm) long (about 2-1/2 pounds (910–225 g))
+- 1whole salmon fillet, 18 inches (46 cm) long (about 2-1/2 pounds (910-225 g))
 - 1tablespoon (15 ml) lemon zest (zest of 1 lemon)
 - 3sprigs fresh dill, snipped
 - Salt and pepper

@@ -75,7 +75,7 @@ def recipe_info(slug_dir):
 
 def thumb(src_rel, alt):
     if not src_rel:
-        return "—"
+        return "-"
     alt = html.escape(alt, quote=True)
     return f'<img src="{src_rel}" alt="{alt}" height="{THUMB_H}">'
 
@@ -115,7 +115,7 @@ def main():
             if r["forks"]:
                 origins = ", ".join(
                     f'[{esc_cell(t)}]({lnk})' for t, lnk in r["forks"])
-                name += f' <sub>— component of {origins}</sub>'
+                name += f' <sub>(component of {origins})</sub>'
             src = f'{r["slug"]}/{r["image"]}' if r["image"] else ""
             lines.append(f'| {name} | {thumb(src, r["title"])} |')
         lines.append("")

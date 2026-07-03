@@ -7,7 +7,7 @@ weaken a gate to make a failure disappear.
 ## Rules
 
 1. **Don't silence, fix.** A red check means investigate and fix the underlying
-   problem — not delete the check, loosen the schema, add a blanket ignore, or
+   problem, not delete the check, loosen the schema, add a blanket ignore, or
    skip the test.
 
 2. **Schema is a contract.** Do not relax `_meta/recipe.schema.json` just to let

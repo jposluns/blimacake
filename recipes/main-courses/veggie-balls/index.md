@@ -35,7 +35,7 @@ steps:
   - "Add the eggs, Parmesan, bread crumbs, parsley, and walnuts to the cooled vegetables and mix by hand until thoroughly incorporated. Place in the refrigerator for 25 minutes."
   - "Preheat the oven to 400°F (205°C)."
   - "Drizzle the remaining 2 tablespoons (30 ml) olive oil into a 9 x 13-inch (23x33 cm) baking dish and use your hand to evenly coat the entire surface. Set aside."
-  - "Roll the mixture into round, golf ball–size meatballs (about 1½ inches (4 cm)), making sure to pack the vegetable mixture firmly. Place the balls in the prepared baking dish, allowing ¼-inch (1 cm) of space between them and arranging them in even rows vertically and horizontally to form a grid. The meatballs should be touching one another."
+  - "Roll the mixture into round, golf ball-size meatballs (about 1½ inches (4 cm)), making sure to pack the vegetable mixture firmly. Place the balls in the prepared baking dish, allowing ¼-inch (1 cm) of space between them and arranging them in even rows vertically and horizontally to form a grid. The meatballs should be touching one another."
   - "Roast for 30 minutes, or until the meatballs are firm and cooked through."
   - "Allow the meatballs to cool for 5 minutes in the baking dish before serving."
 images:
@@ -87,7 +87,7 @@ this recipe comes from the Meatball Shop :) enjoy! I am not a fan of meatballs b
 4. Add the eggs, Parmesan, bread crumbs, parsley, and walnuts to the cooled vegetables and mix by hand until thoroughly incorporated. Place in the refrigerator for 25 minutes.
 5. Preheat the oven to 400°F (205°C).
 6. Drizzle the remaining 2 tablespoons (30 ml) olive oil into a 9 x 13-inch (23x33 cm) baking dish and use your hand to evenly coat the entire surface. Set aside.
-7. Roll the mixture into round, golf ball–size meatballs (about 1½ inches (4 cm)), making sure to pack the vegetable mixture firmly. Place the balls in the prepared baking dish, allowing ¼-inch (1 cm) of space between them and arranging them in even rows vertically and horizontally to form a grid. The meatballs should be touching one another.
+7. Roll the mixture into round, golf ball-size meatballs (about 1½ inches (4 cm)), making sure to pack the vegetable mixture firmly. Place the balls in the prepared baking dish, allowing ¼-inch (1 cm) of space between them and arranging them in even rows vertically and horizontally to form a grid. The meatballs should be touching one another.
 8. Roast for 30 minutes, or until the meatballs are firm and cooked through.
 9. Allow the meatballs to cool for 5 minutes in the baking dish before serving.
 

@@ -16,12 +16,12 @@ ingredients:
   - "1/2 cup (120 ml) unsalted butter"
   - "3/4 cup (180 ml) sugar"
   - "2 eggs"
-  - "2 tablespoons (30 ml) Liqueur– Kahlua, Frangelico my favourite is Grand Marnier."
+  - "2 tablespoons (30 ml) Liqueur: Kahlua, Frangelico my favourite is Grand Marnier."
   - "1/4 teaspoon (1 ml) vanilla"
   - "2 cups (480 ml) unbleached flour"
   - "1 1/2 teaspoons (7.5 ml) baking powder"
   - "1/4 teaspoon (1 ml) salt"
-  - "1 cup (240 ml) of unsalted nuts toasted for 8 minutes, cooled then chopped, I gave them a whirl in my food processor –I prefer almonds, but you can use any, pistachios or hazelnuts"
+  - "1 cup (240 ml) of unsalted nuts toasted for 8 minutes, cooled then chopped, I gave them a whirl in my food processor; I prefer almonds, but you can use any, pistachios or hazelnuts"
   - "4 oz (115 g) of bittersweet chocolate OR I used...1/2 cup (120 ml) of dried cranberries OR any fruit you like that has been soaked in 2 teaspoons (10 ml) of vodka"
 steps:
   - "In a mixing bowl, cream the butter and sugar until light and fluffy. Beat in the eggs, liqueur, and vanilla."
@@ -54,12 +54,12 @@ Here is another I tried that I like a tad more :) enjoy and let me know what you
 - 1/2 cup (120 ml) unsalted butter
 - 3/4 cup (180 ml) sugar
 - 2 eggs
-- 2 tablespoons (30 ml) Liqueur– Kahlua, Frangelico my favourite is Grand Marnier.
+- 2 tablespoons (30 ml) Liqueur: Kahlua, Frangelico my favourite is Grand Marnier.
 - 1/4 teaspoon (1 ml) vanilla
 - 2 cups (480 ml) unbleached flour
 - 1 1/2 teaspoons (7.5 ml) baking powder
 - 1/4 teaspoon (1 ml) salt
-- 1 cup (240 ml) of unsalted nuts toasted for 8 minutes, cooled then chopped, I gave them a whirl in my food processor –I prefer almonds, but you can use any, pistachios or hazelnuts
+- 1 cup (240 ml) of unsalted nuts toasted for 8 minutes, cooled then chopped, I gave them a whirl in my food processor; I prefer almonds, but you can use any, pistachios or hazelnuts
 - 4 oz (115 g) of bittersweet chocolate OR I used...1/2 cup (120 ml) of dried cranberries OR any fruit you like that has been soaked in 2 teaspoons (10 ml) of vodka
 
 ## Method

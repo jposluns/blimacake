@@ -35,7 +35,7 @@ images:
     alt: "vegetable soup"
     caption: ""
     source_url: "https://www.flickr.com/photos/8542000@N02/8168038766"
-notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr. CURATION (ADR 0002): (1) herb mismatch — step 1 named 'thyme', which is not in the ingredient list; the list declares '1/2 teaspoon dried oregano', so the method was aligned to the declared herb ('oregano'). An AI web search did not find a definitive published original, so the declared ingredient was treated as canonical (parallels the resolved salads/grilled-italian-vegetables thyme→listed-herb case). (2) cleaned the garbled broth line '1 quart (950 ml)=4cups (960 ml)' to '1 quart (950 ml)' (1 quart = 4 cups; the amount is unchanged). No cook-from quantity changed."
+notes: "Imported from the WXR export and quote-verified against source. Source image(s) fetched from Blima's Flickr. CURATION (ADR 0002): (1) herb mismatch: step 1 named 'thyme', which is not in the ingredient list; the list declares '1/2 teaspoon dried oregano', so the method was aligned to the declared herb ('oregano'). An AI web search did not find a definitive published original, so the declared ingredient was treated as canonical (parallels the resolved salads/grilled-italian-vegetables thyme→listed-herb case). (2) cleaned the garbled broth line '1 quart (950 ml)=4cups (960 ml)' to '1 quart (950 ml)' (1 quart = 4 cups; the amount is unchanged). No cook-from quantity changed."
 license: "CC-BY-4.0"
 rights:
   status: "original"

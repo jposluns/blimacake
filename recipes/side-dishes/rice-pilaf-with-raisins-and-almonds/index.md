@@ -13,8 +13,8 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "5-6 tablespoons (75–90 ml) butter"
-  - "4-5 ounces (115–140 g) dried vermicelli or egg noodles"
+  - "5-6 tablespoons (75-90 ml) butter"
+  - "4-5 ounces (115-140 g) dried vermicelli or egg noodles"
   - "2 cups (480 ml) long-grain white rice"
   - "1 quart (950 ml)  vegetable, chicken or turkey broth"
   - "1 teaspoon (5 ml) sea salt and 1/2 teaspoon (2.5 ml) white or black pepper"
@@ -54,8 +54,8 @@ verification:
 
 ## Ingredients
 
-- 5-6 tablespoons (75–90 ml) butter
-- 4-5 ounces (115–140 g) dried vermicelli or egg noodles
+- 5-6 tablespoons (75-90 ml) butter
+- 4-5 ounces (115-140 g) dried vermicelli or egg noodles
 - 2 cups (480 ml) long-grain white rice
 - 1 quart (950 ml)  vegetable, chicken or turkey broth
 - 1 teaspoon (5 ml) sea salt and 1/2 teaspoon (2.5 ml) white or black pepper

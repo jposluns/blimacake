@@ -30,7 +30,7 @@ steps:
   - "Transfer to a mixing bowl and let cool."
   - "Stir in the parsley and eggs."
   - "Gradually add the matzo meal until the mixture has enough body to hold together during frying."
-  - "Add another 1-2 tablespoons (15–30 ml) matzo meal if necessary."
+  - "Add another 1-2 tablespoons (15-30 ml) matzo meal if necessary."
   - "Season with salt and pepper to taste."
   - "Heat 2 tbs (30 ml) oil in a heavy nonstick skillet over medium-high heat."
   - "Form each schnitzel by placing 1 heaping tbs of the mushroom mixture in the hot oil and pressing it with the back of a wooden spoon to a 3 inch (8 cm) diameter."
@@ -72,7 +72,7 @@ verification:
 5. Transfer to a mixing bowl and let cool.
 6. Stir in the parsley and eggs.
 7. Gradually add the matzo meal until the mixture has enough body to hold together during frying.
-8. Add another 1-2 tablespoons (15–30 ml) matzo meal if necessary.
+8. Add another 1-2 tablespoons (15-30 ml) matzo meal if necessary.
 9. Season with salt and pepper to taste.
 10. Heat 2 tbs (30 ml) oil in a heavy nonstick skillet over medium-high heat.
 11. Form each schnitzel by placing 1 heaping tbs of the mushroom mixture in the hot oil and pressing it with the back of a wooden spoon to a 3 inch (8 cm) diameter.

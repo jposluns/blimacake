@@ -23,7 +23,7 @@ ingredients:
   - "Fresh chopped parsley"
   - "Handful of small good-quality black olives, pitted (optional)"
 steps:
-  - "Halve the potatoes lengthwise and steam or microwave them until slightly tender on the outside but not soft all the way through – don’t overcook them or they’ll collapse when you fry them. Dry the potatoes in a clean towel."
+  - "Halve the potatoes lengthwise and steam or microwave them until slightly tender on the outside but not soft all the way through; don’t overcook them or they’ll collapse when you fry them. Dry the potatoes in a clean towel."
   - "Halve and deseed the peppers and cut the flesh into strips."
   - "Heat 3 tbsp (45 ml) of the oil in a large frying or sauté pan and add the peppers and onion. Cook over medium heat for about 12 minutes, stirring from time to time, then add the garlic and cook for another 3 minutes."
   - "Add the potatoes to the pan along with the rest of the oil, the chilli flakes, and some seasoning. If you’re using dried oregano, add it now."
@@ -67,7 +67,7 @@ For this recipe, change the herbs you add depending on the time of year. Basil i
 
 ## Method
 
-1. Halve the potatoes lengthwise and steam or microwave them until slightly tender on the outside but not soft all the way through – don’t overcook them or they’ll collapse when you fry them. Dry the potatoes in a clean towel.
+1. Halve the potatoes lengthwise and steam or microwave them until slightly tender on the outside but not soft all the way through; don’t overcook them or they’ll collapse when you fry them. Dry the potatoes in a clean towel.
 2. Halve and deseed the peppers and cut the flesh into strips.
 3. Heat 3 tbsp (45 ml) of the oil in a large frying or sauté pan and add the peppers and onion. Cook over medium heat for about 12 minutes, stirring from time to time, then add the garlic and cook for another 3 minutes.
 4. Add the potatoes to the pan along with the rest of the oil, the chilli flakes, and some seasoning. If you’re using dried oregano, add it now.

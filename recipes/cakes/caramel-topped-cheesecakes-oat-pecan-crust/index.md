@@ -13,9 +13,9 @@ prep_time: ""
 cook_time: "20 to 22 minutes"
 total_time: ""
 ingredients:
-  - "1-1/2 cups (240–120 ml) Quaker oats (quick or old fashioned), uncooked"
+  - "1-1/2 cups (240-120 ml) Quaker oats (quick or old fashioned), uncooked"
   - "1/2 cup (120 ml) finely chopped pecans"
-  - "1-1/4 cups (240–60 ml) packed light brown sugar, divided"
+  - "1-1/4 cups (240-60 ml) packed light brown sugar, divided"
   - "1/4 cup (60 ml) butter or margarine, melted"
   - "2 packages (8 ounces each) cream cheese, softened"
   - "1 teaspoon (5 ml) vanilla extract"
@@ -48,9 +48,9 @@ verification:
 
 ## Ingredients
 
-- 1-1/2 cups (240–120 ml) Quaker oats (quick or old fashioned), uncooked
+- 1-1/2 cups (240-120 ml) Quaker oats (quick or old fashioned), uncooked
 - 1/2 cup (120 ml) finely chopped pecans
-- 1-1/4 cups (240–60 ml) packed light brown sugar, divided
+- 1-1/4 cups (240-60 ml) packed light brown sugar, divided
 - 1/4 cup (60 ml) butter or margarine, melted
 - 2 packages (8 ounces each) cream cheese, softened
 - 1 teaspoon (5 ml) vanilla extract

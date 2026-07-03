@@ -23,7 +23,7 @@ ingredients:
   - "4 1/2 teaspoons (20 ml) Baking Powder"
   - "1/2 teaspoon (2.5 ml) baking soda"
   - "1 cup (240 ml) buttermilk"
-  - "3-4 tablespoons (45–60 ml) raspberry jam and fresh raspberries, I used 1 cup. (240 ml)"
+  - "3-4 tablespoons (45-60 ml) raspberry jam and fresh raspberries, I used 1 cup. (240 ml)"
 steps:
   - "Preheat the oven to 350 F. Generously spray a 12 cup (2.88 L) Bundt pan with non-stick cooking spray. Place it on a parchment-paper-lined baking sheet (just in case), as it is a big cake. Preheat the oven to 350 F."
   - "In a mixer bowl, blend the oil, butter, and sugar very well. Add the eggs, one at a time, blending thoroughly after each addition. Stir in the vanilla. Fold in the flour, salt, baking powder, and baking soda, then add the buttermilk and blend into a smooth batter."
@@ -61,7 +61,7 @@ verification:
 - 4 1/2 teaspoons (20 ml) Baking Powder
 - 1/2 teaspoon (2.5 ml) baking soda
 - 1 cup (240 ml) buttermilk
-- 3-4 tablespoons (45–60 ml) raspberry jam and fresh raspberries, I used 1 cup. (240 ml)
+- 3-4 tablespoons (45-60 ml) raspberry jam and fresh raspberries, I used 1 cup. (240 ml)
 
 ## Method
 

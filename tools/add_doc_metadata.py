@@ -11,7 +11,7 @@ use an HTML comment that is invisible when rendered but grep-searchable in sourc
 back to a slug of the filename). Deterministic and idempotent: an existing meta
 comment on the first line is replaced, so re-running is a no-op.
 
-Recipe pages (recipes/**) are NOT touched here — they carry structured YAML
+Recipe pages (recipes/**) are NOT touched here; they carry structured YAML
 frontmatter already, and the generated recipe index pages get their meta block
 from tools/gen_readmes.py / tools/tag_recipes.py.
 
@@ -80,7 +80,7 @@ def main():
         text = md.read_text()
         body = META_RE.sub("", text, count=1) if text.startswith("<!-- meta:") else text
         # Files that manage their own YAML frontmatter (e.g. GitHub issue
-        # templates) require it on the very first line — never prepend to them.
+        # templates) require it on the very first line; never prepend to them.
         if body.lstrip().startswith("---"):
             skipped += 1
             continue

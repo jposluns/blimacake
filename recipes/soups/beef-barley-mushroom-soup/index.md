@@ -13,7 +13,7 @@ prep_time: ""
 cook_time: ""
 total_time: ""
 ingredients:
-  - "4 meaty short ribs (flanken), trimmed - about1 1/2 - 2 lbs (225–910 g)"
+  - "4 meaty short ribs (flanken), trimmed - about1 1/2 - 2 lbs (225-910 g)"
   - "2 tbsp (30 ml) olive  oil, or more as needed"
   - "8 dried mushrooms"
   - "1 lb (450 g) white mushrooms, scrubbed and sliced"
@@ -52,7 +52,7 @@ verification:
 
 ## Ingredients
 
-- 4 meaty short ribs (flanken), trimmed - about1 1/2 - 2 lbs (225–910 g)
+- 4 meaty short ribs (flanken), trimmed - about1 1/2 - 2 lbs (225-910 g)
 - 2 tbsp (30 ml) olive  oil, or more as needed
 - 8 dried mushrooms
 - 1 lb (450 g) white mushrooms, scrubbed and sliced

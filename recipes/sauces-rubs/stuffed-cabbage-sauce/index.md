@@ -17,8 +17,8 @@ ingredients:
   - "1 medium onion, finely minced"
   - "1 28-ounce (790 g) can tomato pureed"
   - "1/3 cup (80 ml) raisins or currants"
-  - "1/3–½ cup (80–120 ml) dark brown sugar"
-  - "the juice of 1½–2 lemons"
+  - "1/3 to ½ cup (80-120 ml) dark brown sugar"
+  - "the juice of 1½ to 2 lemons"
   - "1 teaspoon (5 ml) salt"
 steps:
   - "To prepare the sauce, in a small saucepan, heat the oil over medium heat and sauté the onion until beginning to brown, about 10 minutes."
@@ -47,8 +47,8 @@ verification:
 - 1 medium onion, finely minced
 - 1 28-ounce (790 g) can tomato pureed
 - 1/3 cup (80 ml) raisins or currants
-- 1/3–½ cup (80–120 ml) dark brown sugar
-- the juice of 1½–2 lemons
+- 1/3 to ½ cup (80-120 ml) dark brown sugar
+- the juice of 1½ to 2 lemons
 - 1 teaspoon (5 ml) salt
 
 ## Method

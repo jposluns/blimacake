@@ -18,7 +18,7 @@ ingredients:
   - "1 leek, white and light green parts only, halved lengthwise, sliced thin, and washed thoroughly"
   - "1 small onion, halved and sliced thin"
   - "Salt and pepper"
-  - "4 1/2 - 5 cups (1.08–1.2 L) water"
+  - "4 1/2 - 5 cups (1.08-1.2 L) water"
   - "1/2 teaspoon (2.5 ml) sherry vinegar"
   - "3 tablespoons (45 ml) minced fresh chives"
 steps:
@@ -61,7 +61,7 @@ Cauliflower soup is something that could be incredibly boring -- but it certainl
 - 1 leek, white and light green parts only, halved lengthwise, sliced thin, and washed thoroughly
 - 1 small onion, halved and sliced thin
 - Salt and pepper
-- 4 1/2 - 5 cups (1.08–1.2 L) water
+- 4 1/2 - 5 cups (1.08-1.2 L) water
 - 1/2 teaspoon (2.5 ml) sherry vinegar
 - 3 tablespoons (45 ml) minced fresh chives
 

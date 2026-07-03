@@ -14,7 +14,7 @@ cook_time: "1 hour"
 total_time: ""
 ingredients:
   - "1 cup (2 sticks) unsalted butter"
-  - "1-1/2 cups (240–120 ml) sugar"
+  - "1-1/2 cups (240-120 ml) sugar"
   - "3 eggs"
   - "2 cups (480 ml) all purpose flour"
   - "1 teaspoon (5 ml) baking powder"
@@ -58,7 +58,7 @@ This cake is scrumptious when it is warm from the oven. But it is equally delici
 ## Ingredients
 
 - 1 cup (2 sticks) unsalted butter
-- 1-1/2 cups (240–120 ml) sugar
+- 1-1/2 cups (240-120 ml) sugar
 - 3 eggs
 - 2 cups (480 ml) all purpose flour
 - 1 teaspoon (5 ml) baking powder

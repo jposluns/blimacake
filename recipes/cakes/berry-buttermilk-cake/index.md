@@ -23,10 +23,10 @@ ingredients:
   - "1 tsp. (5 ml) baking soda"
   - "1/2 tsp. (2.5 ml) salt"
   - "3/4 cup (180 ml) unsalted butter, softened at room temperature; more for the pan"
-  - "1-1/2 cups (240–120 ml) granulated sugar"
+  - "1-1/2 cups (240-120 ml) granulated sugar"
   - "3 large eggs"
   - "2 tsp. (10 ml) pure vanilla extract"
-  - "1-1/2 cups (240–120 ml) buttermilk"
+  - "1-1/2 cups (240-120 ml) buttermilk"
 steps:
   - "To make the crumb topping, mix the flour, brown sugar, and salt in a medium bowl. Cut the butter into chunks and add to the dry mixture. Rub the flour and butter between your fingers until the mixture just comes together and has a nice crumbly texture."
   - "To make the cake, rinse the berries well in a colander under running water and spread on paper towels. Let the berries air-dry for at least 15 min."
@@ -78,10 +78,10 @@ verification:
 - 1 tsp. (5 ml) baking soda
 - 1/2 tsp. (2.5 ml) salt
 - 3/4 cup (180 ml) unsalted butter, softened at room temperature; more for the pan
-- 1-1/2 cups (240–120 ml) granulated sugar
+- 1-1/2 cups (240-120 ml) granulated sugar
 - 3 large eggs
 - 2 tsp. (10 ml) pure vanilla extract
-- 1-1/2 cups (240–120 ml) buttermilk
+- 1-1/2 cups (240-120 ml) buttermilk
 
 ## Method
 

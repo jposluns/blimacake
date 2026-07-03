@@ -20,7 +20,7 @@ ingredients:
   - "1/4 cup (60 ml) butter"
 steps:
   - "In a saucepan whisk together the egg yolks, sugar, lemon juice and lemon zest."
-  - "Then on low-medium heat, cook the lemon mixture until it lightly boils then thickens. And make sure to stir it constantly. This step should only take about 5 – 8 minutes."
+  - "Then on low-medium heat, cook the lemon mixture until it lightly boils then thickens. And make sure to stir it constantly. This step should only take about 5 to 8 minutes."
   - "Remove the lemon mixture from the heat and whisk in the butter until it is melted and thoroughly mixed in."
 images: []
 notes: "Imported from the WXR export and quote-verified against source. Standalone curd extracted (a \"fork\") from lemon meringue pavlova; the curd also remains inline in the parent recipe(s)."
@@ -50,5 +50,5 @@ verification:
 ## Method
 
 1. In a saucepan whisk together the egg yolks, sugar, lemon juice and lemon zest.
-2. Then on low-medium heat, cook the lemon mixture until it lightly boils then thickens. And make sure to stir it constantly. This step should only take about 5 – 8 minutes.
+2. Then on low-medium heat, cook the lemon mixture until it lightly boils then thickens. And make sure to stir it constantly. This step should only take about 5 to 8 minutes.
 3. Remove the lemon mixture from the heat and whisk in the butter until it is melted and thoroughly mixed in.

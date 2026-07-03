@@ -76,7 +76,7 @@ WT  = {'ounce':28.35,'ounces':28.35,'oz':28.35,'pound':453.6,'pounds':453.6,
 QTY = r'\d+\s+\d+[/⁄]\d+|\d+\s*[½¼¾⅓⅔⅛⅜⅝⅞⅙⅚⅕]|\d+[/⁄]\d+|[½¼¾⅓⅔⅛⅜⅝⅞⅙⅚⅕]|\d+(?:\.\d+)?'
 UNIT = (r'cups?|tablespoons?|tbsps?|tblsp|tbs|tbls|teaspoons?|tsps?|teasp|ounces?|oz|'
         r'pounds?|lbs?|sticks?|pints?|pt|quarts?|qt|gallons?')
-SEP = r'\s*(?:to|–|—|-)\s*'
+SEP = rf'\s*(?:to|{chr(0x2013)}|{chr(0x2014)}|-)\s*'  # matches ASCII hyphen, en dash, em dash
 
 # range: QTY sep QTY UNIT
 RANGE_RE = re.compile(rf'(?<![\w(])({QTY}){SEP}({QTY})[\s-]*({UNIT})\b(?!\s*\()', re.I)
@@ -92,7 +92,7 @@ TEMP_RE = re.compile(
 # pan dimensions: N x M (x K)?-inch  or N-inch / N inch
 PAN_MULTI_RE = re.compile(rf'({QTY})\s*(?:x|×|by)\s*({QTY})(?:\s*(?:x|×|by)\s*({QTY}))?\s*-?\s*inch(?:es)?\b(?!\s*\()', re.I)
 PAN_ONE_RE = re.compile(rf'(?<![\w(])({QTY})\s*-?\s*inch(?:es)?\b(?!\s*\()', re.I)
-# "c"/"c." abbreviation for cup — lowercase only (so it never matches °C),
+# "c"/"c." abbreviation for cup; lowercase only (so it never matches °C),
 # requires a quantity before and whitespace after the boundary.
 CUP_ABBR_RE = re.compile(rf'(?<![\w(])({QTY})[\s-]*c\.?(?=\s)(?!\.?\s*\()')
 
@@ -133,7 +133,7 @@ def convert_text(s):
         return f"{m.group(0)} ({'x'.join(dims)} cm)"
     s = PAN_MULTI_RE.sub(pan_multi, s)
 
-    # ranges: 4-5 cups -> 4-5 cups (960–1200 ml)
+    # ranges: 4-5 cups -> 4-5 cups (960-1200 ml)
     def range_sub(m):
         a, b, unit = m.group(1), m.group(2), m.group(3)
         ca, cb = conv_unit(a, unit), conv_unit(b, unit)
@@ -146,8 +146,8 @@ def convert_text(s):
         vb, ub = cb.rsplit(' ', 1)
         label = ub if ua == ub else None
         if label:
-            return f"{m.group(0)} ({va}–{vb} {label})"
-        return f"{m.group(0)} ({ca}–{cb})"
+            return f"{m.group(0)} ({va}-{vb} {label})"
+        return f"{m.group(0)} ({ca}-{cb})"
     s = RANGE_RE.sub(range_sub, s)
 
     # single QTY UNIT

@@ -19,7 +19,7 @@ ingredients:
   - "½ cup (120 ml) vegetable oil"
   - "1 1/3 cups (320 ml) matzo meal"
   - "4 eggs"
-  - "*1/2 to 1 cup (120–240 ml) diced, sautéed onions (optional)"
+  - "*1/2 to 1 cup (120-240 ml) diced, sautéed onions (optional)"
 steps:
   - "Preheat oven to 400 degrees (205°C). Cover a large cookie sheet with nonstick foil or parchment paper."
   - "In a medium saucepan over low heat, combine the water, salt, and sugar. Add the oil and heat until the mixture begins to simmer."
@@ -60,7 +60,7 @@ if you're feeding a crowd, you can double the recipe.I made two batches, one pla
 - ½ cup (120 ml) vegetable oil
 - 1 1/3 cups (320 ml) matzo meal
 - 4 eggs
-- *1/2 to 1 cup (120–240 ml) diced, sautéed onions (optional)
+- *1/2 to 1 cup (120-240 ml) diced, sautéed onions (optional)
 
 ## Method
 

@@ -19,7 +19,7 @@ ingredients:
   - "2 tsp. (10 ml) Dijon mustard"
   - "2 tsp. (10 ml) Worcestershire sauce"
   - "1 tsp. (5 ml) cider vinegar"
-  - "1/2 to 1 tsp (2.5–5 ml). Asian chile paste, like Sriracha"
+  - "1/2 to 1 tsp (2.5-5 ml). Asian chile paste, like Sriracha"
 steps:
   - "In a small bowl, mix all the ingredients."
   - "Set aside 1/4 cup (60 ml) of the glaze for drizzling over the cooked chicken."
@@ -48,7 +48,7 @@ verification:
 - 2 tsp. (10 ml) Dijon mustard
 - 2 tsp. (10 ml) Worcestershire sauce
 - 1 tsp. (5 ml) cider vinegar
-- 1/2 to 1 tsp (2.5–5 ml). Asian chile paste, like Sriracha
+- 1/2 to 1 tsp (2.5-5 ml). Asian chile paste, like Sriracha
 
 ## Method
 

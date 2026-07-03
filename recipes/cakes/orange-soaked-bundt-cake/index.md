@@ -15,11 +15,11 @@ total_time: ""
 ingredients:
   - "10 oz. (2-1/4 cups (60 ml)) all-purpose flour;"
   - "2 cups (480 ml) sugar"
-  - "1-1/2 tsp (5–2.5 ml). baking powder"
+  - "1-1/2 tsp (5-2.5 ml). baking powder"
   - "1/2 tsp. (2.5 ml) baking soda"
   - "6 oz. (12 Tbs.) unsalted butter, softened; more for the pan"
   - "3/4 cup (180 ml) canola or other mild-flavored oil (check for freshness before using)"
-  - "1-1/2 Tbs (15–7.5 ml). finely minced lemon zest (from about 2 lemons)"
+  - "1-1/2 Tbs (15-7.5 ml). finely minced lemon zest (from about 2 lemons)"
   - "1 Tbs. (15 ml) vanilla extract"
   - "3/4 cup (180 ml) strained fresh orange juice"
   - "5 large eggs"
@@ -62,11 +62,11 @@ This cake is moist and delicious. You'll need a thin skewer to poke holes in the
 
 - 10 oz. (2-1/4 cups (60 ml)) all-purpose flour;
 - 2 cups (480 ml) sugar
-- 1-1/2 tsp (5–2.5 ml). baking powder
+- 1-1/2 tsp (5-2.5 ml). baking powder
 - 1/2 tsp. (2.5 ml) baking soda
 - 6 oz. (12 Tbs.) unsalted butter, softened; more for the pan
 - 3/4 cup (180 ml) canola or other mild-flavored oil (check for freshness before using)
-- 1-1/2 Tbs (15–7.5 ml). finely minced lemon zest (from about 2 lemons)
+- 1-1/2 Tbs (15-7.5 ml). finely minced lemon zest (from about 2 lemons)
 - 1 Tbs. (15 ml) vanilla extract
 - 3/4 cup (180 ml) strained fresh orange juice
 - 5 large eggs

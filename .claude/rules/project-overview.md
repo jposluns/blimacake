@@ -22,7 +22,7 @@ recipe, treat it as out of scope and ask.
 - Frontmatter validates against `_meta/recipe.schema.json`.
 - Categories are drawn from `_meta/taxonomy.yml` (recipes only).
 - Every recipe records provenance (`source_url`, and `wp_guid` for imports).
-- Images are stored in-repo and referenced by relative path — never hot-linked.
+- Images are stored in-repo and referenced by relative path, never hot-linked.
 
 ## Source of truth
 

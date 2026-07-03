@@ -21,14 +21,14 @@ ingredients:
   - "2 teaspoons (10 ml) vanilla"
   - "2 teaspoons (10 ml) salt"
   - "1/2 teaspoon (2.5 ml) cinnamon"
-  - "4 to 4 1/2 cups (960 ml–1.08 L) bread flour"
+  - "4 to 4 1/2 cups (960 ml-1.08 L) bread flour"
   - "3 cups (720 ml) coarsely chopped apples"
   - "1/2 cup (120 ml) white sugar"
   - "1 tablespoon (15 ml) lemon juice"
   - "1 teaspoon (5 ml) cinnamon"
   - "1 egg - beaten"
   - "1 teaspoon (5 ml) sugar"
-  - "1-2 tablespoons (15–30 ml) coarse sugar (optional) for sprinkling"
+  - "1-2 tablespoons (15-30 ml) coarse sugar (optional) for sprinkling"
   - "non-stick cooking spray"
 steps:
   - "Generously spray one 5 by 12 inch (13x30 cm) loaf pan or two 9 by 5 inch (23x13 cm) loaf pans with non-stick cooking spray. You may also use a 10 inch (25 cm) spring-form pan."
@@ -76,7 +76,7 @@ verification:
 - 2 teaspoons (10 ml) vanilla
 - 2 teaspoons (10 ml) salt
 - 1/2 teaspoon (2.5 ml) cinnamon
-- 4 to 4 1/2 cups (960 ml–1.08 L) bread flour
+- 4 to 4 1/2 cups (960 ml-1.08 L) bread flour
 
 ### Apple mixture
 
@@ -89,7 +89,7 @@ verification:
 
 - 1 egg - beaten
 - 1 teaspoon (5 ml) sugar
-- 1-2 tablespoons (15–30 ml) coarse sugar (optional) for sprinkling
+- 1-2 tablespoons (15-30 ml) coarse sugar (optional) for sprinkling
 
 - non-stick cooking spray
 

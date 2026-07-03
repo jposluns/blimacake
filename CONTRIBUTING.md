@@ -28,16 +28,16 @@ Thank you for helping preserve these recipes accurately. This is an archive, so
 - **Frontmatter** must validate against [`_meta/recipe.schema.json`](_meta/recipe.schema.json).
 - **Provenance is required**: `source_url` and, for imported recipes, `wp_guid`.
 - **Don't invent or "tidy" quantities, times, or steps.** If the source is
-  ambiguous or appears wrong, record it in `notes` and flag it in the PR — do
+  ambiguous or appears wrong, record it in `notes` and flag it in the PR; do
   not silently correct it.
 - **Images** are stored in-repo (not hot-linked to WordPress). Keep originals;
   optimise copies separately if needed later.
 
 ## What does NOT belong here
 
-Non-recipe content from the blog — the dogs' pages (Brie, Jackson, Chelsea),
-book/reading lists, and general posts — is out of scope and should not be
-imported.
+Non-recipe content from the blog is out of scope and should not be imported:
+the dogs' pages (Brie, Jackson, Chelsea), book/reading lists, and general
+posts.
 
 ## For AI assistants
 

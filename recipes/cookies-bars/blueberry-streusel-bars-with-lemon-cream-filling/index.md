@@ -15,15 +15,15 @@ total_time: ""
 ingredients:
   - "1 cup (240 ml) unsalted butter, softened; more for the pan"
   - "3 cups (720 ml) all-purpose flour"
-  - "1-1/2 cups (240–120 ml) old-fashioned rolled oats (not quick oats)"
-  - "1-1/3 cups (240–80 ml) packed light brown sugar"
+  - "1-1/2 cups (240-120 ml) old-fashioned rolled oats (not quick oats)"
+  - "1-1/3 cups (240-80 ml) packed light brown sugar"
   - "1 tsp. (5 ml) table salt"
   - "1 tsp. (5 ml) baking powder"
   - "1 large egg, separated"
   - "14-oz. (400 g) can sweetened condensed milk"
   - "1/2 cup (120 ml) fresh lemon juice"
   - "2 tsp. (10 ml) grated lemon zest"
-  - "2-1/2 cups (480–120 ml) room-temperature blueberries washed and drained on paper towels"
+  - "2-1/2 cups (480-120 ml) room-temperature blueberries washed and drained on paper towels"
 steps:
   - "Position a rack in the center of the oven and heat the oven to 350°F (175°C). Line a 9x13-inch (23x33 cm) metal baking pan with foil, leaving a 1-inch (3 cm) overhang on the ends. Lightly butter the bottom and sides of the foil."
   - "In a large bowl, combine the flour, oats, sugar, salt, and baking powder. Using your fingers, blend the butter completely into the flour mixture. Transfer 2 cups (480 ml) of crumb mixture to another bowl and reserve for the topping."
@@ -52,15 +52,15 @@ verification:
 
 - 1 cup (240 ml) unsalted butter, softened; more for the pan
 - 3 cups (720 ml) all-purpose flour
-- 1-1/2 cups (240–120 ml) old-fashioned rolled oats (not quick oats)
-- 1-1/3 cups (240–80 ml) packed light brown sugar
+- 1-1/2 cups (240-120 ml) old-fashioned rolled oats (not quick oats)
+- 1-1/3 cups (240-80 ml) packed light brown sugar
 - 1 tsp. (5 ml) table salt
 - 1 tsp. (5 ml) baking powder
 - 1 large egg, separated
 - 14-oz. (400 g) can sweetened condensed milk
 - 1/2 cup (120 ml) fresh lemon juice
 - 2 tsp. (10 ml) grated lemon zest
-- 2-1/2 cups (480–120 ml) room-temperature blueberries washed and drained on paper towels
+- 2-1/2 cups (480-120 ml) room-temperature blueberries washed and drained on paper towels
 
 ## Method
 

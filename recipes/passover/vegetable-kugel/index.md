@@ -14,7 +14,7 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "5 large eggs"
-  - "3 medium onions (1 1/4 to 1 1/2 pounds (115–680 g) total), peeled, cut into 1-inch (3 cm) pieces, divided"
+  - "3 medium onions (1 1/4 to 1 1/2 pounds (115-680 g) total), peeled, cut into 1-inch (3 cm) pieces, divided"
   - "14 green onions, coarsely chopped, divided"
   - "5 8-ounce (225 g) russet potatoes, peeled, cut into 1-inch (3 cm) cubes, divided"
   - "2 medium carrots, peeled, cut into 1-inch (3 cm) pieces, divided"
@@ -49,7 +49,7 @@ verification:
 ## Ingredients
 
 - 5 large eggs
-- 3 medium onions (1 1/4 to 1 1/2 pounds (115–680 g) total), peeled, cut into 1-inch (3 cm) pieces, divided
+- 3 medium onions (1 1/4 to 1 1/2 pounds (115-680 g) total), peeled, cut into 1-inch (3 cm) pieces, divided
 - 14 green onions, coarsely chopped, divided
 - 5 8-ounce (225 g) russet potatoes, peeled, cut into 1-inch (3 cm) cubes, divided
 - 2 medium carrots, peeled, cut into 1-inch (3 cm) pieces, divided

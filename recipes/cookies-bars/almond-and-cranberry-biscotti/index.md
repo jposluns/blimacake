@@ -49,7 +49,7 @@ verification:
 
 # Almond and Cranberry Biscotti
 
-*The author appended a second, self-contained biscotti recipe to this post — split into its own recipe: [Basic Biscotti](../basic-biscotti/index.md).*
+*The author appended a second, self-contained biscotti recipe to this post, split into its own recipe: [Basic Biscotti](../basic-biscotti/index.md).*
 
 ![IMG_3909](images/almond-and-cranberry-biscotti-01.jpg)
 

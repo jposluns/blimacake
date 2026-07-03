@@ -3,7 +3,7 @@
 
 All notable changes to this archive are recorded here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Every pull request
-adds an entry — there is no skip path (see
+adds an entry; there is no skip path (see
 [`.claude/rules/change-tracking.md`](.claude/rules/change-tracking.md)).
 
 Recipe imports are logged both here (summary) and in
@@ -12,6 +12,11 @@ Recipe imports are logged both here (summary) and in
 ## [Unreleased]
 
 ### Added
+
+- **`tools/normalize_dashes.py` house-style guard.** Fails if any en dash (U+2013)
+  or em dash (U+2014) appears in a `*.md` or `*.py` file, so the "no en/em dashes"
+  convention cannot silently regress. (The guard stores the two characters via
+  `chr()` so the file itself contains no literal dash.)
 
 - **Distributable EPUB e-book + generator (`tools/build_epub.py`).** A
   ready-to-sideload `Blima-Cake-Recipes.epub` now lives at the repo root for
@@ -25,7 +30,7 @@ Recipe imports are logged both here (summary) and in
   Output validated: EPUB3 with `mimetype` stored first, well-formed XHTML
   throughout, and all manifest hrefs present.
 
-- **`tools/check_step_values.py` — cook-from value guard for the readability pass.**
+- **`tools/check_step_values.py`: cook-from value guard for the readability pass.**
   Compares the multiset of value tokens (numbers, fractions, inline metric
   conversions, °F/°C) in each recipe's `steps:` between a git base ref (default
   `main`) and the working tree, failing if any quantity/temp/time/size was added,
@@ -34,8 +39,8 @@ Recipe imports are logged both here (summary) and in
   readability PR.
 
 - **Light metadata on every non-recipe doc (curation phase).** Added an invisible
-  HTML-comment metadata block — `<!-- meta: title="…" | type="…" | archive="blimacake" -->`
-  — to the top of every documentation file (READMEs, CHANGELOG, ADRs, rule modules,
+  HTML-comment metadata block (`<!-- meta: title="…" | type="…" | archive="blimacake" -->`)
+  to the top of every documentation file (READMEs, CHANGELOG, ADRs, rule modules,
   governance, working logs, the recipe index pages). It renders cleanly (invisibly)
   on GitHub yet is grep-searchable, giving the repo a consistent, machine-readable
   doc layer alongside recipe `tags`. Authored docs are stamped by the idempotent
@@ -47,8 +52,8 @@ Recipe imports are logged both here (summary) and in
 - **Controlled tags on every recipe + a tag index (curation phase).** Added a
   controlled tag vocabulary (`_meta/tags.yml`, faceted: course / ingredient /
   technique / occasion) and a deterministic, idempotent tagger
-  (`tools/tag_recipes.py`) that assigns tags from evidence in each recipe — its
-  category, title, ingredients, and steps — never invented. All 487 recipes now
+  (`tools/tag_recipes.py`) that assigns tags from evidence in each recipe (its
+  category, title, ingredients, and steps), never invented. All 487 recipes now
   carry `tags` (70 distinct tags in use). Generates `recipes/tags.md`, a
   searchable index grouped by facet, linked from `recipes/README.md`. The
   frontmatter validator (`tools/validate_frontmatter.py`) now rejects any tag
@@ -66,7 +71,7 @@ Recipe imports are logged both here (summary) and in
 - **Inline metric measurements on every recipe (curation phase).** Added a
   deterministic, idempotent converter `tools/add_measurements.py` and ran it over
   all recipes: every ingredient/step measurement now shows its metric equivalent
-  inline — volume → ml/L, weight → g/kg, °F → °C, pan inches → cm
+  inline: volume → ml/L, weight → g/kg, °F → °C, pan inches → cm
   (dimension-preserving and exact; no volume→weight density estimation). ~9,800
   conversions across 483 recipes. Frontmatter and body stay in sync; re-running
   the tool is a no-op. Converter QA caught and fixed (pre-commit) U+2044
@@ -97,7 +102,7 @@ Recipe imports are logged both here (summary) and in
 - **Breakfast & Brunch category imported (11 recipes) + 1 component fork.** Imported
   all 11 Breakfast & Brunch posts (`recipes/breakfast-brunch/`) from the WXR export,
   quote-verified verbatim, with their available images; added the `breakfast-brunch`
-  entry to `_meta/taxonomy.yml`. **This completes the Phase 1 category imports — all
+  entry to `_meta/taxonomy.yml`. **This completes the Phase 1 category imports; all
   16 recipe categories are now imported.** Extracted 1 component → `recipes/desserts/`
   (the cinnamon-pecan sticky-bun filling), kept inline in its parent and cross-linked.
   The `mom's granola` post (WordPress slug URL-encodes a curly apostrophe) was
@@ -108,7 +113,7 @@ Recipe imports are logged both here (summary) and in
 
 - **Sauces & Rubs category imported (12 recipes).** Imported the 12 actual Sauces &
   Rubs category posts (`recipes/sauces-rubs/`) from the WXR export, quote-verified
-  verbatim — BBQ sauces, a piri-piri sauce, butterscotch sauce, apple butter, two
+  verbatim: BBQ sauces, a piri-piri sauce, butterscotch sauce, apple butter, two
   spice rubs (Magic Dust, Spice Rub), an herb pesto, and a Szechuan peanut sauce.
   These are standalone sauces/rubs (no further forking). `better-bbq-sauce-than-
   yours-2` carries a Bobby Flay `adapted` attribution. The category already held the
@@ -185,10 +190,10 @@ Recipe imports are logged both here (summary) and in
 
 - **Dessert components as standalone recipes (Cookies & Bars).** Per the owner's
   fork rule, extracted 11 components from the Cookies & Bars category into
-  standalone `recipes/desserts/` recipes — cream-cheese/cheesecake fillings, a
+  standalone `recipes/desserts/` recipes (cream-cheese/cheesecake fillings, a
   lemon cheesecake custard, a peanut butter frosting, a chocolate ganache, a
   caramel-pecan topping, and the cranberry-Amaretto bars' filling, almond-coconut
-  topping, and almond sugar glaze — each kept inline in its parent bar and
+  topping, and almond sugar glaze), each kept inline in its parent bar and
   cross-linked both ways. Reserved-portion streusel/crumb toppings (no distinct
   ingredient list of their own) and plain melt-and-drizzle chocolate coatings
   were left inline-only as non-forkable. The `creamy-lemon-squares` filling
@@ -200,9 +205,9 @@ Recipe imports are logged both here (summary) and in
   (`.working/import-data/`), so a fresh session can resume the Phase 1 import.
 
 - **Dessert components as standalone recipes (Cakes).** Per the owner's expanded
-  fork rule, extracted 52 cake components — frostings, glazes, fillings,
+  fork rule, extracted 52 cake components (frostings, glazes, fillings,
   streusels/crumb toppings, ganache, curds, syrups, sauces, icings, whipped
-  creams — into `recipes/desserts/` (a "fork" each), kept inline in the parent
+  creams) into `recipes/desserts/` (a "fork" each), kept inline in the parent
   cake and cross-linked both ways. Adapted attributions inherited (Rose Levy
   Beranbaum, David Lebovitz, Richard Sax, Epicurious, ATK, Cook's Illustrated,
   Macrina, Dorie Greenspan, A Pretty Life). All fork ingredients/steps
@@ -210,9 +215,9 @@ Recipe imports are logged both here (summary) and in
 
 - **Accompanying components as standalone recipes (Main Courses, round 2).** Per
   the owner's expanded rule (rubs, sauces, salsa verde, and any accompanying
-  component), extracted 12 more forks into `recipes/sauces-rubs/` — spice rubs,
+  component), extracted 12 more forks into `recipes/sauces-rubs/` (spice rubs,
   finishing/pan sauces, a soy-wasabi sauce, salsa verde, gremolata, and a black-
-  bean paste — each kept inline in its parent and cross-linked both ways. The
+  bean paste), each kept inline in its parent and cross-linked both ways. The
   chicken spice rub shared by `honey-barbecued-chicken` and `2185` is one shared
   recipe. All verbatim-verified.
 
@@ -270,11 +275,11 @@ Recipe imports are logged both here (summary) and in
   `.working/review-todo.md`. mojibake fractions/symbols (e.g. `peach-cake`)
   decoded to the intended characters.
 - Phase 1 full image download: ran `tools/download_media.py` over the whole
-  export — 143 recipe images stored (EXIF stripped, `<slug>-NN.ext`), the
+  export: 143 recipe images stored (EXIF stripped, `<slug>-NN.ext`), the
   homepage biscotti branding image saved to `assets/branding/`, and the full
   `_meta/media-map.csv` ledger written. 11 third-party hot-linked images are
   recorded by reference only (no binary); 17 Flickr images are gone upstream
-  (deleted/private — verified 404 against a 200 control) so those recipes are
+  (deleted/private, verified 404 against a 200 control) so those recipes are
   imported text-only (an image can be added later).
 - Phase 1 **Desserts** category completed (13 recipes), incl. `lemon-curd`,
   `berry-cobbler`, `frozen-key-lime-pie`, and `hot-fudge-recipe`. One recipe
@@ -295,7 +300,7 @@ Recipe imports are logged both here (summary) and in
   with quote-verified text and their images. `dakota-bread` (From Cook's
   Country) and the Raincoast-crisps clone are marked `rights: adapted`.
 - Phase 1 review batch: first 5 in-scope posts imported end to end (6 recipe
-  files) — `new-years-apple-challah` (Breads), `hot-italian-giardiniera` and
+  files): `new-years-apple-challah` (Breads), `hot-italian-giardiniera` and
   `black-bean-salad-with-pineapple` (Salads), `orange-cranberry-coffee-cake`
   and `peach-blueberry-cake` (Cakes), and `julias-cranberry-sauce`
   (Sauces & Rubs). Text assembled faithfully from the WXR `content:encoded`
@@ -309,7 +314,7 @@ Recipe imports are logged both here (summary) and in
   Julia (`recipes/sauces-rubs/julias-cranberry-sauce`, `rights: third_party`),
   cross-referenced from the coffee cake as an accompanying sauce.
 - `.working/review-todo.md`: tracker for source defects deferred for owner
-  correction — garbled ingredient lines in `hot-italian-giardiniera` (olives)
+  correction: garbled ingredient lines in `hot-italian-giardiniera` (olives)
   and `peach-blueberry-cake` (peaches), both confirmed present on the public
   blimacake.com pages (not export artifacts) and preserved verbatim for now.
   `peach-blueberry-cake` has no image (the source Flickr photo is deleted/private
@@ -334,7 +339,7 @@ Recipe imports are logged both here (summary) and in
   `_meta/media-manifest.csv`. Importer (`tools/wxr_to_markdown.py`) now decodes
   HTML entities in titles/categories, excludes the "Blog of the Day" category,
   and imports posts only (never pages).
-- `tools/download_media.py`: downloads recipe images per the agreed policy —
+- `tools/download_media.py`: downloads recipe images per the agreed policy:
   WordPress originals and Flickr `_o` originals (photo-page lookup, size-ladder
   fallback) are stored with all metadata stripped and named `<slug>-NN.ext`;
   third-party hot-linked images are recorded by reference only (not
@@ -344,15 +349,34 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Removed all en/em dashes repo-wide; replaced with proper grammar.** Swept every
+  `*.md` and `*.py` file (recipes, docs, working logs, tool source, and the generated
+  index READMEs) so the archive and the EPUB use ordinary hyphens where a hyphen is
+  required and proper punctuation (commas, semicolons, colons, parentheses, separate
+  sentences) elsewhere, never en or em dashes. Numeric ranges became "45 to 50";
+  measurement-conversion ranges use a hyphen ("(75-90 ml)"); compound modifiers use a
+  hyphen ("golf ball-size"); em-dash asides became commas/semicolons/colons per context
+  (no comma splices). This includes Blima's verbatim headnotes, ingredient descriptors,
+  and steps (owner-approved), a punctuation-and-grammar-only edit: verified that **no
+  number, quantity, unit, temperature, time, or yield changed anywhere** (per-recipe
+  number multisets identical to `main`; `check_step_values` reports no drift), that
+  frontmatter `steps:` still equals each body list, and that `add_measurements` now emits
+  hyphens for future conversions. Regenerating the indexes also synced 4 recipes' tags
+  that were stale from earlier reconstructions (prune-cake +cinnamon,
+  chocolate-chunk-cookies +baked, rodelle-gooey-fudge-brownies +vanilla,
+  honey-barbecued-chicken +grilled) and the EPUB was rebuilt (0 dashes inside it). The
+  original punctuation remains in git history and the WXR. Enforced going forward by
+  `tools/normalize_dashes.py`.
+
 - **EPUB table of contents, sectioning, and cross-references reworked.** Replaced the
   nested auto-numbered lists (which double-numbered sections and items) with explicit
-  three-level locators baked into the text — `S.b.i`, e.g. `4.c.3` (section · bucket
-  letter · item) — and turned off list auto-numbering. Big categories are sub-bucketed
+  three-level locators baked into the text, `S.b.i`, e.g. `4.c.3` (section · bucket
+  letter · item), and turned off list auto-numbering. Big categories are sub-bucketed
   alphabetically by title first letter (deterministic; a prototype confirmed thematic
   ingredient grouping neither caps section size nor avoids large "other" buckets, so it
   was not used). Component forks are now **included** in the book: savory forks appear in
-  *Sauces & Rubs*, and the 76 sweet forks (frostings/glazes/fillings/streusels/…) — which
-  are otherwise orphaned under Desserts — get their own **"Frostings, Fillings & Toppings"**
+  *Sauces & Rubs*, and the 76 sweet forks (frostings/glazes/fillings/streusels/…), which
+  are otherwise orphaned under Desserts, get their own **"Frostings, Fillings & Toppings"**
   section, sub-grouped by component type, placed right after Desserts. Each fork stays
   printed inline in its parent recipe **and** is listed on its own, cross-referenced by
   locator both ways (parent → component, component → parent) in the Contents and on the
@@ -367,7 +391,7 @@ Recipe imports are logged both here (summary) and in
   instruction-readability pass is complete across all 16 recipe categories, and
   logged the additional verbatim source defects it surfaced in `review-todo.md`.
 
-- **Instruction readability pass — Desserts (90 recipes; 52 edited).** Rephrased/
+- **Instruction readability pass: Desserts (90 recipes; 52 edited).** Rephrased/
   re-segmented the methods across the category (two halves); run-on steps split,
   glued words/typos fixed ("set it it aside", "1cup", "bowl of sand mixer",
   "small pot the place"), comma-splices repaired, and `###` method sub-headings
@@ -383,7 +407,7 @@ Recipe imports are logged both here (summary) and in
   nested conversion). Per curation rule 6. This completes the readability pass
   across every recipe category in the archive.
 
-- **Instruction readability pass — Cakes (91 recipes).** Rephrased/re-segmented the
+- **Instruction readability pass: Cakes (91 recipes).** Rephrased/re-segmented the
   methods across the whole category (worked in two halves); run-on steps split,
   `###` method sub-headings flattened into a single numbered list with "To make
   the …" lead-ins, and body numbered lists synced to the frontmatter `steps:`
@@ -393,7 +417,7 @@ Recipe imports are logged both here (summary) and in
   `### Tips` list (strawberry-swiss-roll) left intact; source typos (e.g. "beat 4
   eggs eggs") preserved verbatim. Per curation rule 6.
 
-- **Instruction readability pass — Sauces & Rubs (56 of 64 recipes).** Rephrased/
+- **Instruction readability pass: Sauces & Rubs (56 of 64 recipes).** Rephrased/
   re-segmented the methods of the fork recipes (two halves); run-on steps split,
   section labels folded into lead-ins, glued words/typos fixed ("smooth.Pesto"). 8
   recipes that were already a single clean step were left as-is. All quantities/temps/
@@ -401,7 +425,7 @@ Recipe imports are logged both here (summary) and in
   reference footer left intact. A bare "350" oven temp (sweet-and-tangy-bbq-sauce) was
   left verbatim and flagged in `review-todo.md`. Per curation rule 6.
 
-- **Instruction readability pass — Cookies & Bars (55 of 56 recipes).** Rephrased/
+- **Instruction readability pass: Cookies & Bars (55 of 56 recipes).** Rephrased/
   re-segmented the methods (two halves); run-on steps split, section/exclamation labels
   folded into lead-ins, clear typos fixed ("stand ixer"→"stand mixer"). All
   quantities/temps/times verbatim (value guard clean); curation footers/markers
@@ -410,7 +434,7 @@ Recipe imports are logged both here (summary) and in
   recipes flagged in `review-todo.md` (it + `raspberry-oat-squares` truncated branch).
   Per curation rule 6.
 
-- **Instruction readability pass — Main Courses (54 recipes).** Rephrased/re-segmented
+- **Instruction readability pass: Main Courses (54 recipes).** Rephrased/re-segmented
   the methods of all 54; run-on steps split, section labels (`FOR SAUCE:`, `Make the
   chicken:`, `Marinate salmon`, etc.) folded into lead-ins, clear typos fixed
   ("BBQ till"→"until", "final sevice"→"service", glued "garlic,2 cloves"). All
@@ -418,70 +442,70 @@ Recipe imports are logged both here (summary) and in
   footers and reconstructed-method marker (chicken-with-peppers, puttanesca-pasta,
   salmon-with-soy-maple-and-wasabi, honey-barbecued-chicken) left intact. Per curation rule 6.
 
-- **Instruction readability pass — Salads (27 recipes).** Rephrased/re-segmented the
+- **Instruction readability pass: Salads (27 recipes).** Rephrased/re-segmented the
   methods of all 27; run-on steps split, section labels folded into lead-ins, mid-sentence
   step openings fixed, small wording glitches smoothed ("with all the with all the…",
   tense). All quantities/temps/times verbatim (value guard clean). The two recipes with
   curation Source-reference footers (`grilled-italian-vegetables`, `hot-italian-giardiniera`)
   left intact. Per curation rule 6.
 
-- **Instruction readability pass — Passover (21 recipes).** Rephrased/re-segmented the
+- **Instruction readability pass: Passover (21 recipes).** Rephrased/re-segmented the
   methods of all 21; run-on steps split, section lead-ins folded into a flat list, typos
   fixed ("Poor schmaltz"→"Pour the schmaltz", "refrigerator overnight"→"refrigerate
   overnight"). All quantities/temps/times verbatim (value guard clean). Three pre-existing
   source defects surfaced and flagged in `review-todo.md` (fresh-fruit-tart cream
   cheese/mascarpone mismatch, linzer-torte bad inline conversion, raspberry-cookies
-  truncated step) — left verbatim. Per curation rule 6.
+  truncated step), left verbatim. Per curation rule 6.
 
-- **Instruction readability pass — Appetizers (20 recipes).** Rephrased/re-segmented
+- **Instruction readability pass: Appetizers (20 recipes).** Rephrased/re-segmented
   the methods of all 20; run-on steps split, section labels folded into lead-ins, typos
   fixed ("amke"→"make", "bow"→"bowl", glued "strips.now"). `baba-ganoush`'s branching
   "Continue to step N" navigation and the `yotam-ottolenghis…` Source-reference footer
   preserved. All quantities/temps/times verbatim (value guard clean). Per curation rule 6.
 
-- **Instruction readability pass — Side Dishes (18 recipes).** Rephrased/re-segmented
+- **Instruction readability pass: Side Dishes (18 recipes).** Rephrased/re-segmented
   the methods of all 18; run-on steps split, section labels folded into lead-ins, clear
   typos fixed ("colainder"→"colander", "minuites"→"minutes", "rice si tender"→"rice is
   tender"). All quantities/temps/times verbatim (value guard clean). A truncated method
   (`toasted-israeli-couscous…`, couscous never cooked) was left verbatim and flagged in
   `review-todo.md`. Per curation rule 6.
 
-- **Instruction readability pass — Soups (14 recipes).** Rephrased/re-segmented the
+- **Instruction readability pass: Soups (14 recipes).** Rephrased/re-segmented the
   methods of all 14; run-on steps split, typos fixed ("sace"→"sauce"), an empty
   "Add ," placeholder removed (no ingredient invented), second-component labels folded
   into lead-ins. All quantities/temps/times verbatim (value guard clean). A discovered
   herb mismatch (`vegetable-soup…` step "thyme" vs listed "oregano") was left verbatim
   and flagged in `review-todo.md`. Per curation rule 6.
 
-- **Instruction readability pass — Breads (9 recipes).** Rephrased/re-segmented the
+- **Instruction readability pass: Breads (9 recipes).** Rephrased/re-segmented the
   methods of all 9; run-on steps split, stray punctuation artifacts removed, a
   fragment bake-continuation merged into its bake step (pizza dough). All
   quantities/temps/times/sizes verbatim (value guard clean), incl. preserved source
   quirks (`puree.add`, `(1 cup)`/`(3 cups)`). Per curation rule 6.
 
-- **Instruction readability pass — Pies (8 recipes).** Rephrased/re-segmented the
+- **Instruction readability pass: Pies (8 recipes).** Rephrased/re-segmented the
   methods of all 8; run-on steps split, multi-component `###` sub-headings flattened
   into one numbered list with the component folded into the step lead-in (e.g. "To make
   the crust, …"), typos fixed ("overhand"→"overhang", "on off turns"→"on-off turns").
   All quantities/temps/times/sizes verbatim (value guard clean). Per curation rule 6.
 
-- **Instruction readability pass — Breakfast & Brunch (7 recipes).** Rephrased/
+- **Instruction readability pass: Breakfast & Brunch (7 recipes).** Rephrased/
   re-segmented the methods of all 7 (`blueberry-buttermilk-pancakes`, `ginger-lemon-jam`,
   `hash-brown-potatoes`, `hot-pepper-jelly`, `moms-granola`, `perfect-pancakes`,
   `sticky-cinnamon-buns`); run-on steps split, typos fixed (e.g. "yougurt"→"yogurt").
   All quantities/temps/times/sizes verbatim (value guard clean). Per curation rule 6.
 
-- **Instruction readability pass — Muffins (4 recipes).** Rephrased/re-segmented the
+- **Instruction readability pass: Muffins (4 recipes).** Rephrased/re-segmented the
   methods of `apple-muffins-2`, `blueberry-muffins`, `morning-glory-muffins`, and
   `sour-cream-bran-muffins` (run-on steps split into discrete steps); all
   quantities/temps/times/sizes verbatim (value guard clean). Per curation rule 6.
 
-- **Instruction readability pass — Drinks (3 recipes).** Rephrased/re-segmented the
+- **Instruction readability pass: Drinks (3 recipes).** Rephrased/re-segmented the
   methods of `ginger-lemonade`, `sour-cherry-vodka-vishnyovka`, and
   `this-is-what-sunshine-tastes-like` for grammar and clear step separation; all
   quantities/times verbatim (value guard clean). Per curation rule 6.
 
-- **Instruction readability pass — Seafood (1 recipe).** Rephrased and re-segmented the
+- **Instruction readability pass: Seafood (1 recipe).** Rephrased and re-segmented the
   method of `salmon-with-capers-and-dill` (two run-on steps → six clear steps); grammar
   and flow polished, all quantities/times/sizes (incl. `1/3 cup (80 ml)`, `9x12 pan`,
   `2 to 4 hours`, `3 minutes`, `4 to 6 minutes`) verbatim. Per curation rule 6.
@@ -491,16 +515,16 @@ Recipe imports are logged both here (summary) and in
   rephrase + re-segmentation of recipe **instructions** for readability/grammar/
   consistency, which overrides Rule 4 (preserve voice) for the method/steps only and is
   an explicit exception to the "re-runnable tools" rule (per-recipe editorial work,
-  one PR per category). Hard guardrail: **no cook-from value changes** — quantities,
+  one PR per category). Hard guardrail: **no cook-from value changes**: quantities,
   units, temps, times, yields, sizes, and inline conversions stay verbatim. The
   per-category rephrasing PRs follow.
 
 - Updated `.working/resume.md`: the source-defect editorial queue is resolved
-  (PRs #32–#38) except `almond-cookies-2` (flagged — no confirmable original); noted
+  (PRs #32 to #38) except `almond-cookies-2` (flagged, no confirmable original); noted
   the AI-web-search-with-disclosure workflow and the new curation tools.
 
 - Rewrote `.working/resume.md` as the current session handoff: import + curation
-  phase both complete (PRs #3–#30); the remaining work is owner-facing editorial
+  phase both complete (PRs #3 to #30); the remaining work is owner-facing editorial
   decisions on genuine source defects in `.working/review-todo.md`, not measurement
   gaps. Stale Phase-1-import queue removed (preserved in git history).
 
@@ -525,7 +549,7 @@ Recipe imports are logged both here (summary) and in
 
 - **EPUB: removed blank pages before every chapter.** Each recipe/section is its own
   spine document (so it already starts on a fresh page), but the stylesheet also set
-  `page-break-before: always` on the recipe/section headings — the doubled break landed
+  `page-break-before: always` on the recipe/section headings; the doubled break landed
   at the top of an already-fresh page and produced an empty page before each of the ~487
   recipes on most readers. Dropped the redundant `page-break-before`; chapters still start
   on their own page via the file boundary. (Section-divider pages are intentional and
@@ -534,17 +558,17 @@ Recipe imports are logged both here (summary) and in
 - **Finalized `almond-cookies-2` as an incomplete, preserved recipe (curation
   phase).** The owner confirmed the original is not available, so the recipe is kept
   "as a record of something Blima once made" with its dough/shaping method and bake
-  temperature/time/yield recorded as **unknown** — no values invented. Added a visible
+  temperature/time/yield recorded as **unknown**, no values invented. Added a visible
   heads-up at the top of the recipe, and reworded the frontmatter `notes` and the
   in-page Source reference from "gap left open for the owner" to this final state.
   The `review-todo.md` entry is now closed.
 
-- **Resolved the remaining flagged source defects — second derivation pass
+- **Resolved the remaining flagged source defects: second derivation pass
   (curation phase).** Owner-directed re-attempt to derive each still-open defect from
   similar recipes found online, filling gaps with on-page disclosure or preserving the
   item honestly where nothing is findable. Reconstructed from confirmed originals (with
   an in-page Source reference): `toasted-israeli-couscous-with-roasted-vegetables`
-  (truncated method — added the couscous-cooking and assembly steps from Bobby Flay's
+  (truncated method: added the couscous-cooking and assembly steps from Bobby Flay's
   original, no stock volume or cook time invented) and `raspberry-oat-squares` (closed the
   unbalanced food-processor parenthesis per the ATK/Cook's Illustrated original). Derived
   from recipe-internal / cross-recipe evidence: `peanut-butter-chocolate-cookies`
@@ -559,7 +583,7 @@ Recipe imports are logged both here (summary) and in
   (175°C)"; `passover-linzer-torte` wrong "(180 ml)"→"(420 ml)"; `passover-raspberry-cookies`
   truncated step completed + "325-degrees F"→"325°F (165°C)"; `hawaiian-tart` and the tart
   above "275 F"→"275°F (135°C)" and pan "(10 cm)"→"(25 x 10 cm)"; `lemon-pudding-cake` nested
-  conversion normalized. `almond-cookies-2` — a second web search again found no confirmable
+  conversion normalized. `almond-cookies-2`: a second web search again found no confirmable
   original, so its truncated method is preserved "as a record of something Blima once made"
   with a disclosing Source reference (no bake temp/time/yield invented). All items in
   `.working/review-todo.md` are now resolved or preserved; logged in
@@ -575,8 +599,8 @@ Recipe imports are logged both here (summary) and in
 - **Reconciled the `brownie-bottom-cherry-cheesecake-squares` drizzle to butter
   (curation phase).** The drizzle fat was inconsistent (ingredient list "butter" vs the
   method/Ghirardelli original "shortening"); a prior pass had aligned it to shortening.
-  Per the owner's standing preference for butter — which is also the recipe's own listed
-  ingredient — it now uses **butter** throughout: kept `1 teaspoon butter` and changed
+  Per the owner's standing preference for butter, which is also the recipe's own listed
+  ingredient, it now uses **butter** throughout: kept `1 teaspoon butter` and changed
   the drizzle step's fat to butter (deliberate substitution from the original; quantity
   unchanged). `notes` and the in-page Source reference reworded; `review-todo.md` and
   `hallucination-metrics.md` updated.
@@ -585,7 +609,7 @@ Recipe imports are logged both here (summary) and in
   phase).** `chocolate-chunk-cookies-everyones-favorite` was truncated after
   "BitterSweet Chocolate Chips": completed the fold-in (chips, oatmeal, pecans) from
   the recipe's own ingredient list, and added a conventional drop-cookie bake step
-  (`350°F`, ~10–12 min) **explicitly labeled as inference, not source-verified** (no
+  (`350°F`, ~10-12 min) **explicitly labeled as inference, not source-verified** (no
   published original found), with an in-page Source reference. `almond-cookies-2`'s
   missing dough/shaping/baking method has no confirmable original and can't be
   reconstructed without inventing cook-from values, so per flag-don't-fix it stays
@@ -598,7 +622,7 @@ Recipe imports are logged both here (summary) and in
   original (The Avid Baker, a word-for-word match), marked as reconstructed.
   `yotam-ottolenghis-grilled-pepper-salad`'s truncated `¾ tsp` ingredient was completed
   to `¾ tsp urfa chilli` from the Guardian original (the serving step calls for it).
-  `berry-brownie-wedgies`'s cream-cheese-filling egg was missing its quantity — filled
+  `berry-brownie-wedgies`'s cream-cheese-filling egg was missing its quantity: filled
   to `1 large egg` by best inference (singular "large egg" + standard filling size),
   labeled not source-verified. Each carries an in-page **Source reference**. Applied via
   `tools/fix_measurement_defects.py` (line-mode) and `tools/fix_structural_defects.py`.
@@ -609,9 +633,9 @@ Recipe imports are logged both here (summary) and in
   Glaze but truncated before the grilling method; the cooking steps (two-zone grill
   ~450°F sear, then ~350°F glazing every 5 min to 165°F, 5-min rest) were reconstructed
   from the Fine Cooking original (via Use Real Butter). `prune-cake` was missing cinnamon
-  (named in a step but absent from the list — added `1/4 teaspoon ground cinnamon`) and
+  (named in a step but absent from the list: added `1/4 teaspoon ground cinnamon`) and
   the method for its listed Honey Glaze (appended: boil honey/icing sugar/butter, cool
-  ~10 min, pour over the cooled cake) — both from the Ricardo original. Added steps are
+  ~10 min, pour over the cooled cake), both from the Ricardo original. Added steps are
   explicitly labeled as reconstructed in-recipe and in an in-page **Source reference**.
   Applied via `tools/fix_structural_defects.py` (now idempotent for append-style fixes
   via a new-content guard); `°F` values converted by `add_measurements.py`.
@@ -637,7 +661,7 @@ Recipe imports are logged both here (summary) and in
   cinnamon) from the Leite's Culinaria original, so the list matches the method.
   `brownie-bottom-cherry-cheesecake-squares`'s drizzle step calls for shortening (as
   does the Ghirardelli original, "Black Bottom Cherry Cheesecake Bars"), but the list's
-  lone fat line read `1 teaspoon butter` — the outlier next to the separate `1/2 cup
+  lone fat line read `1 teaspoon butter`, the outlier next to the separate `1/2 cup
   unsalted butter`; aligned it to `1 teaspoon shortening` to match the method and the
   original (quantity unchanged). Each carries an in-page **Source reference** disclosing
   the AI web search used. Nutmeg inserted via `tools/fix_structural_defects.py` (anchored
@@ -662,13 +686,13 @@ Recipe imports are logged both here (summary) and in
 
 - **Restored three recipes' dropped ingredient names from published originals
   (curation phase).** Three imported recipes had an ingredient line whose name was
-  missing in the WXR source — `puttanesca-pasta` (`2 teaspoons` → `2 teaspoons dried
+  missing in the WXR source: `puttanesca-pasta` (`2 teaspoons` → `2 teaspoons dried
   oregano`), `salmon-with-soy-maple-and-wasabi` (`1/2 cup (Japanese sweet rice wine)`
   → `1/2 cup mirin …`), and `rodelle-gooey-fudge-brownies` (`1/2 tbsp` → vanilla
   extract; `3/4 cup + 1 tbsp` → cocoa powder). Each name was confirmed against a
   closely matching published recipe located by AI web search (The Mediterranean Dish;
   Epicurious/Gourmet via Love & Olive Oil; Rodelle Kitchen) and used only to fill the
-  gap — the archived recipes remain their own versions. Each carries an in-page
+  gap; the archived recipes remain their own versions. Each carries an in-page
   **Source reference** disclosing the AI-assisted fill (new idempotent tool
   `tools/add_source_references.py`); fills applied by `tools/fix_measurement_defects.py`
   (extended with an exact-line match mode so a fill never lands on a longer line
@@ -686,7 +710,7 @@ Recipe imports are logged both here (summary) and in
 
 - **Filled missing measurement units from original sources (curation phase).** For
   ingredients that had a quantity but no unit, took each unit from the recipe's
-  **published original** or unambiguous **recipe-internal** evidence — never guessed
+  **published original** or unambiguous **recipe-internal** evidence, never guessed
   (the owner's "cross-reference, don't guess" decision). Sourced: `olive-oil-cake-2`
   (8 lines, from Maialino's published recipe, whose method text matches verbatim),
   `momofuku-milk-bar-chocolate-chocolate-cookies` (`1½ C`→`1½ cups`),
@@ -706,7 +730,7 @@ Recipe imports are logged both here (summary) and in
   corrected three unambiguous source unit defects: `teasoons`→`teaspoons`
   (`blueberry-lemon-crumble-cake`), `tesp.`→`tsp.` (`bbq-red-peppers`), and the
   glued `c.sugar`→`c. sugar` (`monicas-cheesecake`). In each case the unit was
-  present and the reading certain — no value was invented. Also taught
+  present and the reading certain; no value was invented. Also taught
   `tools/add_measurements.py` four valid-but-unrecognised abbreviations
   (`TBLSP`/`tblsp`, `Tbsps`, `tsps`) so those recipes' amounts now carry metric
   conversions. Genuinely ambiguous missing-unit ingredients (e.g.

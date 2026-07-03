@@ -14,7 +14,7 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "2 Tbs. (30 ml) olive oil"
-  - "2-1/2 tsp (10–2.5 ml). kosher salt"
+  - "2-1/2 tsp (10-2.5 ml). kosher salt"
   - "1 tsp. (5 ml) chili powder"
   - "1 tsp. (5 ml) sweet paprika, preferably Hungarian"
   - "1 tsp. (5 ml) light brown sugar"
@@ -46,7 +46,7 @@ verification:
 ## Ingredients
 
 - 2 Tbs. (30 ml) olive oil
-- 2-1/2 tsp (10–2.5 ml). kosher salt
+- 2-1/2 tsp (10-2.5 ml). kosher salt
 - 1 tsp. (5 ml) chili powder
 - 1 tsp. (5 ml) sweet paprika, preferably Hungarian
 - 1 tsp. (5 ml) light brown sugar

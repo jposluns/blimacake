@@ -33,7 +33,7 @@ steps:
   - "To prepare the mousse, gently cream the mascarpone with the sugar to soften. Add the lime zest, lime juice, and mango pulp and stir until evenly blended (switch to a whisk if you wish, but be careful not to over beat). If the mousse is too soft, chill for 20 minutes to firm up. Pipe or spoon the mousse into the coconut tart shell and chill until ready to serve."
   - "Garnish with a selection of tropical fruits immediately before serving. The tropical fruits can be sliced ahead of time and stored under a damp cloth until ready to garnish."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (Crust; Mousse; Garnish) and the author's 'N x item' notation. No image in source. CURATION (ADR 0002): completed two measurement conversions the earlier pass had left — the oven temp '275 F' → '275°F (135°C)', and the pan '10-x-4-inch (10 cm)' (single dimension) → '10-x-4-inch (25 x 10 cm)'. No cook-from value changed."
+notes: "Imported from the WXR export and quote-verified against source. Ingredients preserve the source's three groupings (Crust; Mousse; Garnish) and the author's 'N x item' notation. No image in source. CURATION (ADR 0002): completed two measurement conversions the earlier pass had left: the oven temp '275 F' → '275°F (135°C)', and the pan '10-x-4-inch (10 cm)' (single dimension) → '10-x-4-inch (25 x 10 cm)'. No cook-from value changed."
 license: "CC-BY-4.0"
 rights:
   status: "original"

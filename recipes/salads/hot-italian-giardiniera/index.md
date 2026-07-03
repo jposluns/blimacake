@@ -41,7 +41,7 @@ images:
     alt: "spicy Italian vegtable mix"
     caption: ""
     source_url: "http://www.flickr.com/photos/8542000@N02/8032465815/"
-notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): the source's olive entries were fragmented — an incomplete '1  jar pimento-stuffed' and an orphaned 'green olives, chopped' split apart by the black-olive line (confirmed garbled on the public blimacake.com page too, not an export artifact). The fragments were rejoined from the post's own words into '1 jar pimento-stuffed green olives, chopped' (the black-olive line preserved), corroborated by the same-titled published recipe (Food.com #409984). See the in-page Source reference. Source image fetched from Blima's Flickr (best available size 1024x768)."
+notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): the source's olive entries were fragmented: an incomplete '1  jar pimento-stuffed' and an orphaned 'green olives, chopped' split apart by the black-olive line (confirmed garbled on the public blimacake.com page too, not an export artifact). The fragments were rejoined from the post's own words into '1 jar pimento-stuffed green olives, chopped' (the black-olive line preserved), corroborated by the same-titled published recipe (Food.com #409984). See the in-page Source reference. Source image fetched from Blima's Flickr (best available size 1024x768)."
 license: "CC-BY-4.0"
 rights:
   status: "original"
@@ -90,4 +90,4 @@ verification:
 <!-- source-reference -->
 ## Source reference
 
-*Curation note (defect fix, AI-corroborated): this recipe is archived from blimacake.com and kept as its own version. The olive lines were fragmented in the source — an incomplete “1  jar pimento-stuffed” and an orphaned “green olives, chopped” split apart by the black-olive line. They were rejoined using the post’s OWN words into “1 jar pimento-stuffed green olives, chopped” (the black-olive line unchanged); no external text was added. An AI web search corroborated this reading against the same-titled published recipe (Food.com #409984) and the standard giardiniera form. Nothing else was changed.*
+*Curation note (defect fix, AI-corroborated): this recipe is archived from blimacake.com and kept as its own version. The olive lines were fragmented in the source: an incomplete “1  jar pimento-stuffed” and an orphaned “green olives, chopped” split apart by the black-olive line. They were rejoined using the post’s OWN words into “1 jar pimento-stuffed green olives, chopped” (the black-olive line unchanged); no external text was added. An AI web search corroborated this reading against the same-titled published recipe (Food.com #409984) and the standard giardiniera form. Nothing else was changed.*

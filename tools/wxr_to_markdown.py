@@ -6,7 +6,7 @@ native WordPress export (Tools -> Export -> "All content", a `.wxr`/`.xml`
 file) and emits recipe page bundles. It does NOT invent or paraphrase content.
 
 Phase-0 status: `--list-categories` is fully functional and is the first step
-of an import — run it to decide which WordPress categories are recipes (vs the
+of an import: run it to decide which WordPress categories are recipes (vs the
 out-of-scope dogs and books). Conversion (`--out`) emits faithful Markdown
 stubs that MUST then be quote-verified per `.claude/rules/import-fidelity.md`
 before they are considered done.
@@ -19,7 +19,7 @@ Usage:
     python tools/wxr_to_markdown.py --input wp-export/blimacake.wxr \\
         --categories Desserts Breads --out recipes/ [--download-images]
 
-Never commit the input export — it is git-ignored (see .gitignore).
+Never commit the input export; it is git-ignored (see .gitignore).
 """
 from __future__ import annotations
 
@@ -155,7 +155,7 @@ def cmd_convert(root, categories: list[str], out: Path, download_images: bool) -
             "ingredients: []   # TODO: extract from body and QUOTE-VERIFY against source",
             "steps: []         # TODO: extract from body and QUOTE-VERIFY against source",
             "images: []        # TODO: list downloaded images",
-            'notes: "Imported stub — risky fields not yet verified."',
+            'notes: "Imported stub; risky fields not yet verified."',
             'license: "CC-BY-4.0"',
             "verification:",
             "  quantities_verified: false",
@@ -172,7 +172,7 @@ def cmd_convert(root, categories: list[str], out: Path, download_images: bool) -
         written += 1
         print(f"WROTE {recipe_dir/'index.md'}")
         if download_images:
-            print("  (note: image download not yet implemented — see roadmap)")
+            print("  (note: image download not yet implemented; see roadmap)")
 
     print(
         f"\nWrote {written} recipe stub(s). These are NOT done: extract and "

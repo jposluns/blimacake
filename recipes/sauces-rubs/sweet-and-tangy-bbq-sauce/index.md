@@ -30,7 +30,7 @@ steps:
   - "Transfer the chicken to a platter and let rest for 5 minutes."
   - "Serve the chicken, passing extra sauce separately."
 images: []
-notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): the baking step gave a bare oven temperature ('350 for an hour') with no unit; normalized to '350°F (175°C)' — the unambiguous intent (standard oven bake) and the archive's conversion convention. The temperature value is unchanged."
+notes: "Imported from the WXR export and quote-verified against source. CURATION (ADR 0002): the baking step gave a bare oven temperature ('350 for an hour') with no unit; normalized to '350°F (175°C)': the unambiguous intent (standard oven bake) and the archive's conversion convention. The temperature value is unchanged."
 license: "CC-BY-4.0"
 rights:
   status: "original"

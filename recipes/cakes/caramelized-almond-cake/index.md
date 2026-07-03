@@ -36,7 +36,7 @@ steps:
   - "Whisk the flour, baking powder, and salt together in a small bowl."
   - "Using a flexible spatula, carefully fold one-third of the dry ingredients into the whipped eggs, being careful to deflate it as little as possible. Fold in half of the soured milk, then fold in another one-third of the dry ingredients."
   - "Fold in the remaining milk, then the rest of the flour mixture."
-  - "Dribble the tepid but still-liquid butter into the batter, carefully folding it in as you go, just until it's incorporated. Be sure to reach the bottom of the bowl as you go, to avoid unincorporated lumps of flour. Don't overfold – better to have a few lumps than to deflate the batter."
+  - "Dribble the tepid but still-liquid butter into the batter, carefully folding it in as you go, just until it's incorporated. Be sure to reach the bottom of the bowl as you go, to avoid unincorporated lumps of flour. Don't overfold; better to have a few lumps than to deflate the batter."
   - "Transfer the batter carefully into the prepared pan and bake until it feels set in the middle (a toothpick inserted into the center will come out clean), about 30 minutes. Remove the cake from the oven and increase the oven heat to 400 deg (205°C)."
   - "While the cake is baking, make the caramel-almond topping. Melt the butter in the saucepan along with the brown sugar, milk, vanilla, and salt. Bring the mixture to a boil and cook for 2 minutes, or sooner, until it starts to thicken. Remove from the heat and stir in the toasted almonds."
   - "Scrape the mixture over the cake and gently coax it over the top, reaching to the sides of the cake pan. Avoid applying any pressure so you don't break through the top of the cake underneath."
@@ -96,7 +96,7 @@ You can use blanched or unblanched sliced almonds. Either will work fine. I toas
 5. Whisk the flour, baking powder, and salt together in a small bowl.
 6. Using a flexible spatula, carefully fold one-third of the dry ingredients into the whipped eggs, being careful to deflate it as little as possible. Fold in half of the soured milk, then fold in another one-third of the dry ingredients.
 7. Fold in the remaining milk, then the rest of the flour mixture.
-8. Dribble the tepid but still-liquid butter into the batter, carefully folding it in as you go, just until it's incorporated. Be sure to reach the bottom of the bowl as you go, to avoid unincorporated lumps of flour. Don't overfold – better to have a few lumps than to deflate the batter.
+8. Dribble the tepid but still-liquid butter into the batter, carefully folding it in as you go, just until it's incorporated. Be sure to reach the bottom of the bowl as you go, to avoid unincorporated lumps of flour. Don't overfold; better to have a few lumps than to deflate the batter.
 9. Transfer the batter carefully into the prepared pan and bake until it feels set in the middle (a toothpick inserted into the center will come out clean), about 30 minutes. Remove the cake from the oven and increase the oven heat to 400 deg (205°C).
 10. While the cake is baking, make the caramel-almond topping. Melt the butter in the saucepan along with the brown sugar, milk, vanilla, and salt. Bring the mixture to a boil and cook for 2 minutes, or sooner, until it starts to thicken. Remove from the heat and stir in the toasted almonds.
 11. Scrape the mixture over the cake and gently coax it over the top, reaching to the sides of the cake pan. Avoid applying any pressure so you don't break through the top of the cake underneath.

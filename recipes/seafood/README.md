@@ -5,4 +5,4 @@
 
 | Recipe | Preview |
 | --- | --- |
-| [Salmon with Capers and Dill](salmon-with-capers-and-dill/index.md) | — |
+| [Salmon with Capers and Dill](salmon-with-capers-and-dill/index.md) | - |

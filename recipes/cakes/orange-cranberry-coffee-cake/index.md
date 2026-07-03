@@ -14,16 +14,16 @@ cook_time: "65-70 minutes"
 total_time: ""
 ingredients:
   - "3/4 cup (180 ml) butter - at room temperature"
-  - "1-1/2 cups (240–120 ml) sugar"
+  - "1-1/2 cups (240-120 ml) sugar"
   - "3 eggs - room temperature"
   - "2 teaspoons (10 ml) almond extract"
   - "1- zest of one orange (substitute 1 teaspoon (5 ml) Grand Marnier) I added both."
   - "¾ cup (180 ml) minced dried cranberries"
   - "3 cups (720 ml) all purpose flour"
-  - "1-1/2 teaspoons (5–2.5 ml) baking soda"
-  - "1-1/2 teaspoons (5–2.5 ml) baking powder"
+  - "1-1/2 teaspoons (5-2.5 ml) baking soda"
+  - "1-1/2 teaspoons (5-2.5 ml) baking powder"
   - "1/2 teaspoon (2.5 ml) salt"
-  - "1-1/2 cups (240–120 ml) of sour cream - room temperature"
+  - "1-1/2 cups (240-120 ml) of sour cream - room temperature"
   - "1 can whole berry cranberry sauce - removed from can. loosely tossed to separate"
 steps:
   - "Butter and flour a 12 inch (30 cm) bundt or tube pan. Preheat the oven to 350 degrees (175°C)."
@@ -56,16 +56,16 @@ This elegant coffee cake is a rich and incredibly satisfying, a medley of orange
 ## Ingredients
 
 - 3/4 cup (180 ml) butter - at room temperature
-- 1-1/2 cups (240–120 ml) sugar
+- 1-1/2 cups (240-120 ml) sugar
 - 3 eggs - room temperature
 - 2 teaspoons (10 ml) almond extract
 - 1- zest of one orange (substitute 1 teaspoon (5 ml) Grand Marnier) I added both.
 - ¾ cup (180 ml) minced dried cranberries
 - 3 cups (720 ml) all purpose flour
-- 1-1/2 teaspoons (5–2.5 ml) baking soda
-- 1-1/2 teaspoons (5–2.5 ml) baking powder
+- 1-1/2 teaspoons (5-2.5 ml) baking soda
+- 1-1/2 teaspoons (5-2.5 ml) baking powder
 - 1/2 teaspoon (2.5 ml) salt
-- 1-1/2 cups (240–120 ml) of sour cream - room temperature
+- 1-1/2 cups (240-120 ml) of sour cream - room temperature
 - 1 can whole berry cranberry sauce - removed from can. loosely tossed to separate
 
 ## Method
@@ -81,4 +81,4 @@ This elegant coffee cake is a rich and incredibly satisfying, a medley of orange
 
 ## Accompanying sauce
 
-or...you can make Julia's Cranberry Sauce, so easy and so much better then the store bought... — see the accompanying recipe: [Julia's Cranberry Sauce](../../sauces-rubs/julias-cranberry-sauce/index.md).
+or...you can make Julia's Cranberry Sauce, so easy and so much better then the store bought... See the accompanying recipe: [Julia's Cranberry Sauce](../../sauces-rubs/julias-cranberry-sauce/index.md).

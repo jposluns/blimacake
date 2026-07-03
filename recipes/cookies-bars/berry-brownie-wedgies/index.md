@@ -27,7 +27,7 @@ ingredients:
   - "1 ounce (30 g) semisweet chocolate, coarsely chopped"
   - "1 ounce (30 g) white chocolate, coarsely chopped"
   - "2 tablespoon (30 ml) unsalted butter, divided"
-  - "1 to 2 tablespoons (15–30 ml) heavy (whipping) cream, divided"
+  - "1 to 2 tablespoons (15-30 ml) heavy (whipping) cream, divided"
 steps:
   - "Preheat the oven to 350°F (175°C). Lightly grease a 9\" springform pan."
   - "To make the cream cheese filling, combine the ingredients in a small bowl. Beat with an electric mixer until blended, then set aside."
@@ -68,7 +68,7 @@ verification:
 - 1 ounce (30 g) semisweet chocolate, coarsely chopped
 - 1 ounce (30 g) white chocolate, coarsely chopped
 - 2 tablespoon (30 ml) unsalted butter, divided
-- 1 to 2 tablespoons (15–30 ml) heavy (whipping) cream, divided
+- 1 to 2 tablespoons (15-30 ml) heavy (whipping) cream, divided
 
 ## Method
 

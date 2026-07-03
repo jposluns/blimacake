@@ -19,7 +19,7 @@ ingredients:
   - "6 fillets flat anchovies, chopped"
   - "4 cloves garlic, chopped"
   - "1 teaspoon (5 ml) dried thyme leaves"
-  - "1/2 to 1 teaspoon (2.5–5 ml) crushed red pepper flakes"
+  - "1/2 to 1 teaspoon (2.5-5 ml) crushed red pepper flakes"
   - "1/2 cup (120 ml) dry white wine,"
   - "1 (15-ounce) can whole baby clams, with their juice"
   - "Handful flat-leaf parsley, chopped"
@@ -54,7 +54,7 @@ verification:
 - 6 fillets flat anchovies, chopped
 - 4 cloves garlic, chopped
 - 1 teaspoon (5 ml) dried thyme leaves
-- 1/2 to 1 teaspoon (2.5–5 ml) crushed red pepper flakes
+- 1/2 to 1 teaspoon (2.5-5 ml) crushed red pepper flakes
 - 1/2 cup (120 ml) dry white wine,
 - 1 (15-ounce) can whole baby clams, with their juice
 - Handful flat-leaf parsley, chopped

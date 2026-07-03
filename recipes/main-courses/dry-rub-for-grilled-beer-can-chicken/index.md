@@ -14,9 +14,9 @@ cook_time: ""
 total_time: ""
 ingredients:
   - "1 Tbsp. (15 ml) dark brown sugar"
-  - "1-1/2 tsp (5–2.5 ml). granulated sugar"
-  - "1-1/2 tsp (5–2.5 ml). garlic powder"
-  - "1-1/2 tsp (5–2.5 ml). salt"
+  - "1-1/2 tsp (5-2.5 ml). granulated sugar"
+  - "1-1/2 tsp (5-2.5 ml). garlic powder"
+  - "1-1/2 tsp (5-2.5 ml). salt"
   - "3/4 tsp. (4 ml) pepper"
   - "3/4 tsp. (4 ml) smoked paprika"
   - "1/2 tsp. (2.5 ml) dry mustard"
@@ -53,9 +53,9 @@ verification:
 ## Ingredients
 
 - 1 Tbsp. (15 ml) dark brown sugar
-- 1-1/2 tsp (5–2.5 ml). granulated sugar
-- 1-1/2 tsp (5–2.5 ml). garlic powder
-- 1-1/2 tsp (5–2.5 ml). salt
+- 1-1/2 tsp (5-2.5 ml). granulated sugar
+- 1-1/2 tsp (5-2.5 ml). garlic powder
+- 1-1/2 tsp (5-2.5 ml). salt
 - 3/4 tsp. (4 ml) pepper
 - 3/4 tsp. (4 ml) smoked paprika
 - 1/2 tsp. (2.5 ml) dry mustard

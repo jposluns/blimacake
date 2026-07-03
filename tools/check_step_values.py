@@ -2,7 +2,7 @@
 """Guard cook-from VALUES across the instruction-readability pass (curation rule 6).
 
 The readability pass rephrases and re-segments recipe instructions. Rule 6's hard
-guardrail is that **no cook-from value may change** — quantities, fractions,
+guardrail is that **no cook-from value may change**: quantities, fractions,
 temperatures, times, sizes, and the inline metric conversions must stay verbatim.
 CI can't see that (it checks schema/images/markdown/links, not recipe meaning), so
 this tool provides the missing check.
@@ -13,10 +13,10 @@ was added, dropped, or changed. Pure rephrasing leaves the value tokens identica
 a changed/dropped quantity shows up immediately.
 
 Value tokens compared (order-independent multiset):
-  * numbers — integers, decimals, and fractions (e.g. 350, 0.5, 1/3, 1 1/2)
+  * numbers: integers, decimals, and fractions (e.g. 350, 0.5, 1/3, 1 1/2)
   * unicode fractions (½ ¼ ¾ ⅓ …)
-  * inline metric conversions — (80 ml), (175°C), (5 cm), (1.42 L) …
-  * degree markers — °F / °C
+  * inline metric conversions: (80 ml), (175°C), (5 cm), (1.42 L) …
+  * degree markers: °F / °C
 
 Words like "half", "one", "a", section wording etc. are intentionally NOT compared
 (rephrasing changes those legitimately).
@@ -47,7 +47,7 @@ def steps_block(text):
     continuations) directly under `steps:`, stopping at the next top-level key. A
     regex that keyed off the next block-style key over-captured when `images:` /
     `notes:` / `license:` were inline (value on the same line), sweeping their text
-    — and any numbers in `notes:` — into the comparison. This scopes strictly to the
+    (and any numbers in `notes:`) into the comparison. This scopes strictly to the
     step list so edits to `notes:` never register as cook-from drift.
     """
     out = []
@@ -66,7 +66,7 @@ def steps_block(text):
 
 def value_tokens(steps_text):
     toks = []
-    # metric parentheticals first (so their inner digits aren't double-counted oddly —
+    # metric parentheticals first (so their inner digits aren't double-counted oddly;
     # we count them as whole tokens AND the bare numbers; both are stable under rephrase)
     toks += [re.sub(r"\s+", " ", t.lower()) for t in METRIC.findall(steps_text)]
     toks += NUM.findall(steps_text.replace(" ", " "))
@@ -83,7 +83,7 @@ def git_show(ref, relpath):
             cwd=REPO, capture_output=True, text=True, check=True,
         ).stdout
     except subprocess.CalledProcessError:
-        return None  # not present in base (new recipe) — nothing to compare
+        return None  # not present in base (new recipe); nothing to compare
 
 
 def main():

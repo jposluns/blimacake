@@ -30,11 +30,11 @@ steps:
   - "Using a handheld mixer in a separate bowl, beat the 4 egg whites until foamy, about 2 minutes. Gradually add the remaining 1/2 cup (100g) sugar and beat until beautifully glossy, soft peaks form that hold their shape but aren’t quite stiff, about 5 minutes more."
   - "Very gently fold about a quarter of the beaten egg whites into the chocolate mixture to lighten it, then gently fold in the remaining whites. Scrape the batter into the pan and smooth the top."
   - "Set the pan on a rimmed baking sheet and bake until the top is puffed and cracked and the center is no longer wobbly, 35 to 40 minutes. Be careful not to bake the cake beyond this point."
-  - "Let the cake cool in the pan on a rack. The center of the cake will sink as it cools, forming a sort of crater—this is good! Let the cake cool completely on a rack."
-  - "To make the whipped cream, whip the cream, confectioners’ sugar, and vanilla in a large bowl with a handheld mixer until billowy, soft—not stiff—peaks form."
+  - "Let the cake cool in the pan on a rack. The center of the cake will sink as it cools, forming a sort of crater; this is good! Let the cake cool completely on a rack."
+  - "To make the whipped cream, whip the cream, confectioners’ sugar, and vanilla in a large bowl with a handheld mixer until billowy, soft, not stiff, peaks form."
   - "Using a spatula, fill the sunken center of the cake with the whipped cream, swirling the cream to the edges of the crater. Dust the top lightly with cocoa powder."
   - "Run the tip of a knife around the edge of the cake, carefully remove the sides of the pan, and cut into wedges to serve."
-  - "Store any leftovers airtight in the refrigerator—they won’t be very presentable but they’ll make a delicious moussey snack"
+  - "Store any leftovers airtight in the refrigerator; they won’t be very presentable but they’ll make a delicious moussey snack"
 images:
   - file: "images/cloud-cake-01.jpg"
     alt: "Cloud Cake"
@@ -84,8 +84,8 @@ Richard Sax
 4. Using a handheld mixer in a separate bowl, beat the 4 egg whites until foamy, about 2 minutes. Gradually add the remaining 1/2 cup (100g) sugar and beat until beautifully glossy, soft peaks form that hold their shape but aren’t quite stiff, about 5 minutes more.
 5. Very gently fold about a quarter of the beaten egg whites into the chocolate mixture to lighten it, then gently fold in the remaining whites. Scrape the batter into the pan and smooth the top.
 6. Set the pan on a rimmed baking sheet and bake until the top is puffed and cracked and the center is no longer wobbly, 35 to 40 minutes. Be careful not to bake the cake beyond this point.
-7. Let the cake cool in the pan on a rack. The center of the cake will sink as it cools, forming a sort of crater—this is good! Let the cake cool completely on a rack.
-8. To make the whipped cream, whip the cream, confectioners’ sugar, and vanilla in a large bowl with a handheld mixer until billowy, soft—not stiff—peaks form.
+7. Let the cake cool in the pan on a rack. The center of the cake will sink as it cools, forming a sort of crater; this is good! Let the cake cool completely on a rack.
+8. To make the whipped cream, whip the cream, confectioners’ sugar, and vanilla in a large bowl with a handheld mixer until billowy, soft, not stiff, peaks form.
 9. Using a spatula, fill the sunken center of the cake with the whipped cream, swirling the cream to the edges of the crater. Dust the top lightly with cocoa powder.
 10. Run the tip of a knife around the edge of the cake, carefully remove the sides of the pan, and cut into wedges to serve.
-11. Store any leftovers airtight in the refrigerator—they won’t be very presentable but they’ll make a delicious moussey snack
+11. Store any leftovers airtight in the refrigerator; they won’t be very presentable but they’ll make a delicious moussey snack
