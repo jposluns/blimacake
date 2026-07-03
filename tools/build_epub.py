@@ -386,9 +386,12 @@ CSS = """body { font-family: Georgia, "DejaVu Serif", serif; line-height: 1.5;
        margin: 0 5%; color: #1a1a1a; }
 h1, h2, h3, h4 { font-family: "Helvetica Neue", "DejaVu Sans", sans-serif;
        line-height: 1.2; color: #3c2a21; }
-h1.recipe { page-break-before: always; border-bottom: 2px solid #963c2d;
-       padding-bottom: .2em; margin-bottom: .3em; font-size: 1.55em; }
-h1.section { page-break-before: always; text-align: center; margin-top: 28%;
+/* Each recipe/section is its own spine document, so it already begins on a
+   fresh page. Do NOT add page-break-before here — combined with the file
+   boundary it produces an empty page before every chapter on most readers. */
+h1.recipe { border-bottom: 2px solid #963c2d;
+       padding-bottom: .2em; margin: 0 0 .3em; font-size: 1.55em; }
+h1.section { text-align: center; margin: 22% 0 0;
        font-size: 2.1em; color: #963c2d; }
 .loc { color: #963c2d; font-weight: bold; font-family: "DejaVu Sans", sans-serif; }
 h1.recipe .loc { font-size: .8em; }
