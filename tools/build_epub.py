@@ -359,6 +359,16 @@ def build_cover_png(subtitle_extra: str) -> bytes:
         bbox = d.textbbox((0, 0), text, font=fnt)
         d.text(((W - (bbox[2] - bbox[0])) / 2, y), text, font=fnt, fill=fill)
 
+    def center_fit(text, y, name, fill, max_w=W - 240, start=52, floor=28):
+        size = start
+        while size > floor:
+            f = font(name, size)
+            bb = d.textbbox((0, 0), text, font=f)
+            if bb[2] - bb[0] <= max_w:
+                break
+            size -= 2
+        center(text, y, font(name, size), fill)
+
     # double border
     d.rectangle([50, 50, W - 50, H - 50], outline=ink, width=6)
     d.rectangle([78, 78, W - 78, H - 78], outline=accent, width=2)
@@ -384,15 +394,14 @@ def build_cover_png(subtitle_extra: str) -> bytes:
                     outline=ink, width=8)
         d.rectangle([bx - 20, by - 20, bx + bw + 20, by + bh + 20],
                     outline=accent, width=2)
-        cap_y = by + bh + 40
     except Exception:
-        cap_y = 640  # no photo -> just leave the space
-    center("her signature biscotti", cap_y, f_cap, (120, 90, 70))
+        pass  # no photo -> just leave the space
 
     # attribution block
-    center(f"Recipes by {BOOK_AUTHOR}", 1560, f_name, ink)
+    center_fit("Tried & tasted by Blima, friends and family.", 1560,
+               "DejaVuSerif-Bold.ttf", ink)
     if subtitle_extra:
-        center(subtitle_extra, 1640, f_small, (90, 70, 55))
+        center(subtitle_extra, 1650, f_small, (90, 70, 55))
     center(f"Archived from {SOURCE_SITE}", H - 250, f_small, ink)
     center(BOOK_RIGHTS, H - 185, f_small, accent)
 
@@ -628,7 +637,7 @@ def main():
         "Title",
         f'<div class="titlepage"><h1>{html.escape(BOOK_TITLE)}</h1>'
         f'<p class="sub">{html.escape(BOOK_SUBTITLE)}</p>'
-        f"<p>Recipes by {html.escape(BOOK_AUTHOR)}</p>"
+        "<p>Tried &amp; tasted by Blima, friends and family.</p>"
         f"<p>{n_recipes} recipes across {len(cats_with_recipes)} categories</p>"
         f'<p style="margin-top:2em;color:#555;">Archived from {SOURCE_SITE}'
         f" &#183; {BOOK_RIGHTS}</p></div>",
