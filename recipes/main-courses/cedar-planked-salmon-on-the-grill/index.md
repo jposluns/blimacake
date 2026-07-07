@@ -37,6 +37,8 @@ verification:
 
 # Cedar-Planked Salmon on the Grill
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ## Ingredients
 
 - 1whole salmon fillet, 18 inches (46 cm) long (about 2-1/2 pounds (910-225 g))

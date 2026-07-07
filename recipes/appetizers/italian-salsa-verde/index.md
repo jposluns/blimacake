@@ -41,6 +41,8 @@ verification:
 
 # Salsa Verde
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 this emerald-colored condiment is Italy’s quintessential dipping sauce. the rich basil-parsley salsa is enjoyed with everything from bread sticks and grilled vegetables to roasted meat and fish.
 
 ## Ingredients

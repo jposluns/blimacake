@@ -50,6 +50,8 @@ verification:
 
 # Chocolate Nut Sour Cream Coffeecake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 ### Nut filling

@@ -52,6 +52,8 @@ verification:
 
 # Olive bread
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breads](../README.md)
+
 ## Ingredients
 
 - ¾ cup (180 ml) pitted olives, rinsed, patted dry, and chopped coarse

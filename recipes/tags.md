@@ -1,7 +1,9 @@
 <!-- meta: title="Recipes by tag" | type="recipe-tag-index" | archive="blimacake" -->
 # Recipes by tag
 
-Search the archive by tag. Generated from recipe metadata by [`tools/tag_recipes.py`](../tools/tag_recipes.py); see [all categories](README.md).
+[Home](../README.md) &middot; [All recipes](README.md) &middot; [Get the cookbook](../BlimaCake.epub)
+
+Find a recipe by what is in it or how it is made. Tap any tag group below and follow a recipe link.
 
 ## Course
 

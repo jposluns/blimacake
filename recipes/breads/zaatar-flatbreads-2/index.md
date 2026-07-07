@@ -50,6 +50,8 @@ verification:
 
 # Za'atar Flatbreads
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breads](../README.md)
+
 This versatile dough is a breeze to make in a food processor and can be used for Middle Eastern-style flatbreads or pizzas with various toppings. The Greek yogurt makes a supple dough that's easy to work with and that bakes up with a chewy-soft crumb and subtle richness.
 
 **Note:** Don't under-mix the dough in the food processor; it needs a full minute of processing to build the gluten that provides structure and strength. When done, the dough may be warm to the touch; this is normal.

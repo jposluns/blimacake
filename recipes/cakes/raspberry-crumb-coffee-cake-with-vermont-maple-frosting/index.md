@@ -59,6 +59,8 @@ verification:
 
 # Raspberry Crumb Coffee Cake with Vermont Maple Frosting
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 Recipe courtesy Emeril Lagasse,
 
 ## Ingredients

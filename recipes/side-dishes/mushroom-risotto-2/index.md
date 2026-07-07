@@ -47,6 +47,8 @@ verification:
 
 # MUSHROOM RISOTTO
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 ## Ingredients
 
 - 5 cups (1.2 L) canned low-salt chicken broth

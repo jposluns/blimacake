@@ -43,6 +43,8 @@ verification:
 
 # OATMEAL COCONUT RASPBERRY BARS
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 1 1/2 cups (360 ml) sweetened flaked coconut

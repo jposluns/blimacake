@@ -50,6 +50,8 @@ verification:
 
 # Morning Glory Muffins
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Muffins](../README.md)
+
 Makes 18 muffins
 
 Bake: 18 minutes

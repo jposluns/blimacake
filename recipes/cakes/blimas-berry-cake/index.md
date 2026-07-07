@@ -51,6 +51,8 @@ verification:
 
 # Blima's Berry Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 This came out amazing.
 
 Very important to toss the berries with the 2 tablespoons of flour, this prevents them from sinking to the bottom, and please do the glaze part, it really makes the cake.

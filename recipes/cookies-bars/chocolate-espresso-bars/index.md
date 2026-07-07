@@ -52,6 +52,8 @@ verification:
 
 # Chocolate Espresso Bars
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 Instant espresso powder offers the most practical way to impart a good, rich coffee flavor to cookies, candies and cakes. Sold in well-stocked food markets and specialty coffee stores, the fine powder dissolves quickly in hot liquid, producing a bolder, more concentrated taste than regular instant coffee. This intense flavor comes with a solid dose of caffeine, however, so if you are sensitive to caffeine’s effects, look for a brand of instant espresso powder labeled “decaffeinated.”
 
 ## Ingredients

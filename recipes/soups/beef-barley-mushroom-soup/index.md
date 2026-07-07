@@ -50,6 +50,8 @@ verification:
 
 # Beef Barley & Mushroom Soup
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Soups](../README.md)
+
 ## Ingredients
 
 - 4 meaty short ribs (flanken), trimmed - about1 1/2 - 2 lbs (225-910 g)

@@ -40,6 +40,8 @@ verification:
 
 # ROASTED BUTTERNUT SQUASH, RED GRAPES, AND SAGE
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 An inventive new take on a classic fall side.
 
 ## Ingredients

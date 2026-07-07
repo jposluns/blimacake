@@ -54,6 +54,8 @@ verification:
 
 # Split Pea and Lentil Soup
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Soups](../README.md)
+
 ![IMG_4181](images/split-pea-and-lentil-soup-01.jpg)
 
 ## Ingredients

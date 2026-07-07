@@ -53,6 +53,8 @@ verification:
 
 # Balsamic-Brown Sugar Short Ribs With Mashed Potatoes
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 Short ribs braised in red wine, balsamic vinegar and brown sugar get a nice, rich glaze, perfect for serving atop mashed potatoes.
 
 ## Ingredients

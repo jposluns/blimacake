@@ -48,6 +48,8 @@ verification:
 
 # Cream Cheese, Apple Butter  Oat Bars
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 very good and better the next day.
 
 If you cant find unsalted cashews, almonds work well with this recipe

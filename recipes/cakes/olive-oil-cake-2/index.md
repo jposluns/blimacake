@@ -49,6 +49,8 @@ verification:
 
 # Olive Oil Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 This cake is perfect, and will ruin you for all others. Recipe from Maialino Restaurant in New York City. Maialino also serves it at breakfast in muffin form, and they've been known to turn it into a birthday cake, layered with mascarpone buttercream.
 
 Makes a 9-inch round cake

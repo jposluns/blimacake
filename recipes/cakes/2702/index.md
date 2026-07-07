@@ -48,6 +48,8 @@ verification:
 
 # CheeseCake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 Baking your cheesecakes in a water bath is part of the secret to producing beautiful cheesecakes at home with a texture similar to those sold in the restaurant. The water surrounds your cheesecake to keep it moist as it cooks, and the moisture helps prevent ugly cracking. You'll start the oven very hot for just a short time, then crank it down to finish.
 
 ## Ingredients

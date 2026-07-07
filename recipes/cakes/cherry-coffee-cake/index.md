@@ -49,6 +49,8 @@ verification:
 
 # CHERRY COFFEE CAKE
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 Prep: 30 min Baking 45 min
 
 *The topping used here is also available as a standalone recipe: [Pecan Crumb Topping (Cherry Coffee Cake)](../../desserts/cherry-coffee-cake-topping/index.md).*

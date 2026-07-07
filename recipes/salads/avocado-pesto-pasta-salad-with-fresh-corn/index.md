@@ -41,6 +41,8 @@ verification:
 
 # Avocado-Pesto Pasta Salad with Fresh Corn
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 ## Ingredients
 
 - kosher salt

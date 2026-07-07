@@ -42,6 +42,8 @@ verification:
 
 # Honey-Lime-Cumin Vinaigrette
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A vinaigrette forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Chopped Mexican Salad with Roasted Peppers, Corn, Tomatoes & Avocado](../../salads/chopped-mexican-salad-with-roasted-peppers-corn-tomatoes-avocado/index.md), where it is originally used.*
 
 ## Ingredients

@@ -49,6 +49,8 @@ verification:
 
 # Vegetable Soup. A bowl of warmth for the winter table
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Soups](../README.md)
+
 ![vegetable soup](images/vegetable-soup-a-bowl-of-warmth-for-the-winter-table-01.jpg)
 
 ## Ingredients

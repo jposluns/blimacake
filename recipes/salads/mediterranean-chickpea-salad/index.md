@@ -50,6 +50,8 @@ verification:
 
 # MEDITERRANEAN CHICKPEA SALAD
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 ![MEDITERRANEAN CHICKPEA SALAD](images/mediterranean-chickpea-salad-01.jpg)
 
 ## Ingredients

@@ -57,6 +57,8 @@ verification:
 
 # Grilled Honey Chicken
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 Very good! I used thighs and broiled in the oven, I will make this again in the summer on the BBQ. Be sure to use the glaze.
 
 It is rubbed with a easy and fabulous spice paste and then basted with a tangy honey glaze, I am sure on the grill it would give this a double dose of flavour, and easy to double for a summer BBQ.

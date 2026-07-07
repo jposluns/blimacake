@@ -42,6 +42,8 @@ verification:
 
 # BBQ RED PEPPERS
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 ## Ingredients
 
 - 3 doz, red peppers, (only red, I tried with all others and not as good)

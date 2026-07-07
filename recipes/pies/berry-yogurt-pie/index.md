@@ -46,6 +46,8 @@ verification:
 
 # Berry Yogurt Pie
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Pies](../README.md)
+
 MAKES ONE 9-INCH PIE
 
 ## Ingredients

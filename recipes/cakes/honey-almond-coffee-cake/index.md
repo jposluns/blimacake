@@ -59,6 +59,8 @@ verification:
 
 # Honey Almond Coffee Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 This cake is sweetened only with honey. The cake has a perfect balance of cinnamon, vanilla and almond. The topping is made with honey and almond slices that bakes into a crunchy finish.  The end result is a cake that is super moist and tender, and just sweet enough to go perfect with a cup of coffee or tea
 
 *The topping used here is also available as a standalone recipe: [Honey-Almond Topping](../../desserts/honey-almond-topping/index.md).*

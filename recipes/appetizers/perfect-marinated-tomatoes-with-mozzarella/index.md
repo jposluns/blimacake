@@ -46,6 +46,8 @@ verification:
 
 # Perfect Marinated Tomatoes with Mozzarella
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 Full of summer flavours these healthy tomatoes are soaked up with olive oil, balsamic vinegar and fresh herbs and served with pillowy cubes of fresh mozzarella. Try these marinated tomatoes, they make a perfect hors d’oeuvre that everyone will love!
 
 ![Perfect Marinated Tomatoes with Mozzarella](images/perfect-marinated-tomatoes-with-mozzarella-01.webp)

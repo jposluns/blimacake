@@ -50,6 +50,8 @@ verification:
 
 # Lemon Ice Box Pie
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 This is a delicious, easy to make dessert. Everyone said it was the best lemon pie/tart they had ever eaten. Eagle Brand condensed milk is sweetened  and the resulting flavour is the perfect mix of tart and sweet.
 
 ## Ingredients

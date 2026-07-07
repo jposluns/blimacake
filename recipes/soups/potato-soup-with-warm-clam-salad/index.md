@@ -56,6 +56,8 @@ verification:
 
 # Potato Soup with Warm Clam Salad
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Soups](../README.md)
+
 I changed the clams to scallops, shrimps would be fabulous too.
 
 *The warm clam salad used here is also available as a standalone recipe: [Warm Clam Salad (Potato Soup)](../../sauces-rubs/warm-clam-salad/index.md).*

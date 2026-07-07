@@ -51,6 +51,8 @@ verification:
 
 # Orange Cranberry Coffee Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 This elegant coffee cake is a rich and incredibly satisfying, a medley of orange and cranberry which produces a delectable and over the top sinfully decadent dessert
 
 ## Ingredients

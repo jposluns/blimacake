@@ -49,6 +49,8 @@ verification:
 
 # Peach, Lemon and Honey Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 4 ripe peaches pitted and each cut into 8 wedges

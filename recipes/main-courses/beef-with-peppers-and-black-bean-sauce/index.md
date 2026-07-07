@@ -58,6 +58,8 @@ verification:
 
 # Beef with Peppers and Black Bean Sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 *The marinade used here is also available as a standalone recipe: [Beef Marinade (for Black Bean Stir-Fry)](../../sauces-rubs/beef-marinade-for-black-bean-stir-fry/index.md).*
 
 *The sauce used here is also available as a standalone recipe: [Black Bean Stir-Fry Sauce](../../sauces-rubs/black-bean-stir-fry-sauce/index.md).*

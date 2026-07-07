@@ -49,6 +49,8 @@ verification:
 
 # Potatoes & Peppers
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 For this recipe, change the herbs you add depending on the time of year. Basil is great in the summer.
 
 ![Potatoes & Peppers](images/potatoes-peppers-01.jpg)

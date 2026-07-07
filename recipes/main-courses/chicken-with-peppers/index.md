@@ -52,6 +52,8 @@ verification:
 
 # Chicken With Peppers
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 This saucy, brightly hued chicken braise from “Portico: Cooking and Feasting in Rome's Jewish Kitchen” by Leah Koenig “captures the essence of summer’s bounty” using readily available and inexpensive ingredients, such as bell peppers and chicken thighs.
 
 ![Chicken With Peppers](images/chicken-with-peppers-01.jpg)

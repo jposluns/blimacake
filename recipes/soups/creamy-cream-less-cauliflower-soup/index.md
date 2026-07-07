@@ -50,6 +50,8 @@ verification:
 
 # Creamy Cream-less Cauliflower Soup
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Soups](../README.md)
+
 Cauliflower soup is something that could be incredibly boring -- but it certainly doesn't have to be. This thoughtful recipe from "America's Test Kitchen" cooks the vegetable two different ways to attain maximum flavor mileage.
 
 ![IMG_4372](images/creamy-cream-less-cauliflower-soup-01.jpg)

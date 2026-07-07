@@ -47,6 +47,8 @@ verification:
 
 # Oatmeal Cookies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 2/3 cup (160 ml) unsalted butter, room temperature

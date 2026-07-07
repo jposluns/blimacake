@@ -46,6 +46,8 @@ verification:
 
 # Rice Noodle Salad with Avocado, Mango & Chile
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 *The vinaigrette used here is also available as a standalone recipe: [Mirin-Sesame-Lime Vinaigrette](../../sauces-rubs/rice-noodle-salad-vinaigrette/index.md).*
 
 ## Ingredients

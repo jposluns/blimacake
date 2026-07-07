@@ -54,6 +54,8 @@ verification:
 
 # Cloud Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 Richard Sax
 
 *The whipped cream used here is also available as a standalone recipe: [Whipped Cream (Cloud Cake)](../../desserts/cloud-cake-whipped-cream/index.md).*

@@ -52,6 +52,8 @@ verification:
 
 # Berry Brownie Wedgies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 8 ounces (225 g) cream cheese, softened to room temperature

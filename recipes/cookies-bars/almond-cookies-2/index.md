@@ -43,6 +43,8 @@ verification:
 
 # Almond Cookies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 For soft and chewy cookies, bake these just a couple of minutes less than the recipe directs.
 
 > **This recipe is incomplete.** The archived source preserved only the steps for

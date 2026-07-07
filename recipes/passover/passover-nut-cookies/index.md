@@ -40,6 +40,8 @@ verification:
 
 # Passover Nut Cookies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 no one will be able to resist these great Passover cookies!
 
 ## Ingredients

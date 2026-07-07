@@ -41,6 +41,8 @@ verification:
 
 # Leek and Potato Soup
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Soups](../README.md)
+
 ## Ingredients
 
 - 2tablespoons (30 ml) butter

@@ -53,6 +53,8 @@ verification:
 
 # Honey Barbecued Chicken
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 This chicken was fabulous, baste the glaze on the chicken 5 minutes before it is done, the honey in the glaze will burn quickly.
 
 we ate it all before I remember to take a picture :))

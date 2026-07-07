@@ -42,6 +42,8 @@ verification:
 
 # Bubby Judy's Mandelbrot
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 3 eggs

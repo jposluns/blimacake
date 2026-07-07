@@ -50,6 +50,8 @@ verification:
 
 # CakeBoss Sponge Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 By popular demand, it's the official CakeBoss Sponge Cake recipe! It is a scratch recipe, and the secret to its light and fluffy texture is the beating of the eggs! This recipe is best made in a stand mixer.
 
 ## Ingredients

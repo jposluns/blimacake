@@ -47,6 +47,8 @@ verification:
 
 # Chocolate Oat Bars
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 I just made these..I wanted something quick I will tell you how they are...
 
 ## Ingredients

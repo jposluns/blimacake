@@ -44,6 +44,8 @@ verification:
 
 # Chicken Vegetable and Barley Soup
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Soups](../README.md)
+
 This soup is delicious, easy and filling,  it is comfort food done right.
 
 ## Ingredients

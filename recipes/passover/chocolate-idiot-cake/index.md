@@ -49,6 +49,8 @@ verification:
 
 # Chocolate Idiot Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 This cake is extremely rich, and tastes like the most delicious, silkiest, most supremely-chocolate ganache you've ever had. As mentioned, it's equally good a few days later, and only an idiot could possibly mess it up. You don't need to use ScharffenBerger chocolate for this cake, but use a good one; you'll appreciate it when you taste your first melt-in-your-mouth bite.
 
 *The glaze used here is also available as a standalone recipe: [Espresso Chocolate Glaze (Chocolate Idiot Cake)](../../desserts/chocolate-idiot-cake-glaze/index.md).*

@@ -42,6 +42,8 @@ verification:
 
 # Salmon with Brown Sugar and Mustard Glaze
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ![Salmon with Brown Sugar and Mustard Glaze](https://www.cookingclassy.com/wp-content/uploads/2021/10/brown-sugar-glazed-salmon-4.jpg)
 
 ## Ingredients

@@ -68,6 +68,8 @@ verification:
 
 # Perfect Cheesecake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 It is hard to describe a recipe as “perfect”, especially for a recipe such as cheesecake, for which so many have their own personal favourite. But, this is simply the best, most wonderful cheesecake I have ever had, and have ever made. It is based on a master recipe, from the master of baking herself, Dorie Greenspan.
 
 It is dense, rich, and light at the same time, and serves a small army. But watch out: just when you think you’ve made enough for your gathering, so many people will go back for seconds that you may be left without a piece!

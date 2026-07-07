@@ -50,6 +50,8 @@ verification:
 
 # Chicken Cacciatore
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ## Ingredients
 
 - 2-3 tablespoons (30-45 ml) olive oil

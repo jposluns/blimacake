@@ -66,6 +66,8 @@ verification:
 
 # Old-Fashioned Chocolate Layer Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 This cake was on the cover of the “All-Time Best Recipes” Collector’s Edition from Cook’s Illustrated.  My one piece of advice is that you take the time to follow all of the steps as written.  What I’ve found with Cook’s Illustrated is that every  step and process has a very specific purpose.  These people try a recipe 500 different ways in order to get the best result- so I try not to stray too much- especially when it comes to baking!   This is just a great, basic, perfectly chocolaty, moist, delicious old-fashioned cake.
 
 Cook’s Illustrated Cookbook

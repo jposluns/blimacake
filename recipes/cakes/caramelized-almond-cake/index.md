@@ -57,6 +57,8 @@ verification:
 
 # Caramelized Almond Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 DAVID LEBOVITZ
 8 to 10 servings
 

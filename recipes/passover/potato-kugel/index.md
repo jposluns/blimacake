@@ -46,6 +46,8 @@ verification:
 
 # POTATO KUGEL
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 All the old recipes for potato kugel come out sort of heavy and gluey, which is not at all how good kugels taste today. These days, the kugel sold in the take-out shops and delicatessens, not to mention those made at home by modern balabustas, are still full of good onion flavor but they are high and light. What may seem like an inordinate number of eggs is the secret. Some recipes call for baking powder, too, but I've found the baking powder does absolutely nothing. Lots of eggs are definitely the ticket to lightness. It also helps to use russet potatoes, which were not nearly as available in grandma's day as they are today. Drier russets produce a fluffier kugel. Incidentally, this is a very low-fat recipe.
 
 Besides serving potato kugel as a side dish for meat or poultry or fish, a larger portion of this egg-rich version makes a good lunch. If cut into small squares, it's also a good finger food to go with wine or cocktails.

@@ -44,6 +44,8 @@ verification:
 
 # Ginger Lemonade
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Drinks](../README.md)
+
 Cold and refreshing this is just the thing for summertime, and making it couldn't be simpler.
 A spicy ginger lemonade.
 

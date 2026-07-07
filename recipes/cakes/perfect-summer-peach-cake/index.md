@@ -58,6 +58,8 @@ verification:
 
 # Perfect Summer Peach Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 A fresh cake recipe for you to take advantage of the abundance of sweet, ripe and juicy peaches that are available right now. One of the highlights of summer. Peaches are a winning attraction in this  recipe From Cook's Illustrated.
 
 WHY THIS RECIPE WORKS:

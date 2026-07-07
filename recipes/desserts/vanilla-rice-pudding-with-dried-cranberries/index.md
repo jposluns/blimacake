@@ -37,6 +37,8 @@ verification:
 
 # Vanilla Rice Pudding with Dried Cranberries
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 ## Ingredients
 
 - 6 cups (1.44 L) 2% milk

@@ -51,6 +51,8 @@ verification:
 
 # Pearl Couscous Salad
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 This is the perfect Fall salad to go with your meals! Think cranberries, squash, and pecans with pearl couscous. It is absolutely delicious.
 
 ![Pearl Couscous Salad](images/pearl-couscous-salad-01.webp)

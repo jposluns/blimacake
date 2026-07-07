@@ -40,6 +40,8 @@ verification:
 
 # Balsamic Herb Marinade (Marinated Tomatoes)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A marinade forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Perfect Marinated Tomatoes with Mozzarella](../../appetizers/perfect-marinated-tomatoes-with-mozzarella/index.md), where it is originally used.*
 
 ## Ingredients

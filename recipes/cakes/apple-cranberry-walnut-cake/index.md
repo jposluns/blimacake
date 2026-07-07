@@ -52,6 +52,8 @@ verification:
 
 # Apple Cranberry & Walnut Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 3 cups (720 ml) all-purpose flour

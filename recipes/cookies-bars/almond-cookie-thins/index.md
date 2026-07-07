@@ -40,6 +40,8 @@ verification:
 
 # Almond Cookie Thins
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 4 eggs

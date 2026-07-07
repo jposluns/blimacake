@@ -48,6 +48,8 @@ verification:
 
 # Spicy Molasses Cookies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 A delicious sweet and spicy cookie, that's crispy around the edges and chewy in the middle. Makes about 24 large cookies. Baking time will vary. Mine took 15 minutes. Bake a little longer for crispier cookies or a bit less for chewier.
 
 ![Spicy Molasses Cookies](images/spicy-molasses-cookies-01.jpg)

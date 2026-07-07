@@ -35,6 +35,8 @@ verification:
 
 # Roasted Garlic Bulbs
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 My daughter is about as crazy about garlic as Walt is. More so than I, these 2 will eat it straight up! They crave it? Be careful when you bite into a pizza they have ordered too... OH man is it garlic'd up!
 
 Roasted garlic makes a very tasty spread for crusty bread. It is also yummy in mashed potatoes, as a dipping plate with balsamic, or a soup base, but I really am trying to limit carb consumption, so when I want bread, I wont make a starch. Awesome for your favorite Bruschetta recipes too!

@@ -43,6 +43,8 @@ verification:
 
 # Mom's Pickled Salmon
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 This Pickled Salmon recipe is a family favorite served at a well known Montreal steakhouse. As far as appetizer recipes go, this one is a winner because it is prepared days ahead of time and keeps well in the fridge for at least a week. This dish is tried and true; you will land up with the most delicious fish you ever tasted.
 
 After three days, you will have a nutritious and incredibly delicious salmon dish to enjoy with family and friends.

@@ -36,6 +36,8 @@ verification:
 
 # schmaltz and gribenes
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 This recipe uses the fat and skin from about 4 chickens. You can save it up in your freezer over the course of time. For even more flavorful schmaltz, add a few cloves of garlic.
 
 ## Ingredients

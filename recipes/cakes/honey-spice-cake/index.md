@@ -60,6 +60,8 @@ verification:
 
 # Honey Spice Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 this recipe is fabulous, the only change I made was leaving out the ground ginger and clove because I dont like the taste.
 
 ## Ingredients

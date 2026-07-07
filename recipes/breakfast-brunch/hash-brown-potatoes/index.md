@@ -41,6 +41,8 @@ verification:
 
 # Hash Brown Potatoes
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breakfast & Brunch](../README.md)
+
 ## Ingredients
 
 - 2 tablespoons (30 ml) unsalted butter

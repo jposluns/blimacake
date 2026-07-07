@@ -56,6 +56,8 @@ verification:
 
 # Apple Caramel Streusel Squares
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ![IMG_4182](images/apple-caramel-streusel-squares-01.jpg)
 
 ![IMG_4183](images/apple-caramel-streusel-squares-02.jpg)

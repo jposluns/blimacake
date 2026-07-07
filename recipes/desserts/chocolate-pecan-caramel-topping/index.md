@@ -35,6 +35,8 @@ verification:
 
 # Chocolate-Pecan Caramel Topping
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 *A caramel-pecan topping forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Chocolate Pecan Caramel Squares](../../cookies-bars/chocolate-pecan-caramel-squares/index.md), where it is originally used.*
 
 ## Ingredients

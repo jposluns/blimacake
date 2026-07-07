@@ -54,6 +54,8 @@ verification:
 
 # Banana Chocolate Walnut Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## INGREDIENTS
 
 - 2 1/4 cups (540 ml) all-purpose flour

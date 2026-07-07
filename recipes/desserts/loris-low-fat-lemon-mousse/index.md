@@ -42,6 +42,8 @@ verification:
 
 # Low Fat Lemon Mousse
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 ## Ingredients
 
 ### Graham Wafer Crust

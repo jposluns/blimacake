@@ -40,6 +40,8 @@ verification:
 
 # Magic Dust
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 There's a big shaker of Magic Dust next to the salt and pepper in my kitchen.
 
 ## Ingredients

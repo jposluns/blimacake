@@ -41,6 +41,8 @@ verification:
 
 # BELL PEPPER AND RICE PILAF
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 ## Ingredients
 
 - 4 tablespoons (60 ml)) butter

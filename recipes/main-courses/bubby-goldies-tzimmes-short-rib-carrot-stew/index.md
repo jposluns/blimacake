@@ -41,6 +41,8 @@ verification:
 
 # Bubby Goldie's Tzimmes (short rib & carrot stew)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 No one person can actually put a price on a cherished recipe from your Grandmother.
 
 All that one can do with such an unforgettable dish is to share the love that’s in it.

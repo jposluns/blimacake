@@ -45,6 +45,8 @@ verification:
 
 # Basic Biscotti
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 Here is another I tried that I like a tad more :) enjoy and let me know what you think.
 
 *Published within the [Almond and Cranberry Biscotti](../almond-and-cranberry-biscotti/index.md) post as a second recipe the author preferred.*

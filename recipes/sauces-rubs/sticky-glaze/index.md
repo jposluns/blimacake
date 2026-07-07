@@ -38,6 +38,8 @@ verification:
 
 # Sticky Glaze (Orange-Worcestershire)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A glaze forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Sticky Glazed Chicken Thighs in Butter Lettuce](../../main-courses/sticky-glazed-chicken-thighs-in-butter-lettuce/index.md), where it is originally used.*
 
 ## Ingredients

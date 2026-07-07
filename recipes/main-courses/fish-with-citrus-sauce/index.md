@@ -44,6 +44,8 @@ verification:
 
 # Fish with Citrus Sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 *The marinade used here is also available as a standalone recipe: [Citrus Marinade (for Fish)](../../sauces-rubs/citrus-marinade/index.md).*
 
 ## Ingredients

@@ -43,6 +43,8 @@ verification:
 
 # Salad Dressing
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 ![Salad Dressing](images/salad-dressing-01.jpg)
 
 ## Ingredients

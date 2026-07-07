@@ -43,6 +43,8 @@ verification:
 
 # Piri Piri Sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 ![may 3 2011 013](images/piri-piri-sauce-01.jpg)
 
 ## Ingredients

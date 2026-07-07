@@ -49,6 +49,8 @@ verification:
 
 # Toasted Israeli Couscous with Roasted Vegetables
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 *The vinaigrette used here is also available as a standalone recipe: [Balsamic-Dijon Vinaigrette (Toasted Israeli Couscous)](../../sauces-rubs/toasted-couscous-balsamic-vinaigrette/index.md).*
 
 ## Ingredients

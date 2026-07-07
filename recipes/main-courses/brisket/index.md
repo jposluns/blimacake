@@ -52,6 +52,8 @@ verification:
 
 # Brisket
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 Comfort food will never go out of style. While food trends come and go, comfort food is in it for the long haul. I think about comfort food more when the weather is cold or on a rainy day or like today when 25 inches of snow has us indoors.
 
 This recipe is excellent, leftovers make great sandwiches

@@ -55,6 +55,8 @@ verification:
 
 # lemon meringue pavlova
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 This Lemon Meringue Pavlova is lemony, sweet, and so delicious! All the flavour of a lemon meringue pie but on a soft pillowy Pavlova meringue.
 
 *The curd used here is also available as a standalone recipe: [Lemon Curd (Pavlova)](../../desserts/pavlova-lemon-curd/index.md).*

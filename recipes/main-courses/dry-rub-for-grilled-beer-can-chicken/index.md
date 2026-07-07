@@ -50,6 +50,8 @@ verification:
 
 # Dry Rub For Grilled Beer Can Chicken
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ## Ingredients
 
 - 1 Tbsp. (15 ml) dark brown sugar

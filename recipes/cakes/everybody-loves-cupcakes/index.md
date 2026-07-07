@@ -53,6 +53,8 @@ verification:
 
 # Everybody Loves Cupcakes
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 The trend in snacks for the last few years has been the cupcake. Grown-ups are regularly dropping two or three bucks a pop to grab a quick taste of sugared remembrance, taking a moment to be a kid again before going back to the adult world. Either way, where a full slice of cake may be too much of a commitment and a scone or a muffin a bit too heavy, a cupcake can be like a stolen kiss--sweet and fleeting. And that is why everybody loves cupcakes.
 
 From Magnolia’s in New York to Leda’s Bakeshop in Los Angeles, cupcakes have become the reigning pastry. But what if you don’t live in those cities or maybe you don’t feel like paying $3.00 for a cupcake, what do you do then? I would make them myself.

@@ -54,6 +54,8 @@ verification:
 
 # Best Hash Brown Potatoes
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 ![IMG_4373](images/best-hash-brown-potatoes-01.jpg)
 
 ## Ingredients

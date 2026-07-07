@@ -43,6 +43,8 @@ verification:
 
 # Spinach Pesto with Cherry Tomatoes and Feta Cheese
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 The pesto coats the warm pasta to make a creamy, rich sauce, which is accented by the crumbled feta and contrasted by the sweet  cherry tomatoes.
 
 ![IMG_4770](images/spinach-pesto-with-cherry-tomatoes-and-feta-cheese-01.jpg)

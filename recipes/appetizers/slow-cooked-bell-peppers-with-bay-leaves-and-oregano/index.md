@@ -42,6 +42,8 @@ verification:
 
 # Slow-Cooked Bell Peppers
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 Bell peppers get sweet and silky when they slow-roast. Then use them to top ricotta toast, or serve as a side, or chop them up and mix into a salad.
 
 ![Slow-Cooked Bell Peppers](images/slow-cooked-bell-peppers-with-bay-leaves-and-oregano-01.jpg)

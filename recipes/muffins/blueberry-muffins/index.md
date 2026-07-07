@@ -55,6 +55,8 @@ verification:
 
 # Blueberry Muffins
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Muffins](../README.md)
+
 I got this recipe online for Flour Bakery’s Blueberry Muffin recipe. I don’t yet have any of Joanne Chang’s cookbooks, but rest assured, I will  be getting them soon.
 
 ![Blueberry Muffins](images/blueberry-muffins-01.png)

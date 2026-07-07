@@ -38,6 +38,8 @@ verification:
 
 # Emeril's Essence (Creole Seasoning)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *Published within the Brisket post (and also called for in [Sweet and Spicy Asian Drumsticks](../../main-courses/sweet-and-spicy-asian-drumsticks/index.md)); split into its own recipe per the rule for reusable, multi-recipe components. See [Brisket](../../main-courses/brisket/index.md).*
 
 ## Ingredients

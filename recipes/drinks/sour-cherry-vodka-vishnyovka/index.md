@@ -39,6 +39,8 @@ verification:
 
 # SOUR CHERRY VODKA (Vishnyovka)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Drinks](../README.md)
+
 ## Ingredients
 
 - 2 pounds (910 g) sour cherries, fresh or frozen and defrosted

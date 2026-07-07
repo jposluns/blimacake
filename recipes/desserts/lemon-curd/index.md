@@ -41,6 +41,8 @@ verification:
 
 # Lemon Curd
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 Keep a jar of lemon curd in the fridge for biscuits, oatmeal, ice cream, cheesecakes, and more.
 
 ## Ingredients

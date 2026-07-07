@@ -47,6 +47,8 @@ verification:
 
 # Outrageous Oreo Crunch Brownies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 1 pound (450 g) unsalted butter

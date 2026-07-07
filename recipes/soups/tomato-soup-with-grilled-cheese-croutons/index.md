@@ -55,6 +55,8 @@ verification:
 
 # Tomato Soup with Grilled Cheese Croutons
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Soups](../README.md)
+
 This soup is delicious, easy to make, and looks beautiful in the bowl. Doesn’t it?  The grilled cheese croutons just make it even more delicious.
 
 Would genius be too strong a word for creating croutons out of a grilled cheese sandwich?

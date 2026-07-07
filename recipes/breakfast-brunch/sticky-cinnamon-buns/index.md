@@ -59,6 +59,8 @@ verification:
 
 # Sticky Cinnamon Buns
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breakfast & Brunch](../README.md)
+
 ![IMG_3787](images/sticky-cinnamon-buns-02.jpg)
 
 *The filling used here is also available as a standalone recipe: [Cinnamon-Pecan Sticky Bun Filling](../../desserts/sticky-bun-cinnamon-filling/index.md).*

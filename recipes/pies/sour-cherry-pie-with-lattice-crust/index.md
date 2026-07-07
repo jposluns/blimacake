@@ -53,6 +53,8 @@ verification:
 
 # Sour Cherry Pie with Lattice Crust
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Pies](../README.md)
+
 ## Ingredients
 
 ### Crust

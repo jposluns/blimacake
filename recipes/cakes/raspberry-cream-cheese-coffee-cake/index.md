@@ -49,6 +49,8 @@ verification:
 
 # Raspberry Cream Cheese Coffee Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 preheat oven to 350 degrees F.
 
 ## Ingredients

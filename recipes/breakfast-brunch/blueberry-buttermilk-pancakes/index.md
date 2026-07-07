@@ -45,6 +45,8 @@ verification:
 
 # Blueberry Buttermilk Pancakes
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breakfast & Brunch](../README.md)
+
 ## Ingredients
 
 - 2 cups (480 ml) flour

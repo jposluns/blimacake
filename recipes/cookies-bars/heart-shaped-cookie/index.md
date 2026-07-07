@@ -43,6 +43,8 @@ verification:
 
 # Heart Shaped Giant Cookie
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 Perfect for Valentine's Day.
 
 Enjoy!

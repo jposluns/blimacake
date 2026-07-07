@@ -42,6 +42,8 @@ verification:
 
 # Kit Kat Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 It’s really very simple to make. You’ll just need your favourite layer cake recipe (or a boxed mix), frosting, Kit Kat’s, and M&M’s
 
 ## Ingredients

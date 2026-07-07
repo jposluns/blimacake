@@ -37,6 +37,8 @@ verification:
 
 # Caper & Dill Marinade
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A marinade forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Salmon with Capers and Dill](../../seafood/salmon-with-capers-and-dill/index.md), where it is originally used.*
 
 ## Ingredients

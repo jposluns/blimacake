@@ -39,6 +39,8 @@ verification:
 
 # Chocolate Chip Bundt Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 19 oz (540 g) pkg, chocolate cake mix

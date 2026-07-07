@@ -47,6 +47,8 @@ verification:
 
 # Vegetable Root Soup with Barley and Spinach
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Soups](../README.md)
+
 ![IMG_3841](images/vegetable-root-soup-with-barley-and-spinach-01.jpg)
 
 ## Ingredients

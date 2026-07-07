@@ -68,6 +68,8 @@ verification:
 
 # Mango Swirl Cheesecake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 *The filling used here is also available as a standalone recipe: [Mango Fruit Filling](../../desserts/mango-fruit-filling/index.md).*
 
 *The swirl used here is also available as a standalone recipe: [Mango Swirl](../../desserts/mango-swirl/index.md).*

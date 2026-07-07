@@ -41,6 +41,8 @@ verification:
 
 # Maple-Chipotle Barbecue Sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A sauce forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Maple and Chipotle Broiler-Barbecued Chicken Thighs](../../main-courses/maple-and-chipotle-broiler-barbecued-chicken-thighs/index.md), where it is originally used.*
 
 ## Ingredients

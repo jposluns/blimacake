@@ -46,6 +46,8 @@ verification:
 
 # Yogurt-Marmalade Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 1 1/2 cups (360 ml) all-purpose flour

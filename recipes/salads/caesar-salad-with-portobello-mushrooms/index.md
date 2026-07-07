@@ -46,6 +46,8 @@ verification:
 
 # Caesar Salad with Portobello Mushrooms
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 *The caesar dressing used here is also available as a standalone recipe: [Caesar Dressing (Portobello Caesar Salad)](../../sauces-rubs/caesar-salad-portobello-dressing/index.md).*
 
 ## Ingredients

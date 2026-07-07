@@ -48,6 +48,8 @@ verification:
 
 # Barley and Vegetable
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 ![barley](images/barley-and-vegetable-01.jpg)
 
 ## Ingredients

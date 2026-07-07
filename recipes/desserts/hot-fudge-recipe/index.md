@@ -40,6 +40,8 @@ verification:
 
 # Hot Fudge Recipe
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 THIS is a fabulous Recipe over ice cream, brownies, waffles, and more!
 
 ## Equipment

@@ -53,6 +53,8 @@ verification:
 
 # Raspberry Cheesecake Biscotti
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 tastes like cheesecake in a crisp cookie stick.
 
 ## Ingredients

@@ -46,6 +46,8 @@ verification:
 
 # SOUR CHERRY CRISP
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Pies](../README.md)
+
 "A cherry crisp using sour pie cherries that has an oatmeal crunch topping. This is delicious warm from the oven with ice cream. Fresh, frozen, or canned cherries may be used."
 
 *The crumble topping used here is also available as a standalone recipe: [Sour Cherry Crisp Crumble Topping](../../desserts/sour-cherry-crisp-topping/index.md).*

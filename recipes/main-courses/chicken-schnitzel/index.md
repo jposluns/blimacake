@@ -53,6 +53,8 @@ verification:
 
 # Chicken Schnitzel
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ![Chicken Schnitzel](images/chicken-schnitzel-01.jpg)
 
 ## Ingredients

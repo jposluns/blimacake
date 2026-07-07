@@ -45,6 +45,8 @@ verification:
 
 # Arugula and Caramelized Mushroom Salad
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 *The dressing used here is also available as a standalone recipe: [Lemon-Dijon-Honey Dressing (Arugula & Mushroom Salad)](../../sauces-rubs/arugula-mushroom-salad-dressing/index.md).*
 
 ## Ingredients

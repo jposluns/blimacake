@@ -52,6 +52,8 @@ verification:
 
 # Vegetarian Bulgur Chili
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 (You won’t believe there is no meat in this delicious chili. Don’t be deterred by the long list of ingredients. Most of them are herbs and spices)
 
 ## Ingredients

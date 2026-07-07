@@ -51,6 +51,8 @@ verification:
 
 # Easy Fried Rice
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 ![Easy Fried Rice](images/easy-fried-rice-01.webp)
 
 ## Ingredients

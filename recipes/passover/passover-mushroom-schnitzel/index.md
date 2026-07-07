@@ -51,6 +51,8 @@ verification:
 
 # Passover Mushroom Schnitzel
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 ## Ingredients
 
 - 3 tablespoons (45 ml) olive oil

@@ -52,6 +52,8 @@ verification:
 
 # Chocolate Chip Cookies with Brown Butter
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 Who doesn’t love chocolate chip cookies? Myself, I must have tried about a dozen different chocolate chip cookie recipes.
 
 Now! THESE chocolate chip cookies. They belong to Cooks Illustrated, so you know they have no other option but to be amazing. And they are. But with that it also means that they must contain a number of extra steps to complicate what should be a basic recipe.

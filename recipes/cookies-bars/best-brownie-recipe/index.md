@@ -42,6 +42,8 @@ verification:
 
 # BEST BROWNIE RECIPE
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 TRIPLE-CHOCOLATE FUDGE BROWNIES
 
 ## Ingredients

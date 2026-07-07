@@ -48,6 +48,8 @@ verification:
 
 # Chewy Cherry Almond Bars
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ![sausage and cherry squares 002](images/chewy-cherry-almond-bars-01.jpg)
 
 ## Ingredients

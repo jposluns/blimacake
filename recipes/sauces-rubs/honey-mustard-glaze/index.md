@@ -33,6 +33,8 @@ verification:
 
 # Honey Mustard Glaze
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A glaze forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Honey Mustard Chicken](../../main-courses/honey-mustard-chicken/index.md), where it is originally used.*
 
 ## Ingredients

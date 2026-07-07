@@ -35,6 +35,8 @@ verification:
 
 # Soy-Maple Salmon Marinade
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A marinade forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [salmon with soy-maple and wasabi](../../main-courses/salmon-with-soy-maple-and-wasabi/index.md), where it is originally used.*
 
 ## Ingredients

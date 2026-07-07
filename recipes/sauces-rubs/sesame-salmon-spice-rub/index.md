@@ -36,6 +36,8 @@ verification:
 
 # Sesame Salmon Spice Rub
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A rub forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Sesame Salmon](../../main-courses/sesame-salmon/index.md), where it is originally used.*
 
 ## Ingredients

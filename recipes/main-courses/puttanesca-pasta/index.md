@@ -49,6 +49,8 @@ verification:
 
 # Puttanesca Pasta
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ![Puttanesca Pasta](images/puttanesca-pasta-01.avif)
 
 ## Ingredients

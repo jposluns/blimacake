@@ -51,6 +51,8 @@ verification:
 
 # Yotam Ottolenghi’s grilled pepper salad with cucumber and herbs
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 It works as a starter, with bread, as a side dish or as part of a meze spread.
 
 ![Yotam Ottolenghi’s grilled pepper salad with cucumber and herbs.](images/yotam-ottolenghis-grilled-pepper-salad-with-cucumber-and-herbs-01.jpg)

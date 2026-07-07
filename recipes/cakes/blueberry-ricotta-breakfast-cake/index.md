@@ -55,6 +55,8 @@ verification:
 
 # Blueberry Ricotta Breakfast Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 Everyone who makes this cake can’t believe how easy it is! The ricotta and sour cream keep the cake moist and the blueberries and lemon zest give it lots of flavor. Even if you’re having breakfast for dinner, you still need to have dessert, right?
 
 ![Blueberry Ricotta Breakfast Cake](images/blueberry-ricotta-breakfast-cake-01.jpg)

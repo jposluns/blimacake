@@ -42,6 +42,8 @@ verification:
 
 # Black Bean Salad
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 ## Ingredients
 
 - 1 15 oz (430 g) can black beans, drained and rinsed

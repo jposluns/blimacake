@@ -40,6 +40,8 @@ verification:
 
 # Cooked Red Pepper & Tomato Salad
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 ## Ingredients
 
 - 4 red bell peppers

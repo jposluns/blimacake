@@ -51,6 +51,8 @@ verification:
 
 # Chocolate Pecan Walnut Globs
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 Fabulous! one of the best cookies I ever made. Enjoy! Definitely will satisfy your chocolate cookie/brownie cravings!
 
 ![IMG_4270](images/chocolate-pecan-walnut-globs-01.jpg)

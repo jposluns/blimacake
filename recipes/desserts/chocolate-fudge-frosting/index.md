@@ -36,6 +36,8 @@ verification:
 
 # Chocolate Fudge Frosting
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 *A frosting forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Linda's Favorite Banana Cake](../../cakes/1476/index.md), where it is originally used.*
 
 ## Ingredients

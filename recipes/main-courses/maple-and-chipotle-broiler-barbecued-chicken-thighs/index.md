@@ -59,6 +59,8 @@ verification:
 
 # Maple and Chipotle Broiler-Barbecued Chicken Thighs
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 When it's too cold to grill outside, you can mimic the flavor of barbecued chicken with your oven broiler. Between the smoky spice rub and the sweet-hot barbecue sauce, you'll never miss the grill. Serves 4
 
 ![Maple and Chipotle Chicken](images/maple-and-chipotle-broiler-barbecued-chicken-thighs-01.jpg)

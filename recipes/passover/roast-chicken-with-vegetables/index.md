@@ -45,6 +45,8 @@ verification:
 
 # ROAST CHICKEN WITH VEGETABLES
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 Time: 50 minutes, plus overnight marination
 
 *The marinade used here is also available as a standalone recipe: [Passover Vinegar-Paprika Marinade](../../sauces-rubs/roast-chicken-passover-marinade/index.md).*

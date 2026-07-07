@@ -40,6 +40,8 @@ verification:
 
 # Honey-Barbequed Fish Marinade (Chinese Style)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A marinade forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Honey-Barbequed Fish - Chinese style](../../main-courses/honey-barbequed-fish-chinese-style/index.md), where it is originally used.*
 
 ## Ingredients

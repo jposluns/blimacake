@@ -49,6 +49,8 @@ verification:
 
 # Rodelle Gooey Fudge Brownies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 You’ll find this recipe on our cocoa packaging cause it’s THAT GOOD! It is the perfect brownie recipe. Baked in a 9×13 pan, this is an excellent Brownie Recipe for an event or gathering. We actually love it as our “everyday” brownie recipe because we’ll keep half and freeze or share half!
 
 Tip: make a regular batch and then make a batch with walnuts or even pecans! The bit of crunch is nice!

@@ -39,6 +39,8 @@ verification:
 
 # Pepper-crusted Maple-glazed Salmon
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 *The marinade used here is also available as a standalone recipe: [Maple-Soy Salmon Marinade](../../sauces-rubs/maple-soy-salmon-marinade/index.md).*
 
 ## Ingredients

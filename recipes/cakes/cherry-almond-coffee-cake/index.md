@@ -52,6 +52,8 @@ verification:
 
 # Cherry-Almond Coffee Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 This is a light, moist cake that's delicious with any fruit, but cherries are a family favorite!
 
 ## Ingredients

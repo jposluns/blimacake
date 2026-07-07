@@ -50,6 +50,8 @@ verification:
 
 # Quinoa Tabouleh
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 ![Quinoa Tabouleh](images/quinoa-tabouleh-01.jpg)
 
 ## Ingredients

@@ -1,7 +1,9 @@
 <!-- meta: title="Breakfast & Brunch" | type="recipe-category-index" | archive="blimacake" -->
 # Breakfast & Brunch
 
-7 recipes in the **Breakfast & Brunch** category of the [Blima Cake recipe archive](../README.md).
+[Home](../../README.md) &middot; [All recipes](../README.md) &middot; [By tag](../tags.md) &middot; [Get the cookbook](../../BlimaCake.epub)
+
+7 Breakfast & Brunch recipes from Blima's kitchen. Open any recipe below for the ingredients and method, with photos.
 
 | Recipe | Preview |
 | --- | --- |

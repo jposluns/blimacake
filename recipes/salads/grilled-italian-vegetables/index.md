@@ -43,6 +43,8 @@ verification:
 
 # Grilled Italian Vegetables
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 These vegetables are fine warm or at room temperature, so grill them before the main course.
 
 ## Ingredients

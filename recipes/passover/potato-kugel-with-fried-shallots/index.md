@@ -48,6 +48,8 @@ verification:
 
 # Potato Kugel with Fried Shallots
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 Kugel is a baked pudding, usually made with noodles or potatoes. This version, prepared with shredded potatoes and fried shallots, is crispy at the edges and deliciously creamy in the middle.
 
 ## Ingredients

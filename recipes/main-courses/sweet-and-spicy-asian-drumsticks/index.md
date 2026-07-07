@@ -50,6 +50,8 @@ verification:
 
 # Sweet and Spicy Asian Drumsticks
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 This was a huge hit last night, 5/5 forks. I served white rice, perfect for this sauce.
 
 Took a bit longer then 20 min for the sauce to reduce.

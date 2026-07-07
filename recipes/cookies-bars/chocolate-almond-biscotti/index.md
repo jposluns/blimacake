@@ -50,6 +50,8 @@ verification:
 
 # Chocolate Almond Biscotti
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ![IMG_5212](images/chocolate-almond-biscotti-01.jpg)
 
 ## Ingredients

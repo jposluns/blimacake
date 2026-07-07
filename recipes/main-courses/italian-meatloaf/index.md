@@ -51,6 +51,8 @@ verification:
 
 # Italian Meatloaf
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ## Ingredients
 
 - 2 tablespoons (30 ml) extra-virgin olive oil

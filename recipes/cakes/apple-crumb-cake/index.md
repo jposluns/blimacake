@@ -62,6 +62,8 @@ verification:
 
 # Apple Crumb Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 *The crumb topping used here is also available as a standalone recipe: [Apple Crumb Cake Crumb Topping](../../desserts/apple-crumb-cake-crumb-topping/index.md).*
 
 ## Ingredients

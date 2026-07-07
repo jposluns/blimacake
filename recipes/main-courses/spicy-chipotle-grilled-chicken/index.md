@@ -45,6 +45,8 @@ verification:
 
 # SPICY CHIPOTLE GRILLED CHICKEN
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 There's depth, subtlety, and just the right amount of heat here. Start preparing this dish one day ahead since the chicken needs to marinate overnight.
 
 *The marinade used here is also available as a standalone recipe: [Spicy Chipotle Marinade](../../sauces-rubs/spicy-chipotle-marinade/index.md).*

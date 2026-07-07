@@ -59,6 +59,8 @@ verification:
 
 # Cauliflower Cheese Pie
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 This cauliflower cheese pie is made with a delicious potato crust. Makes 4 servings.
 
 ![cake and cauliflower 002](images/cauliflower-cheese-pie-01.jpg)

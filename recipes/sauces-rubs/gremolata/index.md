@@ -35,6 +35,8 @@ verification:
 
 # Gremolata (for Osso Buco)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A gremolata forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [CLASSIC OSSO BUCO](../../main-courses/classic-osso-buco/index.md), where it is originally used.*
 
 ## Ingredients

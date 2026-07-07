@@ -42,6 +42,8 @@ verification:
 
 # Greek Garlic Chicken
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 *The marinade used here is also available as a standalone recipe: [Greek Garlic Chicken Marinade](../../sauces-rubs/greek-garlic-chicken-marinade/index.md).*
 
 ## Ingredients

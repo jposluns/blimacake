@@ -36,6 +36,8 @@ verification:
 
 # Caesar Dressing (Portobello Caesar Salad)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A caesar dressing forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Caesar Salad with Portobello Mushrooms](../../salads/caesar-salad-with-portobello-mushrooms/index.md), where it is originally used.*
 
 ## Ingredients

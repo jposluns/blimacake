@@ -44,6 +44,8 @@ verification:
 
 # Monica's Cheesecake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 34 graham wafers(make into crumbs-about 4 cups (960 ml))

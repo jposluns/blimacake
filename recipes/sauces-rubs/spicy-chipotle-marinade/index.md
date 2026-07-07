@@ -40,6 +40,8 @@ verification:
 
 # Spicy Chipotle Marinade
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A marinade forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [SPICY CHIPOTLE GRILLED CHICKEN](../../main-courses/spicy-chipotle-grilled-chicken/index.md), where it is originally used.*
 
 ## Ingredients

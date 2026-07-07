@@ -44,6 +44,8 @@ verification:
 
 # Ginger &amp; Lemon Jam
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breakfast & Brunch](../README.md)
+
 A sweet and spicy jam that is perfect with savory dishes.
 
 ![Ginger &amp; Lemon Jam](images/ginger-lemon-jam-01.jpg)

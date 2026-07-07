@@ -360,6 +360,18 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Friendlier generated indexes and per-recipe navigation.** Each category
+  README, the recipe index (`recipes/README.md`), and the tag index
+  (`recipes/tags.md`) now open with a short welcome line and a navigation row
+  linking Home, all recipes, the tag index, and the downloadable cookbook, so a
+  visitor can move around the archive without editing URLs. Added
+  [`tools/add_breadcrumbs.py`](tools/add_breadcrumbs.py), an idempotent,
+  value-guarded tool that inserts a breadcrumb (Home / All recipes / category)
+  just under the title of every recipe page (all 487), and ran it. The breadcrumb
+  renders as links on GitHub and is stripped from the EPUB build (`build_epub.py`
+  ignores the `<!-- nav -->` marker), so the e-book is unchanged in content. No
+  cook-from value, ingredient, or method text was touched.
+
 - **EPUB title/about-page typography fixes.** Disabled automatic hyphenation
   (`hyphens: none`) and wrapped the domain in a no-break span so it can no longer
   wrap as "bli-macake.com"; matched the licence-block font size to the body text on

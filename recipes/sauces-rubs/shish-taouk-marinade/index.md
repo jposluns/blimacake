@@ -39,6 +39,8 @@ verification:
 
 # Shish Taouk Marinade
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A marinade forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Shish Taouk Lebanese Grilled Chicken](../../main-courses/shish-tawook-grilled-chicken/index.md), where it is originally used.*
 
 ## Ingredients

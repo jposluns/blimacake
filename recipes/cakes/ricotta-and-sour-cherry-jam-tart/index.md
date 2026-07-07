@@ -63,6 +63,8 @@ verification:
 
 # Ricotta and Sour Cherry Jam Tart
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 1large egg

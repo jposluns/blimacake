@@ -50,6 +50,8 @@ verification:
 
 # Chocolate Chip Cookies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 Expert baker Christina Tosi, of Milk Bar
 
 ![Chocolate Chip Cookies](images/chocolate-chip-cookies-01.jpg)

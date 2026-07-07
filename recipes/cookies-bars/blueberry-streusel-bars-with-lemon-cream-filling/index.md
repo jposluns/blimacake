@@ -48,6 +48,8 @@ verification:
 
 # Blueberry Streusel Bars with Lemon-Cream Filling
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 1 cup (240 ml) unsalted butter, softened; more for the pan

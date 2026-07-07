@@ -44,6 +44,8 @@ verification:
 
 # Cherry Pie Filling
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 This is the cherry pie filling recipe you have been looking for. The one exactly like the pie filling you buy in the can, but better, because you know what is in it, and made it yourself.
 
 *Published within the [Perfect Cheesecake](../../cakes/perfect-cheesecake/index.md) post, where it is used in place of the sour cream topping.*

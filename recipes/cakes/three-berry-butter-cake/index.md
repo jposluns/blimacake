@@ -52,6 +52,8 @@ verification:
 
 # THREE BERRY BUTTER CAKE
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 This cake, bursting with berries, is perfect for a picnic.
 
 Active time: 30 min Start to finish: 2 hr

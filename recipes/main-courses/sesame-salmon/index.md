@@ -45,6 +45,8 @@ verification:
 
 # Sesame Salmon
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 This recipe is extremely simple using minimal ingredients. The saki creates an aromatic sauce that you can't get enough of when poured over your perfectly seared salmon. Serve with white rice for a great side.
 
 *The rub used here is also available as a standalone recipe: [Sesame Salmon Spice Rub](../../sauces-rubs/sesame-salmon-spice-rub/index.md).*

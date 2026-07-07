@@ -63,6 +63,8 @@ verification:
 
 # Flourless Chocolate Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 ![Passover desserts 002](images/flourless-chocolate-cake-01.jpg)
 
 *The glaze used here is also available as a standalone recipe: [Chocolate Glaze (Flourless Chocolate Cake)](../../desserts/flourless-chocolate-cake-glaze/index.md).*

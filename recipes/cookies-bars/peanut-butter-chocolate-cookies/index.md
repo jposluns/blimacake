@@ -47,6 +47,8 @@ verification:
 
 # Peanut Butter Chocolate Cookies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 14 tablespoons (1 3/4 sticks (85 g)) unsalted butter, softened

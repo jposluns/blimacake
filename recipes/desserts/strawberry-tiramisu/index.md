@@ -41,6 +41,8 @@ verification:
 
 # STRAWBERRY TIRAMISU
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 Prepare this a day ahead so all of the elements can meld and the ladyfingers to soften fully.
 
 ## Ingredients

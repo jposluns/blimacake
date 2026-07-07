@@ -45,6 +45,8 @@ verification:
 
 # Passover Brownies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 ![Passover Brownies](images/passover-brownies-01.jpg)
 
 ## Ingredients

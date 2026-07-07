@@ -54,6 +54,8 @@ verification:
 
 # Passover Pecan Bars
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 This dessert is reminiscent of pecan pie--with the extra sweetness of maple syrup and flaked coconut baked right in.
 
 *The filling used here is also available as a standalone recipe: [Maple-Pecan-Coconut Filling (Passover Pecan Bars)](../../desserts/passover-pecan-bars-filling/index.md).*

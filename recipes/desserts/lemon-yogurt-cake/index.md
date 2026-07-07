@@ -47,6 +47,8 @@ verification:
 
 # Lemon Yogurt Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 *The glaze used here is also available as a standalone recipe: [Lemon Glaze (Lemon Yogurt Cake)](../../desserts/lemon-yogurt-cake-glaze/index.md).*
 
 ## Ingredients

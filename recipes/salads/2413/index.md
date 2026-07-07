@@ -47,6 +47,8 @@ verification:
 
 # Barley, Roasted Butternut & Grape Salad
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 ![IMG_4481](images/2413-01.jpg)
 
 *The lemon dressing used here is also available as a standalone recipe: [Lemon Dressing (Barley, Roasted Butternut & Grape Salad)](../../sauces-rubs/barley-grape-salad-lemon-dressing/index.md).*

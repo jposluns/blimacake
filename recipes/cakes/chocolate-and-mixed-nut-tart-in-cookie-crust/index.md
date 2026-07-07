@@ -50,6 +50,8 @@ verification:
 
 # CHOCOLATE AND MIXED NUT TART IN COOKIE CRUST
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 this is a keeper,
 
 The sweet, nutty filling might remind you of a pecan pie, with melted chocolate chips.

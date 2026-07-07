@@ -42,6 +42,8 @@ verification:
 
 # Citrus Marinade (for Fish)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A marinade forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Fish with Citrus Sauce](../../main-courses/fish-with-citrus-sauce/index.md), where it is originally used.*
 
 ## Ingredients

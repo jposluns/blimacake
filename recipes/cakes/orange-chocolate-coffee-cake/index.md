@@ -61,6 +61,8 @@ verification:
 
 # Orange- Chocolate Coffee Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 This Macrina Bakery & Café coffee cake was featured on the Cooking Channel’s Unique Sweets series, which showcases eateries across the United States that are creating “the most unique and exciting desserts today.” This moist, buttery cake is studded with roasted almonds, semisweet chocolate chips, and fresh orange zest. The Macrina Bakery has gotten calls from people all across the country wanting this recipe. Here it is for you.
 
 NOTE: For convenience, this version makes two standard-size loaf cakes; you can use a 10-inch Bundt pan for a fancier presentation. The baking time will be close to 45 min.- 1 hour

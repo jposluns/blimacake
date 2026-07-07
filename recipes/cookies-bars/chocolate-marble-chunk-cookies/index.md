@@ -51,6 +51,8 @@ verification:
 
 # Chocolate Marble Chunk Cookies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ![baking day 003](images/chocolate-marble-chunk-cookies-01.jpg)
 
 ## Ingredients

@@ -45,6 +45,8 @@ verification:
 
 # Creamy Lemon Squares
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 From one of my favorite chef's Anna Olsen
 
 *The lemon cream-cheese filling used here is also available as a standalone recipe: [Creamy Lemon Squares Filling](../../desserts/creamy-lemon-squares-filling/index.md).*

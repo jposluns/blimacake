@@ -45,6 +45,8 @@ verification:
 
 # Chipotle Maple BBQ Sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 This sauce has the  sweetness of maple syrup and the  spice of chipotle peppers. Jeff Approved.
 
 ## Ingredients

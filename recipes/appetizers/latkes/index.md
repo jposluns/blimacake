@@ -52,6 +52,8 @@ verification:
 
 # Latkes
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 Easy, Simple and Delicious
 
 ![Latkes](images/latkes-02.gif)

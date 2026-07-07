@@ -46,6 +46,8 @@ verification:
 
 # vegetable kugel
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 ## Ingredients
 
 - 5 large eggs

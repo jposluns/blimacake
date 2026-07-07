@@ -34,6 +34,8 @@ verification:
 
 # Cream Cheese Filling (Blueberry Cake)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 *A filling forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Blueberry Cream Cheese Cake](../../cakes/blueberry-cream-cheese-cake/index.md), where it is originally used.*
 
 ## Ingredients

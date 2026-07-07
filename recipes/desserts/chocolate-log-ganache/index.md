@@ -34,6 +34,8 @@ verification:
 
 # Chocolate Ganache (Four-Layer Chocolate Log)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 *A ganache forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Four Layer Chocolate Log](../../cakes/four-layer-chocolate-log/index.md), where it is originally used.*
 
 ## Ingredients

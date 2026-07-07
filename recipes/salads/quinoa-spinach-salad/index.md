@@ -45,6 +45,8 @@ verification:
 
 # Quinoa & Spinach Salad
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 *The dressing used here is also available as a standalone recipe: [Quinoa & Spinach Salad Dressing](../../sauces-rubs/quinoa-spinach-salad-dressing/index.md).*
 
 ## Ingredients

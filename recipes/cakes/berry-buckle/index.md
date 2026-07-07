@@ -48,6 +48,8 @@ verification:
 
 # Berry Buckle
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 Softer and more fruit-filled than a coffeecake, but with a higher percentage of buttery batter than a cobbler, buckles are harder to classify than they are to make. This one is tender, moist and filled with sweet summer berries.
 
 ## Ingredients

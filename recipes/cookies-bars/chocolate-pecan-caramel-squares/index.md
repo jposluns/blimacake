@@ -47,6 +47,8 @@ verification:
 
 # Chocolate Pecan Caramel Squares
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 Special people deserve special treats.
 
 ![april 27, 2011 004](images/chocolate-pecan-caramel-squares-01.jpg)

@@ -49,6 +49,8 @@ verification:
 
 # Gingerbread Biscotti
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 2-1/4 cupsunbleached all-purpose flour
