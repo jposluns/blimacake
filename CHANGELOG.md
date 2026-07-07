@@ -13,6 +13,14 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Static site: full-text search (ADR 0003, PR 2 of the site phase).** Added a
+  `/search/` page powered by [Pagefind](https://pagefind.app/), a static search index
+  built from the site output (`npm run build` now runs `eleventy && pagefind`). Only
+  recipe pages are indexed (`data-pagefind-body`), with a Category filter, clean result
+  titles and thumbnails, and highlighted matches. Search assets are self-hosted in the
+  generated bundle (no external requests). Verified locally: 487 recipes indexed, and a
+  query returns matching recipes with photos.
+
 - **Static site: scaffold, data layer, and first theme (ADR 0003, PR 1 of the site
   phase).** An [Eleventy](https://www.11ty.dev/) site under `site/` that generates a
   recipe-blog website from the existing Markdown: a landing page led by the biscotti

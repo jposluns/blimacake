@@ -5,12 +5,14 @@
   "type": "module",
   "description": "Static site for the Blima Cake recipe archive (Eleventy).",
   "scripts": {
-    "build": "eleventy",
+    "build": "eleventy && pagefind --site _site",
+    "eleventy": "eleventy",
     "serve": "eleventy --serve"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0",
     "gray-matter": "^4.0.3",
-    "markdown-it": "^14.1.0"
+    "markdown-it": "^14.1.0",
+    "pagefind": "^1.5.2"
   }
 }
