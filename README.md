@@ -33,10 +33,7 @@ Open any category, then any recipe, to see the ingredients and method with photo
 
 ## Why "BlimaCake"?
 
-When Jeff was in school, his friends would often come over and ask whether there was
-any "Blima cake." Over time the two words ran together into one, and they would just
-ask, "BlimaCake?" The name stuck, and it became the name of the blog and of this
-collection.
+Long ago and far away when Jeff was in school, his friends would often come over and ask whether there was any "Blima cake." Over time the two words ran together into one, and they would just ask, "BlimaCake?" The name stuck, and it became the name of the blog and of this collection.
 
 ## Rights and reuse
 
