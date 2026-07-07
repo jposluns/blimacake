@@ -13,6 +13,17 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Guest-facing front door for going public.** Rewrote the root `README.md` to
+  welcome non-technical readers first: a short welcome with Blima's biscotti, then
+  clear paths to read the cookbook (download + install guide), browse the recipes
+  (by category or tag), the "BlimaCake" story, and plain-language rights. Added
+  [`docs/read-the-cookbook.md`](docs/read-the-cookbook.md), a step-by-step guide to
+  opening `BlimaCake.epub` on Apple Books, Kindle, Kobo, Google Play Books, and other
+  readers, and [`docs/about-this-archive.md`](docs/about-this-archive.md), which now
+  holds the technical/provenance/tooling detail moved out of the README so it stays
+  available without crowding the front page. Aligned the `NOTICE.md` contact to
+  `jeff@posluns.ca`.
+
 - **`tools/normalize_dashes.py` house-style guard.** Fails if any en dash (U+2013)
   or em dash (U+2014) appears in a `*.md` or `*.py` file, so the "no en/em dashes"
   convention cannot silently regress. (The guard stores the two characters via

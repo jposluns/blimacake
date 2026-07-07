@@ -30,7 +30,7 @@ good faith and promptly.
 **How to report:**
 
 - Open a GitHub issue using the **"Copyright / attribution concern"** template, or
-- Email **<jeff@posluns.com>**.
+- Email **<jeff@posluns.ca>**.
 
 Please include, if you can:
 
