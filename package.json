@@ -1,0 +1,16 @@
+{
+  "name": "blimacake-site",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static site for the Blima Cake recipe archive (Eleventy).",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "gray-matter": "^4.0.3",
+    "markdown-it": "^14.1.0"
+  }
+}

@@ -1,7 +1,7 @@
 <!-- meta: title="ADR 0003: Optional static-site phase (GitHub Pages)" | type="adr" | archive="blimacake" -->
 # ADR 0003: Optional static-site phase (GitHub Pages)
 
-- **Status:** Proposed (awaiting owner decision)
+- **Status:** Accepted (owner decisions recorded 2026-07-07; build under way)
 - **Date:** 2026-07-07
 - **Deciders:** Jeff Posluns (owner)
 - **Relates to:** ADR 0001 (architecture), ADR 0002 (curation phase)
@@ -115,10 +115,27 @@ decisions below.
 4. **Analytics and comments.** Recommendation: neither, to keep the site private-data
    free and dependency-light, unless the owner wants a privacy-respecting counter.
 
+## Owner decisions (2026-07-07)
+
+The proposal is accepted. The open questions are resolved as follows:
+
+1. **Domain.** Start on the subdomain `github.blimacake.com`. Once the WordPress site
+   at blimacake.com retires, the apex domain will be redirected to the archive site.
+2. **Search.** Use Pagefind (static, zero-maintenance full-text search).
+3. **Theme.** A light custom theme in the spirit of blimacake.com. The landing page
+   mirrors that feel, led by a large feature image (the biscotti signature photo).
+4. **Analytics and comments.** Neither, to keep the site private-data free and
+   dependency-light.
+
+Generator: **Eleventy**, as recommended. Build order follows the proposed scope
+(scaffold and data layer, then theme, then search and SEO, then deploy). Each step is
+a focused PR with its own CHANGELOG entry.
+
 ## Consequences
 
-- **If accepted:** the archive gains a public, browsable website that reads like a
-  recipe blog, with no server to maintain, generated from the same governed Markdown.
-  Work proceeds as scoped PRs; this ADR moves to **Accepted**.
-- **If declined or deferred:** no change. The archive stays fully usable on GitHub,
-  as the e-book, and as portable files. This ADR can be revisited at any time.
+- **Accepted:** the archive gains a public, browsable website that reads like a recipe
+  blog, with no server to maintain, generated from the same governed Markdown. Work
+  proceeds as scoped PRs on the decisions above.
+- **The guardrails hold:** the Markdown remains the single source of truth, no
+  cook-from value is changed by the site build, and the existing CI gates are not
+  weakened.

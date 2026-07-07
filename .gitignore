@@ -21,7 +21,9 @@ Thumbs.db
 .idea/
 .vscode/
 
-# Node (only if the optional site phase adds it)
+# Node / static-site build (ADR 0003)
 node_modules/
 dist/
 .cache/
+_site/
+.eleventy.cache/
