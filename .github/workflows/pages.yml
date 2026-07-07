@@ -3,11 +3,9 @@ name: pages
 # Builds the Eleventy site (with the Pagefind search index) and deploys it to
 # GitHub Pages at new.blimacake.com.
 #
-# One-time setup by the owner before the first successful run (see
-# docs/site-deploy.md): make the repo public, set Settings > Pages > Source to
-# "GitHub Actions", and point the DNS CNAME for new.blimacake.com at
-# jposluns.github.io. Until Pages is enabled, the deploy step will fail; that is
-# expected.
+# The one-time setup is complete and the site is live at new.blimacake.com
+# (repo public, Pages source = GitHub Actions, DNS CNAME for new.blimacake.com
+# pointing at jposluns.github.io). See docs/site-deploy.md for the setup record.
 
 on:
   push:

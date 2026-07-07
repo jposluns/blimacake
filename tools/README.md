@@ -8,10 +8,11 @@ dependencies once:
 pip install -r tools/requirements.txt
 ```
 
-## `wxr_to_markdown.py`: importer (Phase 1+)
+## `wxr_to_markdown.py`: importer
 
 Imports recipes from a native WordPress export. **This is the only sanctioned
-way recipe content enters the archive**: no hand-typing or paraphrasing.
+way recipe content enters the archive**: no hand-typing or paraphrasing. (Used for
+the initial import; kept for any future import.)
 
 ```sh
 # 1. In wp-admin: Tools -> Export -> "All content" -> download the .xml (WXR).
@@ -81,3 +82,41 @@ python tools/check_images.py recipes/ --strict   # orphans also fail
 ```
 
 Ensures every referenced image exists and flags unreferenced files. Run by CI.
+
+## Curation tools (ADR 0002)
+
+These operate directly on the committed recipes; the WXR export is **not** needed.
+They are idempotent (safe to re-run), and several support `--check` to report without
+writing. See [ADR 0002](../docs/adr/0002-curation-phase.md).
+
+- **`add_measurements.py`**: add inline metric+imperial measurements to recipes. The
+  conversions are dimension-preserving and exact, and it never double-converts.
+- **`fix_measurement_defects.py`**: correct clear measurement defects from an explicit
+  `(file, old, new, reason)` allowlist. Scoped to ingredient/step lines.
+- **`fix_structural_defects.py`**: reconstruct garbled or fragmented ingredient/step
+  lines (each change logged).
+- **`add_source_references.py`**: append an in-page "Source reference" footer to
+  recipes whose gaps or defects were reconstructed with the help of outside sources.
+- **`tag_recipes.py`**: assign controlled tags from `_meta/tags.yml` and build the tag
+  index (`recipes/tags.md`).
+- **`add_doc_metadata.py`**: add the light, invisible metadata comment block to every
+  non-recipe doc.
+
+## Build and publish
+
+- **`gen_readmes.py`**: generate the browsing indexes (`recipes/README.md` and each
+  category README).
+- **`add_breadcrumbs.py`**: add the navigation breadcrumb to the top of every recipe
+  page (idempotent).
+- **`build_epub.py`**: build the distributable `BlimaCake.epub` from the Markdown
+  (published as a GitHub Release by `.github/workflows/release.yml`).
+- The website (Eleventy) is built with `npm run build` and deployed by
+  `.github/workflows/pages.yml`; see [`../docs/site-deploy.md`](../docs/site-deploy.md).
+
+## Guards (run before commit; some also run in CI)
+
+- **`check_step_values.py`**: guard cook-from values (quantities, units, temperatures,
+  times) across the instruction-readability pass; fails if any value token was added,
+  dropped, or changed.
+- **`normalize_dashes.py`**: house-style guard; fails if any en or em dash appears in a
+  `*.md` or `*.py` file.

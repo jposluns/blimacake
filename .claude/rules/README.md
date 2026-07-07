@@ -34,7 +34,7 @@ after explicit approval.
 
 | Source | Licence | Relevance to this archive |
 | --- | --- | --- |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | **Useful in the optional site phase**: `frontend-ui-engineering`, `code-review-and-quality`, `documentation-and-adrs`, `git-workflow-and-versioning`, accessibility guidance. |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | **Useful for the site code** (the static site is built and live): `frontend-ui-engineering`, `code-review-and-quality`, `documentation-and-adrs`, `git-workflow-and-versioning`, accessibility guidance. |
 | [TikiTribe/claude-secure-coding-rules](https://github.com/TikiTribe/claude-secure-coding-rules) | MIT | Low now (no app code). Revisit only if a dynamic site is added. |
 | [kariedo/claude-code-security-rules](https://github.com/kariedo/claude-code-security-rules) | MIT | Low now. Revisit with dynamic code. |
 | [wiz-sec-public/secure-rules-files](https://github.com/wiz-sec-public/secure-rules-files) | CC-BY-NC-ND-4.0 | Low now. **NonCommercial/NoDerivatives**: note the licence constraint before adopting. |
@@ -45,6 +45,6 @@ after explicit approval.
 
 ## Built-in Claude Code skills worth using here
 
-- `artifact-design`: for the optional static site (Phase 3).
+- `artifact-design`: for the static site (built and live at new.blimacake.com).
 - `code-review` / `security-review`: before merging tooling or site code.
 - `verify`: to confirm the importer and site actually behave as intended.

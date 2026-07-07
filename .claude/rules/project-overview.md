@@ -3,9 +3,9 @@
 
 ## What this archive is
 
-A canonical, portable archive of the **recipes** from blimacake.com. The end
-state is a public, CC BY 4.0 collection that stands alone after the WordPress
-site retires.
+A canonical, portable archive of the **recipes** from blimacake.com. It is a public,
+CC BY 4.0 collection that stands alone (it does not depend on the WordPress site) and
+is also served as a website at <https://new.blimacake.com>.
 
 ## Scope (hard boundary)
 

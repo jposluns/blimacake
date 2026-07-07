@@ -1,10 +1,10 @@
 # Recipe taxonomy for the archive.
 #
 # This file is the controlled vocabulary for `categories` (and optionally
-# `tags`) used in recipe frontmatter. It is populated in Phase 1 after we run
-# `tools/wxr_to_markdown.py --list-categories` against the WordPress export and
-# decide which WordPress categories are recipes (vs. the dogs and books, which
-# are out of scope).
+# `tags`) used in recipe frontmatter. It was populated during the Phase 1 import
+# from `tools/wxr_to_markdown.py --list-categories` against the WordPress export,
+# keeping only the WordPress categories that are recipes (the dogs and books are
+# out of scope).
 #
 # Format:
 #   categories:
@@ -12,12 +12,8 @@
 #       label: "Human readable name"
 #       wp_categories: ["original WP category name(s)"]   # provenance
 #
-# Categories in use. Populated incrementally during Phase 1 import; the three
-# below are those used by the initial 5-recipe review batch. The remaining
-# recipe categories surfaced by `--list-categories` (Cakes, Main Courses,
-# Cookies & Bars, Salads, Passover, Side Dishes, Appetizers, Sauces & Rubs,
-# Desserts, Soups, Breakfast & Brunch, Breads, Pies, Muffins, Seafood, Drinks)
-# are added as recipes in each are imported in the full run.
+# Fully populated: all 16 recipe categories are listed below (the import is
+# complete). Add a category here only if a new recipe category is ever introduced.
 categories:
   appetizers:
     label: "Appetizers"

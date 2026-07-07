@@ -420,6 +420,21 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Documentation status refresh (post go-public and site launch).** Brought the
+  project docs in line with reality now that import, curation, the e-book, the
+  public-readiness pass, and the live website have all shipped and the repo is public.
+  Updated `CLAUDE.md` (replaced the stale "Active work / Phase 1 in progress" section
+  with a current "Project status"), `GOVERNANCE.md` (publication gate marked
+  satisfied; repo public), `docs/about-this-archive.md` ("Looking ahead" replaced with
+  "The website"), `docs/phase-1-runbook.md` (marked completed/historical),
+  `_meta/taxonomy.yml` and `.working/resume.md` and `.working/README.md` comments,
+  `.claude/rules/` notes, `docs/site-deploy.md` and the `pages.yml` header (setup
+  complete), and expanded `tools/README.md` to document the curation, build, and guard
+  tools. Added a superseding note to [ADR 0001](docs/adr/0001-archive-architecture.md)
+  for the go-public decision (the decision record itself is left intact). Standardized
+  the public contact on `jeff@posluns.ca` in `GOVERNANCE.md` and the copyright issue
+  template. Added the live site link to `README.md`. No recipe content changed.
+
 - **Site landing page: the "A few to start with" row now shows only recipes that have
   a photo** (via a new `withImage` filter), so the featured strip has no placeholder
   tiles.

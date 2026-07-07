@@ -5,6 +5,10 @@ The website is built from the Markdown by [`.github/workflows/pages.yml`](../.gi
 and published to GitHub Pages at `new.blimacake.com`. This note lists the one-time
 setup the owner does, and how deploys happen after that.
 
+> **Status: complete and live.** The setup below has been done and the site is live at
+> <https://new.blimacake.com>. These steps are kept for reference (for example, to
+> reconfigure the domain or to redo setup on a new host).
+
 ## One-time setup
 
 1. **Make the repository public.** GitHub Pages needs a public repository on the free

@@ -97,10 +97,11 @@ Corrections and additions are welcome. [`CONTRIBUTING.md`](../CONTRIBUTING.md) e
 how to propose a change, and [`GOVERNANCE.md`](../GOVERNANCE.md) explains how changes
 are reviewed and how the collection is kept accurate.
 
-## Looking ahead
+## The website
 
-A possible next phase would present the collection as a friendly website (the feel of
-a recipe blog) generated from this same Markdown and hosted on GitHub Pages. It is
-scoped, with options and a rough cost, in
-[ADR 0003](adr/0003-static-site-phase.md); it is a proposal awaiting the owner's
-decision, not built yet.
+The collection is also a website at <https://new.blimacake.com>, with a feel closer
+to a recipe blog: browse by category, search across every recipe, and a clean page
+per recipe. It is generated from this same Markdown by an Eleventy build and deployed
+to GitHub Pages, so it always matches the archive. The design and decisions are in
+[ADR 0003](adr/0003-static-site-phase.md), and the setup and deploy notes are in
+[`site-deploy.md`](site-deploy.md).

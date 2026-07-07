@@ -10,6 +10,10 @@ one place so they are easy to read, cook from, and keep.
 **487 recipes** in all: cakes, cookies and bars, main courses, salads, soups, breads,
 Passover dishes, and much more. Every measurement is given in both cups and metric.
 
+> 🍰 **Browse the whole collection online at [new.blimacake.com](https://new.blimacake.com)**:
+> searchable, with a photo and a clean page for every recipe. It is the easiest way to
+> read and cook from these.
+
 ## Read the cookbook
 
 The whole collection is also a free e-book you can read on your phone, tablet, Kindle,
@@ -21,11 +25,14 @@ Kobo, or Apple Books, with no internet needed once it is on your device.
   has simple, step-by-step instructions for Apple Books, Kindle, Kobo, Google Play
   Books, and more.
 
-## Browse the recipes here
+## Browse the recipes
 
 Prefer to read online without downloading anything?
 
-- **[All recipes, by category](recipes/README.md)**: a picture index of every category.
+- **[The website: new.blimacake.com](https://new.blimacake.com)**: the friendliest
+  way to browse, with search and a photo page for every recipe.
+- **[All recipes, by category](recipes/README.md)**: a picture index of every category,
+  here on GitHub.
 - **[Recipes by tag](recipes/tags.md)**: find things like chocolate, lemon, Passover,
   or no-cook.
 
