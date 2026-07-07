@@ -13,7 +13,16 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
-- **Static site: SEO and Recipe structured data (ADR 0003, PR 3 of the site phase).**
+- **Static site: GitHub Pages deploy workflow and custom domain (ADR 0003, PR 4 of the
+  site phase).** Added [`.github/workflows/pages.yml`](.github/workflows/pages.yml),
+  which builds the Eleventy site and Pagefind index and publishes it to GitHub Pages,
+  and a `CNAME` (`github.blimacake.com`) shipped in the built site. Deploys run on
+  pushes to `main` that touch the site or recipes, and on manual dispatch. Added
+  [`docs/site-deploy.md`](docs/site-deploy.md) with the one-time owner setup (make the
+  repo public, set Pages source to GitHub Actions, DNS `CNAME` for
+  `github.blimacake.com` pointing at `jposluns.github.io`, custom domain and HTTPS) and
+  a note on moving the apex domain later. The deploy step needs Pages enabled first;
+  until then it will fail by design.
   Each recipe page now carries schema.org `Recipe` JSON-LD (name, author, category,
   ingredients, step-by-step instructions, keywords, yield, and image) so search
   engines can show rich results. Added canonical, Open Graph, and Twitter-card meta to
