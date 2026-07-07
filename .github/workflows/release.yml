@@ -1,0 +1,50 @@
+name: release-ebook
+
+# Publishes the cookbook as a GitHub Release with BlimaCake.epub attached.
+# Runs when a tag like `cookbook-2026-07` is pushed, or manually from the
+# Actions tab (supply the tag). The EPUB is rebuilt from the Markdown here so
+# the released file always matches the current recipes, even if the committed
+# copy at the repo root was not refreshed.
+
+on:
+  push:
+    tags:
+      - "cookbook-*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to create (for example cookbook-2026-07)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Publish cookbook release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r tools/requirements.txt
+      - name: Rebuild the EPUB from the Markdown
+        run: python tools/build_epub.py --out BlimaCake.epub
+      - name: Determine release tag
+        id: tag
+        run: echo "name=${{ github.event.inputs.tag || github.ref_name }}" >> "$GITHUB_OUTPUT"
+      - name: Publish release with the EPUB attached
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.tag.outputs.name }}
+          name: "BlimaCake cookbook (${{ steps.tag.outputs.name }})"
+          body: |
+            The Blima Cake recipe archive as a downloadable EPUB e-book.
+
+            Open BlimaCake.epub on Apple Books, Kindle, Kobo, Google Play Books,
+            and other readers. See docs/read-the-cookbook.md for step-by-step
+            instructions for each platform.
+          files: BlimaCake.epub
+          fail_on_unmatched_files: true

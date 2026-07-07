@@ -13,6 +13,17 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Automated e-book release workflow
+  ([`.github/workflows/release.yml`](.github/workflows/release.yml)).** Publishing
+  the cookbook as a GitHub Release is now a one-step action: push a tag named
+  `cookbook-*` (for example `cookbook-2026-07`), or run the **release-ebook** workflow
+  from the Actions tab and supply the tag. The workflow rebuilds `BlimaCake.epub` from
+  the current Markdown (deterministic build; PyYAML + Pillow) and attaches it to the
+  release, so the released file always matches the recipes. It uses a scoped
+  `contents: write` permission and does not touch the existing validation gates. The
+  maintainer note in [`docs/about-this-archive.md`](docs/about-this-archive.md) was
+  updated to describe it.
+
 - **Static-site phase proposal ([ADR 0003](docs/adr/0003-static-site-phase.md)).**
   A scoped, owner-facing proposal to present the archive as a friendly recipe-blog
   website generated from the same Markdown and hosted on GitHub Pages: goal, options

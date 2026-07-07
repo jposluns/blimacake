@@ -76,11 +76,14 @@ no other tools required), so it can be rebuilt at any time and always matches th
 recipes here. See [Read the cookbook](read-the-cookbook.md) for how to open it.
 
 The file is committed at the repository root, so the download link in the README
-always points at the current build. For a tidy versioned copy, the owner can also
-attach `BlimaCake.epub` to a **GitHub Release**: on GitHub, open **Releases** then
-**Draft a new release**, choose a tag (for example `cookbook-2026-07`), give it a
-title, drag `BlimaCake.epub` into the assets box, and publish. The release page then
-carries a permanent, versioned download link that can be shared on its own.
+always points at the current build. For a tidy versioned copy, the archive also
+publishes `BlimaCake.epub` as a **GitHub Release**. This is automated by
+[`.github/workflows/release.yml`](../.github/workflows/release.yml): push a tag named
+`cookbook-<something>` (for example `cookbook-2026-07`), or run the **release-ebook**
+workflow from the Actions tab and supply the tag. The workflow rebuilds the EPUB from
+the current Markdown and attaches it to the release, so the released file always
+matches the recipes. The release page then carries a permanent, versioned download
+link that can be shared on its own.
 
 ## Rights
 
