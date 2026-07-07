@@ -1,9 +1,12 @@
 <!-- meta: title="Session resume: Blima Cake recipe archive" | type="working-log" | archive="blimacake" -->
 # Session resume: Blima Cake recipe archive
 
-**Last session ended:** 2026-06-27.
-**Read this first, then `CLAUDE.md` + `.claude/rules/`.** This is the authoritative
-handoff. Work on `claude/<topic>` branches; **never commit to `main`**.
+**Last session ended:** 2026-06-27 (import + curation + readability). Work has
+continued since then; for the current, authoritative status see the **Project status**
+section of [`CLAUDE.md`](../CLAUDE.md). This file remains the detailed handoff for the
+import and curation phases, plus the 2026-07-07 update below.
+**Read this first, then `CLAUDE.md` + `.claude/rules/`.** Work on `claude/<topic>`
+branches; **never commit to `main`**.
 
 ---
 
@@ -12,6 +15,15 @@ handoff. Work on `claude/<topic>` branches; **never commit to `main`**.
 Everything the owner asked for is merged to `main`. **487 recipes**, all four CI
 gates green (Frontmatter & images, Markdown lint, Link check, Secret scan).
 `validate_frontmatter` + `check_images` report 0 errors / 0 missing / 0 orphans.
+
+**Update (2026-07-07): more shipped since this handoff was written.** The
+distributable EPUB e-book (`BlimaCake.epub`) plus its release workflow; a
+public-readiness pass (welcome-first `README.md`, `docs/read-the-cookbook.md`,
+`docs/about-this-archive.md`, and navigation breadcrumbs on every recipe); and the
+**static website**, now **live at <https://new.blimacake.com>**
+([ADR 0003](../docs/adr/0003-static-site-phase.md)) with Pagefind search, Recipe
+JSON-LD/SEO, a sitemap, and a GitHub Pages deploy workflow. The **repository is now
+public.**
 
 ### Phase 1: import (DONE, PRs #3 to #21)
 
@@ -129,8 +141,11 @@ After curation, two more owner-directed efforts shipped:
    `"… ; pending owner review"`. An owner spot-check can flip these.
 
 3. **Optional later phases** (per CLAUDE.md / `.claude/rules/README.md`): the static
-   site (Phase 3) and re-verification once defects are resolved. The `grc_library`
-   rule pack and vetted overlays can be layered in then.
+   site is built and live (see the 2026-07-07 update above). What remains optional is
+   the verification flip (item 2), re-verification once defects are resolved, and,
+   later, pointing the apex `blimacake.com` domain at the site once the WordPress site
+   retires. The `grc_library` rule pack and vetted overlays can be layered in for the
+   site code if desired.
 
 ---
 

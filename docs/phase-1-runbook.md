@@ -1,11 +1,18 @@
 <!-- meta: title="Phase 1 import: runbook / session handoff" | type="doc" | archive="blimacake" -->
 # Phase 1 import: runbook / session handoff
 
-This file is the memory for the recipe + image import. A fresh Claude Code
-session has no prior chat context, so everything needed to resume is here.
+> **COMPLETED (historical).** Phase 1 (the recipe + image import) is finished: all
+> 16 categories and 487 recipes were imported, and the tooling was merged to `main`
+> (the `claude/phase-1-import` branch no longer exists). This runbook is kept only as
+> a record of how the import was run. The commands below refer to that now-merged
+> branch and cannot be run as written. For the current project status see
+> [`CLAUDE.md`](../CLAUDE.md).
 
-**Branch:** `claude/phase-1-import` (all Phase 1 tooling lives here, not on
-`main` yet). Check it out before doing anything:
+This file was the memory for the recipe + image import. A fresh Claude Code
+session had no prior chat context, so everything needed to resume was here.
+
+**Branch (at the time):** `claude/phase-1-import` (all Phase 1 tooling lived here
+before it was merged to `main`). The import session checked it out first:
 
 ```sh
 git fetch origin claude/phase-1-import && git checkout claude/phase-1-import
@@ -33,8 +40,8 @@ git fetch origin claude/phase-1-import && git checkout claude/phase-1-import
 
 - **Scope:** recipes only. Import `post_type == post`; exclude Pages
   (About/Chelsea/Jackson/Brie/Books) and the `Blog of the Day` category.
-- **Licence:** CC BY 4.0, attributed to **Blima Posluns**. Repo stays private
-  until the site retires.
+- **Licence:** CC BY 4.0, attributed to **Blima Posluns**. (The repository has
+  since been made public; it was private during the import.)
 - **Images (store):** WordPress-hosted (50) and Flickr (110, Blima's own).
   Download highest quality, **strip ALL metadata/EXIF**, name `<slug>-NN.ext`,
   **commit directly** to the repo (no Git LFS).

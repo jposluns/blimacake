@@ -39,6 +39,12 @@ Claude Code rules pack and vetted third-party overlays can be reused.
    publication gate (see `GOVERNANCE.md`) controls the flip to public and the
    application of the full licence text.
 
+   > **Superseded (2026-07-07):** the owner authorised publication and the
+   > repository was made public (ahead of the WordPress site retiring), satisfying
+   > the publication gate in `GOVERNANCE.md`. The collection is also served as a
+   > website at <https://new.blimacake.com> ([ADR 0003](0003-static-site-phase.md)).
+   > The rest of this decision (the licence and the gate itself) still stands.
+
 6. **Governance & guard rails up front.** Branch protection + CODEOWNERS,
    PR template with a verification checklist, mandatory CHANGELOG entries, CI
    gates (schema, images, markdown lint, link check, secret scan), AI

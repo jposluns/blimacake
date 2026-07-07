@@ -8,9 +8,10 @@ authoritative; this file is the index and the project-specific context.
 ## What this project is
 
 A **canonical archive** of the recipes from blimacake.com, stored as portable
-Markdown + co-located images, governed for accuracy and destined to be made
-public under CC BY 4.0 once the site retires. Accuracy and provenance outrank
-speed, cleverness, and breadth.
+Markdown + co-located images, governed for accuracy and published under CC BY 4.0.
+The repository is public and the collection is also live as a website at
+<https://new.blimacake.com>. Accuracy and provenance outrank speed, cleverness,
+and breadth.
 
 ## Why it is built this way
 
@@ -57,17 +58,34 @@ python tools/validate_frontmatter.py recipes/
 # Check every referenced image exists and flag orphans
 python tools/check_images.py recipes/
 
-# Importer (Phase 1+): inspect a WordPress export before importing
+# Importer: inspect a WordPress export before importing (used for the initial import)
 python tools/wxr_to_markdown.py --input wp-export/blimacake.wxr --list-categories
 ```
 
-## Active work
+## Project status
 
-Phase 1 (recipe + image import) is in progress on branch
-`claude/phase-1-import`. If asked to "continue" or "run the Phase 1 import",
-read [`docs/phase-1-runbook.md`](docs/phase-1-runbook.md) first; it is the
-session handoff with the locked decisions, prerequisites (re-upload the WXR
-export; egress allowlist), and exact commands.
+The archive is complete and public; the major phases are all finished and merged to
+`main`:
+
+- **Import (done):** all 16 categories, 487 recipes and their images, from the WXR
+  export.
+- **Curation (done, [ADR 0002](docs/adr/0002-curation-phase.md)):** inline
+  metric+imperial measurements, defect corrections, controlled tags, a few
+  re-categorizations, and an instruction-readability rephrase pass.
+- **E-book (done):** `BlimaCake.epub` at the repo root, published by
+  [`.github/workflows/release.yml`](.github/workflows/release.yml).
+- **Public front door (done):** a welcome-first `README.md`, an install guide, and
+  navigation breadcrumbs on every recipe.
+- **Website (done, live):** an Eleventy site with search and SEO, deployed to GitHub
+  Pages at <https://new.blimacake.com> by
+  [`.github/workflows/pages.yml`](.github/workflows/pages.yml)
+  ([ADR 0003](docs/adr/0003-static-site-phase.md)).
+
+Optional follow-ups that remain: flipping recipe `verification` from
+pending-owner-review to verified, and (later) pointing the apex `blimacake.com`
+domain at the site once the WordPress site retires. The Phase 1 import handoff,
+[`docs/phase-1-runbook.md`](docs/phase-1-runbook.md), is kept for reference only;
+that phase is finished and its branch is merged.
 
 ## Rule modules (`.claude/rules/`)
 
@@ -88,4 +106,4 @@ corpus they draw on, plus its vetted third-party overlays (TikiTribe, Wiz,
 Kariedo, addyosmani), lives in the `grc_library` Claude rules pack and can be
 layered in later via its `setup-generator-prompt.md`. See
 [`.claude/rules/README.md`](.claude/rules/README.md) for the adoption notes and
-which packs are relevant when the optional static-site phase begins.
+which packs are relevant to the site code now that the static-site phase has shipped.

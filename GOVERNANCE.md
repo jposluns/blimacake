@@ -64,7 +64,7 @@ project's stance and process are stated in [`NOTICE.md`](NOTICE.md):
 - Known third-party items are flagged per recipe via the `rights` frontmatter
   field (`status`, `source`, `note`).
 - Rights holders can report a concern via the **"Copyright / attribution
-  concern"** GitHub issue template or by emailing **<jeff@posluns.com>**. We act
+  concern"** GitHub issue template or by emailing **<jeff@posluns.ca>**. We act
   in good faith, correcting attribution or removing material, and record the
   outcome in `CHANGELOG.md`.
 
@@ -72,14 +72,17 @@ When importing, if you have any reason to think an item came from elsewhere,
 set its `rights.status` to `third_party` or `unknown` and note what you know,
 rather than leaving it implicitly marked as original.
 
-## Publication gate (Phase 4)
+## Publication gate (Phase 4): satisfied
 
-The repository is **private** until **all** of the following hold:
+The repository was **private** until the Owner chose to publish it. The gate that
+governed that decision was:
 
-1. blimacake.com has ceased operation (or the owner explicitly authorises early
-   publication).
-2. `LICENSE` contains the full, verbatim CC BY 4.0 legal code: **satisfied**
+1. blimacake.com has ceased operation, or the owner explicitly authorises early
+   publication: the owner authorised publication.
+2. `LICENSE` contains the full, verbatim CC BY 4.0 legal code: satisfied
    (installed at Phase 0; attribution to Blima Posluns set).
-3. A full validation sweep passes with no outstanding fidelity discrepancies.
+3. A full validation sweep passes with no outstanding fidelity discrepancies:
+   satisfied (the CI gates pass on `main`).
 
-Only the Owner may flip visibility to public.
+The repository is now **public**, and the collection is also served as a website at
+<https://new.blimacake.com>. Only the Owner may change repository visibility.
