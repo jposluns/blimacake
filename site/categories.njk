@@ -1,0 +1,19 @@
+---
+layout: base.njk
+permalink: /categories/
+pageTitle: Recipes
+---
+<section class="wrap section">
+  <h1 class="section-title">All recipes</h1>
+  <p class="muted">
+    {{ recipes.length }} recipes across {{ categories.length }} categories.
+  </p>
+  <div class="cat-grid">
+    {% for cat in categories %}
+      <a class="cat-tile" href="{{ cat.url }}">
+        <span class="cat-name">{{ cat.label }}</span>
+        <span class="cat-count">{{ cat.recipes.length }}</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>

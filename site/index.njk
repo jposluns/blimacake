@@ -1,0 +1,45 @@
+---
+layout: base.njk
+permalink: /
+---
+{% from "macros.njk" import card %}
+
+<section class="hero">
+  <div class="hero-media">
+    <img src="{{ site.heroImage }}" alt="Blima's biscotti" />
+  </div>
+  <div class="hero-text wrap">
+    <h1>{{ site.title }}</h1>
+    <p class="hero-tagline">{{ site.tagline }}</p>
+    <p class="hero-intro">
+      A home collection of {{ recipes.length }} of Blima's recipes, kept just as she
+      made them. Browse by category, search by tag, or read the whole thing as a
+      <a href="{{ site.epub }}">downloadable cookbook</a>.
+    </p>
+    <div class="hero-actions">
+      <a class="btn" href="/categories/">Browse the recipes</a>
+      <a class="btn btn-ghost" href="{{ site.epub }}">Get the cookbook</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2 class="section-title">Categories</h2>
+  <div class="cat-grid">
+    {% for cat in categories %}
+      <a class="cat-tile" href="{{ cat.url }}">
+        <span class="cat-name">{{ cat.label }}</span>
+        <span class="cat-count">{{ cat.recipes.length }}</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2 class="section-title">A few to start with</h2>
+  <div class="card-grid">
+    {% for recipe in recipes | limit(8) %}
+      {{ card(recipe) }}
+    {% endfor %}
+  </div>
+</section>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{% if pageTitle %}{{ pageTitle }} &middot; {% endif %}{{ site.title }}</title>
+    <meta name="description" content="{{ pageDescription or site.description }}" />
+    <link rel="stylesheet" href="/assets/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/">{{ site.title }}</a>
+        <nav class="site-nav">
+          <a href="/">Home</a>
+          <a href="/categories/">Recipes</a>
+          <a href="/tags/">Tags</a>
+          <a href="{{ site.epub }}">Cookbook</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      {{ content | safe }}
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>{{ site.title }}. {{ site.tagline }}</p>
+        <p class="muted">
+          Shared under
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+          Also available as a <a href="{{ site.epub }}">downloadable cookbook</a>.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+---
+layout: base.njk
+permalink: /tags/
+pageTitle: Tags
+---
+<section class="wrap section">
+  <h1 class="section-title">Browse by tag</h1>
+  <p class="muted">Find a recipe by what is in it or how it is made.</p>
+
+  <div class="tag-cloud">
+    {% for tag in tagsList %}
+      <a class="tag" href="#{{ tag.name }}">{{ tag.name }} <span class="tag-count">{{ tag.recipes.length }}</span></a>
+    {% endfor %}
+  </div>
+
+  {% for tag in tagsList %}
+    <div class="tag-group" id="{{ tag.name }}">
+      <h2 class="tag-heading">{{ tag.name }}</h2>
+      <ul class="tag-list">
+        {% for recipe in tag.recipes %}
+          <li><a href="{{ recipe.url }}">{{ recipe.title }}</a> <span class="muted">({{ recipe.category }})</span></li>
+        {% endfor %}
+      </ul>
+    </div>
+  {% endfor %}
+</section>

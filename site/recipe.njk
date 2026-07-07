@@ -1,0 +1,37 @@
+---
+layout: base.njk
+pagination:
+  data: recipes
+  size: 1
+  alias: recipe
+permalink: "{{ recipe.url }}"
+eleventyComputed:
+  pageTitle: "{{ recipe.title }}"
+---
+<article class="recipe wrap">
+  <nav class="crumbs">
+    <a href="/">Home</a> &middot;
+    <a href="/categories/">Recipes</a> &middot;
+    <a href="/category/{{ recipe.categorySlug }}/">{{ recipe.category }}</a>
+  </nav>
+
+  <header class="recipe-head">
+    <span class="recipe-cat">{{ recipe.category }}</span>
+    <h1>{{ recipe.title }}</h1>
+    {% if recipe.tags.length %}
+      <p class="recipe-tags">
+        {% for t in recipe.tags %}<a href="/tags/#{{ t }}" class="tag">{{ t }}</a>{% endfor %}
+      </p>
+    {% endif %}
+  </header>
+
+  <div class="recipe-body">
+    {{ recipe.bodyHtml | safe }}
+  </div>
+
+  {% if recipe.sourceUrl %}
+    <p class="recipe-source muted">
+      Originally from <a href="{{ recipe.sourceUrl }}" rel="nofollow">blimacake.com</a>.
+    </p>
+  {% endif %}
+</article>

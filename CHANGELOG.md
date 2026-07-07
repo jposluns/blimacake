@@ -13,6 +13,19 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Static site: scaffold, data layer, and first theme (ADR 0003, PR 1 of the site
+  phase).** An [Eleventy](https://www.11ty.dev/) site under `site/` that generates a
+  recipe-blog website from the existing Markdown: a landing page led by the biscotti
+  feature image, category pages, per-recipe pages (photo, ingredients, method, tags,
+  source link), and a tag index. The recipes are read (never written) by
+  `site/_lib/load.js`; the build is a view over the source of truth. Added
+  `eleventy.config.js`, `package.json` (Eleventy, gray-matter, markdown-it), a light
+  warm theme in `site/assets/style.css`, and `_site/` to `.gitignore`. Verified: 487
+  recipe pages and 16 category pages build, all referenced photos copy (jpg, png,
+  webp, avif, gif), and 0 broken internal links. Search (Pagefind), SEO/JSON-LD, and
+  the Pages deploy workflow with the `github.blimacake.com` domain follow in later
+  PRs. ADR 0003 moved to Accepted with the owner's decisions recorded.
+
 - **Automated e-book release workflow
   ([`.github/workflows/release.yml`](.github/workflows/release.yml)).** Publishing
   the cookbook as a GitHub Release is now a one-step action: push a tag named

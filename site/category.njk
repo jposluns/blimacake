@@ -1,0 +1,25 @@
+---
+layout: base.njk
+pagination:
+  data: categories
+  size: 1
+  alias: cat
+permalink: "{{ cat.url }}"
+eleventyComputed:
+  pageTitle: "{{ cat.label }}"
+---
+{% from "macros.njk" import card %}
+
+<section class="wrap section">
+  <nav class="crumbs">
+    <a href="/">Home</a> &middot;
+    <a href="/categories/">Recipes</a>
+  </nav>
+  <h1 class="section-title">{{ cat.label }}</h1>
+  <p class="muted">{{ cat.recipes.length }} recipe{% if cat.recipes.length != 1 %}s{% endif %}.</p>
+  <div class="card-grid">
+    {% for recipe in cat.recipes %}
+      {{ card(recipe) }}
+    {% endfor %}
+  </div>
+</section>

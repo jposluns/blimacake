@@ -1,0 +1,15 @@
+{% macro card(recipe) %}
+<a class="card" href="{{ recipe.url }}">
+  <div class="card-media">
+    {% if recipe.heroImage %}
+      <img src="{{ recipe.heroImage }}" alt="{{ recipe.heroAlt }}" loading="lazy" />
+    {% else %}
+      <div class="card-media-placeholder" aria-hidden="true">{{ recipe.title[0] }}</div>
+    {% endif %}
+  </div>
+  <div class="card-body">
+    <span class="card-cat">{{ recipe.category }}</span>
+    <h3 class="card-title">{{ recipe.title }}</h3>
+  </div>
+</a>
+{% endmacro %}
