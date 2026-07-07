@@ -5,6 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{% if pageTitle %}{{ pageTitle }} &middot; {% endif %}{{ site.title }}</title>
     <meta name="description" content="{{ pageDescription or site.description }}" />
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+    <meta property="og:site_name" content="{{ site.title }}" />
+    <meta property="og:type" content="{% if pageImage %}article{% else %}website{% endif %}" />
+    <meta property="og:title" content="{{ pageTitle or site.title }}" />
+    <meta property="og:description" content="{{ pageDescription or site.description }}" />
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
+    <meta property="og:image" content="{{ site.url }}{{ pageImage or site.heroImage }}" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="/assets/style.css" />
   </head>
   <body>

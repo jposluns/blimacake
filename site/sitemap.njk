@@ -1,0 +1,14 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ site.url }}/</loc></url>
+  <url><loc>{{ site.url }}/categories/</loc></url>
+  <url><loc>{{ site.url }}/tags/</loc></url>
+  <url><loc>{{ site.url }}/search/</loc></url>
+  {% for cat in categories %}<url><loc>{{ site.url }}{{ cat.url }}</loc></url>
+  {% endfor %}{% for r in recipes %}<url><loc>{{ site.url }}{{ r.url }}</loc></url>
+  {% endfor %}
+</urlset>
