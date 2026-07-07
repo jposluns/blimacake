@@ -75,6 +75,13 @@ reasoning is written up in the decision records,
 no other tools required), so it can be rebuilt at any time and always matches the
 recipes here. See [Read the cookbook](read-the-cookbook.md) for how to open it.
 
+The file is committed at the repository root, so the download link in the README
+always points at the current build. For a tidy versioned copy, the owner can also
+attach `BlimaCake.epub` to a **GitHub Release**: on GitHub, open **Releases** then
+**Draft a new release**, choose a tag (for example `cookbook-2026-07`), give it a
+title, drag `BlimaCake.epub` into the assets box, and publish. The release page then
+carries a permanent, versioned download link that can be shared on its own.
+
 ## Rights
 
 Blima's own work is shared under [CC BY 4.0](../LICENSE). Some items may trace back to
@@ -86,3 +93,11 @@ a correction or removal, is in [`NOTICE.md`](../NOTICE.md).
 Corrections and additions are welcome. [`CONTRIBUTING.md`](../CONTRIBUTING.md) explains
 how to propose a change, and [`GOVERNANCE.md`](../GOVERNANCE.md) explains how changes
 are reviewed and how the collection is kept accurate.
+
+## Looking ahead
+
+A possible next phase would present the collection as a friendly website (the feel of
+a recipe blog) generated from this same Markdown and hosted on GitHub Pages. It is
+scoped, with options and a rough cost, in
+[ADR 0003](adr/0003-static-site-phase.md); it is a proposal awaiting the owner's
+decision, not built yet.

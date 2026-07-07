@@ -13,6 +13,15 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Static-site phase proposal ([ADR 0003](docs/adr/0003-static-site-phase.md)).**
+  A scoped, owner-facing proposal to present the archive as a friendly recipe-blog
+  website generated from the same Markdown and hosted on GitHub Pages: goal, options
+  (Jekyll / Eleventy / Hugo / Astro) with a recommendation, proposed PR breakdown,
+  guardrails carried from ADR 0001/0002, a rough effort estimate, and open questions
+  (domain, search, theme, analytics). Status is Proposed; nothing is built. Linked
+  from [`docs/about-this-archive.md`](docs/about-this-archive.md). Also added a
+  maintainer note there on publishing `BlimaCake.epub` as a versioned GitHub Release.
+
 - **Guest-facing front door for going public.** Rewrote the root `README.md` to
   welcome non-technical readers first: a short welcome with Blima's biscotti, then
   clear paths to read the cookbook (download + install guide), browse the recipes
