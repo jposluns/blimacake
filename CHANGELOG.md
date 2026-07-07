@@ -420,6 +420,10 @@ Recipe imports are logged both here (summary) and in
 
 ### Changed
 
+- **Site landing page: the "A few to start with" row now shows only recipes that have
+  a photo** (via a new `withImage` filter), so the featured strip has no placeholder
+  tiles.
+
 - **Friendlier generated indexes and per-recipe navigation.** Each category
   README, the recipe index (`recipes/README.md`), and the tag index
   (`recipes/tags.md`) now open with a short welcome line and a navigation row

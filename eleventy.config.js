@@ -19,6 +19,9 @@ export default function (eleventyConfig) {
   }
 
   eleventyConfig.addFilter("limit", (arr, n) => (arr || []).slice(0, n));
+  eleventyConfig.addFilter("withImage", (arr) =>
+    (arr || []).filter((r) => r.heroImage),
+  );
 
   // schema.org/Recipe structured data for a recipe, as an escaped JSON string
   // safe to drop into a <script type="application/ld+json"> block.

@@ -38,7 +38,7 @@ permalink: /
 <section class="wrap section">
   <h2 class="section-title">A few to start with</h2>
   <div class="card-grid">
-    {% for recipe in recipes | limit(8) %}
+    {% for recipe in recipes | withImage | limit(8) %}
       {{ card(recipe) }}
     {% endfor %}
   </div>
