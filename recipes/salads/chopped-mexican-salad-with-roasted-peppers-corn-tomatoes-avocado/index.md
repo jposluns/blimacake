@@ -56,6 +56,8 @@ verification:
 
 # Chopped Mexican Salad with Roasted Peppers, Corn, Tomatoes & Avocado
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 Chopped salads are a beautiful way to show of summer's terrific produce. Each ingredient is interesting to eat and taste, and together they combine to give you something even better.
 
 *The vinaigrette used here is also available as a standalone recipe: [Honey-Lime-Cumin Vinaigrette](../../sauces-rubs/chopped-mexican-salad-vinaigrette/index.md).*

@@ -46,6 +46,8 @@ verification:
 
 # Caramel-Topped Cheesecakes, Oat-Pecan Crust
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 1-1/2 cups (240-120 ml) Quaker oats (quick or old fashioned), uncooked

@@ -53,6 +53,8 @@ verification:
 
 # Couscous and Lentil Salad
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 ![IMG_4479](images/couscous-and-lentil-salad-01.jpg)
 
 ## Ingredients

@@ -103,9 +103,13 @@ def main():
             f'<!-- meta: title="{label}" | type="recipe-category-index" | archive="blimacake" -->',
             f"# {label}",
             "",
-            f"{len(recs)} recipe{'s' if len(recs) != 1 else ''} in the "
-            f"**{label}** category of the "
-            f"[Blima Cake recipe archive](../README.md).",
+            "[Home](../../README.md) &middot; [All recipes](../README.md) "
+            "&middot; [By tag](../tags.md) &middot; "
+            "[Get the cookbook](../../BlimaCake.epub)",
+            "",
+            f"{len(recs)} {label} recipe{'s' if len(recs) != 1 else ''} from "
+            "Blima's kitchen. Open any recipe below for the ingredients and "
+            "method, with photos.",
             "",
             "| Recipe | Preview |",
             "| --- | --- |",
@@ -132,11 +136,13 @@ def main():
         '<!-- meta: title="Recipes" | type="recipe-index" | archive="blimacake" -->',
         "# Recipes",
         "",
-        f"The Blima Cake recipe archive: **{grand_total} recipes** across "
-        f"**{len(cat_rows)} categories**, imported verbatim from "
-        "[blimacake.com](https://blimacake.com) and stored as portable Markdown. "
-        "Browse a category below, search [by tag](tags.md), or see the "
-        "[repository overview](../README.md).",
+        "[Home](../README.md) &middot; [By tag](tags.md) &middot; "
+        "[Get the cookbook](../BlimaCake.epub)",
+        "",
+        f"All of Blima's recipes, **{grand_total}** in total across "
+        f"**{len(cat_rows)} categories**. Pick a category to browse, or search "
+        "[by tag](tags.md). You can also read the whole collection as a "
+        "[downloadable cookbook](../BlimaCake.epub).",
         "",
         "| Category | Recipes | Preview |",
         "| --- | --- | --- |",

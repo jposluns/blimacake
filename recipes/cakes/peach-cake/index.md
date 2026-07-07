@@ -49,6 +49,8 @@ verification:
 
 # Peach Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 4 eggs

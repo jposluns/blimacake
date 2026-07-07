@@ -57,6 +57,8 @@ verification:
 
 # Peach Blueberry Pie
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Pies](../README.md)
+
 Makes one 9-inch pie
 
 ## Ingredients

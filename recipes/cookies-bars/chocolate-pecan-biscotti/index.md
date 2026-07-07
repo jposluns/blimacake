@@ -45,6 +45,8 @@ verification:
 
 # Chocolate Pecan Biscotti
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 1 cup (240 ml) unsalted butter, melted

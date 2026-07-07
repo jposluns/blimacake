@@ -36,6 +36,8 @@ verification:
 
 # Snapple-type iced tea
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Drinks](../README.md)
+
 It rained yesterday morning, and they say it's going to rain again on Saturday, but today dawned sunny and bright, and that was excuse enough for me to brew a batch of iced tea. We drink a lot of iced tea around here between April and September. Pitchers and pitchers of it.
 
 Black tea with honey. Rooibos tea with sugar, and Green tea. Always sweetened while the tea is hot.

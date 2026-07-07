@@ -39,6 +39,8 @@ verification:
 
 # Szechuan Peanut Butter Sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 This sauce is fabulous, it is traditionally served with boiled dumplings in restaurants, Now you can make it at home, I double this recipe and toss it with pasta.
 
 ## Ingredients

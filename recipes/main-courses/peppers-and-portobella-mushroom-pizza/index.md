@@ -50,6 +50,8 @@ verification:
 
 # Peppers and Portobella Mushroom Pizza
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ![IMG_4501](images/peppers-and-portobella-mushroom-pizza-01.jpg)
 
 ## Ingredients

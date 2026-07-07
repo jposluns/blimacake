@@ -39,6 +39,8 @@ verification:
 
 # Grilled Cheese Croutons (Tomato Soup)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A croutons forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Tomato Soup with Grilled Cheese Croutons](../../soups/tomato-soup-with-grilled-cheese-croutons/index.md), where it is originally used.*
 
 ## Ingredients

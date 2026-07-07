@@ -45,6 +45,8 @@ verification:
 
 # Pizza Hut Style Pizza Dough
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breads](../README.md)
+
 This is one of the best pizza dough recipes I have found.
 
 ## Ingredients

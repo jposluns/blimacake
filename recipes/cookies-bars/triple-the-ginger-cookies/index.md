@@ -43,6 +43,8 @@ verification:
 
 # Triple the Ginger Cookies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 3/4 cup (180 ml) butter

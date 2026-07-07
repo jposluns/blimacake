@@ -45,6 +45,8 @@ verification:
 
 # Apple Pie Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 8 Granny Smith apples, peeled and sliced

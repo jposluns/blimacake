@@ -48,6 +48,8 @@ verification:
 
 # Roasted Vegetable Meatloaf
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ## Ingredients
 
 - 3 small zucchini, diced

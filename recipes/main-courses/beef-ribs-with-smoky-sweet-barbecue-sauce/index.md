@@ -54,6 +54,8 @@ verification:
 
 # Beef Ribs with Smoky-Sweet Barbecue Sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 Mike gave this recipe a 5-Star rating. The flavours were fabulous, I would use this sauce on any type of ribs or chicken, there were no leftovers! This is definitely a keeper.
 
 ![IMG_4200](images/beef-ribs-with-smoky-sweet-barbecue-sauce-01.jpg)

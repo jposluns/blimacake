@@ -52,6 +52,8 @@ verification:
 
 # Brownie Bottom Cherry Cheesecake Squares
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 *The cherry cheesecake filling used here is also available as a standalone recipe: [Cherry Cheesecake Filling](../../desserts/brownie-bottom-cherry-cheesecake-filling/index.md).*
 
 ## Ingredients

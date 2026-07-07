@@ -44,6 +44,8 @@ verification:
 
 # Italian Salad Dressing
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 ## Ingredients
 
 - 1/4 cup (60 ml) white vinegar

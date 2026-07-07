@@ -41,6 +41,8 @@ verification:
 
 # Creamy Creamless Butternut Squash Soup
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Soups](../README.md)
+
 ## Ingredients
 
 - 1 celery rib, chopped

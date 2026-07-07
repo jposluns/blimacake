@@ -52,6 +52,8 @@ verification:
 
 # Peanutbutter Brownies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 *The peanut butter frosting used here is also available as a standalone recipe: [Peanut Butter Frosting](../../desserts/peanut-butter-brownie-frosting/index.md).*
 
 *The chocolate ganache used here is also available as a standalone recipe: [Chocolate Ganache (Peanut Butter Brownies)](../../desserts/peanut-butter-brownie-ganache/index.md).*

@@ -41,6 +41,8 @@ verification:
 
 # Smoky Spice Rub (for Chicken)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A rub forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Honey Barbecued Chicken](../../main-courses/honey-barbecued-chicken/index.md), [Grilled Honey Chicken](../../main-courses/2185/index.md), where it is originally used.*
 
 ## Ingredients

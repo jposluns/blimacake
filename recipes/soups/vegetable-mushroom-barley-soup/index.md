@@ -51,6 +51,8 @@ verification:
 
 # Vegetable & Mushroom  Barley Soup
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Soups](../README.md)
+
 Where I live Fall is in the air, and I had the urge to make soup today, soup sooths the soul and  nourishes the body and boosting one’s resolve to face the chill of the day.
 
 ![soup](images/vegetable-mushroom-barley-soup-01.jpg)

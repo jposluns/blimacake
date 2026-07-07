@@ -57,6 +57,8 @@ verification:
 
 # APPLE SPICE CAKE WITH BROWN SUGAR GLAZE
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 This moist cake keeps beautifully for a day or two after you make it.
 
 *The glaze used here is also available as a standalone recipe: [Brown Sugar Glaze](../../desserts/brown-sugar-glaze/index.md).*

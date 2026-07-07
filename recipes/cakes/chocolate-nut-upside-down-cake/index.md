@@ -52,6 +52,8 @@ verification:
 
 # Chocolate Nut Upside-Down Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 For the toasted nuts, I like a mixture of whole pecans (roughly chopped after toasting ), slivered almonds, and small walnut pieces. This cake is easiest to cut with a serrated knife at room temperature. It's still delicious a day after baking, but I can't guarantee it will be around that long. Serves eight to ten.
 
 *The topping used here is also available as a standalone recipe: [Caramel Nut Topping (Upside-Down Cake)](../../desserts/caramel-nut-topping/index.md).*

@@ -50,6 +50,8 @@ verification:
 
 # Big Oatmeal Raisin Cookies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 Oversized cookies are easy to make at home. For a variety, you can use butterscotch flavoured chips, chocolate chips or 1 cup of chopped nuts.
 
 ![IMG_4514](images/big-oatmeal-raison-cookies-01.jpg)

@@ -51,6 +51,8 @@ verification:
 
 # Valentine Chocolate Chip Cookie
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ![Feb 14, 2012 Valentines Day 004](images/valentine-chocolate-chip-cookie-01.jpg)
 
 ![Feb 14, 2012 Valentines Day 005](images/valentine-chocolate-chip-cookie-02.jpg)

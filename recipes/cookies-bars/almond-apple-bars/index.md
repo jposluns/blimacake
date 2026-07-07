@@ -57,6 +57,8 @@ verification:
 
 # Almond Apple Bars
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 1 1/4 cup (300 ml) all purpose flour

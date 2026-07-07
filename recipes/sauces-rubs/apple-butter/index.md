@@ -46,6 +46,8 @@ verification:
 
 # Apple Butter
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 ## Ingredients
 
 - 6 pounds (2.72 kg) Granny Smith or other tart apples, unpeeled, cored, and sliced

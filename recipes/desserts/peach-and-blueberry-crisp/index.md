@@ -51,6 +51,8 @@ verification:
 
 # Peach and Blueberry Crisp
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 *The crumble topping used here is also available as a standalone recipe: [Peach & Blueberry Crisp Pecan Crumble Topping](../../desserts/peach-and-blueberry-crisp-topping/index.md).*
 
 ## Ingredients

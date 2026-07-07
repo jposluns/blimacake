@@ -54,6 +54,8 @@ verification:
 
 # Stuffed Cabbage
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 *The sauce used here is also available as a standalone recipe: [Sweet-and-Sour Tomato Sauce (Stuffed Cabbage)](../../sauces-rubs/stuffed-cabbage-sauce/index.md).*
 
 ## Ingredients

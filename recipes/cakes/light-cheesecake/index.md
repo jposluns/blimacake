@@ -69,6 +69,8 @@ verification:
 
 # Light Cheesecake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 *The topping used here is also available as a standalone recipe: [Fresh Strawberry Topping](../../desserts/fresh-strawberry-topping/index.md).*
 
 ## Ingredients

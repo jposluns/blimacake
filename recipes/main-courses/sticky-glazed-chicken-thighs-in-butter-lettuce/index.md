@@ -49,6 +49,8 @@ verification:
 
 # Sticky Glazed Chicken Thighs in Butter Lettuce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 another fabulous, easy recipe from Bobby Flay
 
 ![Sticky Glazed Chicken Thighs in Butter Lettuce](images/sticky-glazed-chicken-thighs-in-butter-lettuce-01.jpg)

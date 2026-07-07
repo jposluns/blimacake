@@ -42,6 +42,8 @@ verification:
 
 # Best Banana Bread
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breads](../README.md)
+
 ## Ingredients
 
 - 3 medium very ripe bananas (the blacker the better)

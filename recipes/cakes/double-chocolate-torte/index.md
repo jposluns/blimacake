@@ -62,6 +62,8 @@ verification:
 
 # Double Chocolate Torte
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 ### Cake

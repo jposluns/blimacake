@@ -38,6 +38,8 @@ verification:
 
 # Roasted Tomatoes
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 ## Ingredients
 
 - 8-10 tomatoes, sliced thick, I get 4 slices for each tomato, fill a sheet pan in a single layer.

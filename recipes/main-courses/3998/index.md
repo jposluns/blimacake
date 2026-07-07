@@ -44,6 +44,8 @@ verification:
 
 # Pasta with White Clam Sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ![Pasta with White Clam Sauce](https://www.thespruceeats.com/thmb/NxTXI9kp-gkYtc9pXWomJnNRrs8=/940x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/easy-white-clam-sauce-3053797-hero-01-5c7daf98c9e77c0001fd5a88.jpg)
 
 ## Ingredients

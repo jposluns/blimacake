@@ -46,6 +46,8 @@ verification:
 
 # BBQ Chicken Marinade
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ![BBQ Chicken Marinade](images/bbq-chicken-marinade-01.avif)
 
 ## Ingredients

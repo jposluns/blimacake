@@ -52,6 +52,8 @@ verification:
 
 # Turkish Pide Breads
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breads](../README.md)
+
 Makes two 10-inch breads
 
 These are not the thin, pocketed flatbreads . Pide are roughly the size of a small pizza, with an airy, open crumb and a tender, almost pillowy quality. Sometimes a sprinkling of seeds adds texture and flavour. starting with a sponge, a mixture of yeast, flour and water that becomes bubbly after standing for 30 minutes, produced breads with not only the lightness we were after, but also a more complex flavor. For dusting the breads just before baking,I use sesame seeds, The bread is best served warm or at room temperature the day of baking, but foil-wrapped leftovers reheat well in a 400°F oven in about 10 minutes.

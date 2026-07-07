@@ -43,6 +43,8 @@ verification:
 
 # Quinoa Tabbouleh
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 "Quinoa, once a staple grain of ancient Incas, is tossed with lemon juice, tomatoes, cucumber, carrots, green onions and parsley.
 
 ## Ingredients

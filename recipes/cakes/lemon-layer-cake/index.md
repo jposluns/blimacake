@@ -61,6 +61,8 @@ verification:
 
 # Lemon Layer Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 LEMON LAYER CAKE WITH LEMON CURD AND MASCARPONE
 
 You'll need a pastry bag fitted with a 1/4-inch star tip to create the decorative rosettes.

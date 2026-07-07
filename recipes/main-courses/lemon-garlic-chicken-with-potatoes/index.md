@@ -47,6 +47,8 @@ verification:
 
 # Lemon Garlic Chicken with Potatoes
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 This is one of the easiest recipes to make, and very good. Adjust the garlic down if it's not a favorite, and the classic tastes of lemon and oregano will make this dish mouth watering Greek.
 
 ![Lemon Garlic Chicken](images/lemon-garlic-chicken-with-potatoes-01.jpg)

@@ -48,6 +48,8 @@ verification:
 
 # Roasted Tomato Salad
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 ![roasted tomato salad 002](images/roasted-tomato-salad-01.jpg)
 
 ## Ingredients

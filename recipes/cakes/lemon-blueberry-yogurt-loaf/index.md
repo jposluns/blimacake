@@ -53,6 +53,8 @@ verification:
 
 # LEMON-BLUEBERRY YOGURT LOAF
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ![LEMON-BLUEBERRY YOGURT LOAF](images/lemon-blueberry-yogurt-loaf-01.jpg)
 
 ## Ingredients

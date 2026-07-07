@@ -46,6 +46,8 @@ verification:
 
 # Chicken with Forty Cloves of Garlic
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ## Ingredients
 
 - 3 whole heads garlic, about 40 cloves

@@ -42,6 +42,8 @@ verification:
 
 # FLOURLESS LEMON-ALMOND CAKE
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 ## Ingredients
 
 - 1 1/3 cups (320 ml) blanched slivered almonds

@@ -41,6 +41,8 @@ verification:
 
 # Foolproof Grilled Chicken with Mediterranean vinaigrette
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 For the very best results, we brine the chicken before it goes on the grill; sear it over the flames; finish cooking it on the other side of the grill; then toss it in a robust vinaigrette when it's done.
 
 ## Ingredients

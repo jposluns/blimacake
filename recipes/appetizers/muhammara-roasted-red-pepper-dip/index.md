@@ -50,6 +50,8 @@ verification:
 
 # Muhammara (Roasted Red Pepper Dip)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 ![Muhammara (Roasted Red Pepper Dip)](images/muhammara-roasted-red-pepper-dip-01.jpg)
 
 ## Ingredients

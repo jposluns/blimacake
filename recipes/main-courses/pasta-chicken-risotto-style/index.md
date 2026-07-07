@@ -45,6 +45,8 @@ verification:
 
 # Pasta & Chicken risotto style
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 Would you like to put a BAM in your otherwise bland pasta? You never tasted your pasta until you cook it without water! It becomes creamy and rich without added calories of cream. Its a bit time consuming given the fact that you babysit it while it cooks, but well worth the effort. The kids love it too, especially if you change from a Penne to a rotelle to make it fun!
 
 When ya cant quilt, play with food!

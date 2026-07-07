@@ -48,6 +48,8 @@ verification:
 
 # Passover Rolls
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 if you're feeding a crowd, you can double the recipe.I made two batches, one plain and one onion.
 
 ![IMG_3842](images/passover-rolls-01.jpg)

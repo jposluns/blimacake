@@ -56,6 +56,8 @@ verification:
 
 # Orange and Almond Chiffon Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 Yield: One 10-inch Tube Cake
 
 *The glaze used here is also available as a standalone recipe: [Orange Glaze (Chiffon Cake)](../../desserts/orange-glaze-chiffon/index.md).*

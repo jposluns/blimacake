@@ -52,6 +52,8 @@ verification:
 
 # Cranberry-Orange Coffee Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 *The glaze used here is also available as a standalone recipe: [Orange Glaze (Cranberry-Orange Coffee Cake)](../../desserts/cranberry-orange-glaze/index.md).*
 
 ## Ingredients

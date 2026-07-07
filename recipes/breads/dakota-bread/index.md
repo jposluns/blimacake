@@ -61,6 +61,8 @@ verification:
 
 # Dakota Bread
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breads](../README.md)
+
 From Cook's Country
 
 Be sure to use hot cereal mix, not boxed cold breakfast cereals, which may also be labeled "seven-grain."

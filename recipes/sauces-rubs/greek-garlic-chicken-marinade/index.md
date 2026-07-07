@@ -37,6 +37,8 @@ verification:
 
 # Greek Garlic Chicken Marinade
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A marinade forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Greek Garlic Chicken](../../main-courses/greek-garlic-chicken/index.md), where it is originally used.*
 
 ## Ingredients

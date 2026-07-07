@@ -46,6 +46,8 @@ verification:
 
 # EASY FLOURLESS CHOCOLATE CAKE
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 One 9-inch springform pan, buttered; line bottom with a disk of parchment paper
 
 *The whipped cream used here is also available as a standalone recipe: [Whipped Cream Topping (Easy Flourless Chocolate Cake)](../../desserts/easy-flourless-chocolate-cake-whipped-cream/index.md).*

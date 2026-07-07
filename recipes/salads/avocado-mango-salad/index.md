@@ -44,6 +44,8 @@ verification:
 
 # Avocado & Mango Salad
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 ![IMG_3897](images/avocado-mango-salad-01.jpg)
 
 ## Ingredients

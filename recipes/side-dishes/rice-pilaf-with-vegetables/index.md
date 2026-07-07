@@ -47,6 +47,8 @@ verification:
 
 # Rice Pilaf with Vegetables
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 ## Ingredients
 
 - 1 tablespoon (15 ml) olive oil

@@ -53,6 +53,8 @@ verification:
 
 # PECAN MEATBALLS
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 *The tomato sauce used here is also available as a standalone recipe: [Tomato Sauce (Pecan Meatballs)](../../sauces-rubs/pecan-meatballs-tomato-sauce/index.md).*
 
 ## Ingredients

@@ -35,6 +35,8 @@ verification:
 
 # Black Bean & Garlic Paste
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A paste forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Beef with Peppers and Black Bean Sauce](../../main-courses/beef-with-peppers-and-black-bean-sauce/index.md), where it is originally used.*
 
 ## Ingredients

@@ -47,6 +47,8 @@ verification:
 
 # Chicken Cacciatore
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ## Ingredients
 
 - 4 chicken thighs

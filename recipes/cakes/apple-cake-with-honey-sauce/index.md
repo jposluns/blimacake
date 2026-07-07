@@ -48,6 +48,8 @@ verification:
 
 # Apple Cake With Honey Sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 *The sauce used here is also available as a standalone recipe: [Honey Sauce (for Apple Cake)](../../desserts/honey-sauce/index.md).*
 
 ## Ingredients

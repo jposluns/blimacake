@@ -44,6 +44,8 @@ verification:
 
 # Oatmeal Peanut Butter Cookies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 1 cup (240 ml) white sugar,

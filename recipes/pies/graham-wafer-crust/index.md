@@ -36,6 +36,8 @@ verification:
 
 # Graham Wafer Crust
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Pies](../README.md)
+
 ## Ingredients
 
 - 18 single graham wafers (about 1 1/2 cup (360 ml) crumbs)

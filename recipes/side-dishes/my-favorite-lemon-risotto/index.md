@@ -45,6 +45,8 @@ verification:
 
 # MY FAVORITE LEMON RISOTTO
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 Lemon juice and peel offer a double punch of flavor in this delicious dish. Serve the risotto Italian-style as a first course, or American-style as a main course.
 
 ## Ingredients

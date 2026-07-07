@@ -45,6 +45,8 @@ verification:
 
 # Tomato Salad with Feta, Olives & Mint
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 ## Ingredients
 
 - 6 oz. (170 g) feta cheese

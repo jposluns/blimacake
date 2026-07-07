@@ -50,6 +50,8 @@ verification:
 
 # Chicken Thigh Osso Bucco
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 "An inexpensive alternative to veal. The longer it cooks the richer the sauce gets.
 
 ## Ingredients

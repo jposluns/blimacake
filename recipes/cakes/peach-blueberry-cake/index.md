@@ -51,6 +51,8 @@ verification:
 
 # Peach Blueberry Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 This cake bakes for a long time at a moderate temperature, which helps keep the ripe fruit from bursting and releasing its juices. The easy-to-make pastry bakes up moist and crumbly, with a texture that's like a cross between a biscuit and a cake.
 
 ## Ingredients

@@ -45,6 +45,8 @@ verification:
 
 # Roast Sticky Chicken-Rotisserie Style
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 "Ever wish you could get that restaurant style rotisserie chicken at home? Well, with minimal preparation and about 5 hours cooking time (great for the weekends!) you can! These chickens are rubbed with a spice mixture, and slow roasted in the oven for 5 hours."
 
 ## Ingredients

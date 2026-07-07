@@ -48,6 +48,8 @@ verification:
 
 # Starbucks Black Bottom Cupcakes
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 *The cream-cheese filling used here is also available as a standalone recipe: [Black-Bottom Cupcake Cream-Cheese Filling](../../desserts/starbucks-black-bottom-cupcakes-cream-cheese-filling/index.md).*
 
 ## Ingredients

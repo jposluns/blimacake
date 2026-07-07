@@ -40,6 +40,8 @@ verification:
 
 # Salsa Verde (for Grilled Lamb)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A salsa verde forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Grilled Lamb with Salsa Verde](../../main-courses/grilled-lamb-with-salsa-verde/index.md), where it is originally used.*
 
 ## Ingredients

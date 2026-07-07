@@ -44,6 +44,8 @@ verification:
 
 # Basic New York-Style Pizza Dough
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 ![Basic New York-Style Pizza Dough](images/basic-new-york-style-pizza-dough-01.png)
 
 ## Ingredients

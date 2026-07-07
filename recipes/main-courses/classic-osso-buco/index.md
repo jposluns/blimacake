@@ -50,6 +50,8 @@ verification:
 
 # CLASSIC OSSO BUCO
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 *The gremolata used here is also available as a standalone recipe: [Gremolata (for Osso Buco)](../../sauces-rubs/gremolata/index.md).*
 
 ## Ingredients

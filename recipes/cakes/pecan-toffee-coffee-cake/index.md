@@ -63,6 +63,8 @@ verification:
 
 # Pecan Toffee Coffee Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 “Rich with the flavours of pecans, sweet butter and creamy toffee, this simple
 coffee cake is fabulous!
 

@@ -47,6 +47,8 @@ verification:
 
 # Double-baked Crisps(Clone-of-Raincoast-Crisps)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breads](../README.md)
+
 Using this recipe, you can make Rosemary Raisin Pecan Crisps, Cranberry Hazelnut Crisps, Fig Walnut Crisps or Date Almond Crisps, just by swapping out the fruit and nuts accordingly.
 
 These are best on the day after they are double-baked, but will keep for longer in an airtight tin. It's probably best to keep the baked loaves in the freezer and slice and second-bake them as needed (just add a minute or two to the baking time if from frozen).

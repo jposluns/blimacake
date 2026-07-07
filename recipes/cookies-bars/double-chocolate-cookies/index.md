@@ -43,6 +43,8 @@ verification:
 
 # Double Chocolate Cookies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 12 ounce(s) Semi-Sweet Chocolate Chips

@@ -46,6 +46,8 @@ verification:
 
 # chocolate almond toffee bars
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ![IMG_5210](images/chocolate-almond-toffee-bars-01.jpg)
 
 ## Ingredients

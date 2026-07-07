@@ -62,6 +62,8 @@ verification:
 
 # Beef Stew / Shepards Pie
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ## Ingredients
 
 - 2 tablespoons (30 ml) olive oil

@@ -44,6 +44,8 @@ verification:
 
 # Frozen Raspberry Layer Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 2 10 3/4-ounce (300 g) frozen pound cakes, crusts removed, sliced into 1/4-inch (1 cm)-thick slices

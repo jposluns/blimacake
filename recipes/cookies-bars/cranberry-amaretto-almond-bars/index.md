@@ -73,6 +73,8 @@ verification:
 
 # CRANBERRY AMARETTO ALMOND BARS
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 FANTASTIC
 
 These pretty bars are the perfect combination of sweet and tart. The mixture of cranberries, amaretto and almonds are like good old friends sitting right on your palate. These babies will be gone from the sweet plate in no time.

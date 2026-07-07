@@ -50,6 +50,8 @@ verification:
 
 # Hummus with Spicy Chickpeas
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 *The topping used here is also available as a standalone recipe: [Spicy Chickpeas](../../sauces-rubs/spicy-chickpeas/index.md).*
 
 ## Ingredients

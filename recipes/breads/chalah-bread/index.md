@@ -54,6 +54,8 @@ verification:
 
 # Challah Bread
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breads](../README.md)
+
 ## Ingredients
 
 - 1 tsp. (5 ml) sugar

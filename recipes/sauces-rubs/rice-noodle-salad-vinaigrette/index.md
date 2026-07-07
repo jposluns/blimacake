@@ -36,6 +36,8 @@ verification:
 
 # Mirin-Sesame-Lime Vinaigrette
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A vinaigrette forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Rice Noodle Salad with Avocado, Mango & Chile](../../salads/rice-noodle-salad-with-avocado-mango-chile/index.md), where it is originally used.*
 
 ## Ingredients

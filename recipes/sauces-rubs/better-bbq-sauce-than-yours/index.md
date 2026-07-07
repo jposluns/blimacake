@@ -43,6 +43,8 @@ verification:
 
 # Better BBQ Sauce than Yours
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 ## Ingredients
 
 - 2 cups (480 ml) ketchup

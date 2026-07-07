@@ -49,6 +49,8 @@ verification:
 
 # Lemon Pudding Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 *The lemon curd used here is also available as a standalone recipe: [Lemon Curd (Lemon Pudding Cake)](../../desserts/lemon-pudding-cake-lemon-curd/index.md).*
 
 ## Ingredients

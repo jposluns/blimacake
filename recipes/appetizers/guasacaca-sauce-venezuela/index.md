@@ -48,6 +48,8 @@ verification:
 
 # Best-Ever Guacamole
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 ![pillows 002](images/guasacaca-sauce-venezuela-01.jpg)
 
 ## Ingredients

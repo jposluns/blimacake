@@ -44,6 +44,8 @@ verification:
 
 # Lemon Angel Food Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 2 cups (480 ml) sifted superfine sugar, divided

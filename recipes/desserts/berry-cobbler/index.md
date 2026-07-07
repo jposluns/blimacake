@@ -48,6 +48,8 @@ verification:
 
 # Berry Cobbler
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 This couldn't be easier to make, it can be made with whatever fruit looks good. Plus, you can bake it in whatever dish or pan you have, from a 3-quart casserole to a large skillet.
 
 ## Ingredients

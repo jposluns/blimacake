@@ -41,6 +41,8 @@ verification:
 
 # Jeff's BBQ sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 ## Ingredients
 
 - 2 1/2 cups (600 ml) ketchup

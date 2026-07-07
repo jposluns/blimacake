@@ -48,6 +48,8 @@ verification:
 
 # Garlicky Chicken With Lemon-Anchovy Sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ![Garlicky Chicken With Lemon-Anchovy Sauce](images/garlicky-chicken-with-lemon-anchovy-sauce-01.webp)
 
 ## Ingredients

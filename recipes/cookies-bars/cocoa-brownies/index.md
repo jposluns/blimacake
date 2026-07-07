@@ -57,6 +57,8 @@ verification:
 
 # Cocoa Brownies bumped up
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 Use the best cocoa you know for these fabulous brownies. Alice Medrich
 
 ![Best Chocolate Brownies 001](images/cocoa-brownies-01.jpg)

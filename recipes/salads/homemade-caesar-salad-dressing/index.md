@@ -45,6 +45,8 @@ verification:
 
 # Homemade Caesar Salad Dressing
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 ![Homemade Caesar Salad Dressing](images/homemade-caesar-salad-dressing-01.webp)
 
 ## Ingredients

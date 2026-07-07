@@ -45,6 +45,8 @@ verification:
 
 # Marble Pound Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 There are some days, well…most days, when I crave a simple cake, nothing big or fancy, creating something simple shouldn't require much work.
 This cake is a classic pound cake, my friend Linda's favourite, it is moist and delicious the way pound cake should be.
 adapted from Anna Olson

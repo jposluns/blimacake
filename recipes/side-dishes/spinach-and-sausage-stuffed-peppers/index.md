@@ -51,6 +51,8 @@ verification:
 
 # Spinach-and-Sausage-Stuffed Peppers
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 "I may never use ground meat in my peppers again," Smaller Italian frying peppers are much easier to brown in a skillet than the typical green bell peppers, and they also cook faster.
 
 ![sausage and cherry squares 001](images/spinach-and-sausage-stuffed-peppers-01.jpg)

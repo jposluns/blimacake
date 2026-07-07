@@ -38,6 +38,8 @@ verification:
 
 # Roasted Balsamic-Glazed Chicken Marinade
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A marinade forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Roasted Balsamic-Glazed Chicken](../../main-courses/roasted-balsamic-glazed-chicken/index.md), where it is originally used.*
 
 ## Ingredients

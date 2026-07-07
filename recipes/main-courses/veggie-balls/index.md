@@ -57,6 +57,8 @@ verification:
 
 # Veggie Balls
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 this recipe comes from the Meatball Shop :) enjoy! I am not a fan of meatballs but this was fabulous, I even liked it cold :)
 
 ![IMG_3667](images/veggie-balls-01.jpg)

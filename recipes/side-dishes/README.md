@@ -1,7 +1,9 @@
 <!-- meta: title="Side Dishes" | type="recipe-category-index" | archive="blimacake" -->
 # Side Dishes
 
-18 recipes in the **Side Dishes** category of the [Blima Cake recipe archive](../README.md).
+[Home](../../README.md) &middot; [All recipes](../README.md) &middot; [By tag](../tags.md) &middot; [Get the cookbook](../../BlimaCake.epub)
+
+18 Side Dishes recipes from Blima's kitchen. Open any recipe below for the ingredients and method, with photos.
 
 | Recipe | Preview |
 | --- | --- |

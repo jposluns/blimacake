@@ -46,6 +46,8 @@ verification:
 
 # MUSHROOM BARLEY RISOTTO
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 Barley replaces rice in this twist on the classic Italian risotto.
 
 ## Ingredients

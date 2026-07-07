@@ -55,6 +55,8 @@ verification:
 
 # Hot Italian Giardiniera
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 "A hot and tangy, pickled pepper and jalapeno topping for sandwiches, sausages, , pastas, pizzas, and more."
 
 ## Ingredients

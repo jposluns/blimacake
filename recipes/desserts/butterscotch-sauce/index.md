@@ -41,6 +41,8 @@ verification:
 
 # butterscotch sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 Cooking butter with sugar causes milk solids to caramelize, giving butterscotch sauce its delicious flavor.
 
 ## Ingredients

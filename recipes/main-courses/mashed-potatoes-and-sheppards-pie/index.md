@@ -63,6 +63,8 @@ verification:
 
 # Mashed Potatoes and Sheppard’s Pie
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 This is the best Sheppard's Pie we ever had, 5 out of 5 forks from this house, we dont love Sheppards Pie made from minced meat, this one is with stewing beef, took awhile to make but so worth it.
 
 ## Ingredients

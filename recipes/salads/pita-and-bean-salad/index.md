@@ -50,6 +50,8 @@ verification:
 
 # PITA AND BEAN SALAD
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 Toast the pita ahead but mix up the salad at the last minute or you'll end up with a soggy disappointment This salad was inspired by the Middle Eastern salad fattoush.
 
 ![salad and ch bars 002](images/pita-and-bean-salad-01.jpg)

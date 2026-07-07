@@ -40,6 +40,8 @@ verification:
 
 # Bread Dipping Oil
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 A simple recipe for making an herbed olive oil dip for Italian bread. Serve in a shallow bowl, and let your guests help themselves.
 
 ## Ingredients

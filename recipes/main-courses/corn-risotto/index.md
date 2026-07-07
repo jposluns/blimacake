@@ -53,6 +53,8 @@ verification:
 
 # Corn Risotto
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ![Corn Risotto](images/corn-risotto-01.webp)
 
 ## Ingredients

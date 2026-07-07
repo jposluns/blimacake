@@ -205,8 +205,10 @@ def render_body(body: str, img_map: dict) -> str:
         stripped = lines[i].strip()
         if not stripped:
             flush_para(); close_lists(); i += 1; continue
-        # drop the fork cross-reference lines (we inject our own locator notes)
-        if ("also available as a standalone recipe" in stripped
+        # drop the GitHub navigation breadcrumb (relative links do not apply in
+        # the book) and the fork cross-reference lines (we inject locator notes)
+        if (stripped.startswith("<!-- nav -->")
+                or "also available as a standalone recipe" in stripped
                 or "forked into its own recipe per the archive" in stripped
                 or "also remains inline in" in stripped
                 or stripped == "<!-- source-reference -->"):

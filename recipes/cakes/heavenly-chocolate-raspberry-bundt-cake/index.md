@@ -57,6 +57,8 @@ verification:
 
 # Heavenly Chocolate Raspberry Bundt Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 *The filling used here is also available as a standalone recipe: [Chocolate Chip Cream Cheese Filling](../../desserts/chocolate-raspberry-cream-cheese-filling/index.md).*
 
 ## Ingredients

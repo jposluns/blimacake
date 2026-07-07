@@ -50,6 +50,8 @@ verification:
 
 # Short Rib and Barley Soup
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Soups](../README.md)
+
 ## Ingredients
 
 - 2 pounds (910 g) boneless beef short ribs, cut into 1-inch (3 cm) chunks

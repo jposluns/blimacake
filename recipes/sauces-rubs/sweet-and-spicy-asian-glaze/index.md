@@ -42,6 +42,8 @@ verification:
 
 # Sweet and Spicy Asian Glaze
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A glaze forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Sweet and Spicy Asian Drumsticks](../../main-courses/sweet-and-spicy-asian-drumsticks/index.md), where it is originally used.*
 
 ## Ingredients

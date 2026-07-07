@@ -46,6 +46,8 @@ verification:
 
 # Sweet and Sour Meatballs
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 *The sauce used here is also available as a standalone recipe: [Sweet and Sour Sauce (Meatballs)](../../sauces-rubs/sweet-and-sour-sauce/index.md).*
 
 ## Ingredients

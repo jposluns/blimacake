@@ -46,6 +46,8 @@ verification:
 
 # Frozen Key Lime Pie
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 *The whipped cream used here is also available as a standalone recipe: [Whipped Cream Topping (Frozen Key Lime Pie)](../../desserts/frozen-key-lime-pie-whipped-cream/index.md).*
 
 ## Ingredients

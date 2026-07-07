@@ -1,7 +1,9 @@
 <!-- meta: title="Salads" | type="recipe-category-index" | archive="blimacake" -->
 # Salads
 
-27 recipes in the **Salads** category of the [Blima Cake recipe archive](../README.md).
+[Home](../../README.md) &middot; [All recipes](../README.md) &middot; [By tag](../tags.md) &middot; [Get the cookbook](../../BlimaCake.epub)
+
+27 Salads recipes from Blima's kitchen. Open any recipe below for the ingredients and method, with photos.
 
 | Recipe | Preview |
 | --- | --- |

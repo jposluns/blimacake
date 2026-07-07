@@ -45,6 +45,8 @@ verification:
 
 # salmon with soy-maple and wasabi
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 *The marinade used here is also available as a standalone recipe: [Soy-Maple Salmon Marinade](../../sauces-rubs/soy-maple-salmon-marinade/index.md).*
 
 *The sauce used here is also available as a standalone recipe: [Soy-Wasabi Sauce](../../sauces-rubs/soy-wasabi-sauce/index.md).*

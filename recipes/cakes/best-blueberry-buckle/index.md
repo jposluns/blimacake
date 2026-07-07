@@ -58,6 +58,8 @@ verification:
 
 # Best Blueberry Buckle
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 (Blueberry Crumb Cake)
 This is one of my families top five all-time favorites!
 it does not contain milk, does not get soggy, despite the 4 cups of blueberries suspended in batter.

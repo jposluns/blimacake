@@ -41,6 +41,8 @@ verification:
 
 # Roasted Balsamic-Glazed Chicken
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 This chicken gets very dark when roasting. If you're concerned about burning, tent with foil, however be sure to remove it for the last 15 minutes of cooking.
 
 *The marinade used here is also available as a standalone recipe: [Roasted Balsamic-Glazed Chicken Marinade](../../sauces-rubs/roasted-balsamic-chicken-marinade/index.md).*

@@ -49,6 +49,8 @@ verification:
 
 # Pear-Cranberry Crumble
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 Serves 8
 
 You could also make the crumble in individual ramekins; just check on it sooner, as it will likely cook more quickly in the ramekins.

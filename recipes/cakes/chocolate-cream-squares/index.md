@@ -67,6 +67,8 @@ verification:
 
 # Chocolate Cream Squares
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 This super-rich dessert contains chocolate whipped cream between layers of bittersweet chocolate cake topped with a fudgy chocolate glaze. It's best made one day ahead and refrigerated overnight.
 
 *The filling used here is also available as a standalone recipe: [Chocolate Cream Filling](../../desserts/chocolate-cream-filling/index.md).*

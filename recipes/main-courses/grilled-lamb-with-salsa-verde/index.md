@@ -52,6 +52,8 @@ verification:
 
 # Grilled Lamb with Salsa Verde
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 ![Grilled Lamb with Salsa Verde](images/grilled-lamb-with-salsa-verde-01.jpg)
 
 *The salsa verde used here is also available as a standalone recipe: [Salsa Verde (for Grilled Lamb)](../../sauces-rubs/salsa-verde/index.md).*

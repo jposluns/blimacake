@@ -39,6 +39,8 @@ verification:
 
 # Julia's Cranberry Sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 As requested, here is my favourite recipe for cranberry sauce. I usually make this for Thanksgiving, but it can be used in cakes, in frozen yogourt, or eaten as-is. It's very tasty, and super easy!
 
 ## Ingredients

@@ -43,6 +43,8 @@ verification:
 
 # Homemade croutons
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 ![Homemade croutons](images/homemade-croutons-01.jpg)
 
 ## Ingredients

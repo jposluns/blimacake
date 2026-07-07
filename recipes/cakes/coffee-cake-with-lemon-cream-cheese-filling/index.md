@@ -61,6 +61,8 @@ verification:
 
 # Coffee Cake with Lemon Cream Cheese Filling
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 Note: The Lemon-Cream Cheese Filling should be very soft before spooning over the batter. If it is not easily spreadable, warm gently in microwave on high power at 5-second intervals until soft and smooth. Be careful not to warm the filling too much or it will melt.
 
 *The topping used here is also available as a standalone recipe: [Lemon-Sugar Almond Topping](../../desserts/lemon-sugar-almond-topping/index.md).*

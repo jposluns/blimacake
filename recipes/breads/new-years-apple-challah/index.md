@@ -64,6 +64,8 @@ verification:
 
 # New Year's Apple Challah
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breads](../README.md)
+
 ## Ingredients
 
 ### Dough

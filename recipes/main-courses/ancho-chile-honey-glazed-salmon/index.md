@@ -40,6 +40,8 @@ verification:
 
 # Ancho Chile-Honey Glazed Salmon
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 Bobby Flay strikes again with this amazing spicy sweet salmon recipe from his Mesa Grill restaurant.
 
 This was so easy and so good. next time I will do this on the BBQ.

@@ -60,6 +60,8 @@ verification:
 
 # Chocolate Blackout Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 Forgotten Cake, America’s Test Kitchen
 
 Note: Be sure to give the pudding and the cake enough time to cool or you’ll end up with runny pudding and gummy cake.

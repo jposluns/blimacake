@@ -60,6 +60,8 @@ verification:
 
 # Coffee Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 *The filling used here is also available as a standalone recipe: [Walnut-Raisin Filling (Coffee Cake)](../../desserts/coffee-cake-walnut-filling/index.md).*
 
 ## Ingredients

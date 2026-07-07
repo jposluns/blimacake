@@ -43,6 +43,8 @@ verification:
 
 # Split Pea Soup
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Soups](../README.md)
+
 ## Ingredients
 
 - 1 cup (240 ml) chopped yellow onions

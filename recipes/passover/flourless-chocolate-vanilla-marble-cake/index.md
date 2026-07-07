@@ -52,6 +52,8 @@ verification:
 
 # Flourless Chocolate & Vanilla Marble Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 This dense, luscious cake has a texture a little like fudge and a little like cheesecake. A small slice goes a long way. Serves sixteen Yields one 9-1/2 inch cake
 
 ## Ingredients

@@ -52,6 +52,8 @@ verification:
 
 # Greek Wings
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 ![Greek Wings](images/greek-wings-01.jpg)
 
 *The marinade used here is also available as a standalone recipe: [Greek Lemon-Oregano Marinade (Greek Wings)](../../sauces-rubs/greek-wings-marinade/index.md).*

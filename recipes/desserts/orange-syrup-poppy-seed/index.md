@@ -34,6 +34,8 @@ verification:
 
 # Orange-Grand Marnier Syrup
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 *A syrup forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [ORANGE POPPY-SEED CAKE WITH BERRIES AND CREME FRAICHE](../../cakes/orange-poppy-seed-cake-with-berries-and-creme-fraiche/index.md), where it is originally used.*
 
 ## Ingredients

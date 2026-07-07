@@ -45,6 +45,8 @@ verification:
 
 # Triple Chocolate Biscotti/Mandelbrot
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 Perfect for Passover or any other time.
 
 ## Ingredients

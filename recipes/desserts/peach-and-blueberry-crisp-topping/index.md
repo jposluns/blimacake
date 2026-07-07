@@ -37,6 +37,8 @@ verification:
 
 # Peach & Blueberry Crisp Pecan Crumble Topping
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 *A crumble topping forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Peach and Blueberry Crisp](../../desserts/peach-and-blueberry-crisp/index.md), where it is originally used.*
 
 ## Ingredients

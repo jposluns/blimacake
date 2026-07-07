@@ -42,6 +42,8 @@ verification:
 
 # Hot Pepper Jelly
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breakfast & Brunch](../README.md)
+
 ## Ingredients
 
 - 3 large red bell peppers

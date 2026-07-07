@@ -56,6 +56,8 @@ verification:
 
 # Linda's Favorite Banana Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 My Phone rings at 8 p.m and my BFF Linda is on the phone telling me about this cake, she was very happy with the results.
 
 This Banana Cake is another great recipe adapted from Rose Levy Beranbaum's The Cake Bible. Instead of the more common 'creaming' method where the butter and sugar are creamed together and then you beat in the eggs, flour, and liquid, this recipe uses what we call the 'one bowl' or 'quick method'. This method entails first blending all the wet ingredients (bananas, sour cream, vanilla extract, and eggs) together. Then, in your electric mixer, all the dry ingredients (flour, sugar, leavening, salt, and ground cinnamon) are mixed together. Next, the butter, along with part of the wet ingredients, are beaten into the dry ingredients. This batter needs to be beaten for about 90 seconds (to develop the cake's structure) and then the remaining banana mixture is added. While this method may be a little unusual, it reduces gluten formation which results in a cake that literally melts-in-your-mouth with a velvety texture that is moist and dense. Just make sure to have all the ingredients at room temperature and to follow the instructions on mixing. I baked this cake in a 9 inch round cake pan, but you could bake it in a bundt pan with excellent results. This cake can be stored for several days at room temperature or in the refrigerator.

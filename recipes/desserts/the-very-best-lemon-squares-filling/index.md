@@ -36,6 +36,8 @@ verification:
 
 # Lemon Filling (The Very Best Lemon Squares)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 *A lemon filling forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [The Very Best Lemon Squares](../../desserts/the-very-best-lemon-squares/index.md), where it is originally used.*
 
 ## Ingredients

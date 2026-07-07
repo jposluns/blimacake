@@ -49,6 +49,8 @@ verification:
 
 # Date Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 Delicious warm from the oven and moist enough to be enjoyed at room temperature with a cold glass of milk.
 
 Note: When you are chopping the dates, dust them with a bit of flour to prevent them from sticking to the knife.

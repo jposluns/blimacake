@@ -46,6 +46,8 @@ verification:
 
 # Baba Ganoush
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 ![Baba Ganoush](images/baba-ganoush-01.webp)
 
 ## Ingredients

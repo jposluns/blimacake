@@ -46,6 +46,8 @@ verification:
 
 # SOUR CREAM BRAN MUFFINS
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Muffins](../README.md)
+
 This is the Rolls-Royce of bran muffin recipes.
 
 ## Ingredients

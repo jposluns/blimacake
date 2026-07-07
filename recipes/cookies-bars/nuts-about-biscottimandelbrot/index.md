@@ -46,6 +46,8 @@ verification:
 
 # Nuts About Biscotti/Mandelbrot
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 3 1/2 cups (840 ml) all-purpose flour

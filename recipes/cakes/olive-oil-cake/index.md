@@ -49,6 +49,8 @@ verification:
 
 # Olive Oil Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 Mmm, this Olive Oil Cake Recipe is truly delicious. It produces a light but moist cake with a citrus tang, which contains no fat other than olive oil - a healthy choice.
 
 I did cut the oil to 1 cup, still very moist and light.

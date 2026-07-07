@@ -56,6 +56,8 @@ verification:
 
 # Bulgur and Lentil Salad with fresh Herbs
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 This salad is even better the longer it sits in the fridge.
 
 ![IMG_4277](images/bulgur-and-lentil-salad-with-fresh-herbs-01.jpg)

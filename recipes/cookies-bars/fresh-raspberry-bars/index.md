@@ -60,6 +60,8 @@ verification:
 
 # Fresh Raspberry Bars
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ![salad and ch bars 001](images/fresh-raspberry-bars-01.jpg)
 
 *The lemon cheesecake custard used here is also available as a standalone recipe: [Fresh Raspberry Bar Lemon Cheesecake Custard](../../desserts/fresh-raspberry-bars-lemon-cheesecake-custard/index.md).*

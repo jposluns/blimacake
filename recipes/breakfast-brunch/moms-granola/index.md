@@ -48,6 +48,8 @@ verification:
 
 # Mom’s Granola
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Breakfast & Brunch](../README.md)
+
 ![Granola](images/moms-granola-01.jpg)
 
 ## Ingredients

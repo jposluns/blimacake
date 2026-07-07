@@ -47,6 +47,8 @@ verification:
 
 # Espresso Pecan Chocolate Chip Cookies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 2 1/4 cups (540 ml) flour

@@ -33,6 +33,8 @@ verification:
 
 # Vanilla Whipped Cream (Swiss Roll)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 *A whipped cream forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Strawberry Swiss Roll](../../cakes/strawberry-swiss-roll/index.md), where it is originally used.*
 
 ## Ingredients

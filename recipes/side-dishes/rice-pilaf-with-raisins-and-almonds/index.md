@@ -48,6 +48,8 @@ verification:
 
 # Rice Pilaf With Raisins and Almonds
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Side Dishes](../README.md)
+
 ![IMG_5233](images/rice-pilaf-with-raisins-and-almonds-01.jpg)
 
 *The topping used here is also available as a standalone recipe: [Buttered Raisin & Almond Topping (Rice Pilaf)](../../sauces-rubs/rice-pilaf-raisin-almond-topping/index.md).*

@@ -38,6 +38,8 @@ verification:
 
 # Honey Barbecue Glaze
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A glaze forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Honey Barbecued Chicken](../../main-courses/honey-barbecued-chicken/index.md), [Grilled Honey Chicken](../../main-courses/2185/index.md), where it is originally used.*
 
 ## Ingredients

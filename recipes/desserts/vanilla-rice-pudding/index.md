@@ -41,6 +41,8 @@ verification:
 
 # Vanilla Rice Pudding
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 ## Ingredients
 
 - 6 cups (1.44 L) Milk, 1 % or 2 %

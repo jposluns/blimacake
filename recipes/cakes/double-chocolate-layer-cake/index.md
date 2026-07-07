@@ -59,6 +59,8 @@ verification:
 
 # Double Chocolate Layer Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 If you love chocolate as much as I do, this is the cake to make.
 My niece Lisa will love this.
 

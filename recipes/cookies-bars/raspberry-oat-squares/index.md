@@ -49,6 +49,8 @@ verification:
 
 # Raspberry Oat Squares
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 Raspberry oat squares are a must-have: simple oat bars smothered with fresh raspberries and preserves.
 
 Sometimes I cut these squares bigger. Then I can still say, "I was good, I only ate two."

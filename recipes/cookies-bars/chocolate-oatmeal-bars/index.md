@@ -60,6 +60,8 @@ verification:
 
 # Chocolate Oatmeal  Bars
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 Chewy, nutty, chocolatey, delicious!
 
 ![IMG_4278](images/chocolate-oatmeal-bars-01.jpg)

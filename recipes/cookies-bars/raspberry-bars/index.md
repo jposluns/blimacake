@@ -42,6 +42,8 @@ verification:
 
 # Raspberry Bars
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 1 1/4 cups (300 ml) rolled oats

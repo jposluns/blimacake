@@ -38,6 +38,8 @@ verification:
 
 # Strawberry Mousse Cake ( Jeff's Pink Cake)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 2 Pkgs of, 3 oz (85 g) strawberry jello

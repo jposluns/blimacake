@@ -35,6 +35,8 @@ verification:
 
 # Apple Butter Bars Cream-Cheese Filling
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Desserts](../README.md)
+
 *A cream-cheese filling forked into its own recipe per the archive's rule that accompanying components (glazes, marinades, rubs, sauces, etc.) are kept as standalone recipes. It also remains inline in [Cream Cheese, Apple Butter  Oat Bars](../../cookies-bars/cream-cheese-apple-butter-oat-bars/index.md), where it is originally used.*
 
 ## Ingredients

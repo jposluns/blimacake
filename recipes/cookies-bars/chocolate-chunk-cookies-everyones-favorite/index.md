@@ -47,6 +47,8 @@ verification:
 
 # Chocolate Chunk Cookies ( Everyones Favorite)
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 2 eggs

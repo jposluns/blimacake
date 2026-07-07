@@ -54,6 +54,8 @@ verification:
 
 # SPICED MEAT With HUMMUS
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Appetizers](../README.md)
+
 ![SPICED MEAT With HUMMUS](images/spiced-meat-with-hummus-01.jpg)
 
 ## Ingredients

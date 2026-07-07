@@ -49,6 +49,8 @@ verification:
 
 # Apple Muffins
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Muffins](../README.md)
+
 ## Ingredients
 
 - 1/2 cup (120 ml) melted and cooled unsalted butter

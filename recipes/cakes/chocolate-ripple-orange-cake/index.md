@@ -46,6 +46,8 @@ verification:
 
 # Chocolate Ripple Orange Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 My mom has been making this cake for years.
 
 *The filling used here is also available as a standalone recipe: [Cinnamon-Cocoa Ripple Filling](../../desserts/chocolate-ripple-filling/index.md).*

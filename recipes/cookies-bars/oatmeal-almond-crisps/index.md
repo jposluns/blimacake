@@ -40,6 +40,8 @@ verification:
 
 # Oatmeal-Almond Crisps
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 1/3 cup (80 ml) packed light-brown sugar

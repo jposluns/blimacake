@@ -43,6 +43,8 @@ verification:
 
 # Salmon with Capers and Dill
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Seafood](../README.md)
+
 *The marinade used here is also available as a standalone recipe: [Caper & Dill Marinade](../../sauces-rubs/salmon-capers-dill-marinade/index.md).*
 
 ## Ingredients

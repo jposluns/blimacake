@@ -43,6 +43,8 @@ verification:
 
 # Smoky-Sweet Barbecue Sauce
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Sauces & Rubs](../README.md)
+
 *A sauce forked into its own recipe per the archive's rule that glazes and marinades are kept as standalone recipes. It also remains inline in [Beef Ribs with Smoky-Sweet Barbecue Sauce](../../main-courses/beef-ribs-with-smoky-sweet-barbecue-sauce/index.md), where it is originally used.*
 
 ## Ingredients

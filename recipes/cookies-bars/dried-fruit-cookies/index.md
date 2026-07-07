@@ -50,6 +50,8 @@ verification:
 
 # Dried Fruit Cookies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 ## Ingredients
 
 - 1/2 pound (225 g) dried figs

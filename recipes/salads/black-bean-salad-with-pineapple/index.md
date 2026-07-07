@@ -48,6 +48,8 @@ verification:
 
 # Black Bean Salad with Pineapple
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Salads](../README.md)
+
 Black Bean Salad
 
 very healthy and very yummy!

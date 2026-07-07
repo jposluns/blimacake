@@ -51,6 +51,8 @@ verification:
 
 # Dangerously Delicious Jumbo Brownies
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cookies & Bars](../README.md)
+
 There are brownies and then there are these Jumbo Brownies. I found this recipe in Food & Wine a few weeks ago and knew I was going to make them. The idea of jumbo brownies was way too good to be ignored. They really are twice as thick and dense are regular brownies!
 
 Dangerously Delicious Jumbo Brownies for my brother-in-law Larry.

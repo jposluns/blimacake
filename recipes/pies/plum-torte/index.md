@@ -47,6 +47,8 @@ verification:
 
 # Plum Torte
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Pies](../README.md)
+
 ## Ingredients
 
 - 3/4 cup (180 ml) PLUS 1 or 2 tablespoons (30 ml) sugar

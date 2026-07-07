@@ -44,6 +44,8 @@ verification:
 
 # Shish Taouk Lebanese Grilled Chicken
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 One of the most popularly known Lebanese street foods would have to be shish taouk (also spelled shish tawook, shish ta’uque, etc). Generously seasoned chicken with garlic and lemon, skewered and perfectly chargrilled.
 
 for this recipe I used boneless skinless chicken thighs marinated in yogurt, lemon juice, and spices before being skewered with onions and bell peppers. The result is a terrific idea for the grilling season that tastes great and is fun to eat.

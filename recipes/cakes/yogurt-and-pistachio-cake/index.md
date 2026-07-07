@@ -43,6 +43,8 @@ verification:
 
 # Yogurt and Pistachio Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 1 cup (240 ml) Pistachios, raw, unsalted

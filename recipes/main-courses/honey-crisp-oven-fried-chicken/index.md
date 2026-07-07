@@ -51,6 +51,8 @@ verification:
 
 # Honey-Crisp Oven-Fried Chicken
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 Glazed with honey, coated in crushed cornflakes, then baked to crisp golden perfection, this is your fried chicken craving satisfied. Serves 4
 
 ![chicken](images/honey-crisp-oven-fried-chicken-01.jpg)

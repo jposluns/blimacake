@@ -62,6 +62,8 @@ verification:
 
 # Blueberry Ice Cream Pie
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Pies](../README.md)
+
 *The sauce used here is also available as a standalone recipe: [Blueberry Sauce (Blueberry Ice Cream Pie)](../../desserts/blueberry-ice-cream-pie-blueberry-sauce/index.md).*
 
 *The whipped cream used here is also available as a standalone recipe: [Sweetened Whipped Cream (Blueberry Ice Cream Pie)](../../desserts/blueberry-ice-cream-pie-whipped-cream/index.md).*

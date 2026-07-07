@@ -41,6 +41,8 @@ verification:
 
 # Honey Mustard Chicken
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Main Courses](../README.md)
+
 A sticky sweet-and-spicy honey glaze
 
 *The glaze used here is also available as a standalone recipe: [Honey Mustard Glaze](../../sauces-rubs/honey-mustard-glaze/index.md).*

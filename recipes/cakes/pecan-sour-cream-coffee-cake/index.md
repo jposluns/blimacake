@@ -57,6 +57,8 @@ verification:
 
 # Pecan Sour Cream Coffee Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 Most coffeecakes aren’t much more than yellow cake swirled with a sugary streusel . The flavor is bland and the texture--due to the heavy streusel--is dense and wet.This is a light coffeecake deeply flavored with pecans and  spices. Here’s what you do...
 
 - Make the cake with a unique method in which very soft butter and eggs are beaten directly into the dry ingredients before the wet ingredients are incorporated.

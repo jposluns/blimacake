@@ -1,7 +1,9 @@
 <!-- meta: title="Sauces & Rubs" | type="recipe-category-index" | archive="blimacake" -->
 # Sauces & Rubs
 
-64 recipes in the **Sauces & Rubs** category of the [Blima Cake recipe archive](../README.md).
+[Home](../../README.md) &middot; [All recipes](../README.md) &middot; [By tag](../tags.md) &middot; [Get the cookbook](../../BlimaCake.epub)
+
+64 Sauces & Rubs recipes from Blima's kitchen. Open any recipe below for the ingredients and method, with photos.
 
 | Recipe | Preview |
 | --- | --- |

@@ -55,6 +55,8 @@ verification:
 
 # Fresh Peach Cake with Almonds
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 I love making use of the current season’s fruits especially in cakes or desserts. This is the perfect summer cake with sweet fresh peaches and is a  very light and fluffy cake.
 
 ## Ingredients

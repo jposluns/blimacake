@@ -52,6 +52,8 @@ verification:
 
 # Passover Fruitcake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 This fruitcake recipe was adapted for the Passover holiday by substituting matza cake meal for the flour. The combination of dried fruits and nuts is reminiscent of charoset, a traditional dish served at seders. Sliced very thin, the fruitcake is sure to be a popular dessert for Passover.
 
 ![Passover desserts 001](images/passover-fruitcake-01.jpg)

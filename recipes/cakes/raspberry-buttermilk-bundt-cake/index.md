@@ -49,6 +49,8 @@ verification:
 
 # Raspberry Buttermilk  Bundt Cake
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Cakes](../README.md)
+
 ## Ingredients
 
 - 3/4 cup (180 ml) oil

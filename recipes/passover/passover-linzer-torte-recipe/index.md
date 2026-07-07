@@ -43,6 +43,8 @@ verification:
 
 # Passover Linzer Torte recipe
 
+<!-- nav --> [Home](../../../README.md) &middot; [All recipes](../../README.md) &middot; [Passover](../README.md)
+
 Pareve margarine is made from water, oil and flavorings (not dairy products).
 
 ## Ingredients
