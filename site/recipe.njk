@@ -8,19 +8,23 @@ permalink: "{{ recipe.url }}"
 eleventyComputed:
   pageTitle: "{{ recipe.title }}"
 ---
-<article class="recipe wrap">
-  <nav class="crumbs">
+<article class="recipe wrap" data-pagefind-body>
+  <nav class="crumbs" data-pagefind-ignore>
     <a href="/">Home</a> &middot;
     <a href="/categories/">Recipes</a> &middot;
     <a href="/category/{{ recipe.categorySlug }}/">{{ recipe.category }}</a>
   </nav>
 
   <header class="recipe-head">
-    <span class="recipe-cat">{{ recipe.category }}</span>
-    <h1>{{ recipe.title }}</h1>
+    <span class="recipe-cat" data-pagefind-filter="category">{{ recipe.category }}</span>
+    <h1 data-pagefind-meta="title">{{ recipe.title }}</h1>
+    {% if recipe.heroImage %}
+      <span hidden data-pagefind-meta="image:{{ recipe.heroImage }}"></span>
+      <span hidden data-pagefind-meta="image_alt:{{ recipe.heroAlt }}"></span>
+    {% endif %}
     {% if recipe.tags.length %}
       <p class="recipe-tags">
-        {% for t in recipe.tags %}<a href="/tags/#{{ t }}" class="tag">{{ t }}</a>{% endfor %}
+        {% for t in recipe.tags %}<a href="/tags/#{{ t }}" class="tag">{{ t }}</a> {% endfor %}
       </p>
     {% endif %}
   </header>

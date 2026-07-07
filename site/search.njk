@@ -1,0 +1,27 @@
+---
+layout: base.njk
+permalink: /search/
+pageTitle: Search
+---
+<section class="wrap section">
+  <h1 class="section-title">Search the recipes</h1>
+  <p class="muted">Search by name, ingredient, or how it is made.</p>
+  <div id="search" class="pagefind"></div>
+</section>
+
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    new PagefindUI({
+      element: "#search",
+      showSubResults: true,
+      showImages: true,
+      resetStyles: false,
+      translations: {
+        placeholder: "Search Blima's recipes",
+        zero_results: "No recipes found for [SEARCH]",
+      },
+    });
+  });
+</script>

@@ -181,6 +181,19 @@ h1, h2, h3, h4 { font-family: var(--serif); line-height: 1.2; font-weight: 700; 
 .tag-list { list-style: none; padding: 0; margin: 0; columns: 2; }
 .tag-list li { margin: 4px 0; break-inside: avoid; }
 
+/* Search (Pagefind UI theming) */
+.pagefind {
+  --pagefind-ui-primary: var(--accent);
+  --pagefind-ui-text: var(--ink);
+  --pagefind-ui-background: var(--surface);
+  --pagefind-ui-border: var(--line);
+  --pagefind-ui-tag: #f1e7d8;
+  --pagefind-ui-border-width: 1px;
+  --pagefind-ui-border-radius: var(--radius);
+  --pagefind-ui-font: var(--sans);
+  max-width: 640px;
+}
+
 /* Footer */
 .site-footer {
   background: var(--surface);
