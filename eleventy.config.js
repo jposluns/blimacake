@@ -17,6 +17,28 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("limit", (arr, n) => (arr || []).slice(0, n));
 
+  // schema.org/Recipe structured data for a recipe, as an escaped JSON string
+  // safe to drop into a <script type="application/ld+json"> block.
+  eleventyConfig.addFilter("recipeJsonLd", (recipe, siteUrl) => {
+    const obj = {
+      "@context": "https://schema.org",
+      "@type": "Recipe",
+      name: recipe.title,
+      author: { "@type": "Person", name: "Blima Posluns" },
+      url: siteUrl + recipe.url,
+      recipeCategory: recipe.category,
+      recipeIngredient: recipe.ingredients,
+      recipeInstructions: (recipe.steps || []).map((text) => ({
+        "@type": "HowToStep",
+        text,
+      })),
+    };
+    if (recipe.tags && recipe.tags.length) obj.keywords = recipe.tags.join(", ");
+    if (recipe.yield) obj.recipeYield = recipe.yield;
+    if (recipe.heroImage) obj.image = [siteUrl + recipe.heroImage];
+    return JSON.stringify(obj).replace(/</g, "\\u003c");
+  });
+
   return {
     dir: {
       input: "site",

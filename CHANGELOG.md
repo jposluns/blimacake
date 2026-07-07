@@ -13,6 +13,14 @@ Recipe imports are logged both here (summary) and in
 
 ### Added
 
+- **Static site: SEO and Recipe structured data (ADR 0003, PR 3 of the site phase).**
+  Each recipe page now carries schema.org `Recipe` JSON-LD (name, author, category,
+  ingredients, step-by-step instructions, keywords, yield, and image) so search
+  engines can show rich results. Added canonical, Open Graph, and Twitter-card meta to
+  every page (recipe pages use their own photo and an `article` type; other pages use
+  the biscotti image). Added a generated `sitemap.xml` (507 URLs) and `robots.txt`
+  pointing at it. All absolute URLs use the `github.blimacake.com` domain.
+
 - **Static site: full-text search (ADR 0003, PR 2 of the site phase).** Added a
   `/search/` page powered by [Pagefind](https://pagefind.app/), a static search index
   built from the site output (`npm run build` now runs `eleventy && pagefind`). Only

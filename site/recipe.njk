@@ -7,7 +7,10 @@ pagination:
 permalink: "{{ recipe.url }}"
 eleventyComputed:
   pageTitle: "{{ recipe.title }}"
+  pageImage: "{{ recipe.heroImage }}"
+  pageDescription: "Blima's recipe for {{ recipe.title }}: ingredients and method."
 ---
+<script type="application/ld+json">{{ recipe | recipeJsonLd(site.url) | safe }}</script>
 <article class="recipe wrap" data-pagefind-body>
   <nav class="crumbs" data-pagefind-ignore>
     <a href="/">Home</a> &middot;
