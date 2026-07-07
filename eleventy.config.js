@@ -10,6 +10,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "assets/branding": "assets/branding" });
   eleventyConfig.addPassthroughCopy({ "BlimaCake.epub": "BlimaCake.epub" });
 
+  // Custom-domain marker for GitHub Pages (site/CNAME -> /CNAME).
+  eleventyConfig.addPassthroughCopy("site/CNAME");
+
   // Recipe photos, kept at the same relative path the pages reference.
   for (const ext of ["jpg", "jpeg", "png", "webp", "avif", "gif"]) {
     eleventyConfig.addPassthroughCopy(`recipes/**/images/*.${ext}`);

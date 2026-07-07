@@ -1,0 +1,60 @@
+name: pages
+
+# Builds the Eleventy site (with the Pagefind search index) and deploys it to
+# GitHub Pages at new.blimacake.com.
+#
+# One-time setup by the owner before the first successful run (see
+# docs/site-deploy.md): make the repo public, set Settings > Pages > Source to
+# "GitHub Actions", and point the DNS CNAME for new.blimacake.com at
+# jposluns.github.io. Until Pages is enabled, the deploy step will fail; that is
+# expected.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "recipes/**"
+      - "eleventy.config.js"
+      - "package.json"
+      - "package-lock.json"
+      - "BlimaCake.epub"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build site
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - run: npm ci
+      - name: Build site and search index
+        run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Deploy to Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -119,7 +119,7 @@ decisions below.
 
 The proposal is accepted. The open questions are resolved as follows:
 
-1. **Domain.** Start on the subdomain `github.blimacake.com`. Once the WordPress site
+1. **Domain.** Start on the subdomain `new.blimacake.com`. Once the WordPress site
    at blimacake.com retires, the apex domain will be redirected to the archive site.
 2. **Search.** Use Pagefind (static, zero-maintenance full-text search).
 3. **Theme.** A light custom theme in the spirit of blimacake.com. The landing page
