@@ -2,7 +2,7 @@
 # Deploying the site to GitHub Pages
 
 The website is built from the Markdown by [`.github/workflows/pages.yml`](../.github/workflows/pages.yml)
-and published to GitHub Pages at `github.blimacake.com`. This note lists the one-time
+and published to GitHub Pages at `new.blimacake.com`. This note lists the one-time
 setup the owner does, and how deploys happen after that.
 
 ## One-time setup
@@ -19,7 +19,7 @@ setup the owner does, and how deploys happen after that.
    | Field | Value |
    | --- | --- |
    | Type | `CNAME` |
-   | Host / Name | `github` (this makes `github.blimacake.com`) |
+   | Host / Name | `new` (this makes `new.blimacake.com`) |
    | Value / Target | `jposluns.github.io.` |
    | TTL | provider default |
 
@@ -27,7 +27,7 @@ setup the owner does, and how deploys happen after that.
    repository. Some providers want the trailing dot on the target; others add it for
    you.
 4. **Set the custom domain in GitHub.** In **Settings > Pages > Custom domain**, enter
-   `github.blimacake.com` and save. The repository already ships a `CNAME` file in the
+   `new.blimacake.com` and save. The repository already ships a `CNAME` file in the
    built site, so this field may already be filled in. Once the DNS has propagated,
    tick **Enforce HTTPS** (the certificate can take up to about an hour to issue).
 
@@ -44,9 +44,9 @@ Markdown, so the published site always matches the archive.
 ## Later: moving the apex domain
 
 When the WordPress site at `blimacake.com` retires and you want the bare
-`blimacake.com` (not just the `github.` subdomain) to serve this archive, the apex
+`blimacake.com` (not just the `new.` subdomain) to serve this archive, the apex
 needs `A` (and `AAAA`) records pointing at GitHub's Pages addresses rather than a
 `CNAME`. GitHub publishes the current Pages IP addresses in its documentation; confirm
 them there at the time, since hosting addresses can change, and then set the custom
 domain to `blimacake.com`. This is a separate step for later, not part of the initial
-`github.blimacake.com` launch.
+`new.blimacake.com` launch.

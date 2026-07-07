@@ -16,19 +16,21 @@ Recipe imports are logged both here (summary) and in
 - **Static site: GitHub Pages deploy workflow and custom domain (ADR 0003, PR 4 of the
   site phase).** Added [`.github/workflows/pages.yml`](.github/workflows/pages.yml),
   which builds the Eleventy site and Pagefind index and publishes it to GitHub Pages,
-  and a `CNAME` (`github.blimacake.com`) shipped in the built site. Deploys run on
+  and a `CNAME` (`new.blimacake.com`) shipped in the built site. Deploys run on
   pushes to `main` that touch the site or recipes, and on manual dispatch. Added
   [`docs/site-deploy.md`](docs/site-deploy.md) with the one-time owner setup (make the
   repo public, set Pages source to GitHub Actions, DNS `CNAME` for
-  `github.blimacake.com` pointing at `jposluns.github.io`, custom domain and HTTPS) and
+  `new.blimacake.com` pointing at `jposluns.github.io`, custom domain and HTTPS) and
   a note on moving the apex domain later. The deploy step needs Pages enabled first;
   until then it will fail by design.
+
+- **Static site: SEO and Recipe structured data (ADR 0003, PR 3 of the site phase).**
   Each recipe page now carries schema.org `Recipe` JSON-LD (name, author, category,
   ingredients, step-by-step instructions, keywords, yield, and image) so search
   engines can show rich results. Added canonical, Open Graph, and Twitter-card meta to
   every page (recipe pages use their own photo and an `article` type; other pages use
   the biscotti image). Added a generated `sitemap.xml` (507 URLs) and `robots.txt`
-  pointing at it. All absolute URLs use the `github.blimacake.com` domain.
+  pointing at it. All absolute URLs use the `new.blimacake.com` domain.
 
 - **Static site: full-text search (ADR 0003, PR 2 of the site phase).** Added a
   `/search/` page powered by [Pagefind](https://pagefind.app/), a static search index
@@ -48,7 +50,7 @@ Recipe imports are logged both here (summary) and in
   warm theme in `site/assets/style.css`, and `_site/` to `.gitignore`. Verified: 487
   recipe pages and 16 category pages build, all referenced photos copy (jpg, png,
   webp, avif, gif), and 0 broken internal links. Search (Pagefind), SEO/JSON-LD, and
-  the Pages deploy workflow with the `github.blimacake.com` domain follow in later
+  the Pages deploy workflow with the `new.blimacake.com` domain follow in later
   PRs. ADR 0003 moved to Accepted with the owner's decisions recorded.
 
 - **Automated e-book release workflow
